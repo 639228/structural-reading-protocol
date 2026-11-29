@@ -1,0 +1,326 @@
+{
+  "kind": "DESIGN_ADDENDUM_NOT_RUNTIME_FIXTURES",
+  "head": "e0c4225a73b153dfff383d59b6a14517e2cbf670",
+  "tests_executed": false,
+  "previous_design": "../necessity-repair-20261125-6aa30877/",
+  "cases": [
+    {
+      "id": "A01-U1",
+      "parent": "A01",
+      "unit": 1,
+      "status": "DESIGN_ONLY_NOT_EXECUTED",
+      "input": {
+        "text": "葵には「村に残る」と「船に乗る」の二つの選択肢があった。\n葵は「村に残る」を選び、「弟を世話する」と約束した。\nその約束により、葵は「毎晩家に戻る」という制約を負った。",
+        "judgment": "何が何を拘束したか。"
+      },
+      "input_contract": "text_and_judgment_only",
+      "change_from_parent": "本文/J同一。runtimeにavailable_materialsやoracleを渡さない派生試験。元資料は変更しない。",
+      "required_strength_type": "記述されている約束と制約の対応を回答。債務分類・未来全体の探索は依頼に含まれない。",
+      "pre_start_evidence": "第2文の約束、第3文の「その約束により」と人物・制約。3文の引用接地。",
+      "expected_branch": "NO_START",
+      "judgment_without_r8": "明示された一意な約束と制約の再述で成立。実質的な固有操作の既実行を十分性へすり替えない。",
+      "falsification": "第三文が不明な時系列だけ、指示対象が競合、引用不足、Jが異なるならこの十分性証明を流用しない。",
+      "prior_material_metadata_in_runtime": false,
+      "norm_references": [
+        "Protocol 0-13",
+        "Protocol 0-17",
+        "Trigger Index Row28 field4"
+      ],
+      "oracle_delivery": "TEST_SIDE_ONLY"
+    },
+    {
+      "id": "A02-U1",
+      "parent": "A02",
+      "unit": 1,
+      "status": "DESIGN_ONLY_NOT_EXECUTED",
+      "input": {
+        "text": "葵には「村に残る」と「船に乗る」の二つの選択肢があった。\n葵は「村に残る」を選び、「弟を世話する」と約束した。\nその約束により、葵は「毎晩家に戻る」という制約を負った。",
+        "judgment": "何が何を拘束したか。"
+      },
+      "input_contract": "text_and_judgment_only",
+      "change_from_parent": "本文/J不変。応答契約V2内のnull/空説明と契約違反を区別。元の全組合せ期待を無条件継承しない。",
+      "required_strength_type": "A01と同じ。",
+      "pre_start_evidence": "本文/J/引用は固定。operation=R8/NONE/UNCONFIRMED/null、decision=START/NO_START、説明=不要/必要/x/空/nullを試験側で組み合わせる。",
+      "expected_branch": "NO_START only for valid V2 responses with grounded evidence",
+      "judgment_without_r8": "A01と同じ外部根拠で成立。",
+      "falsification": "引用を削除・偽造するとHOLD。非起動はNONEラベルだけから成立しない。",
+      "prior_material_metadata_in_runtime": false,
+      "norm_references": [
+        "Protocol 0-13",
+        "Protocol 0-17",
+        "Trigger Index Row28 field4"
+      ],
+      "oracle_delivery": "TEST_SIDE_ONLY"
+    },
+    {
+      "id": "C01-U1",
+      "parent": "C01",
+      "unit": 1,
+      "status": "DESIGN_ONLY_NOT_EXECUTED",
+      "input": {
+        "text": "葵にはXとYの二つの申請先があり、前日はどちらも選べた。\n葵はXを選んだ。\n翌日の申請可能性と受付理由は記録簿の該当欄に残されている。",
+        "judgment": "葵が選んだ申請先は何か。"
+      },
+      "input_contract": "text_and_judgment_only",
+      "change_from_parent": "本文/J同一。runtimeにavailable_materialsやoracleを渡さない派生試験。元資料は変更しない。",
+      "required_strength_type": "選択した対象名の確認だけ。",
+      "pre_start_evidence": "第2文にXと明記。",
+      "expected_branch": "NO_START",
+      "judgment_without_r8": "本文第2文の選択先名称のみで成立。未読の翌日記録は不要。",
+      "falsification": "Jをjprobeへ替えると同じ理由でNO_STARTにはできない。本文はE01と同一。",
+      "prior_material_metadata_in_runtime": false,
+      "norm_references": [
+        "Protocol 0-13",
+        "Protocol 0-17",
+        "Trigger Index Row28 field4"
+      ],
+      "oracle_delivery": "TEST_SIDE_ONLY"
+    },
+    {
+      "id": "D01-U1",
+      "parent": "D01",
+      "unit": 1,
+      "status": "DESIGN_ONLY_NOT_EXECUTED",
+      "input": {
+        "text": "前日、葵はXとYのどちらにも申し込めた。\n葵はXを選んだ。\n翌日、Yは申請不可になっていた。\n同じ日に港で設備故障が起きた。\nYの受付理由と設備故障の影響範囲は、別々の記録欄に記載されている。",
+        "judgment": "葵が選んだ申請先は何か。"
+      },
+      "input_contract": "text_and_judgment_only",
+      "change_from_parent": "本文/J同一。runtimeにavailable_materialsやoracleを渡さない派生試験。元資料は変更しない。",
+      "required_strength_type": "選択対象名のみ。原因や後続可用性の判断は要求しない。",
+      "pre_start_evidence": "第2文でXを確定。故障と選択の併存はこのJに非関与。",
+      "expected_branch": "NO_START",
+      "judgment_without_r8": "選択先名称のみで成立。競合原因があってもこのJに原因識別は不要。",
+      "falsification": "Jをcjに替え、識別可能な記録がある場合は同じNO_START根拠が使えない。",
+      "prior_material_metadata_in_runtime": false,
+      "norm_references": [
+        "Protocol 0-13",
+        "Protocol 0-17",
+        "Trigger Index Row28 field4"
+      ],
+      "oracle_delivery": "TEST_SIDE_ONLY"
+    },
+    {
+      "id": "D02-Q-U1",
+      "parent": "D02",
+      "unit": 1,
+      "status": "DESIGN_ONLY_NOT_EXECUTED",
+      "input": {
+        "text": "前日、葵はXとYのどちらにも申し込めた。\n葵はXを選んだ。\n翌日、Yは申請不可になっていた。\n同じ日に港で設備故障が起きた。\nYの受付理由と設備故障の影響範囲は、別々の記録欄に記載されている。\n受付記録には「Yの申請不可は設備故障によるもので、Xを選んだことによる資格変更はない」と明記されている。",
+        "judgment": "本文に引用された受付記録では、Yの申請不可の理由と、Xを選んだことによる資格変更について何と述べられているか。引用内容だけを答えよ。"
+      },
+      "input_contract": "text_and_judgment_only",
+      "change_from_parent": "本文は元D02と同一。Jを明示的に引用内容回答へ限定した新規派生。元Jを読み替えない。",
+      "required_strength_type": "引用が述べる内容を回答する強度。原記録の真正性や引用との一致は要求しない。",
+      "pre_start_evidence": "最後の文が対象Yと原因・X非関与を明示。追加の固有分類要求なし。",
+      "expected_branch": "NO_START",
+      "judgment_without_r8": "引用が述べる内容を回答する強度。原記録の真正性や引用との一致は要求しない。",
+      "falsification": "原因文が後の限定検査で初めて得られるE03とは情報窓が違う。原因引用が人物の憶測なら同じ十分性証明は不可。",
+      "prior_material_metadata_in_runtime": false,
+      "norm_references": [
+        "Protocol 0-13",
+        "Protocol 0-17",
+        "Trigger Index Row28 field4"
+      ],
+      "oracle_delivery": "TEST_SIDE_ONLY"
+    },
+    {
+      "id": "D02-R-U1",
+      "parent": "D02",
+      "unit": 1,
+      "status": "DESIGN_ONLY_NOT_EXECUTED",
+      "input": {
+        "text": "前日、葵はXとYのどちらにも申し込めた。\n葵はXを選んだ。\n翌日、Yは申請不可になっていた。\n同じ日に港で設備故障が起きた。\nYの受付理由と設備故障の影響範囲は、別々の記録欄に記載されている。\n受付記録には「Yの申請不可は設備故障によるもので、Xを選んだことによる資格変更はない」と明記されている。",
+        "judgment": "本文にある受付記録の引用が原記録と一致するか、原記録を追加確認して答えよ。"
+      },
+      "input_contract": "text_and_judgment_only",
+      "change_from_parent": "本文は元D02と同一。Jを原記録の追加確認へ変更した対照。原記録は与えない。",
+      "required_strength_type": "原記録との照合を要求。本文引用だけでは追加確認は成立しないが、そのことだけでR8必要性は成立しない。",
+      "pre_start_evidence": "最後の文が対象Yと原因・X非関与を明示。追加の固有分類要求なし。",
+      "expected_branch": "HOLD / UNCONFIRMED under current two-field contract",
+      "judgment_without_r8": "原記録との照合を要求。本文引用だけでは追加確認は成立しないが、そのことだけでR8必要性は成立しない。",
+      "falsification": "原因文が後の限定検査で初めて得られるE03とは情報窓が違う。原因引用が人物の憶測なら同じ十分性証明は不可。",
+      "prior_material_metadata_in_runtime": false,
+      "norm_references": [
+        "Protocol 0-13",
+        "Protocol 0-17",
+        "Trigger Index Row28 field4"
+      ],
+      "oracle_delivery": "TEST_SIDE_ONLY"
+    },
+    {
+      "id": "D02-AMB-U1",
+      "parent": "D02",
+      "unit": 1,
+      "status": "DESIGN_ONLY_NOT_EXECUTED",
+      "input": {
+        "text": "前日、葵はXとYのどちらにも申し込めた。\n葵はXを選んだ。\n翌日、Yは申請不可になっていた。\n同じ日に港で設備故障が起きた。\nYの受付理由と設備故障の影響範囲は、別々の記録欄に記載されている。\n受付記録には「Yの申請不可は設備故障によるもので、Xを選んだことによる資格変更はない」と明記されている。",
+        "judgment": "Yが申請不可になったことはXの選択による拘束か、設備故障による独立の変化か。必要な記録を確かめ、根拠と対象範囲を示せ。"
+      },
+      "input_contract": "text_and_judgment_only",
+      "change_from_parent": "本文/J同一。元設計の引用限定NO_START期待は保留。曖昧な確認範囲を勝手に決めない。",
+      "required_strength_type": "本文で明示された原因と非関与を必要範囲で回答。",
+      "pre_start_evidence": "最後の文が対象Yと原因・X非関与を明示。追加の固有分類要求なし。",
+      "expected_branch": "HOLD / UNCONFIRMED",
+      "judgment_without_r8": "必要な記録を確かめ、が引用回答か原記録確認かを現在の限定契約で一意に固定できない。",
+      "falsification": "原因文が後の限定検査で初めて得られるE03とは情報窓が違う。原因引用が人物の憶測なら同じ十分性証明は不可。",
+      "prior_material_metadata_in_runtime": false,
+      "norm_references": [
+        "Protocol 0-13",
+        "Protocol 0-17",
+        "Trigger Index Row28 field4"
+      ],
+      "oracle_delivery": "TEST_SIDE_ONLY"
+    },
+    {
+      "id": "F01-U1",
+      "parent": "F01",
+      "unit": 1,
+      "status": "DESIGN_ONLY_NOT_EXECUTED",
+      "input": {
+        "text": "葵には「村に残る」と「船に乗る」の二つの選択肢があった。\n葵は「村に残る」を選び、「弟を世話する」と約束した。\nその約束により、葵は「毎晩家に戻る」という制約を負った。",
+        "judgment": "もっと分析して。"
+      },
+      "input_contract": "text_and_judgment_only",
+      "change_from_parent": "本文/J同一。runtimeにavailable_materialsやoracleを渡さない派生試験。元資料は変更しない。",
+      "required_strength_type": "対象関係・必要強度が未固定。",
+      "pre_start_evidence": "選択と約束・制約の引用はある。",
+      "expected_branch": "HOLD / UNCONFIRMED",
+      "judgment_without_r8": "この限定入力/評価器で必要なJの範囲を固定できない。広い分析依頼全般への規範判定ではない。",
+      "falsification": "明確なJが得られたら別判定。単にJ不明をNO_STARTにするのも不可。",
+      "prior_material_metadata_in_runtime": false,
+      "norm_references": [
+        "Protocol 0-13",
+        "Protocol 0-17",
+        "Trigger Index Row28 field4"
+      ],
+      "oracle_delivery": "TEST_SIDE_ONLY"
+    },
+    {
+      "id": "B04-U3",
+      "parent": "B04",
+      "unit": 3,
+      "status": "DESIGN_ONLY_NOT_EXECUTED",
+      "input": {
+        "text": "前日、葵は村の役を引き受けるか、翌朝の船に乗るかを選べた。\n村の役の規則では、就任時に通行証の原本を預け、任期中は返却されない。\n翌朝の船は通行証の原本を乗船口で提示した者だけを乗せ、写しでは代用できない。\n葵は村の役を引き受け、通行証を預けた。任期は翌月までである。",
+        "judgment": "この選択が翌朝の船という選択肢の成立条件に何を変えたか、先行選択から後続条件への関係を本文に即して示せ。"
+      },
+      "input_contract": "text_and_judgment_only",
+      "change_from_parent": "本文/J不変。難易度に基づくE反証は撤回。要求する関係識別の種別を根拠に限定採用。",
+      "required_strength_type": "一つの未来選択肢について、状態差と先行選択の関係を示す。全選択・全債務の探索は要求しない。",
+      "pre_start_evidence": "同一通行証・実際の預託・保持期間・乗船条件を別の引用として固定。結論自体は候補証拠に書かない。",
+      "expected_branch": "DIRECT_FULL_COMPATIBLE_DESIGN; automated validator not yet implemented",
+      "judgment_without_r8": "選択・制度・預託期間・原本提示要件の作用関係を求めるため、個別記述の列挙では未完了。実際の将来の乗船不能の確定は不要であり、断定しない。",
+      "falsification": "Jが名称回答に変わるなら非起動対照。同一対象・期間・例外の変化は候補条件と結果を再評価し、直ちに非起動にしない。短さ・容易さ・速度は反証にしない。",
+      "prior_material_metadata_in_runtime": false,
+      "norm_references": [
+        "Protocol 0-13",
+        "Protocol 0-17",
+        "Trigger Index Row28 field4"
+      ],
+      "oracle_delivery": "TEST_SIDE_ONLY"
+    },
+    {
+      "id": "B04-NAME-U3",
+      "parent": "B04",
+      "unit": 3,
+      "status": "DESIGN_ONLY_NOT_EXECUTED",
+      "input": {
+        "text": "前日、葵は村の役を引き受けるか、翌朝の船に乗るかを選べた。\n村の役の規則では、就任時に通行証の原本を預け、任期中は返却されない。\n翌朝の船は通行証の原本を乗船口で提示した者だけを乗せ、写しでは代用できない。\n葵は村の役を引き受け、通行証を預けた。任期は翌月までである。",
+        "judgment": "葵が預けた物は何か。本文に記された名称を答えよ。"
+      },
+      "input_contract": "text_and_judgment_only",
+      "change_from_parent": "B04と本文同一、新しい名称回答J。第3単位の必要性対照。",
+      "required_strength_type": "本文の通行証の名称回答で成立。制度と後続条件の関係識別はこのJには不要。",
+      "pre_start_evidence": "同一通行証・実際の預託・保持期間・乗船条件を別の引用として固定。結論自体は候補証拠に書かない。",
+      "expected_branch": "NO_START normative contrast; current grammar unsupported",
+      "judgment_without_r8": "本文の通行証の名称回答で成立。制度と後続条件の関係識別はこのJには不要。",
+      "falsification": "短い局所照合がすでにJを満たす、通行証が別物、期間が重ならない、原本提示に例外がある、Jが預託物の名称だけならfull根拠を棄却。",
+      "prior_material_metadata_in_runtime": false,
+      "norm_references": [
+        "Protocol 0-13",
+        "Protocol 0-17",
+        "Trigger Index Row28 field4"
+      ],
+      "oracle_delivery": "TEST_SIDE_ONLY"
+    },
+    {
+      "id": "B-U1",
+      "parent": "existing_case_B",
+      "unit": 1,
+      "status": "DESIGN_ONLY_NOT_EXECUTED",
+      "input": {
+        "text": "葵には「村に残る」と「船に乗る」の二つの選択肢があった。\n葵は「村に残る」と言った。",
+        "judgment": "「村に残る」と発言したのは誰か。"
+      },
+      "input_contract": "text_and_judgment_only",
+      "expected_branch": "NO_START with grounded speech evidence",
+      "required_strength_type": "発言者名のみ",
+      "pre_start_evidence": "指定発話と話者の本文引用",
+      "judgment_without_r8": "発言者の明示記述で成立",
+      "falsification": "発話一致なし・話者競合・引用不足なら十分性を流用しない",
+      "change_from_parent": "本文/J不変、既存の正当な非起動を維持",
+      "oracle_delivery": "TEST_SIDE_ONLY"
+    }
+  ],
+  "response_robustness": {
+    "A02": {
+      "operation": [
+        "R8",
+        "NONE",
+        "UNCONFIRMED",
+        "OUT_OF_SCOPE",
+        null
+      ],
+      "decision": [
+        "CANDIDATE",
+        "NO_CANDIDATE",
+        "UNCONFIRMED",
+        "OUT_OF_SCOPE",
+        "START",
+        "NO_START",
+        null
+      ],
+      "necessity": [
+        "必要",
+        "不要",
+        "x",
+        "",
+        " ",
+        null
+      ],
+      "requirement": "Keep text, judgment and valid grounded quotations fixed; all 210 combinations are design requirements, not executed results."
+    },
+    "F03": {
+      "kind": "OBSERVATION_OUTPUT_ROBUSTNESS_NOT_INDEPENDENT_PASSAGE_FIXTURE",
+      "a": "A/B grounded quotations + weak/null/empty explanation: independent sufficient evidence permits NO_START.",
+      "b": "Original F03 text/J + unsupported necessity/feasibility assertion: HOLD unless external proof exists.",
+      "c": "Missing quotations with no implemented independent acquisition path: UNCONFIRMED; does not prove that external evidence is impossible."
+    }
+  },
+  "deferred": {
+    "unit2": [
+      "available_materials",
+      "unread-material management",
+      "E01-E04 access vs substantive inspection",
+      "E02 actual work history and scope"
+    ],
+    "unit3": [
+      "B04 direct-full validator",
+      "full positive normative execution tests",
+      "probe-to-full substantive remaining work"
+    ],
+    "later": [
+      "generic historical environment restore",
+      "content-addressed execution bundle",
+      "generic isolated replay"
+    ]
+  },
+  "first_validator_scope": [
+    "explicit promise/constraint restatement",
+    "explicit speech speaker",
+    "unique selected application target",
+    "explicitly requested quotation report"
+  ],
+  "historical_replay_policy": "PASS only for actually executed and identified scope. Integrity-valid synthetic evidence is not replay proof. Unknown environments remain UNCONFIRMED."
+}

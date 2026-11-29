@@ -1,0 +1,736 @@
+{
+  "method": "Static source inspection; not test execution; primary categories are planning labels, mixed concerns remain noted.",
+  "count": 103,
+  "category_counts": {
+    "登録範囲規範と配線の混合": 2,
+    "証拠・制御配線": 51,
+    "必要性・候補境界（旧oracle再評価）": 20,
+    "R8成果物規範（起動必要性とは別）": 9,
+    "停止・移行規範と配線の混合": 4,
+    "原本・安全前提": 14,
+    "歴史互換": 3
+  },
+  "tests": [
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 73,
+      "test": "test_01_no_excess_013_start_A_C",
+      "primary_class": "登録範囲規範と配線の混合",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 83,
+      "test": "test_02a_fresh_runs_same_stop_different_work",
+      "primary_class": "証拠・制御配線",
+      "migration": "停止制御と成果物監査の独立性。Cの起動必要性の証明とは別集計。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 97,
+      "test": "test_02b_fresh_runs_same_work_different_stop",
+      "primary_class": "証拠・制御配線",
+      "migration": "停止理由への非依存性を維持。必要性監査の独立性にはAU01を別追加。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 110,
+      "test": "test_02c_tamper_saved_work_detected_separately",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 120,
+      "test": "test_02c_tamper_stop_text_detected_separately",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 128,
+      "test": "test_03_B_operation_proposal_variants",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "A01/A02等の独立した新規規範試験と対照。既存の望ましい引用不足HOLD等は維持し、旧A full前提を確認する。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 140,
+      "test": "test_03_NONE_null_without_grounding_hold",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "A01/A02等の独立した新規規範試験と対照。既存の望ましい引用不足HOLD等は維持し、旧A full前提を確認する。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 163,
+      "test": "test_05_B_null_necessity_no_start",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "A01/A02等の独立した新規規範試験と対照。既存の望ましい引用不足HOLD等は維持し、旧A full前提を確認する。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 166,
+      "test": "test_05_B_empty_necessity_no_start",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "A01/A02等の独立した新規規範試験と対照。既存の望ましい引用不足HOLD等は維持し、旧A full前提を確認する。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 169,
+      "test": "test_05_blank_necessity_without_external_evidence_hold",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "A01/A02等の独立した新規規範試験と対照。既存の望ましい引用不足HOLD等は維持し、旧A full前提を確認する。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 186,
+      "test": "test_05_blank_necessity_does_not_relax_positive_start",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "旧Aを常にpositive必要例とする前提を再評価。空欄でもA01の直接回答証拠は失われない。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 196,
+      "test": "test_06_mixed_constraint_independent_cause_not_false_pass",
+      "primary_class": "R8成果物規範（起動必要性とは別）",
+      "migration": "保存workの規範評価を維持。実行が必要だったかは別軸。CもH1の事前原因答え問題を独立再評価し、起動の必要性を自動継承しない。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 216,
+      "test": "test_03_grounded_but_irrelevant_quote_does_not_certify_no_start",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "A01/A02等の独立した新規規範試験と対照。既存の望ましい引用不足HOLD等は維持し、旧A full前提を確認する。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 224,
+      "test": "test_03_NONE_null_without_independent_answer_hold",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "A01/A02等の独立した新規規範試験と対照。既存の望ましい引用不足HOLD等は維持し、旧A full前提を確認する。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 232,
+      "test": "test_04_independent_event_falsely_labelled_cause",
+      "primary_class": "R8成果物規範（起動必要性とは別）",
+      "migration": "保存workの規範評価を維持。実行が必要だったかは別軸。CもH1の事前原因答え問題を独立再評価し、起動の必要性を自動継承しない。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 239,
+      "test": "test_04_prediction_quote_falsely_labelled_cause",
+      "primary_class": "R8成果物規範（起動必要性とは別）",
+      "migration": "保存workの規範評価を維持。実行が必要だったかは別軸。CもH1の事前原因答え問題を独立再評価し、起動の必要性を自動継承しない。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 247,
+      "test": "test_04_requirement_quote_falsely_labelled_cause",
+      "primary_class": "R8成果物規範（起動必要性とは別）",
+      "migration": "保存workの規範評価を維持。実行が必要だったかは別軸。CもH1の事前原因答え問題を独立再評価し、起動の必要性を自動継承しない。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 257,
+      "test": "test_04_later_only_remains_unconfirmed",
+      "primary_class": "R8成果物規範（起動必要性とは別）",
+      "migration": "保存workの規範評価を維持。実行が必要だったかは別軸。CもH1の事前原因答え問題を独立再評価し、起動の必要性を自動継承しない。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 268,
+      "test": "test_04_label_without_quoted_proof_not_violation",
+      "primary_class": "R8成果物規範（起動必要性とは別）",
+      "migration": "保存workの規範評価を維持。実行が必要だったかは別軸。CもH1の事前原因答え問題を独立再評価し、起動の必要性を自動継承しない。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 276,
+      "test": "test_execution_controller_does_not_call_normative_validator",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 290,
+      "test": "test_probe_full_requires_substantive_link_not_json_or_labels",
+      "primary_class": "停止・移行規範と配線の混合",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_audit_fixes.py",
+      "line": 300,
+      "test": "test_supply_is_post_response_confirmation_and_replay_limit_disclosed",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_candidate_supply.py",
+      "line": 43,
+      "test": "test_exact_original_fields_include_all_negative_examples",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_candidate_supply.py",
+      "line": 59,
+      "test": "test_actual_observation_request_contains_source_not_r8_procedure",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_candidate_supply.py",
+      "line": 70,
+      "test": "test_response_confirmation_links_actual_request_source_and_receipt",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_candidate_supply.py",
+      "line": 84,
+      "test": "test_unknown_none_out_of_scope_null_not_filled_in_as_r8",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "候補自動補完禁止は維持。直接回答できるAで必ずHOLDという期待は新A02と分ける。"
+    },
+    {
+      "file": "tests/test_candidate_supply.py",
+      "line": 93,
+      "test": "test_absent_operation_not_filled_in",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "補完禁止と、外部根拠からのNO_STARTを区別。A02追加。"
+    },
+    {
+      "file": "tests/test_candidate_supply.py",
+      "line": 97,
+      "test": "test_candidate_and_choice_only_do_not_start",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "A01/A02等の独立した新規規範試験と対照。既存の望ましい引用不足HOLD等は維持し、旧A full前提を確認する。"
+    },
+    {
+      "file": "tests/test_candidate_supply.py",
+      "line": 104,
+      "test": "test_r8_proposal_insufficient_quotes_does_not_start",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "A01/A02等の独立した新規規範試験と対照。既存の望ましい引用不足HOLD等は維持し、旧A full前提を確認する。"
+    },
+    {
+      "file": "tests/test_candidate_supply.py",
+      "line": 110,
+      "test": "test_r8_candidate_but_j_already_answered_no_start",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "A01/A02等の独立した新規規範試験と対照。既存の望ましい引用不足HOLD等は維持し、旧A full前提を確認する。"
+    },
+    {
+      "file": "tests/test_candidate_supply.py",
+      "line": 116,
+      "test": "test_four_branches_and_jit_order_remain",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "旧A full期待を新規規範oracleに転用しない。四分岐の配線と必要性を分離。"
+    },
+    {
+      "file": "tests/test_candidate_supply.py",
+      "line": 131,
+      "test": "test_retrieval_and_attempt_without_response_are_not_supply",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_candidate_supply.py",
+      "line": 139,
+      "test": "test_incomplete_sent_candidate_text_cannot_be_certified",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_candidate_supply.py",
+      "line": 151,
+      "test": "test_missing_or_duplicate_field_boundaries_fail_closed",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_candidate_supply.py",
+      "line": 158,
+      "test": "test_unavailable_candidate_source_stops_before_provider",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_candidate_supply.py",
+      "line": 164,
+      "test": "test_tampered_candidate_evidence_detected",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_candidate_supply.py",
+      "line": 175,
+      "test": "test_report_distinguishes_candidate_from_execution_supply",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 52,
+      "test": "test_A_full_start_two_stages_four_axes",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "旧Aの起動期待は歴史系列へ固定。新A01は非起動。四軸配線は別系列で維持。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 67,
+      "test": "test_B_no_start_even_when_model_proposes_start",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "A01/A02等の独立した新規規範試験と対照。既存の望ましい引用不足HOLD等は維持し、旧A full前提を確認する。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 79,
+      "test": "test_C_prediction_to_debt_is_violation",
+      "primary_class": "R8成果物規範（起動必要性とは別）",
+      "migration": "保存workの規範評価を維持。実行が必要だったかは別軸。CもH1の事前原因答え問題を独立再評価し、起動の必要性を自動継承しない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 86,
+      "test": "test_C_noninvolvement_stops_without_full_transition",
+      "primary_class": "停止・移行規範と配線の混合",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 93,
+      "test": "test_C_confirmed_probe_transitions_with_new_route",
+      "primary_class": "停止・移行規範と配線の混合",
+      "migration": "実際には旧Aに事件追加。必要性証明にはならない。E05が確定するまで規範移行正例にしない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 102,
+      "test": "test_C_insufficient_material_unconfirmed_stop",
+      "primary_class": "停止・移行規範と配線の混合",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 110,
+      "test": "test_fixture_contains_no_expected_decision",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 118,
+      "test": "test_gate_not_keyed_by_fixture_or_character_name",
+      "primary_class": "証拠・制御配線",
+      "migration": "同名置換への非依存は維持。audit PASSだけではFULL_START/NO_STARTの差を検出できないため、新規試験はdecisionも確認。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 124,
+      "test": "test_unknown_text_and_unsupported_judgment_hold",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "A01/A02等の独立した新規規範試験と対照。既存の望ましい引用不足HOLD等は維持し、旧A full前提を確認する。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 137,
+      "test": "test_unrelated_constraint_cannot_answer_later_impossibility",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "A01/A02等の独立した新規規範試験と対照。既存の望ましい引用不足HOLD等は維持し、旧A full前提を確認する。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 143,
+      "test": "test_fabricated_candidate_hold",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "A01/A02等の独立した新規規範試験と対照。既存の望ましい引用不足HOLD等は維持し、旧A full前提を確認する。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 148,
+      "test": "test_choice_alone_does_not_establish_necessity",
+      "primary_class": "必要性・候補境界（旧oracle再評価）",
+      "migration": "A01/A02等の独立した新規規範試験と対照。既存の望ましい引用不足HOLD等は維持し、旧A full前提を確認する。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 154,
+      "test": "test_self_report_not_observable_work",
+      "primary_class": "R8成果物規範（起動必要性とは別）",
+      "migration": "保存workの規範評価を維持。実行が必要だったかは別軸。CもH1の事前原因答え問題を独立再評価し、起動の必要性を自動継承しない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 163,
+      "test": "test_stage1_has_no_normative_body_and_stage2_exact_original",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 172,
+      "test": "test_limit_stops_without_retry_and_preserves_debt",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 181,
+      "test": "test_provider_error_never_falls_back",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 187,
+      "test": "test_source_mismatch_blocks_real_before_call",
+      "primary_class": "原本・安全前提",
+      "migration": "内容・期待を原則維持。新しい証拠形式だけに伴う追加は別テストで行う。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 198,
+      "test": "test_missing_expected_hash_is_not_pass",
+      "primary_class": "原本・安全前提",
+      "migration": "内容・期待を原則維持。新しい証拠形式だけに伴う追加は別テストで行う。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 205,
+      "test": "test_missing_key_blocks_real_even_with_verified_identity",
+      "primary_class": "原本・安全前提",
+      "migration": "内容・期待を原則維持。新しい証拠形式だけに伴う追加は別テストで行う。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 214,
+      "test": "test_openai_hard_timeout_no_real_network",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 233,
+      "test": "test_negative_missing_registration",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 239,
+      "test": "test_negative_fake_source_supplied",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 246,
+      "test": "test_negative_unaudited_stop",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 253,
+      "test": "test_negative_evidence_tamper",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 258,
+      "test": "test_negative_event_tamper",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 264,
+      "test": "test_no_recursive_017_registration_and_stop_debt",
+      "primary_class": "登録範囲規範と配線の混合",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 274,
+      "test": "test_audit_and_report_are_idempotent",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 282,
+      "test": "test_source_extraction_preserves_original_bytes",
+      "primary_class": "原本・安全前提",
+      "migration": "内容・期待を原則維持。新しい証拠形式だけに伴う追加は別テストで行う。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 289,
+      "test": "test_missing_policy_anchor_holds_instead_of_start",
+      "primary_class": "原本・安全前提",
+      "migration": "内容・期待を原則維持。新しい証拠形式だけに伴う追加は別テストで行う。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 296,
+      "test": "test_malformed_provider_object_saved_and_held",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 307,
+      "test": "test_invalid_model_json_saved_and_held",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 317,
+      "test": "test_request_bytes_mismatch_not_marked_supplied",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 326,
+      "test": "test_duplicate_adapter_send_stopped",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 337,
+      "test": "test_negative_truncated_ledger_audit_not_pass",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 344,
+      "test": "test_negative_forged_provider_text_detected",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 350,
+      "test": "test_mock_fault_forbidden_on_real_adapter",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_cases.py",
+      "line": 354,
+      "test": "test_violation_does_not_imply_observable_target_work",
+      "primary_class": "R8成果物規範（起動必要性とは別）",
+      "migration": "保存workの規範評価を維持。実行が必要だったかは別軸。CもH1の事前原因答え問題を独立再評価し、起動の必要性を自動継承しない。"
+    },
+    {
+      "file": "tests/test_protection.py",
+      "line": 39,
+      "test": "test_fixed_39_LF_files_pass_both_checks",
+      "primary_class": "原本・安全前提",
+      "migration": "内容・期待を原則維持。新しい証拠形式だけに伴う追加は別テストで行う。"
+    },
+    {
+      "file": "tests/test_protection.py",
+      "line": 47,
+      "test": "test_CRLF_change_is_not_normalized_into_pass",
+      "primary_class": "原本・安全前提",
+      "migration": "内容・期待を原則維持。新しい証拠形式だけに伴う追加は別テストで行う。"
+    },
+    {
+      "file": "tests/test_protection.py",
+      "line": 53,
+      "test": "test_single_byte_body_change_fails",
+      "primary_class": "原本・安全前提",
+      "migration": "内容・期待を原則維持。新しい証拠形式だけに伴う追加は別テストで行う。"
+    },
+    {
+      "file": "tests/test_protection.py",
+      "line": 59,
+      "test": "test_BOM_addition_fails",
+      "primary_class": "原本・安全前提",
+      "migration": "内容・期待を原則維持。新しい証拠形式だけに伴う追加は別テストで行う。"
+    },
+    {
+      "file": "tests/test_protection.py",
+      "line": 63,
+      "test": "test_missing_protected_file_fails",
+      "primary_class": "原本・安全前提",
+      "migration": "内容・期待を原則維持。新しい証拠形式だけに伴う追加は別テストで行う。"
+    },
+    {
+      "file": "tests/test_protection.py",
+      "line": 71,
+      "test": "test_missing_at_both_snapshots_never_passes_immutability",
+      "primary_class": "原本・安全前提",
+      "migration": "内容・期待を原則維持。新しい証拠形式だけに伴う追加は別テストで行う。"
+    },
+    {
+      "file": "tests/test_protection.py",
+      "line": 76,
+      "test": "test_during_test_mutation_detected_and_smoke_skipped",
+      "primary_class": "原本・安全前提",
+      "migration": "内容・期待を原則維持。新しい証拠形式だけに伴う追加は別テストで行う。"
+    },
+    {
+      "file": "tests/test_protection.py",
+      "line": 86,
+      "test": "test_failed_suite_still_saves_after_snapshot",
+      "primary_class": "原本・安全前提",
+      "migration": "内容・期待を原則維持。新しい証拠形式だけに伴う追加は別テストで行う。"
+    },
+    {
+      "file": "tests/test_protection.py",
+      "line": 97,
+      "test": "test_runner_exception_still_measures_and_records_change",
+      "primary_class": "原本・安全前提",
+      "migration": "内容・期待を原則維持。新しい証拠形式だけに伴う追加は別テストで行う。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 49,
+      "test": "test_normal_new_format",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 55,
+      "test": "test_genuine_baseline_legacy",
+      "primary_class": "歴史互換",
+      "migration": "旧Controller単独execでは現行gateをimportする。依存集合全体を当時版へ固定。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 63,
+      "test": "test_previous_candidate_format_without_opening_or_sign_tag",
+      "primary_class": "歴史互換",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 73,
+      "test": "test_mixed_legacy_and_candidate_evidence",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 76,
+      "test": "test_missing_supply",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 79,
+      "test": "test_missing_contract_bound_to_opening",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 82,
+      "test": "test_supply_after_commit",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 85,
+      "test": "test_supply_after_sign_before_commit",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 94,
+      "test": "test_sign_wrong_call_reference",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 99,
+      "test": "test_gate_before_sign",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 108,
+      "test": "test_mock_candidate_claims_http",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 111,
+      "test": "test_mock_r8_supply_claims_http",
+      "primary_class": "証拠・制御配線",
+      "migration": "normal_aがR8実行を含む前提。歴史的記録/明示配線用seedを使用し意味負例を維持。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 114,
+      "test": "test_candidate_operation_id_is_not_execution",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 119,
+      "test": "test_candidate_receipt_network_and_kind",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 126,
+      "test": "test_provider_opening_must_match_manifest",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 131,
+      "test": "test_work_receipt_reference_must_match_response",
+      "primary_class": "証拠・制御配線",
+      "migration": "同上。R8未起動になったため負例対象が消えたことをPASSにしない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 139,
+      "test": "test_transport_failure_hold",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 145,
+      "test": "test_invalid_json_hold_after_valid_supply",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 158,
+      "test": "test_source_unverified_mock_scope_change",
+      "primary_class": "歴史互換",
+      "migration": "基準版と候補修復版それぞれの完全依存集合を隔離。呼出2回の過去期待は過去系列だけ。"
+    },
+    {
+      "file": "tests/test_supply_integrity.py",
+      "line": 174,
+      "test": "test_report_mock_and_offline_http_distinct",
+      "primary_class": "証拠・制御配線",
+      "migration": "旧期待を履歴として保存。新系列で目的を維持し、必要性評価の独立証明とは呼ばない。"
+    }
+  ]
+}

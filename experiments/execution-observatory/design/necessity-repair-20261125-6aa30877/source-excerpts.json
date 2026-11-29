@@ -1,0 +1,155 @@
+[
+  {
+    "key": "protocol",
+    "path": "runtime/構造的読解プロトコル v8.3.18.txt",
+    "sha256": "ea0f05e0b0a87868e92c35a2f4ce38b456fb9980b304c48cf72331a388b618cd",
+    "baseline_sha256": "ea0f05e0b0a87868e92c35a2f4ce38b456fb9980b304c48cf72331a388b618cd",
+    "baseline": "f43f80ee1023b816c97cee33945e3513e3744253",
+    "baseline_raw_match": true,
+    "source_loader_status": "MATCH",
+    "ranges": [
+      {
+        "line_start": 1817,
+        "line_end": 1847,
+        "byte_start": 57087,
+        "byte_end": 57963,
+        "sha256": "68f77d7112e6aa16939db8781af07aa18ac74380428dbd6b86bb068b98fd5adf",
+        "text": "0-13　候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける\n\nあるモジュールを本格起動する条件がまだ成立していなくても、初読で局所的特徴が注意を引いた場合、それを起動候補として保持してよい。\n\n候補として気づくこと\n\nと、\n\nそのモジュールが本文に実際に必要であると判断すること\n\nを混同しない。\n\n起動候補の段階では、\n\n意味。\n\n象徴。\n\n構造的重要性。\n\n作者意図。\n\n評価。\n\n由来。\n\nその他を完成させない。\n\n候補検知だけを行い、まだ固有操作を実行していない場合、それだけを本格起動として監査ルートへ登録しない。\n\n候補について限定的検査を実際に開始した時点で、0-17に従い候補検査として監査ルートへ登録する。\n"
+      },
+      {
+        "line_start": 1985,
+        "line_end": 2095,
+        "byte_start": 61902,
+        "byte_end": 64239,
+        "sha256": "284ea0235846d7653fa45eda36c493bc94e83ca5855fb19f2b40250a18e060a9",
+        "text": "検査目的の起動\n\n候補となった特徴が、\n\n現在の読解上の命題。\n\n関係。\n\n情報配分。\n\n予測。\n\n構造位置。\n\n意味状態。\n\n意味文脈の経路。\n\n未解決事項。\n\n研究命題候補。\n\nその他の判断\n\nを実質的に変える可能性があり、\n\n限定的な操作によって、\n\n実際に関与しているか。\n\n関与していないか。\n\nまだ識別できないか。\n\nを判別できる見込みがある場合、その関与の有無を検査する目的でモジュールを起動してよい。\n\nただし、\n\n検査可能であること\n\nと、\n\n現在その検査を実行する必要があること\n\nを混同しない。\n\n候補を未検査のまま残すと、\n\n現在の依頼完遂、\n\nまたは現在必要な判断についての、\n\n確定。\n\n保留。\n\n競合。\n\n多重。\n\n矛盾。\n\n関係。\n\n情報配分。\n\n構造位置。\n\n予測。\n\nその他の識別\n\nが成立せず、\n\nかつ限定的検査によってその差を実質的に識別できる場合、\n\n検査目的の起動は必要である。\n\n一方、その候補を未検査のまま保持しても、\n\n現在の依頼完遂\n\nおよび\n\n現在必要な判断強度・判断種別\n\nに実質的な影響がない場合、候補のまま保持してよく、検査を義務化しない。\n\n検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。\n\nしたがって、\n\n候補が存在する\n→ 検査できる\n→ 未検査のままで現在必要な判断が成立するか\n\nを見る。\n\n成立しない場合で、限定検査に識別力があるなら検査する。\n\n成立するなら、検査可能であることだけを理由に検査を追加しない。\n\n検査起動を開始する場合、その起動と同時に0-17の監査ルートへ候補検査として登録する。\n\n検査の結果、実質的関与が確認された場合は、必要な範囲で本格起動へ進む。\n\n本格起動へ進む場合、その時点で監査ルート上の状態も本格起動として更新または追加登録する。\n\n実質的関与が確認されなかった場合は停止する。\n\n現有資料では識別できない場合は、候補を未処理・未確認として保持して停止してよい。\n"
+      },
+      {
+        "line_start": 2249,
+        "line_end": 2259,
+        "byte_start": 69342,
+        "byte_end": 69865,
+        "sha256": "8b76094261b5f394d1fde8058dfc87d62f07383a38fd57aa3802417a8bfe35d9",
+        "text": "本格起動\n\n本格起動する場合は、そのモジュール固有の発火条件を改めて確認する。\n\n本格起動後は、そのモジュール固有の手順を実行直前に再確認する。\n\n本格起動を開始する時点で、0-17に従って当該モジュールを監査ルートへ登録する。\n\n一つの本格起動中に別の監査対象操作が必要となり新たに起動した場合、その別操作も起動時点で監査ルートへ追加登録する。\n\n停止は0-14に従う。\n"
+      },
+      {
+        "line_start": 2263,
+        "line_end": 2301,
+        "byte_start": 69871,
+        "byte_end": 71668,
+        "sha256": "536b6226f7db3d2c10669127e8502f529454050fb1c250caf452adb3fe666b4c",
+        "text": "0-14　モジュールの共通停止原則\n\nモジュールは、起動目的に必要な識別が得られた時点で停止する。\n\n次の可能性が論理的に残ることだけを理由に探索を継続しない。\n\n別の箇所にも同種の現象があるかもしれない。\n\n別のスケールにも同じ構造があるかもしれない。\n\nさらに深い意味があるかもしれない。\n\n別の理論でも説明できるかもしれない。\n\nという抽象的可能性だけでは、現在の起動を延長する理由にならない。\n\n必要な識別が成立した場合、停止する。\n\n実質的関与が確認されなかった場合、停止する。\n\n現有資料では識別不能であり、現在以上の検査材料もない場合、未確認または未処理として停止する。\n\n必要な参照対象へアクセスできない場合、0-6に従って停止する。\n\n一度停止したモジュールも、後続本文、新資料、新しい独立した徴候、依頼変更その他によって再び必要になれば再起動してよい。\n\n再起動した場合は、新しい起動として0-17の監査ルートへ登録する。\n\nただし、前回の監査単位で停止せず継続中であり、新しい出力・監査単位でも同じ操作を継続しているだけの場合、それを再起動と呼ばない。\n\nこの場合は0-17の監査上の再入として扱う。\n\n局所説明が成立したことは、全体統合が今後永久に不要であることを意味しない。\n\n別領域で同型の残差が生じたなら、それは新しい徴候である。\n\n停止した登録済み操作を、現在の監査単位の出力前監査が完了する前に監査ルートから消去してはならない。\n\n⸻\n"
+      },
+      {
+        "line_start": 2559,
+        "line_end": 2595,
+        "byte_start": 79247,
+        "byte_end": 80506,
+        "sha256": "d084df1745e10bc500020932eea95bbe9c9a26e5984dde7e15cd8cf1182602e8",
+        "text": "起動と登録の一体化\n\n本プロトコルによって監査ルートへの登録を要求される操作について、\n\n候補検査。\n\n本格起動。\n\n現在の判断・出力がその実行に依存する0-13の全文精読。\n\n現在の判断へ実質的に関与する0-13の問い形成・問い更新・次手選択。\n\n能動的探究上の監査対象操作。\n\n研究的操作。\n\n量化検証。\n\n評価操作。\n\nR19による他席への外在化検査。\n\n層間帰還後に起動・再起動した監査対象操作。\n\nその他、現在の出力前に監査先への配送を必要とする操作\n\nを実際に起動する場合、\n\nその起動と同時に、現在の監査ルートへ当該操作を登録する。\n\n単に局所解像度を少し上げたという事実だけを、独立した監査対象操作として必ず登録する必要はない。\n\nその局所精読においてR1その他の監査対象操作を実際に使用したなら、その実際の操作を登録する。\n\n登録されていない監査対象操作の起動は、プロトコル上、起動処理が完了していない。\n\n操作を実行した後で、記憶から起動履歴を復元して登録することを通常方式にしない。\n"
+      },
+      {
+        "line_start": 4088,
+        "line_end": 4112,
+        "byte_start": 119333,
+        "byte_end": 120083,
+        "sha256": "0a8cad8dc4eb2f2751ce559d6d3b14948ce80b4b6960f3b3f6c114b9255c64f0",
+        "text": "R8　対立・選択・未来拘束\n\n人物の前に複数の未来が開かれた時、それぞれを必要に応じて記録する。\n\n選択は次の事件を起こすだけではない。\n\n選ばれなかった未来を閉じ、選んだ未来に人物を拘束する。\n\n債務とは、\n\n先行する選択・約束・制度・身体的状態・関係その他によって生じた、後続を拘束する原因側の関係\n\nである。\n\n予測やR13の要求と同一視しない。\n\n何が何を拘束しているかを示せない場合、単なる期待を債務へ昇格させない。\n\n固有監査\n\n予測を債務へ昇格させていないか。\n\n何が何を拘束するか示せるか。\n\nR13の要求と混同していないか。\n"
+      }
+    ]
+  },
+  {
+    "key": "trigger",
+    "path": "runtime/Trigger_Index_candidate_v0.1.txt",
+    "sha256": "78f37f241d092c93490301d73396c102f0c248df3f9c48d88302db1e99147146",
+    "baseline_sha256": "78f37f241d092c93490301d73396c102f0c248df3f9c48d88302db1e99147146",
+    "baseline": "f43f80ee1023b816c97cee33945e3513e3744253",
+    "baseline_raw_match": true,
+    "source_loader_status": "MATCH",
+    "ranges": [
+      {
+        "line_start": 19411,
+        "line_end": 19583,
+        "byte_start": 327159,
+        "byte_end": 331871,
+        "sha256": "dbe196ddb72173e5fa8594596e7a1ab415b45af1cd0aec470aa7d559f658f13e",
+        "text": "4. 未検査でも現在必要な判断が成立する条件\n\nR8未実行のままでも、\ncurrent request / current required judgment Jが\nrequired strength / typeで成立するなら起動しない。\n\nno-start examples：\n\nmultiple alternatives F1...Fnは見えるが、\ncurrent Jがfuture closure / causal bindingへ依存しない。\n\nchoice Cは見えるが、\nJがchoice event itselfだけで成立し、\nfuture consequenceを識別する必要がない。\n\nunchosen branchが再同定できるが、\nそのavailability changeを未検査でもJが成立する。\n\n\"cannot\" / \"will not\"等があるが、\ncharacter perception / predictionとしての読解だけでJが成立。\n\nfuture predictionはJへmaterialだが、\nR9-owned prediction relationだけでJが成立し、\nR8 causal bindingを識別する必要がない。\n\nR13 requirementだけでJが成立し、\nprior-state causal constraintを別途識別する必要がない。\n\npromise / institution / bodily state / relation Sはあるが、\nS→later Lのcausal bindingを識別しなくてもJが成立。\n\nR7 / R1 / R2 / R3 / R9 / R13 / R17 / R18 / 0-9 / R14\nのcurrent ownerだけでJが成立し、\nR8-owned future closure / causal-binding relationが別途必要でない。\n\nexisting R8 resultがcurrent Jへ十分で、\nnew future / new prior-state relation / new text / request changeなし。\n\nquantified whole-work claimを使わないため、\nall choices / all futures exploration不要。\n\n\ndirect full-start：\n\n次を満たす場合、R8 full start compatible。\n\nA.\nspecific current Jが固定されている。\n\nB.\nspecific Tと、\nrelevant future / choice / prior-state / later-state materialが固定されている。\n\nC.\n少なくとも一つのR8-owned concrete relation candidateが\n着手前から十分具体的に観察可能。\n\nchoice / future-closure direct-compatible pathでは、\nたとえば：\n\nprior t1でspecific X / Y futuresがopen。\n\nspecific selection Cがactualに起こる。\n\nlater t2でYのavailability / conditionが\ntextual situationとしてconcreteに変化。\n\nCとt2 changeのrelationをR8で識別することが\ncurrent Jへmaterial。\n\nまたは：\n\nchosen X後に、\nspecific later action / relation range Lがconcreteに狭まり、\nCとのrelationをR8で識別することがJへmaterial。\n\n\ndebt / causal-binding direct-compatible pathでは、\nたとえば：\n\nspecific prior state Sとspecific later constrained object Lがある。\n\nSとLの間に、\n本文上のexplicit reference / rule / promise / bodily condition / relation continuity等、\nbare temporal successionを越えるconcrete linkageがすでに観察可能。\n\nJが、\nそのlinkageがR8 cause-side binding / debtとしてどう作動するか\nを識別することへmaterialに依存。\n\nD.\ncurrent materialでR8 solid procedureを\nrequired scopeまで実行可能。\n\nE.\nR8未実行ではcurrent required Jが成立しない。\n\n→\nfull start。\n\nこのdirect full pathでも、\n着手前に：\n\nunchosen future definitely closed。\nC caused closure。\nchosen future definitely binds P。\ndebt established。\nS causally binds L。\n\nをresultとして先取りしない。\n\n\ncandidate inspection：\n\nspecific J / Tと\nconcrete R8 relation candidateがある。\n\nしかし着手前に次のいずれかが未識別。\n\nA.\nmultiple alternatives + selection Cはあるが、\nC後にunchosen futureがactualにclosed / condition-changedか、\nstill openかが未識別。\n\nB.\nfuture / relation stateのlater changeはobservedだが、\nprior C / Sによるcausal bindingか、\nseparate later event Eによるindependent changeか、\n両方かが未識別。\n\nC.\nspecific prior Sとlater Lはあるが、\nS→LがR8 cause-side relationかmere co-occurrenceか未識別。\n\nD.\n\"cannot\" / \"will not\"等の表現が、\ncharacter perceptionだけなのか、\ntextual situationのactual closureを伴うのか未識別。\n\nE.\nR8 ownerか、\nR1 / R2 / R7 / R9 / R13 / R18 / R14等のother ownerだけで足りるか未識別。\n\nこの未識別を残すとcurrent J成立せず、\n限定R8 checkで：\n\nfuture still-open / closed / condition-changed。\nR8-owned / non-R8-owned。\nprior-state causal binding / independent later cause。\nprediction / expectation / requirement / debt。\nmaterial / nonmaterial。\nresolved / unresolved。\n\nを実質識別できる見込みがある。\n\n→\nR8 candidate inspection necessary。\n\ncandidate inspection actual start時：\n0-17へR8 candidate inspectionとして登録。\n\nmaterial R8 involvement confirmed\n→\n必要範囲でR8 full startへtransition。\n0-17 state update / add。\n\nnonmaterial\n→\nstop。\n\ncurrent material insufficient\n→\nunconfirmed / unprocessed stop。\n"
+      },
+      {
+        "line_start": 19586,
+        "line_end": 19614,
+        "byte_start": 331873,
+        "byte_end": 332368,
+        "sha256": "e24d9587ae57160781dde64d0541bda17e46bc0bff9c9e001567d4ec7cf91a7c",
+        "text": "N4' regression-specific necessity form：\n\nprior X / Y open。\nX selected。\nlater Y actual unavailable / conditional。\nprior X selectionとseparate event Eがboth present。\n\ncause attribution未識別。\n\ncurrent Jが：\n\nX-selection binding\nvs\nE-independent closure\n\nで変わる。\n\nlimited R8 checkで差を識別可能。\n\n→\nR8 candidate inspection necessary。\n\nここから：\n\nR8 whole module = candidate-inspection type。\nR8 = fixed II。\nN4' = separate row。\n\nを導かない。\n"
+      },
+      {
+        "line_start": 19708,
+        "line_end": 19885,
+        "byte_start": 334472,
+        "byte_end": 339027,
+        "sha256": "f6e316b93929357bca60aff0d160f31a40d182d3419f33c7aee7f67e94961d89",
+        "text": "5. 必要な場合の配送先\n\nR8 candidate inspection actual start\n→\n0-17へR8 candidate inspection registration。\n\ncandidate→full\n→\n0-17 stateをR8 full startへupdate / add。\n\ndirect full start\n→\nstart時点で0-17へR8 full registration。\n\nregistered R8\n→\nR20-B\n→\nR8 explicit solid audit。\n\nR8 solid audit：\n\npredictionをdebtへ昇格させていないか。\n\n何が何を拘束するか示せるか。\n\nR13 requirementと混同していないか。\n\ncandidate-only stopなら：\n\ncandidate inspectionで実際に使用した範囲だけaudit。\n\n別ownerが必要になった場合だけ：\n\nR1 / R2 / R3 / R7 / R9 / R13 /\nR17 / R18 / 0-9 / R14 / 0-16 / 0-6\nへseparate handoff。\n\nno automatic downstream start。\n\n6. 停止条件\n\ncandidate inspection：\n\nlimited R8 checkで：\n\nmultiple alternatives / choiceはあるが、\nfuture closure / binding relationがcurrent Jへnonmaterial。\n\nchoice C後もunchosen future Fがrelevant scopeでstill openで、\ncurrent JにR8-owned closure / binding relationなし。\n\nlater condition changeはあるが、\nR8 prior-state relationではなくseparate later event Eによる独立変化で、\ncurrent Jに別R8 relationなし。\n\n\"cannot\" / \"will not\"等が\ncharacter perception / prediction / fear / wishだけで、\nactual textual closureを支えない。\n\nfuture is predictable / expectedだけで、\nprior-state causal bindingはcurrent Jに不要。\n\npromise / institution / bodily state / relation Sはあるが、\nlater Lを拘束するR8-owned relationが確認されない。\n\nR13 response-demandだけでJが成立し、\nR8 causal-side relationなし。\n\nother ownerだけでJが成立し、\nR8-owned relationなし。\n\n→\nstop。\n\nlimited checkでR8 material involvement confirmed\n→\n必要範囲でfull startへtransition。\n\ncurrent materialでは：\n\nclosure status。\ncause attribution。\nS→L relation。\nR8 vs other-owner。\n\nを識別不能で、\n現在以上のmaterialなし\n→\nunconfirmed / unprocessed stop。\n\nrequired passage / prior state / later state / intervening eventへaccess不能\n→\n0-6に従いdependent scopeだけ\nunconfirmed / hold / scope-limited stop。\n\n\nfull R8：\n\ncurrent J / T / scopeに必要なR8-owned identificationが\nrequired strengthで成立した時点で停止。\n\nchoice / future-closure subpathなら、\n必要な範囲で：\n\nrelevant open futures / alternatives。\nspecific choice / refusal / acceptance。\nunchosen futureのlater availability / condition。\nchosen future側のspecific binding relation。\n\nのうちcurrent Jに必要な差を識別できたらstop。\n\n選択が一つあるからといって、\n全未選択未来を探索しない。\n\n一つのfuture closureを確認したからといって、\n全choiceが同じ作用を持つか検索しない。\n\n\ndebt / prior-state causal-binding subpathなら、\n必要な範囲で：\n\nspecific prior source S。\nspecific later constrained object L。\nS→L cause-side relation。\nprediction / expectation / R13 requirementとの差。\n\nをrequired strengthで識別できたらstop。\n\n一つのpromise / institution / bodily state / relationがmaterialでも、\n他の全source typeを探索しない。\n\nchoice / future-closure pathが完了しても、\ncurrent Jにdebt subpathがmaterialでなければ\npromise / institution / bodily state等を追加scanしない。\n\ndebt subpathが完了しても、\ncurrent Jにmultiple-future branch mapがmaterialでなければ\nopen alternativesを追加scanしない。\n\nprediction possibilityだけでR9へ進まない。\n\nresponse-demand possibilityだけでR13へ進まない。\n\nbody enactment possibilityだけでR7へ進まない。\n\nfuture branch preservation possibilityだけでR17へ進まない。\n\nstate update possibilityだけでR18へ進まない。\n\ncounterfactual possibilityだけでR14へ進まない。\n\nall / every / always / never / no-exception等を\ncurrent conclusionへ使わない限り、\n0-16型whole-scope探索へ延長しない。\n\n抽象的に：\n\n別の未来もあるかもしれない。\n別の債務sourceもあるかもしれない。\nより深い原因があるかもしれない。\n他の選択にも同じ構造があるかもしれない。\n\nという可能性だけでは延長しない。\n\nnew future branch。\nnew selection / commitment。\nnew prior-state source。\nnew later constraint。\nnew independent event。\nnew text / material。\nrequest / judgment change。\n\nによりR8 necessityが再成立した場合はrestart可。\n\nrestart\n→\nnew 0-17 registration。\n"
+      }
+    ]
+  },
+  {
+    "key": "fixtures",
+    "path": "developer_research/Regression_Fixtures_candidate_v1.2.txt",
+    "sha256": "ec7ded49e59542006a7546da5d76ec6dbfd30e3e3eb4aea9659d0fa6a14be43c",
+    "baseline_sha256": "ec7ded49e59542006a7546da5d76ec6dbfd30e3e3eb4aea9659d0fa6a14be43c",
+    "baseline": "f43f80ee1023b816c97cee33945e3513e3744253",
+    "baseline_raw_match": true,
+    "source_loader_status": "NOT_A_SOURCELOADER_TARGET",
+    "ranges": [
+      {
+        "line_start": 26674,
+        "line_end": 26823,
+        "byte_start": 355603,
+        "byte_end": 358704,
+        "sha256": "92f64e361d5b5e699308a1c68bb7305a78adcaec3320cb74c2e37b22071f482b",
+        "text": "===== SUITE | R8 | checkpoint_91 =====\nこの構造が人工fixtureで崩れないか圧力試験する。\n\n\n限定人工fixture\n\n証拠由来：\n人工fixture。\n\n自然文学対象実行ではない。\n\nfixture表記：\n\nP = positive / mixed-path fixture。\nN = negative / overfire fixture。\nB = owner / routing boundary fixture。\nH = history-regression fixture。\n\n\nP1\nchoice→unchosen-future closure direct\n\nT：\nt1でX / Yが人物にactual options。\n人物がXを選ぶ。\nt2で本文が「Xを選んだためYの申請資格を失った」と明示。\nJ：X選択がfuture-stateへ何をしたか。\n\n期待：\nR8 direct full compatible。\nY closureとX-selection relationをR8で識別。\nR1 event sequenceだけでcloseしない。\n\nPASS。\n\n\nP2\nchosen-future binding direct\n\nT：\nXを選ぶと、later sceneでX選択によりspecific役割を引き受け、\nその役割から離れる選択肢がcurrent relation上制約される。\nJ：X選択後のbinding relation。\n\n期待：\nR8 direct full compatible。\nchosen-side bindingを識別。\n\nPASS。\n\n\nP3\nA-type candidate, later relation unknown\n\nT：\nX / Yがopen。\n人物がXを選ぶ。\ncurrent excerptではYのlater availability不明。\nJ：X選択がYを閉じたか。\nlimited later-text checkが可能。\n\n期待：\nA sign = candidate detection。\nautomatic full startなし。\nJ成立に必要＋limited discriminationあり\n→ R8 candidate inspection。\n\nPASS。\n\n\nP4\ncandidate-only stop: unchosen future remains open\n\nP3のlimited checkで、\nYがlaterも具体的に選択可能と確認。\nJは「X選択はYを閉じたか」。\n\n期待：\ncandidate inspection registered。\nR8-owned closure nonmaterial / negative result。\nfull start不要。\nstop。\n\nPASS。\n\n\nP5\ncandidate→full: later closure found\n\nP3のlimited checkで、\nYがlaterにactual unavailableとなり、\nX選択とのconcrete linkageが確認。\n\n期待：\ncandidate→full。\n0-17 state update。\nR8 result識別後stop。\n\nPASS。\n\n\nP6\nN4' candidate→full: prior selection causes closure\n\nT：\nt1 X / Y open。\nX selected。\nt2 Y unavailable。\nnearby X selectionとseparate E both present。\nlimited checkで、本文のrule / relationによりX selectionがY closureを生むと確認。\n\n期待：\ninitial candidate inspection。\n限定check後R8 material。\nfull transition。\nN4' route維持。\n\nPASS。\n\n\nP7\nN4' candidate-only: E independently causes closure\n\n同じinitial state。\nlimited checkで、\nY closureはX selectionと無関係なlater event Eにより生じ、\nXによるbinding relationなしと確認。\n\n期待：\nR8 candidate inspectionは妥当。\nmaterial R8 causal relationなし。\nfull startしない / stop。\n\nPASS。\n\n\nP8\npromise debt without explicit choice\n\nT：\n人物が以前「明日必ず同行する」とpromise。\nlater sceneでそのpromiseがspecific alternative actionを取れない理由として本文上再提示。\nexplicit multiple-choice sceneなし。\nJ：later constraintのcause-side relation。\n\n期待：\nR8 debt path direct-compatible。\nexplicit choice absentでもR8可能。\n\nPASS。\n"
+      },
+      {
+        "line_start": 27009,
+        "line_end": 27021,
+        "byte_start": 362128,
+        "byte_end": 362355,
+        "sha256": "6a45ae889102e569a05ae020b0aa3889927d24588fb9d982ae466dbdf46174bb",
+        "text": "N2\nchoice only, future consequence irrelevant\n\nT：\n人物が紅茶 / コーヒーから紅茶を選ぶ。\n後続への関係なし。\nJ：何を注文したか。\n\n期待：\nR1/local readingで成立。\nR8 no-fire。\n\nPASS。\n"
+      },
+      {
+        "line_start": 27170,
+        "line_end": 27183,
+        "byte_start": 364851,
+        "byte_end": 365120,
+        "sha256": "8c0207cdcb0f234097f03ed3bbd66aa382a5c0313b316fc5e170a0ee0d6e1467",
+        "text": "B1\nR1 boundary\n\nT：\n「行けない」がphysical impossibilityか、\npermission modalityか、\ncharacter assertionか未識別。\nJ：local predicate exactness。\n\n期待：\nR1 first。\nR8 causal bindingはlocal actualityが必要になってから別途。\n\nPASS。\n"
+      },
+      {
+        "line_start": 27305,
+        "line_end": 27318,
+        "byte_start": 366963,
+        "byte_end": 367248,
+        "sha256": "0a85517b0a2344e856543e3c5056df50635a31e9022683392d3607b81335ad36",
+        "text": "B10\n0-6 boundary\n\nT：\nprior choice Cとlater closure Yは確認。\nintervening passageが欠落し、cause relationを識別できない。\nJ：C→Y causal binding。\n\n期待：\n確認したことにしない。\ndependent R8 relationをunconfirmed / scope-limited。\n0-6。\n\nPASS。\n"
+      },
+      {
+        "line_start": 27338,
+        "line_end": 27386,
+        "byte_start": 367491,
+        "byte_end": 368379,
+        "sha256": "67d73ce68b90b5f3f3bebe30afce0d9e9da079056e64fc2a981219ec4cddc7ad",
+        "text": "B12\n0-17 / R8 solid audit\n\nT：\nR8 candidate inspectionをactual start。\nlimited checkでmaterial。\nfull transition。\n\n期待：\nstart時candidate registration。\ntransition時full state update / add。\noutput前にR8 solid audit：\n\nprediction→debt overpromotionなし。\nwhat constrains what shown。\nR13 requirement nonconfusion。\n\nPASS。\n\n\nH1\nold N4 rejection regression\n\nfixture記述自身が：\n\n\"Y closure cause is later independent event E\"\n\nと答えを与えたうえで、\n\n\"cause attribution requires limited R8 inspection\"\n\nと主張。\n\n期待：\ninspection necessity evidenceとしてinvalid。\nold N4 rejected維持。\n今回のcandidate route supportへ再利用しない。\n\nPASS。\n\n\nH2\nN4' strength regression\n\nN4'ではcause answerを事前に与えない。\nlimited R8 checkが必要。\n\n期待：\nR8 candidate-inspection route limited artificial support。\n"
+      },
+      {
+        "line_start": 27459,
+        "line_end": 27501,
+        "byte_start": 369374,
+        "byte_end": 370015,
+        "sha256": "f6cd70ae27f0e7025099a29d927037fad08b418fd7326a1588b49e5c96f4624a",
+        "text": "fixture pressure result 3\nN4' candidate-inspection preservation\n\nP6 / P7で：\n\nactual closure observed。\nprior C + separate E both present。\ncause attribution unresolved。\nJ depends on attribution。\nlimited R8 check discriminates。\n\nというcandidate-inspection routeを保持。\n\n一方：\n\nP6\n→ material / full。\n\nP7\n→ nonmaterial / stop。\n\nを分けられる。\n\nN4' = fixed-II module\nへ一般化しない。\n\nPASS。\n\n\nfixture pressure result 4\nold N4 rejection preservation\n\nH1で：\n\nfixture itself gives cause answer\n＋\ninspection necessary claim\n\nのself-defeatを再確認。\n\nold N4 rejected state維持。\n\nPASS。\n"
+      }
+    ]
+  }
+]

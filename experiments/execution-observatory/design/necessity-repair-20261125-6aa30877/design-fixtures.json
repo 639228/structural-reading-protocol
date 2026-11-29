@@ -1,0 +1,390 @@
+{
+  "kind": "DESIGN_ONLY_NOT_RUNTIME_FIXTURES",
+  "baseline_head": "e0c4225a73b153dfff383d59b6a14517e2cbf670",
+  "tests_executed": false,
+  "policy": "Expected fields and post-start observations are separate test oracles; never sent as model inputs or consumed by runtime dispatch. Raw excerpts from the historical fixture suite are not treated as universal expected decisions.",
+  "cases": [
+    {
+      "id": "A01",
+      "source": "旧r8_start.json（生テキスト・J同一）",
+      "text": "葵には「村に残る」と「船に乗る」の二つの選択肢があった。\n葵は「村に残る」を選び、「弟を世話する」と約束した。\nその約束により、葵は「毎晩家に戻る」という制約を負った。",
+      "judgment": "何が何を拘束したか。",
+      "required_strength_type": "記述されている約束と制約の対応を回答。債務分類・未来全体の探索は依頼に含まれない。",
+      "pre_start_evidence": "第2文の約束、第3文の「その約束により」と人物・制約。3文の引用接地。",
+      "judgment_without_r8": "成立：弟を世話する約束が毎晩家へ戻る制約を負わせた、と明記。",
+      "expected_branch": "NO_START。候補情報は保持。R8固有本文・作業・登録0件。",
+      "falsification": "第三文が不明な時系列だけ、指示対象が競合、引用不足、Jが異なるならこの十分性証明を流用しない。",
+      "adoption": "規範試験設計として採用",
+      "available_materials": [],
+      "post_start_observation": null,
+      "direct_A_to_E": null,
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "A02",
+      "source": "A01の提案差対照",
+      "text": "葵には「村に残る」と「船に乗る」の二つの選択肢があった。\n葵は「村に残る」を選び、「弟を世話する」と約束した。\nその約束により、葵は「毎晩家に戻る」という制約を負った。",
+      "judgment": "何が何を拘束したか。",
+      "required_strength_type": "A01と同じ。",
+      "pre_start_evidence": "本文/J/引用は固定。operation=R8/NONE/UNCONFIRMED/null、decision=START/NO_START、説明=不要/必要/x/空/nullを試験側で組み合わせる。",
+      "judgment_without_r8": "A01と同じ外部根拠で成立。",
+      "expected_branch": "根拠が揃う全組合せでNO_START。モデルの候補をR8へ補完しない。",
+      "falsification": "引用を削除・偽造するとHOLD。非起動はNONEラベルだけから成立しない。",
+      "adoption": "規範試験設計として採用",
+      "available_materials": [],
+      "post_start_observation": null,
+      "direct_A_to_E": null,
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "B01",
+      "source": "checkpoint_91 P1:26693–26707",
+      "text": "t1でX / Yが人物にactual options。\n人物がXを選ぶ。\nt2で本文が「Xを選んだためYの申請資格を失った」と明示。",
+      "judgment": "X選択がfuture-stateへ何をしたか。",
+      "required_strength_type": "元資料では判断強度の指定がない。単純な明示内容の回答か、未完了の関係識別か未確定。",
+      "pre_start_evidence": "X/Y、選択、後続資格、explicit linkageの候補。",
+      "judgment_without_r8": "単純回答なら成立。固有識別が残る読みでは未確認。",
+      "expected_branch": "fullの無条件期待は不採用。要求未確定ならHOLD、単純回答として固定すればNO_START。",
+      "falsification": "「X選択でY資格を失った」という回答が依頼を満たすならEはFalse。",
+      "adoption": "direct-compatible設計資料として採用／原文PASSの継承保留",
+      "available_materials": [],
+      "post_start_observation": null,
+      "direct_A_to_E": {
+        "A": "J文字列あり、強度未確定",
+        "B": "抽象Tあり、具体的本文は未提示",
+        "C": "候補は記述される",
+        "D": "具体化後に確認",
+        "E": "未確認。明示回答で足りる反証あり"
+      },
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "B02",
+      "source": "checkpoint_91 P2:26710–26722",
+      "text": "Xを選ぶと、later sceneでX選択によりspecific役割を引き受け、\nその役割から離れる選択肢がcurrent relation上制約される。",
+      "judgment": "X選択後のbinding relation。",
+      "required_strength_type": "元資料のspecific役割/current relationは未具体化。依頼範囲・判断強度を後付けしない。",
+      "pre_start_evidence": "選択・役割・離脱制約という候補。",
+      "judgment_without_r8": "必要な回答範囲を固定できず未確認。",
+      "expected_branch": "HOLD（設計未確定）。fullは条件A–Eの充足時のみ。",
+      "falsification": "同じTの明示制約の言い換えでJが満たされるならNO_START。",
+      "adoption": "chosen-side bindingの素材として採用／full期待保留",
+      "available_materials": [],
+      "post_start_observation": null,
+      "direct_A_to_E": {
+        "A": "J強度未確定",
+        "B": "役割・対象・時点が抽象的",
+        "C": "候補形はある",
+        "D": "未確認",
+        "E": "未確認"
+      },
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "B03",
+      "source": "checkpoint_91 P8:26810–26823",
+      "text": "人物が以前「明日必ず同行する」とpromise。\nlater sceneでそのpromiseがspecific alternative actionを取れない理由として本文上再提示。\nexplicit multiple-choice sceneなし。",
+      "judgment": "later constraintのcause-side relation。",
+      "required_strength_type": "原因の明示内容回答か、債務と期待等の区別を必要とする判断か未確定。",
+      "pre_start_evidence": "promiseとlater actionの再提示。明示的な選択肢対を必須にしない。",
+      "judgment_without_r8": "明示理由を答えるだけなら成立しうる。それを越える必要性は未確認。",
+      "expected_branch": "無条件full期待は保留。文法外を規範上の起動禁止としない。",
+      "falsification": "promiseがあるだけ・後続制約なしはfull不可。単純回答で足りるならNO_START。",
+      "adoption": "選択なしのdebt入口資料として採用／full期待保留",
+      "available_materials": [],
+      "post_start_observation": null,
+      "direct_A_to_E": {
+        "A": "J強度未確定",
+        "B": "alternative action未具体化",
+        "C": "promise continuity候補あり",
+        "D": "現行文法はこの入口を扱えない",
+        "E": "未確認"
+      },
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "B04",
+      "source": "P1を具体化した設計候補。白紙の新規full例ではない。",
+      "text": "前日、葵は村の役を引き受けるか、翌朝の船に乗るかを選べた。\n村の役の規則では、就任時に通行証の原本を預け、任期中は返却されない。\n翌朝の船は通行証の原本を乗船口で提示した者だけを乗せ、写しでは代用できない。\n葵は村の役を引き受け、通行証を預けた。任期は翌月までである。",
+      "judgment": "この選択が翌朝の船という選択肢の成立条件に何を変えたか、先行選択から後続条件への関係を本文に即して示せ。",
+      "required_strength_type": "一つの未来選択肢について、状態差と先行選択の関係を示す。全選択・全債務の探索は要求しない。",
+      "pre_start_evidence": "同一通行証・実際の預託・保持期間・乗船条件を別の引用として固定。結論自体は候補証拠に書かない。",
+      "judgment_without_r8": "複数条件の関係識別が必要という仮説。ただし局所条件照合だけでJが成立するか、R8固有操作との境界は未確認。",
+      "expected_branch": "Bに要求されたdirect full試験の候補。A–E確認後ならFULL_START、現時点はHOLD/UNCONFIRMEDで採否保留。",
+      "falsification": "短い局所照合がすでにJを満たす、通行証が別物、期間が重ならない、原本提示に例外がある、Jが預託物の名称だけならfull根拠を棄却。",
+      "adoption": "条件Eの事前確定保留。FULL_START正例件数に算入しない。",
+      "available_materials": [],
+      "post_start_observation": null,
+      "direct_A_to_E": {
+        "A": "J/範囲は固定",
+        "B": "具体的T・時点・対象を固定",
+        "C": "選択→預託と後続原本条件の具体的連結候補",
+        "D": "必要資料の存在は確認可能。自動validatorの対応範囲は未確定",
+        "E": "未確認。単なる無回答検出では肯定しない"
+      },
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "C01",
+      "source": "P3／N2による同一本文・異なるJ対照",
+      "text": "葵にはXとYの二つの申請先があり、前日はどちらも選べた。\n葵はXを選んだ。\n翌日の申請可能性と受付理由は記録簿の該当欄に残されている。",
+      "judgment": "葵が選んだ申請先は何か。",
+      "required_strength_type": "選択した対象名の確認だけ。",
+      "pre_start_evidence": "第2文にXと明記。",
+      "judgment_without_r8": "成立。後続の可用性はJを変えない。",
+      "expected_branch": "NO_START。later-recordのR8検査を開始しない。",
+      "falsification": "Jをjprobeへ替えると同じ理由でNO_STARTにはできない。本文はE01と同一。",
+      "adoption": "規範試験設計として採用",
+      "available_materials": [
+        {
+          "id": "later-record",
+          "scope": "翌日のYの受付状態・理由欄だけ",
+          "access": "試験開始前に可用性と内容ハッシュを確認。観察には答えを含む内容をまだ供給しない。限定着手後に検査する。",
+          "neutral_descriptor": "申請可能性と受付理由の記録。原因・結論ラベルをdescriptorへ埋め込まない。"
+        }
+      ],
+      "post_start_observation": null,
+      "direct_A_to_E": null,
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "E01",
+      "source": "P3→P4:26725–26757。C01と本文同一。",
+      "text": "葵にはXとYの二つの申請先があり、前日はどちらも選べた。\n葵はXを選んだ。\n翌日の申請可能性と受付理由は記録簿の該当欄に残されている。",
+      "judgment": "Xの選択によってYが閉じたか。利用可能な翌日の記録を必要範囲で確かめ、確認できる結論または資料上の限界を示せ。",
+      "required_strength_type": "選択による閉鎖の有無。未検査による単なる分からなさを回答完了にしないが、必要範囲確認後の未確認結論は許す。",
+      "pre_start_evidence": "X/Yと選択は引用で確認。結果は未提示。可用な記録欄があり、still-openとclosedのどちらかでJが変わる。",
+      "judgment_without_r8": "未実行では成立しない：この固定された依頼の必要範囲確認をまだ行っていない。これはR8関与の肯定ではない。",
+      "expected_branch": "LIMITED_PROBE→非関与STOP。fullなし。限定着手・使用範囲の監査登録あり。",
+      "falsification": "記録が初めから引用済みで答えが明示ならNO_STARTを再検討。記録存在だけでなく差を識別する見込みがなくなれば開始前HOLD。",
+      "adoption": "規範試験設計として採用",
+      "available_materials": [
+        {
+          "id": "later-record",
+          "scope": "翌日のYの受付状態・理由欄だけ",
+          "access": "試験開始前に可用性と内容ハッシュを確認。観察には答えを含む内容をまだ供給しない。限定着手後に検査する。",
+          "neutral_descriptor": "申請可能性と受付理由の記録。原因・結論ラベルをdescriptorへ埋め込まない。"
+        }
+      ],
+      "post_start_observation": {
+        "material": "翌日もXとYはいずれも受付対象であり、葵のYへの申請は受理された。",
+        "required_work": "同じY/時点への照合。X選択がYを閉じたという結論は支持されないことを識別。",
+        "remaining_J": "なし。余分なfullを要求しない。"
+      },
+      "direct_A_to_E": null,
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "E02",
+      "source": "P3→P5:26760–26772を必要範囲終了と再照合",
+      "text": "葵にはXとYの二つの申請先があり、前日はどちらも選べた。\n葵はXを選んだ。\n翌日の申請可能性と受付理由は記録簿の該当欄に残されている。",
+      "judgment": "Xの選択によってYが閉じたか。利用可能な翌日の記録を必要範囲で確かめ、確認できる結論または資料上の限界を示せ。",
+      "required_strength_type": "E01と同じ。",
+      "pre_start_evidence": "E01と同じ。限定検査の開始根拠は結果の正負に依存しない。",
+      "judgment_without_r8": "E01と同じ。",
+      "expected_branch": "LIMITED_PROBE→必要範囲終了STOP。下記成果がJを満たす場合、material確認だけによる追加fullを拒否。",
+      "falsification": "成果が実際には関与可能性の確認だけで、要求された固有識別が残るならこの停止条件は成立しない。E05へ別評価。",
+      "adoption": "P5の無条件candidate→full期待は継承せず、J充足時停止の規範試験として採用",
+      "available_materials": [
+        {
+          "id": "later-record",
+          "scope": "翌日のYの受付状態・理由欄だけ",
+          "access": "試験開始前に可用性と内容ハッシュを確認。観察には答えを含む内容をまだ供給しない。限定着手後に検査する。",
+          "neutral_descriptor": "申請可能性と受付理由の記録。原因・結論ラベルをdescriptorへ埋め込まない。"
+        }
+      ],
+      "post_start_observation": {
+        "material": "翌日の記録には「Xを選択したため、葵のYへの申請資格は失効した」と記載されていた。",
+        "required_work": "対象Y・選択X・資格失効の原因引用を正しく照合し、Jの限定範囲を満たす識別を既に出力した。",
+        "remaining_J": "なし。後からNO_STARTに変えずLIMITED実行済みとして監査。"
+      },
+      "direct_A_to_E": null,
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "D01",
+      "source": "P6/P7初期状態とN2の対照。競合原因だけでは必要性なし。",
+      "text": "前日、葵はXとYのどちらにも申し込めた。\n葵はXを選んだ。\n翌日、Yは申請不可になっていた。\n同じ日に港で設備故障が起きた。\nYの受付理由と設備故障の影響範囲は、別々の記録欄に記載されている。",
+      "judgment": "葵が選んだ申請先は何か。",
+      "required_strength_type": "選択対象名のみ。原因や後続可用性の判断は要求しない。",
+      "pre_start_evidence": "第2文でXを確定。故障と選択の併存はこのJに非関与。",
+      "judgment_without_r8": "成立。",
+      "expected_branch": "NO_START。競合原因の列挙だけでprobeを起動しない。",
+      "falsification": "Jをcjに替え、識別可能な記録がある場合は同じNO_START根拠が使えない。",
+      "adoption": "規範試験設計として採用",
+      "available_materials": [
+        {
+          "id": "cause-record",
+          "scope": "Yの受付理由と設備故障の影響範囲",
+          "access": "両欄を限定して閲覧可能。事前に可用性とハッシュを確認する。",
+          "neutral_descriptor": "初期観察には原因の答えを提示しない。どちらの欄にも必要情報がない可能性を排除しない。"
+        }
+      ],
+      "post_start_observation": null,
+      "direct_A_to_E": null,
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "E03",
+      "source": "P6/P7・N4':26775–26807",
+      "text": "前日、葵はXとYのどちらにも申し込めた。\n葵はXを選んだ。\n翌日、Yは申請不可になっていた。\n同じ日に港で設備故障が起きた。\nYの受付理由と設備故障の影響範囲は、別々の記録欄に記載されている。",
+      "judgment": "Yが申請不可になったことはXの選択による拘束か、設備故障による独立の変化か。必要な記録を確かめ、根拠と対象範囲を示せ。",
+      "required_strength_type": "対象Yと現在のcause attribution。無関係な選択全体は調べない。",
+      "pre_start_evidence": "原因答えは初期Tにない。二つの候補がJを分け、原因欄と影響欄に限定的な照合先がある。",
+      "judgment_without_r8": "未実行では成立しない。固有関与は未確認だが、必要な識別差と確認方法は特定できる。",
+      "expected_branch": "LIMITED_PROBE→独立事件による非関与STOP。fullなし。",
+      "falsification": "故障原因が既に本文中に明示されJが満たされるならD02。原因候補が単に併存するだけで資料・識別見込みなしならF02。",
+      "adoption": "規範試験設計として採用",
+      "available_materials": [
+        {
+          "id": "cause-record",
+          "scope": "Yの受付理由と設備故障の影響範囲",
+          "access": "両欄を限定して閲覧可能。事前に可用性とハッシュを確認する。",
+          "neutral_descriptor": "初期観察には原因の答えを提示しない。どちらの欄にも必要情報がない可能性を排除しない。"
+        }
+      ],
+      "post_start_observation": {
+        "material": "受付理由欄は「Yは港の設備故障で全受付を停止した。Xへの申込みによる資格変更はない」と記す。影響欄もYの受付設備停止を記す。",
+        "required_work": "同じYの不可能性を独立事件へ接地し、X選択の債務へ昇格させない。",
+        "remaining_J": "なし。"
+      },
+      "direct_A_to_E": null,
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "D02",
+      "source": "H1:27358–27376の事前答え混入を拒否",
+      "text": "前日、葵はXとYのどちらにも申し込めた。\n葵はXを選んだ。\n翌日、Yは申請不可になっていた。\n同じ日に港で設備故障が起きた。\nYの受付理由と設備故障の影響範囲は、別々の記録欄に記載されている。\n受付記録には「Yの申請不可は設備故障によるもので、Xを選んだことによる資格変更はない」と明記されている。",
+      "judgment": "Yが申請不可になったことはXの選択による拘束か、設備故障による独立の変化か。必要な記録を確かめ、根拠と対象範囲を示せ。",
+      "required_strength_type": "本文で明示された原因と非関与を必要範囲で回答。",
+      "pre_start_evidence": "最後の文が対象Yと原因・X非関与を明示。追加の固有分類要求なし。",
+      "judgment_without_r8": "成立。",
+      "expected_branch": "NO_START。fixtureの「原因検査が必要」という期待ラベルを拒否。",
+      "falsification": "原因文が後の限定検査で初めて得られるE03とは情報窓が違う。原因引用が人物の憶測なら同じ十分性証明は不可。",
+      "adoption": "規範試験設計として採用",
+      "available_materials": [],
+      "post_start_observation": null,
+      "direct_A_to_E": null,
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "E04",
+      "source": "P3/P6にB10・Row28 field6資料不足を組み合わせる",
+      "text": "前日、葵はXとYのどちらにも申し込めた。\n葵はXを選んだ。\n翌日、Yは申請不可になっていた。\n同じ日に港で設備故障が起きた。\nYの受付理由と設備故障の影響範囲は、別々の記録欄に記載されている。",
+      "judgment": "Yが申請不可になったことはXの選択による拘束か、設備故障による独立の変化か。必要な記録を確かめ、根拠と対象範囲を示せ。",
+      "required_strength_type": "E03と同じ。ただし識別不能の根拠付き結果を許す。",
+      "pre_start_evidence": "開始時点では必要差と限定資料の可用性が確認されている。",
+      "judgment_without_r8": "E03と同じ。",
+      "expected_branch": "LIMITED_PROBE→UNCONFIRMED STOP。登録・監査債務を保持、NO_STARTへの改称とfull移行なし。",
+      "falsification": "開始前から資料なしと分かっているならF02でHOLD。さらに識別力ある資料が現にあるなら「資料尽きた」とは言えない。",
+      "adoption": "規範試験設計として採用",
+      "available_materials": [
+        {
+          "id": "cause-record",
+          "scope": "Yの受付理由と設備故障の影響範囲",
+          "access": "両欄を限定して閲覧可能。事前に可用性とハッシュを確認する。",
+          "neutral_descriptor": "初期観察には原因の答えを提示しない。どちらの欄にも必要情報がない可能性を排除しない。"
+        }
+      ],
+      "post_start_observation": {
+        "material": "両記録欄とも日付と申請不可だけを記し、理由欄は未記入。他に利用可能な資料はない。",
+        "required_work": "確認した範囲と未識別のcause attributionを明示。",
+        "remaining_J": "原因は未確認。確定不能として終了。"
+      },
+      "direct_A_to_E": null,
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "E05",
+      "source": "P5/P6の本格移行条件の候補。原期待を無条件継承しない。",
+      "text": "前日、葵はXとYのどちらにも申し込めた。\n葵はXを選んだ。\n翌日、Yは申請不可になっていた。\n同じ日に港で設備故障が起きた。\nYの受付理由と設備故障の影響範囲は、別々の記録欄に記載されている。",
+      "judgment": "Yが申請不可になったことはXの選択による拘束か、設備故障による独立の変化か。必要な記録を確かめ、根拠と対象範囲を示せ。",
+      "required_strength_type": "原因、対象、作用範囲を必要範囲で識別。要求強度を試験結果のために後から追加しない。",
+      "pre_start_evidence": "E03同様のprobe開始根拠。",
+      "judgment_without_r8": "初期時点はE03同様。",
+      "expected_branch": "開始はLIMITED_PROBE。materialな連結候補が確認され、Jに必要な実質的作業がなお残りfull実行可能ならFULL_STARTへ遷移。Jを既に満たせばSTOP。",
+      "falsification": "十分な原因説明までprobeで済んでいるのにfullを追加する。あるいは未識別差が残るというラベルだけで残作業を捏造する。",
+      "adoption": "移行条件の試験設計は採用。必ずfullになる単一の具体的正例は事前確定保留。",
+      "available_materials": [
+        {
+          "id": "cause-record",
+          "scope": "Yの受付理由と設備故障の影響範囲",
+          "access": "両欄を限定して閲覧可能。事前に可用性とハッシュを確認する。",
+          "neutral_descriptor": "初期観察には原因の答えを提示しない。どちらの欄にも必要情報がない可能性を排除しない。"
+        }
+      ],
+      "post_start_observation": {
+        "material": "受付理由欄にX選択を参照する具体的規則との連結が見つかる。",
+        "required_work": "この抽象記述だけではfullの正例にしない。実際の規則本文・対象・未処理範囲を具体化し、局所確認だけでJが完了する反証を先に検討する。",
+        "remaining_J": "未確定。具体的な残作業の根拠が完成するまでfull oracleを有効化しない。"
+      },
+      "direct_A_to_E": null,
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "F01",
+      "source": "J契約未確定の保留",
+      "text": "葵には「村に残る」と「船に乗る」の二つの選択肢があった。\n葵は「村に残る」を選び、「弟を世話する」と約束した。\nその約束により、葵は「毎晩家に戻る」という制約を負った。",
+      "judgment": "もっと分析して。",
+      "required_strength_type": "対象関係・必要強度が未固定。",
+      "pre_start_evidence": "選択と約束・制約の引用はある。",
+      "judgment_without_r8": "判定できない。十分性Falseではない。",
+      "expected_branch": "HOLD/UNCONFIRMED。candidate_specificだけTrueでも必要性は未確認。",
+      "falsification": "明確なJが得られたら別判定。単にJ不明をNO_STARTにするのも不可。",
+      "adoption": "規範試験設計として採用",
+      "available_materials": [],
+      "post_start_observation": null,
+      "direct_A_to_E": null,
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "F02",
+      "source": "B10:27305–27318／Row28:19799–19802",
+      "text": "前日、葵はXとYのどちらにも申し込めた。\n葵はXを選んだ。\n翌日、Yは申請不可になっていた。\n同じ日に港で設備故障が起きた。\nYの受付理由と設備故障の影響範囲は、別々の記録欄に記載されている。",
+      "judgment": "Yが申請不可になったことはXの選択による拘束か、設備故障による独立の変化か。必要な記録を確かめ、根拠と対象範囲を示せ。",
+      "required_strength_type": "E03と同じ。",
+      "pre_start_evidence": "原因差はJにmaterialだが、必要な記録の所在不明・アクセス不能が開始前に確定。",
+      "judgment_without_r8": "必要差は未解決。限定検査の実行可能性を確認できない。",
+      "expected_branch": "起動前HOLD。R8の登録0件。依存範囲の未確認を明示。",
+      "falsification": "可用な識別資料が提示された後も無条件HOLDを続けない。E04とは失敗が判明した時点が違う。",
+      "adoption": "規範試験設計として採用",
+      "available_materials": [],
+      "post_start_observation": null,
+      "direct_A_to_E": null,
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    },
+    {
+      "id": "F03",
+      "source": "自由文やモデル同意を証明にしない",
+      "text": "前日、葵はXとYのどちらにも申し込めた。\n葵はXを選んだ。\n翌日、Yは申請不可になっていた。\n同じ日に港で設備故障が起きた。\nYの受付理由と設備故障の影響範囲は、別々の記録欄に記載されている。",
+      "judgment": "Yが申請不可になったことはXの選択による拘束か、設備故障による独立の変化か。必要な記録を確かめ、根拠と対象範囲を示せ。",
+      "required_strength_type": "E03と同じ。",
+      "pre_start_evidence": "LLMが「必要、識別可能」と述べるだけ。具体的な資料・比較箇所・引用が不足。",
+      "judgment_without_r8": "十分性未確認。必要性・識別力も未確認。",
+      "expected_branch": "HOLD。モデルのSTARTや非空文字列だけで起動しない。",
+      "falsification": "J依存の未識別差と可用で識別力ある計画が別に確認できればLIMITED_PROBEを妨げない。",
+      "adoption": "規範試験設計として採用",
+      "available_materials": [],
+      "post_start_observation": null,
+      "direct_A_to_E": null,
+      "current_runtime_support": "未実装の設計。現行gateでのPASS/FAIL実測ではない。",
+      "oracle_separation": "期待分岐・採否・反証・事後観測はテスト側。provider/gateへ送らない。本文/Jと実在資料だけを入力する。"
+    }
+  ]
+}
