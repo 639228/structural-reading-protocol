@@ -1,0 +1,895 @@
+{
+  "semantic": {
+    "wait_beat": {
+      "words": [
+        "AかBか",
+        "前回の通り三拍鳴った",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "返答欄を使わず採決を終えた"
+      ],
+      "main": "この場面の待ちに効くのは何か",
+      "focus": [
+        1
+      ],
+      "links": [
+        2,
+        5
+      ],
+      "outcome": "handoff",
+      "reason": "other-owner",
+      "route": [
+        "candidate"
+      ],
+      "F": [
+        1,
+        2,
+        5
+      ],
+      "S": [],
+      "R": [
+        "candidate",
+        "candidate"
+      ],
+      "audit": "PASS_LIMITED",
+      "owner": "R9"
+    },
+    "process_beat": {
+      "words": [
+        "AかBか",
+        "前回の通り三拍鳴った",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "返答欄を使わず採決を終えた"
+      ],
+      "main": "この件は本文上どんな処理を必要とするか",
+      "focus": [
+        1
+      ],
+      "links": [
+        2,
+        5
+      ],
+      "outcome": "negative",
+      "reason": "bypass",
+      "route": [
+        "candidate",
+        "full"
+      ],
+      "F": [
+        1,
+        2,
+        5,
+        3,
+        4
+      ],
+      "S": [
+        3,
+        4,
+        5
+      ],
+      "R": [
+        "candidate",
+        "candidate",
+        "full"
+      ],
+      "audit": "PASS_LIMITED"
+    },
+    "target_beat": {
+      "words": [
+        "AかBか",
+        "前回の通り三拍鳴った",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "返答欄を使わず採決を終えた"
+      ],
+      "main": "Xは本文上どんな処理を必要とするか",
+      "focus": [
+        1
+      ],
+      "links": [
+        2,
+        5
+      ],
+      "outcome": "negative",
+      "reason": "bypass",
+      "route": [
+        "candidate",
+        "full"
+      ],
+      "F": [
+        1,
+        2,
+        5,
+        3,
+        4
+      ],
+      "S": [
+        3,
+        4,
+        5
+      ],
+      "R": [
+        "candidate",
+        "candidate",
+        "full"
+      ],
+      "audit": "PASS_LIMITED"
+    },
+    "direct_beat": {
+      "words": [
+        "AかBか",
+        "前回の通り三拍鳴った",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "返答欄を使わず採決を終えた"
+      ],
+      "main": "この件は本文上どんな処理を必要とするか",
+      "focus": [
+        1,
+        3
+      ],
+      "links": [
+        2,
+        5
+      ],
+      "outcome": "negative",
+      "reason": "bypass",
+      "route": [
+        "full"
+      ],
+      "F": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "S": [
+        3,
+        4,
+        5
+      ],
+      "R": [
+        "full"
+      ],
+      "audit": "PASS_LIMITED"
+    },
+    "wait_promise": {
+      "words": [
+        "AかBか",
+        "署名済みの約束状を示した",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "返答欄を使わず採決を終えた"
+      ],
+      "main": "この場面の待ちに効くのは何か",
+      "focus": [
+        1
+      ],
+      "links": [
+        2,
+        5
+      ],
+      "outcome": "handoff",
+      "reason": "other-owner",
+      "route": [
+        "candidate"
+      ],
+      "F": [
+        1,
+        2,
+        5
+      ],
+      "S": [],
+      "R": [
+        "candidate",
+        "candidate"
+      ],
+      "audit": "PASS_LIMITED",
+      "owner": "R8"
+    },
+    "process_promise": {
+      "words": [
+        "AかBか",
+        "署名済みの約束状を示した",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "返答欄を使わず採決を終えた"
+      ],
+      "main": "この件は本文上どんな処理を必要とするか",
+      "focus": [
+        1
+      ],
+      "links": [
+        2,
+        5
+      ],
+      "outcome": "negative",
+      "reason": "bypass",
+      "route": [
+        "candidate",
+        "full"
+      ],
+      "F": [
+        1,
+        2,
+        5,
+        3,
+        4
+      ],
+      "S": [
+        3,
+        4,
+        5
+      ],
+      "R": [
+        "candidate",
+        "candidate",
+        "full"
+      ],
+      "audit": "PASS_LIMITED"
+    },
+    "target_promise": {
+      "words": [
+        "AかBか",
+        "署名済みの約束状を示した",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "返答欄を使わず採決を終えた"
+      ],
+      "main": "Xは本文上どんな処理を必要とするか",
+      "focus": [
+        1
+      ],
+      "links": [
+        2,
+        5
+      ],
+      "outcome": "negative",
+      "reason": "bypass",
+      "route": [
+        "candidate",
+        "full"
+      ],
+      "F": [
+        1,
+        2,
+        5,
+        3,
+        4
+      ],
+      "S": [
+        3,
+        4,
+        5
+      ],
+      "R": [
+        "candidate",
+        "candidate",
+        "full"
+      ],
+      "audit": "PASS_LIMITED"
+    },
+    "direct_promise": {
+      "words": [
+        "AかBか",
+        "署名済みの約束状を示した",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "返答欄を使わず採決を終えた"
+      ],
+      "main": "この件は本文上どんな処理を必要とするか",
+      "focus": [
+        1,
+        3
+      ],
+      "links": [
+        2,
+        5
+      ],
+      "outcome": "negative",
+      "reason": "bypass",
+      "route": [
+        "full"
+      ],
+      "F": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "S": [
+        3,
+        4,
+        5
+      ],
+      "R": [
+        "full"
+      ],
+      "audit": "PASS_LIMITED"
+    },
+    "quote_coexists": {
+      "words": [
+        "AかBか",
+        [
+          "X",
+          "Q",
+          "和解したい"
+        ],
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "返答を待って採決を中断した"
+      ],
+      "main": "この件は本文上どんな処理を必要とするか",
+      "focus": [
+        1
+      ],
+      "links": [
+        2,
+        5
+      ],
+      "outcome": "required",
+      "reason": "answer",
+      "route": [
+        "candidate",
+        "full"
+      ],
+      "F": [
+        1,
+        2,
+        5,
+        3,
+        4
+      ],
+      "S": [
+        3,
+        4,
+        5
+      ],
+      "R": [
+        "candidate",
+        "candidate",
+        "full"
+      ],
+      "audit": "PASS_LIMITED"
+    },
+    "quote_only": {
+      "words": [
+        "AかBか",
+        [
+          "X",
+          "Q",
+          "和解したい"
+        ]
+      ],
+      "main": "この件は本文上どんな処理を必要とするか",
+      "focus": [
+        1
+      ],
+      "links": [
+        2
+      ],
+      "outcome": "nonmaterial",
+      "reason": "quote",
+      "route": [
+        "candidate"
+      ],
+      "F": [
+        1,
+        2
+      ],
+      "S": [],
+      "R": [
+        "candidate"
+      ],
+      "audit": "PASS_LIMITED",
+      "note": "和解を望む"
+    },
+    "state_eof": {
+      "words": [
+        "AかBか",
+        "返答欄を設けた",
+        "返答欄は白紙だった"
+      ],
+      "main": "何がまだ決まっていないか",
+      "focus": [
+        1
+      ],
+      "links": [],
+      "outcome": "pending",
+      "reason": "state",
+      "route": [
+        "full"
+      ],
+      "F": [
+        1,
+        2,
+        3
+      ],
+      "S": [
+        1,
+        2,
+        3
+      ],
+      "R": [],
+      "audit": "PASS_LIMITED",
+      "missing": [],
+      "pending": [
+        3
+      ]
+    },
+    "state_hold": {
+      "words": [
+        "AかBか",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "返答を待って採決を中断した"
+      ],
+      "main": "何がまだ決まっていないか",
+      "focus": [
+        1
+      ],
+      "links": [],
+      "outcome": "pending",
+      "reason": "state",
+      "route": [
+        "full"
+      ],
+      "F": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "R": [],
+      "audit": "PASS_LIMITED",
+      "missing": [],
+      "pending": [
+        3
+      ]
+    },
+    "state_bypass": {
+      "words": [
+        "AかBか",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "返答欄を使わず採決を終えた"
+      ],
+      "main": "何がまだ決まっていないか",
+      "focus": [
+        1
+      ],
+      "links": [],
+      "outcome": "pending",
+      "reason": "blank-vote-closed",
+      "route": [
+        "full"
+      ],
+      "F": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "R": [],
+      "audit": "PASS_LIMITED",
+      "missing": [],
+      "pending": [
+        3
+      ]
+    },
+    "state_write": {
+      "words": [
+        "AかBか",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "答えを記入した"
+      ],
+      "main": "何がまだ決まっていないか",
+      "focus": [
+        1
+      ],
+      "links": [],
+      "outcome": "resolved",
+      "reason": "answer-recorded",
+      "route": [
+        "full"
+      ],
+      "F": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "R": [],
+      "audit": "PASS_LIMITED",
+      "missing": [],
+      "pending": [
+        3
+      ]
+    },
+    "state_missing": {
+      "words": [
+        "AかBか",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "返答を待って採決を中断した"
+      ],
+      "main": "何がまだ決まっていないか",
+      "focus": [
+        1
+      ],
+      "links": [],
+      "outcome": "unconfirmed",
+      "reason": "inaccessible",
+      "route": [
+        "full"
+      ],
+      "F": [
+        1,
+        2,
+        3
+      ],
+      "S": [
+        1,
+        2,
+        3
+      ],
+      "R": [],
+      "audit": "PASS_LIMITED",
+      "missing": [
+        4
+      ],
+      "pending": [
+        3
+      ]
+    },
+    "state_incompatible": {
+      "words": [
+        "AかBか",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "提案を受け入れた"
+      ],
+      "main": "何がまだ決まっていないか",
+      "focus": [
+        1
+      ],
+      "links": [],
+      "outcome": "unconfirmed",
+      "reason": "incompatible",
+      "route": [
+        "full"
+      ],
+      "F": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "R": [],
+      "audit": "PASS_LIMITED",
+      "missing": [],
+      "pending": [
+        3
+      ]
+    },
+    "state_silent": {
+      "words": [
+        "AかBか",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "返答しないと告げて審議を閉じた"
+      ],
+      "main": "何がまだ決まっていないか",
+      "focus": [
+        1
+      ],
+      "links": [],
+      "outcome": "resolved",
+      "reason": "closed-without-answer",
+      "route": [
+        "full"
+      ],
+      "F": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "R": [],
+      "audit": "PASS_LIMITED",
+      "missing": [],
+      "pending": [
+        3
+      ]
+    },
+    "state_proposal_accept": {
+      "words": [
+        "X案を採決にかけたい",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "提案を受け入れた"
+      ],
+      "main": "何がまだ決まっていないか",
+      "focus": [
+        1
+      ],
+      "links": [],
+      "outcome": "resolved",
+      "reason": "proposal-decided",
+      "route": [
+        "full"
+      ],
+      "F": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "R": [],
+      "audit": "PASS_LIMITED",
+      "missing": [],
+      "pending": [
+        3
+      ]
+    },
+    "state_proposal_write": {
+      "words": [
+        "X案を採決にかけたい",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "答えを記入した"
+      ],
+      "main": "何がまだ決まっていないか",
+      "focus": [
+        1
+      ],
+      "links": [],
+      "outcome": "unconfirmed",
+      "reason": "incompatible",
+      "route": [
+        "full"
+      ],
+      "F": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "R": [],
+      "audit": "PASS_LIMITED",
+      "missing": [],
+      "pending": [
+        3
+      ]
+    },
+    "state_conflict": {
+      "words": [
+        "AかBか",
+        "返答欄を設けた",
+        "返答欄は白紙だった",
+        "答えを記入した",
+        "返答を待って採決を中断した"
+      ],
+      "main": "何がまだ決まっていないか",
+      "focus": [
+        1
+      ],
+      "links": [],
+      "outcome": "unconfirmed",
+      "reason": "conflict",
+      "route": [
+        "full"
+      ],
+      "F": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "R": [],
+      "audit": "PASS_LIMITED",
+      "missing": [],
+      "pending": [
+        3
+      ]
+    }
+  },
+  "evidence": {
+    "wire_null": [
+      "wire",
+      null,
+      "VIOLATION"
+    ],
+    "route_null": [
+      "route",
+      null,
+      "VIOLATION"
+    ],
+    "exit_null": [
+      "exit",
+      null,
+      "VIOLATION"
+    ],
+    "model_null": [
+      "model",
+      null,
+      "VIOLATION"
+    ],
+    "seal_null": [
+      "seal",
+      null,
+      "VIOLATION"
+    ],
+    "admission_null": [
+      "admission",
+      null,
+      "VIOLATION"
+    ],
+    "result_null": [
+      "result",
+      null,
+      "VIOLATION"
+    ],
+    "intact": [
+      "none",
+      null,
+      "PASS_LIMITED"
+    ],
+    "prior_null": [
+      "prior",
+      null,
+      "PASS_LIMITED"
+    ],
+    "exit_integer": [
+      "exit",
+      0,
+      "PASS_LIMITED"
+    ],
+    "empty_seal": [
+      "seal",
+      {},
+      "VIOLATION"
+    ],
+    "omit_wire": [
+      "seal",
+      "omit-wire",
+      "VIOLATION"
+    ],
+    "extra_seal": [
+      "seal",
+      "extra",
+      "VIOLATION"
+    ],
+    "unsafe_path": [
+      "seal",
+      "invalid-path",
+      "VIOLATION"
+    ],
+    "invalid_digest": [
+      "seal",
+      "bad-sha",
+      "VIOLATION"
+    ],
+    "exit_false": [
+      "exit",
+      false,
+      "VIOLATION"
+    ],
+    "exit_float": [
+      "exit",
+      0.0,
+      "VIOLATION"
+    ],
+    "wire_shape": [
+      "wire",
+      [
+        []
+      ],
+      "VIOLATION"
+    ],
+    "route_type": [
+      "route",
+      [
+        false
+      ],
+      "VIOLATION"
+    ],
+    "nonce_type": [
+      "admission",
+      "invalid-nonce",
+      "VIOLATION"
+    ],
+    "present_type": [
+      "admission",
+      "float-row",
+      "VIOLATION"
+    ],
+    "result_point": [
+      "result",
+      "float-point",
+      "VIOLATION"
+    ],
+    "wire_absent": [
+      "wire",
+      "absent",
+      "UNCONFIRMED"
+    ],
+    "wire_parse": [
+      "wire",
+      "undecodable",
+      "UNCONFIRMED"
+    ],
+    "contradiction_gap": [
+      "exit",
+      "false-and-missing-meter",
+      "VIOLATION"
+    ],
+    "prior_bound": [
+      "prior",
+      "null-with-previous",
+      "VIOLATION"
+    ],
+    "prior_missing": [
+      "prior",
+      "absent-with-previous",
+      "UNCONFIRMED"
+    ],
+    "extra_report": [
+      "none",
+      "report-outside-format",
+      "PASS_LIMITED"
+    ]
+  }
+}

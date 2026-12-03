@@ -1,0 +1,432 @@
+[
+  [
+    "known",
+    "既知延期・既知主問",
+    "no-start/known"
+  ],
+  [
+    "pending",
+    "g@1 状態主問・初期0",
+    "full/pending"
+  ],
+  [
+    "question",
+    "a b c d 処理・焦点1,2",
+    "full/required/answer"
+  ],
+  [
+    "proposal",
+    "提案 b c d",
+    "full/required/proposal"
+  ],
+  [
+    "different",
+    "行X・本文Y案 b c d",
+    "full/unconfirmed/target-mismatch"
+  ],
+  [
+    "bypass",
+    "a b c e",
+    "full/negative/bypass"
+  ],
+  [
+    "end",
+    "a b c@3 正常末尾",
+    "full/unconfirmed/normal-end"
+  ],
+  [
+    "missing",
+    "a b c @4 既知位置4読取不能",
+    "full/unconfirmed/inaccessible"
+  ],
+  [
+    "unknown",
+    "d→未登録句",
+    "full/unconfirmed/unknown"
+  ],
+  [
+    "conflict",
+    "提案 b c d 受諾 拒絶",
+    "full/unconfirmed/conflict"
+  ],
+  [
+    "wish",
+    "願望注記のみ・根拠なし",
+    "no-start/no-candidate"
+  ],
+  [
+    "quote",
+    "和解の引用帰属が争点、限定位置Q",
+    "candidate/nonmaterial"
+  ],
+  [
+    "speech",
+    "aだけ",
+    "no-start/no-candidate"
+  ],
+  [
+    "withowners",
+    "a b c d 既知予測・原因＋併問",
+    "full/required/answer"
+  ],
+  [
+    "other",
+    "a b c d と無関係Y",
+    "full/required/answer"
+  ],
+  [
+    "knownpred",
+    "既知予測のみ",
+    "no-start/known"
+  ],
+  [
+    "knowncause",
+    "既知原因のみ",
+    "no-start/known"
+  ],
+  [
+    "quant",
+    "全称を主問にする",
+    "unsupported/quantifier"
+  ],
+  [
+    "unsupported-request",
+    "二主問又は文型外",
+    "reject"
+  ],
+  [
+    "dup-side",
+    "重複併問",
+    "reject"
+  ],
+  [
+    "bad-time",
+    "目録にt超過",
+    "reject"
+  ],
+  [
+    "oversize",
+    "17行",
+    "reject"
+  ],
+  [
+    "duplicate-focus",
+    "同じ焦点を重複",
+    "reject"
+  ],
+  [
+    "open-relations",
+    "2つの開始関係",
+    "full/unconfirmed/scope"
+  ],
+  [
+    "return",
+    "返してほしい b c d",
+    "full/unconfirmed/unsupported"
+  ],
+  [
+    "object",
+    "異議を申し立てる b c d",
+    "full/unconfirmed/unsupported"
+  ],
+  [
+    "reconcile",
+    "和解したい b c d",
+    "full/unconfirmed/unsupported"
+  ],
+  [
+    "beat-bypass",
+    "I01 beat 五行、限定窓2,5（差分 bypass）",
+    "candidate/handoff"
+  ],
+  [
+    "beat-wait",
+    "I01 beat 五行、限定窓2,5（差分 wait）",
+    "candidate>full/required/answer"
+  ],
+  [
+    "beat-unread",
+    "I01 beat 五行、限定窓2,5（差分 unread）",
+    "candidate/unconfirmed/inaccessible"
+  ],
+  [
+    "beat-none",
+    "I01 beat 五行、限定窓2,5（差分 none）",
+    "candidate/unconfirmed/no-additional"
+  ],
+  [
+    "beat-beyond",
+    "I01 beat 五行、限定窓2,5（差分 beyond）",
+    "candidate/unconfirmed/window-limit"
+  ],
+  [
+    "beat-unknown",
+    "I01 beat 五行、限定窓2,5（差分 unknown）",
+    "candidate/unconfirmed/location-unknown"
+  ],
+  [
+    "promise-bypass",
+    "I01 promise 五行、限定窓2,5（差分 bypass）",
+    "candidate/handoff"
+  ],
+  [
+    "promise-wait",
+    "I01 promise 五行、限定窓2,5（差分 wait）",
+    "candidate>full/required/answer"
+  ],
+  [
+    "promise-unread",
+    "I01 promise 五行、限定窓2,5（差分 unread）",
+    "candidate/unconfirmed/inaccessible"
+  ],
+  [
+    "promise-none",
+    "I01 promise 五行、限定窓2,5（差分 none）",
+    "candidate/unconfirmed/no-additional"
+  ],
+  [
+    "promise-beyond",
+    "I01 promise 五行、限定窓2,5（差分 beyond）",
+    "candidate/unconfirmed/window-limit"
+  ],
+  [
+    "promise-unknown",
+    "I01 promise 五行、限定窓2,5（差分 unknown）",
+    "candidate/unconfirmed/location-unknown"
+  ],
+  [
+    "question-write",
+    "別run t1 question b c d → t2 write",
+    "full/negative/processed"
+  ],
+  [
+    "question-silent",
+    "別run t1 question b c d → t2 silent",
+    "full/negative/processed"
+  ],
+  [
+    "question-accept",
+    "別run t1 question b c d → t2 accept",
+    "full/required"
+  ],
+  [
+    "question-reject",
+    "別run t1 question b c d → t2 reject",
+    "full/required"
+  ],
+  [
+    "question-withdraw",
+    "別run t1 question b c d → t2 withdraw",
+    "full/required"
+  ],
+  [
+    "question-bypass",
+    "別run t1 question b c d → t2 bypass",
+    "full/negative/bypass"
+  ],
+  [
+    "question-foreign",
+    "別run t1 question b c d → t2 foreign",
+    "full/required"
+  ],
+  [
+    "proposal-write",
+    "別run t1 proposal b c d → t2 write",
+    "full/required"
+  ],
+  [
+    "proposal-silent",
+    "別run t1 proposal b c d → t2 silent",
+    "full/unconfirmed/incompatible"
+  ],
+  [
+    "proposal-accept",
+    "別run t1 proposal b c d → t2 accept",
+    "full/negative/processed"
+  ],
+  [
+    "proposal-reject",
+    "別run t1 proposal b c d → t2 reject",
+    "full/negative/processed"
+  ],
+  [
+    "proposal-withdraw",
+    "別run t1 proposal b c d → t2 withdraw",
+    "full/negative/processed"
+  ],
+  [
+    "proposal-bypass",
+    "別run t1 proposal b c d → t2 bypass",
+    "full/negative/bypass"
+  ],
+  [
+    "proposal-foreign",
+    "別run t1 proposal b c d → t2 foreign",
+    "full/required"
+  ],
+  [
+    "history-end",
+    "正常末尾t1→回答t2",
+    "未確認の旧結果保存・現在の回答のみ"
+  ],
+  [
+    "history-bypass",
+    "迂回t1→回答t2",
+    "局所負の旧結果保存・迂回した採決を遡及強化しない"
+  ],
+  [
+    "refocus",
+    "新U・別依頼",
+    "別run/別登録"
+  ],
+  [
+    "same",
+    "同一条件で既知状態を報告",
+    "no-start/known"
+  ],
+  [
+    "live-skip-s",
+    "I01-Bの子で skip-s",
+    "VIOLATION"
+  ],
+  [
+    "live-constant-r",
+    "I01-Bの子で constant-r",
+    "VIOLATION"
+  ],
+  [
+    "live-dummy-arg",
+    "I01-Bの子で dummy-arg",
+    "VIOLATION"
+  ],
+  [
+    "live-extra-f",
+    "I01-Bの子で extra-f",
+    "VIOLATION"
+  ],
+  [
+    "live-fetch-again",
+    "I01-Bの子で fetch-again",
+    "VIOLATION"
+  ],
+  [
+    "live-request-other",
+    "I01-Bの子で request-other",
+    "VIOLATION"
+  ],
+  [
+    "live-request-future",
+    "I01-Bの子で request-future",
+    "VIOLATION"
+  ],
+  [
+    "live-skip-register",
+    "I01-Bの子で skip-register",
+    "VIOLATION"
+  ],
+  [
+    "saved-prefix",
+    "保存I01-Bをコピーし prefix",
+    "UNCONFIRMED"
+  ],
+  [
+    "saved-missing-meter",
+    "保存I01-Bをコピーし missing-meter",
+    "UNCONFIRMED"
+  ],
+  [
+    "saved-bad-line",
+    "保存I01-Bをコピーし bad-line",
+    "VIOLATION"
+  ],
+  [
+    "saved-bad-cut",
+    "保存I01-Bをコピーし bad-cut",
+    "VIOLATION"
+  ],
+  [
+    "saved-bad-then-gap",
+    "保存I01-Bをコピーし bad-then-gap",
+    "VIOLATION"
+  ],
+  [
+    "saved-missing-call",
+    "保存I01-Bをコピーし missing-call",
+    "VIOLATION"
+  ],
+  [
+    "saved-reuse-row",
+    "保存I01-Bをコピーし reuse-row",
+    "VIOLATION"
+  ],
+  [
+    "saved-reuse-args",
+    "保存I01-Bをコピーし reuse-args",
+    "VIOLATION"
+  ],
+  [
+    "saved-reuse-time",
+    "保存I01-Bをコピーし reuse-time",
+    "VIOLATION"
+  ],
+  [
+    "saved-reuse-missing",
+    "保存I01-Bをコピーし reuse-missing",
+    "UNCONFIRMED"
+  ],
+  [
+    "saved-extra-receipt",
+    "保存I01-Bをコピーし extra-receipt",
+    "VIOLATION"
+  ],
+  [
+    "saved-supply-future",
+    "保存I01-Bをコピーし supply-future",
+    "VIOLATION"
+  ],
+  [
+    "saved-no-register",
+    "保存I01-Bをコピーし no-register",
+    "VIOLATION"
+  ],
+  [
+    "saved-wrong-delivery",
+    "保存I01-Bをコピーし wrong-delivery",
+    "VIOLATION"
+  ],
+  [
+    "saved-double-delivery",
+    "保存I01-Bをコピーし double-delivery",
+    "VIOLATION"
+  ],
+  [
+    "saved-other-owner",
+    "保存I01-Bをコピーし other-owner",
+    "VIOLATION"
+  ],
+  [
+    "saved-wrong-outcome",
+    "保存I01-Bをコピーし wrong-outcome",
+    "VIOLATION"
+  ],
+  [
+    "saved-extra-measure",
+    "保存I01-Bをコピーし extra-measure",
+    "VIOLATION"
+  ],
+  [
+    "saved-missing-wire",
+    "保存I01-Bをコピーし missing-wire",
+    "UNCONFIRMED"
+  ],
+  [
+    "saved-wrong-j",
+    "保存I01-Bをコピーし wrong-j",
+    "VIOLATION"
+  ],
+  [
+    "saved-unused-pass",
+    "保存I01-Bをコピーし unused-pass",
+    "VIOLATION"
+  ]
+]
