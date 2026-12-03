@@ -1,7 +1,9 @@
-# Execution Observatory MVP
+# Execution Observatory MVP 0.3.0 公開候補
 
-オフラインで、判断に使えた材料、実際に起動した操作、停止と監査を別々に記録する。Unit 1は公開済み規範v8.3.18とTrigger Index candidate v0.1による実行観測基盤。Unit 2は必要な限定検査を肯定し、材料を段階供給して観察・認識更新を保存する。Unit 3はR8の直接本格起動と、限定検査後に残った仕事からの本格移行を扱う。履歴再利用を判定した時点の証拠も再監査できる。
+[English](README.en.md) · [導入・バイト照合](INSTALLATION.md) · [Unit別の再現手順](publication/0.3.0/GUIDE_ja.md)
 
-0.2.0はこのソース配布のRelease識別子。既存のPythonパッケージ宣言は0.1.0で、ソース実行を使用する。Unit 2・3には外部の規範v8.3.20原本が必要。一般自然言語の必要性判断、全R8・全モジュール、v8.3.20全体の被覆、実LLM運用や読解性能向上は未実証。
+オフラインの有限な材料について、判断時に使えた情報、実際に起動した操作、停止、独立監査の結果を記録する。Unit 1は必要性と根拠を観測し、Unit 2は材料を限定供給して旧予測を観察と照合する。Unit 3はR8の先行状態による原因側の拘束、Unit 4はR9の現在配置から予測可能な未来、Unit 5は0-16の量化主張に必要な根拠、Unit 6はR13の未完了構造が要求する後続応答・処理を扱う。追加26ファイルはUnit 4〜6の実装・試験・人工ケース・計測モデルである。
 
-実行例と監査の引数は [導入手順](INSTALLATION.md)、Unit 1の歴史的比較は [厳密検証手順](STRICT_INSTALLATION.md)、研究記録は [研究資料](RESEARCH.md)、帰属は [許諾適用範囲](LICENSE_SCOPE.md) を参照する。
+ソース版は0.3.0候補。公開規範v8.3.18、Trigger Index v0.1、安定配布1.0.5、実験規範v8.3.20、Pythonパッケージ宣言0.1.0を区別する。採択時実績と候補の配布後再現は別に評価する。一般自然言語での自動識別・連鎖、全プロトコルの実行、実LLM性能は未実証である。
+
+[証拠と射程](publication/0.3.0/EVIDENCE.md) · [許諾と帰属](publication/0.3.0/LICENSES.md) · [旧strict](STRICT_INSTALLATION.md) · [研究資料](RESEARCH.md) · [実装履歴](IMPLEMENTATION_HISTORY.md) · [旧0.2.0](https://github.com/639228/structural-reading-protocol/releases/tag/execution-observatory-v0.2.0)

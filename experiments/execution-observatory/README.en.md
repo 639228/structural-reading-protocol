@@ -1,7 +1,9 @@
-# Execution Observatory MVP
+# Execution Observatory MVP 0.3.0 release candidate
 
-The offline observatory records which evidence was available, which operation ran, when it stopped and what the independent audit found. Unit 1 uses protocol v8.3.18 and Trigger Index candidate v0.1. Unit 2 admits a limited probe, supplies scoped material and records the observation and knowledge update. Unit 3 supports a direct R8 full start and a separate full start for work left by a limited probe. Its auditor can check the evidence available when history was reused.
+[日本語](README.md) · [Installation and byte verification](INSTALLATION.en.md) · [Per-unit reproduction](publication/0.3.0/GUIDE_en.md)
 
-0.2.0 identifies this source release. The Python packaging metadata retains 0.1.0. Units 2 and 3 require an external byte-identical v8.3.20 protocol. Evidence covers the finite record grammars. General natural-language judgments, comprehensive R8 or protocol coverage, live model use and improved reading performance remain unverified.
+The observatory records which evidence was available, what operation actually ran, when it stopped and what an independent audit found on bounded offline material. Unit 1 observes necessity and grounding. Unit 2 supplies scoped material and compares a prior prediction with observations. Unit 3 examines how a prior state constrains causal attribution (R8). Unit 4 forms predictable futures from the current configuration (R9). Unit 5 checks the evidence required by quantified claims (0-16). Unit 6 identifies a subsequent response or procedure required by a currently unfinished structure (R13). The 26 additions comprise the Unit 4–6 implementation, tests, artificial cases and measurement model.
 
-See [Installation](INSTALLATION.en.md) for offline runs and audits, [Strict installation](STRICT_INSTALLATION.md) for Unit 1 historical comparisons, [Research](RESEARCH.md) for historical records and [License scope](LICENSE_SCOPE.md) for attribution.
+The candidate source release is 0.3.0. The public protocol is v8.3.18, Trigger Index v0.1, stable Public Distribution 1.0.5, experimental protocol v8.3.20 and Python package declaration 0.1.0. Historical acceptance and reproduction from this candidate are separate assessments. General natural-language recognition and chaining, whole-protocol execution and live LLM performance remain unverified.
+
+[Evidence and scope](publication/0.3.0/EVIDENCE.md) · [Licenses and attribution](publication/0.3.0/LICENSES.md) · [Historical strict verification](STRICT_INSTALLATION.md) · [Research](RESEARCH.md) · [Implementation history](IMPLEMENTATION_HISTORY.md) · [Previous 0.2.0](https://github.com/639228/structural-reading-protocol/releases/tag/execution-observatory-v0.2.0)
