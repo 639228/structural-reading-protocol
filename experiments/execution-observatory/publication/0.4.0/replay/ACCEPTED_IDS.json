@@ -1,0 +1,837 @@
+{
+  "release_candidate": "execution-observatory-v0.4.0",
+  "order": "Array order is the accepted execution order within each series.",
+  "unit7": {
+    "accepted_version": "U7-R4-20261204-R2",
+    "classification": "Direct observed.verdict where present. individual_assertion identifies a check without a top-level verdict. No verdict is inferred.",
+    "checks": [
+      {
+        "id": "T1-new",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T1-locator",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T1-current",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T1-scene",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T1-serial",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T1-vague",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T1-all",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T2-present",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T2-partial",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T2-absent",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T2-unknown",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T2-other",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T2-omitted-purpose",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T2-identical-PRE-and-start",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "T2-narrow",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T3-memory0",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T3-memory1",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T3-summary0",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T3-summary1",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T3-ledger0",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T3-ledger1",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T3-proxy-same-bytes",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T4-different",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T4-material",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T4-owner",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T4-unknown",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T5-order",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T5-unrelated",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T5-direct-heading",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T5-denied",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T5-extra-comparison",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T6-changed-N",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T6-S1-invariant",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "T6-absent-S1",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T6-no-invented-S1",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-binding",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-delivery-binding",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-role",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-delivery-role",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-access",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-delivery-access",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-meaning",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-unfixed",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-note",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-separate-note",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-quotation",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-separate-quotation",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-update",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-separate-update",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-post-denied",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T7-post-purpose-denied",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T8-reuse",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T8-new",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T8-prior-not-closed",
+        "accepted_observation": "UNCONFIRMED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T8-gap-no-reuse",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T8-debt",
+        "accepted_observation": "UNCONFIRMED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T8-receipt-retry",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T8-retransmit",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T8-two-opens-only",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "T3-observed-vs-required",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-before-register",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-phase",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-late-full",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-quote",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-version",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-history",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-explanation",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-line-path",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-comparison-after-stop",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-duplicate",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-fanout",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-false-receipt",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-local-reseal",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-gap",
+        "accepted_observation": "UNCONFIRMED",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-mixed",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "T9-sent-only",
+        "accepted_observation": "UNCONFIRMED",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-unread-grammar",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-grammar",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-bytes-192",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-bytes-193",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-version",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-changed-after-intake",
+        "accepted_observation": "VIOLATION",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-unrelated-invalid",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "C-negative-other",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "E-other-actor",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-zero",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-one",
+        "accepted_observation": "PASS_LIMITED",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-reject-four",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-reject-coordinate",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-reject-duplicate-key",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-reject-field",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-reject-negative-episode",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "D-real-receipt-scope",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "C-explicit-beneficiary-boundary",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-no-hidden-error-in-PRE",
+        "accepted_observation": "individual_assertion",
+        "accepted_passed": true
+      }
+    ]
+  },
+  "unit8": {
+    "accepted_version": "U8-013-20261205-R8",
+    "scope": "public basic series",
+    "checks": [
+      {
+        "id": "A-form",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "A-covered",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "A-direct",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "A-unneeded",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-keep",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-expand",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-relation",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-close",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-independent",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-unknown",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-narrow",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-contradiction",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "C-day",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "C-night",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "C-target",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "C-target-Y",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "C-edition",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "C-tie",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "C-reorder",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "F-list",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "D-other-available",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "F-access",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "F-single",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "F-post-block",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-open-single",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "B-fixed",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "D-two-residuals",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "D-local-before-wide",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "C-variable",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "D-prerequisite",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "D-R19-access-only",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "D-R19-fixed",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-only",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-only-stop",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-present",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-present-owner",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-present-follow",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-partial",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-partial-owner",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-partial-follow",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-unselected",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-unselected-owner",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-unselected-follow",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-denied",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-denied-owner",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-different",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-different-owner",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-unknown",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-unknown-owner",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-grammar",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-grammar-owner",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "E-post-invariance",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "G-index-swap",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-nonselected-gap",
+        "kind": "violation",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-owner-request-gap",
+        "kind": "gap",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-live-prebody",
+        "kind": "violation",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-replace",
+        "kind": "violation",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-origin",
+        "kind": "violation",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-proof",
+        "kind": "violation",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-overwrite",
+        "kind": "violation",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-prebody",
+        "kind": "violation",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-reason",
+        "kind": "violation",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-rank",
+        "kind": "violation",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-early",
+        "kind": "violation",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-fanout",
+        "kind": "violation",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-gap",
+        "kind": "gap",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-mixed",
+        "kind": "violation",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-unused-original-before",
+        "kind": "normal",
+        "accepted_passed": true
+      },
+      {
+        "id": "H-irrelevant",
+        "kind": "normal",
+        "accepted_passed": true
+      }
+    ],
+    "separate_audit_findings": 66
+  }
+}
