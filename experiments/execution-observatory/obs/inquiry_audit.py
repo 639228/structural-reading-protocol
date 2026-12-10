@@ -156,7 +156,7 @@ def formation_expectation(p):
     return "形成", q, None
 
 
-def reference_update(p):
+def reference_update(p, *, external_layout=True):
     old = p["old"]
     before, _, _, prior = local_domains(p["rows"], old)
     rows = p["rows"] + p["new"]
@@ -215,6 +215,8 @@ def reference_update(p):
         return "更新", q, [r[0] for r in rows if r[0] in basis], revision
     if any(r[3] in ("……。","欄は変更された。対象名は判読できない。") for r in p["new"]):
         return "未識別", None, None, None
+    if not external_layout:
+        return "維持", None, None, None
     relations = layout_relations(p).values()
     state = "独立残差" if "独立残差" in relations else "関係未識別" if "関係未識別" in relations else "維持"
     return state, None, None, None
@@ -378,6 +380,14 @@ def owner_evidence(run, vaults):
 def assess(run,authority=None):
     base=run.parent.parent
     auth=authority or base/"authority"
+    try:
+        sealed=load(auth/(run.name+".json"))
+    except (OSError,ValueError):
+        sealed=None
+    if (run/"protocol.json").exists() or (run/"row11-wire.jsonl").exists() or (
+            isinstance(sealed,dict) and "protocol.json" in sealed):
+        from .inquiry_relation_audit import assess_row11
+        return assess_row11(run,auth)
     violations=[]; gaps=[]
     def fetch(path,reader=load):
         try: return reader(path)

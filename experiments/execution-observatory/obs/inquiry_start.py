@@ -102,7 +102,7 @@ def resume(root,name,parent,vaults,norm,context):
     save(source/"owner"/"follow.json",dict(run=name,question=receipt["context"],basis=basis))
     return execute(root,name,old,norm,_origin=(parent,receipt["context"]))
 
-def execute(root,name,p,norm,*,_origin=None,context=None):
+def execute(root,name,p,norm,*,_origin=None,context=None,version="v8.3.20",candidates=None,entrance="full",previous=None):
     if any(r[2]=="R4実比較" for r in p["rows"]+p["new"]) and _origin is None:
         raise ValueError("R4 evidence needs owner receipt")
     events=[]
@@ -115,7 +115,13 @@ def execute(root,name,p,norm,*,_origin=None,context=None):
     sys.addaudithook(capture)
     try:
         prior=sha(context.read_bytes()) if context is not None else None
-        result=_execute(root,name,p,norm,_origin,prior)
+        if version == "v8.3.21":
+            from .inquiry_transport import execute_row11
+            check(_origin is None and context is None and candidates is not None)
+            result=execute_row11(root,name,p,norm,candidates,entrance,previous)
+        else:
+            check(version == "v8.3.20" and candidates is None and previous is None and entrance=="full")
+            result=_execute(root,name,p,norm,_origin,prior)
     finally:
         observing[0]=False
     save(root/"authority"/(name+".parent.json"),dict(begin="before-intake",events=events,end="child-exited",exit=0))
@@ -180,8 +186,12 @@ if __name__=="__main__":
     parser.add_argument("--case",type=Path)
     parser.add_argument("--name")
     parser.add_argument("--norm",type=Path)
+    parser.add_argument("--version",choices=("v8.3.20","v8.3.21"),default="v8.3.20")
+    parser.add_argument("--candidates",type=Path)
+    parser.add_argument("--entrance",choices=("full","row11","field3"),default="full")
+    parser.add_argument("--previous")
     a=parser.parse_args()
     if a.case:
-        print(raw(execute(a.root,a.name,json.loads(a.case.read_bytes(),object_pairs_hook=pairs),a.norm)).decode())
+        print(raw(execute(a.root,a.name,json.loads(a.case.read_bytes(),object_pairs_hook=pairs),a.norm,version=a.version,candidates=a.candidates,entrance=a.entrance,previous=a.previous)).decode())
     else:
         init(a.root)

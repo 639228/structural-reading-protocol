@@ -24,6 +24,30 @@ def git(root, *args):
         return b""
 
 
+
+NORM_HASHES = {
+    "v8.3.18": EXPECTED["protocol"][1],
+    "v8.3.20": "b44fbfcc757668123773501b371062788e92b30e0b5532da21c6a3f030b9ce07",
+    "v8.3.21": "743a88d2d0611027ee51b0250d73a6d54607ffe4d3482360447ffcd654f55a44",
+}
+RULE_HASH = "c33da28539b5b196232c16221a9ebea652c47b80e305cfbe3c68af7fd4da69a9"
+RULE_RANGE = (3306, 3327, 101002, 102310)
+
+
+def rule_section(raw, path, version, coordinates=RULE_RANGE):
+    if version != "v8.3.21" or sha(raw) != NORM_HASHES[version]:
+        raise ValueError("norm-version-or-digest")
+    first, stop, lo, hi = coordinates
+    lines = raw.splitlines(True)
+    body = raw[lo:hi]
+    if (tuple(coordinates) != RULE_RANGE or body != b"".join(lines[first-1:stop-1])
+            or sha(body) != RULE_HASH or body.splitlines()[0].decode() != "0-19　関係的成立と射程"):
+        raise ValueError("rule-range")
+    return dict(section="0-19", source_key="protocol", path=str(path), version=version,
+                source_sha256=sha(raw), sha256=sha(body), line_start=first, line_end=stop-1,
+                byte_start=lo, byte_end=hi, text=body.decode("utf-8"))
+
+
 class SourceLoader:
     def __init__(self, root=ROOT, expected=None):
         self.root = Path(root)
@@ -64,9 +88,20 @@ class SourceLoader:
         except OSError:
             return False
 
-    def extract(self, section):
+    def extract(self, section, *, version=None):
         key = "trigger" if section.startswith("Row") else "protocol"
         raw = self.data[key]
+        if key == "protocol":
+            digest = sha(raw)
+            if version is not None and NORM_HASHES.get(version) != digest:
+                raise ValueError("norm-version-or-digest")
+            if section == "0-19":
+                if digest in (NORM_HASHES["v8.3.18"], NORM_HASHES["v8.3.20"]):
+                    raise ValueError("Source section missing: 0-19")
+                entry = self.inventory[key]
+                if entry.get("expected_sha256") != NORM_HASHES["v8.3.21"] and version is None:
+                    raise ValueError("explicit v8.3.21 source required")
+                return rule_section(raw, entry["path"], "v8.3.21")
         lines = raw.splitlines(keepends=True)
         if key == "trigger":
             marker = f"===== ROW {int(section[3:]):02d} |".encode()

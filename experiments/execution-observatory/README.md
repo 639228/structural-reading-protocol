@@ -13,3 +13,22 @@ Unit 8は現在の説明と確認済み事実の差から局所問いを形成�
 上流runtime v8.3.18、Trigger Index v0.1、安定配布v1.0.5、独立実行規範v8.3.20、Pythonパッケージ宣言0.1.0はそれぞれの版を維持する。
 
 [0.3.0](publication/0.3.0/GUIDE_ja.md) · [0.2.0](https://github.com/639228/structural-reading-protocol/releases/tag/execution-observatory-v0.2.0) · [0.1.0 strict](STRICT_INSTALLATION.md) · [Research](RESEARCH.md) · [History](IMPLEMENTATION_HISTORY.md)
+
+## Execution Observatory MVP 0.5.0 統合候補
+
+パッケージ版は 0.1.0、ルート配布物系列は 1.0.5。Unit 8 の既定規範は v8.3.20。リポジトリの `runtime/` に v8.3.18、v8.3.20、v8.3.21 の規範原本と旧 Trigger v0.1 がある。`runtime/row11-v8.3.21/` は Trigger Index v0.2、Coverage Map v0.9、Artifact Retrieval Index v1.10、Materialization Source Manifest v0.9 を供給する。
+
+この README のディレクトリで PowerShell を開き、`$py` に採択済み CPython 3.14.2 の絶対パス、`$out` にリポジトリ外の未作成ディレクトリ、`$case21` と `$case20` に各版用の入力 JSON の絶対パスを設定する。
+
+~~~powershell
+$runtime = (Resolve-Path '../../runtime').Path
+$norm21 = Join-Path $runtime '構造的読解プロトコル v8.3.21.txt'
+$norm20 = Join-Path $runtime '構造的読解プロトコル v8.3.20.txt'
+$specs = Join-Path $runtime 'row11-v8.3.21'
+& $py -B -X utf8 -m obs.inquiry_start $out
+foreach ($entry in 'full','row11','field3') {
+    & $py -B -X utf8 -m obs.inquiry_start $out --case $case21 --name $entry --norm $norm21 --version v8.3.21 --candidates $specs --entrance $entry
+}
+& $py -B -X utf8 -m obs.inquiry_start $out --case $case20 --name explicit20 --norm $norm20 --version v8.3.20
+& $py -B -X utf8 -m obs.inquiry_start $out --case $case20 --name default20 --norm $norm20
+~~~
