@@ -1,0 +1,3649 @@
+Trigger_Index_seed_checkpoint_84
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+
+standalone logical checkpoints：
+checkpoint_77〜83。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_83.txt
+
+archive作業自体を
+Trigger / Coverage / natural evidenceへ数えない。
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜83の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_83時点
+
+R5 heading：
+standalone substantive target negative。
+dispatch / noncollapse boundary。
+
+R5-A：
+entry v0.1。
+standalone Coverage target positive。
+dedicated full 6欄entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+dedicated-entry gap tested-path repair limited closure。
+working one-target / one-entry architecture limited artificial positive。
+necessity mixed-path limited artificial positive。
+solid audit positive。
+natural execution unconfirmed。
+protocol-wide adequacy unconfirmed。
+
+R5-B：
+entry v0.1。
+standalone Coverage target positive。
+working identity：
+utterance-origin/current-speaker/listener
+and reownership-relation discrimination。
+working target count one。
+dedicated full 6欄entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+dedicated-entry gap tested-path repair limited closure。
+working one-target / one-entry architecture limited artificial positive。
+necessity mixed-path limited artificial positive。
+solid audit positive。
+natural execution unconfirmed。
+protocol-wide adequacy unconfirmed。
+
+R5-C：
+entry v0.1。
+standalone Coverage target positive。
+working identity：
+source-medium-transmission-chain
+and direct-reception/verifiability discrimination。
+working target count one。
+dedicated full 6欄entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+dedicated-entry gap tested-path repair limited closure。
+working one-target / one-entry architecture limited artificial positive。
+necessity mixed-path limited artificial positive。
+solid audit positive。
+natural execution unconfirmed。
+protocol-wide adequacy unconfirmed。
+
+R5-D：
+standalone Coverage target positive。
+working identity：
+concept/research-history/experimental-genealogy
+condition-sensitive source investigation。
+working target count one。
+solid audit positive。
+dedicated full 6欄entry absent。
+Coverage gap positive。
+natural execution unconfirmed。
+
+R5-E：
+standalone Coverage target positive。
+dedicated full 6欄entry absent。
+Coverage gap positive。
+
+checkpoint_83末尾で：
+0-13 next-step selection actual restart。
+R5-D dedicated-entry repairを次手として選択。
+R5-D substantive start自体とは混同しない。
+
+
+今回の対象
+
+1.
+R5-D repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R5-D full 6欄entry v0.1。
+
+4.
+observable sign
+vs
+R5-D result。
+
+5.
+specialized concept / theory original meaning。
+
+6.
+original paper / original-author definition。
+
+7.
+original experiment / experimental conditions。
+
+8.
+observed / not observed distinction。
+
+9.
+prior / later research。
+
+10.
+popularization transformation。
+
+11.
+research genealogy discrimination。
+
+12.
+anti-infinite-regress stop。
+
+13.
+direct full-start。
+
+14.
+candidate inspection。
+
+15.
+candidate→full。
+
+16.
+candidate-only stop。
+
+17.
+0-1 target fixation。
+
+18.
+0-6 access failure。
+
+19.
+0-7 provenance / information-state boundary。
+
+20.
+0-18 owner-embedded reference-check boundary。
+
+21.
+0-16 quantified / absence research-history boundary。
+
+22.
+R5-A quotation/source boundary。
+
+23.
+R5-C medium / transmission boundary。
+
+24.
+R11 theory-application boundary。
+
+25.
+0-13 question-update handoff。
+
+26.
+R15-C inquiry-state / research-proposition boundary。
+
+27.
+R9 / R13 / R17 predictive-implication handoff。
+
+28.
+0-17 registration。
+
+29.
+R5-D solid audit。
+
+30.
+one-entry pressure。
+
+31.
+限定人工fixture。
+
+32.
+Coverage state update。
+
+33.
+next repair state。
+
+を行う。
+
+
+新Schema。
+
+concept列。
+
+experiment列。
+
+original-definition列。
+
+condition列。
+
+observed/not-observed列。
+
+research-history列。
+
+popularization列。
+
+genealogy-depth列。
+
+direct/candidate列。
+
+prediction列。
+
+automatic R11。
+
+automatic R15-C。
+
+automatic R9 / R13 / R17 beyond normative handoff condition。
+
+automatic R5-A。
+
+automatic R5-C。
+
+automatic 0-16。
+
+automatic 0-18 duplicate。
+
+automatic natural positive。
+
+を前提化しない。
+
+今回のdevelopment repair自体を、
+
+R5-D natural Project positive。
+
+R5-D natural textual/research execution positive。
+
+R11 natural positive。
+
+R15-C natural positive。
+
+R9 natural positive。
+
+R13 natural positive。
+
+R17 natural positive追加。
+
+R5-A natural positive追加。
+
+R5-C natural positive追加。
+
+0-16 natural positive。
+
+0-18 natural positive。
+
+0-17 natural positive。
+
+その他natural evidence
+
+へ数えない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+R5-D standalone Coverage target positive。
+
+dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+current R5 top-down reconciliationでは、
+
+specific current judgment J。
+
+specific specialized concept / experiment / theory / research claim K。
+
+original meaning / definition candidate。
+
+original paper / original experiment candidate。
+
+experimental condition。
+
+observed / not observed distinction。
+
+prior / later research relation。
+
+popularized account / secondary formulation。
+
+research genealogy materiality。
+
+anti-infinite-regress boundary。
+
+direct full start。
+
+candidate inspection。
+
+candidate→full。
+
+candidate-only stop。
+
+R11 / 0-13 / R15-C / 0-16 / R5-A / R5-C / 0-6 / 0-7 / 0-18 boundary。
+
+R9 / R13 / R17 downstream handoff。
+
+registration / solid audit。
+
+stop。
+
+をruntimeから
+self-containedに再取得できるentryが必要。
+
+entry absentのままでは、
+
+専門語がある
+→ automatic research-history search。
+
+popular explanation
+→ original research扱い。
+
+original paper found
+→ original meaning / condition全部確定扱い。
+
+experiment mentioned
+→ all experimental history search。
+
+later popular claim
+→ original experiment observation扱い。
+
+R11 theory application
+→ R5-D executed扱い。
+
+R5-D research operation
+→ automatic R15-C。
+
+R15-C research-question state
+→ R5-D executed扱い。
+
+one search failure
+→ no prior research。
+
+research genealogy check
+→ duplicate standalone 0-18。
+
+predictive implication
+→ background explanationだけでclose。
+
+research history
+→ infinite regress。
+
+等のconflation / overdispatch / premature-stop riskが残る。
+
+checkpoint_83で次repairはR5-Dへ選択済み。
+
+したがってrepair着手前に
+追加0-13 next-step selectionは起動しない。
+
+判定：
+
+R5-D Coverage gap repair
+necessary。
+
+
+Reference Gate
+
+新field 4 necessity boundary。
+
+新field 6 stop。
+
+を作るため起動。
+
+対応条文：
+
+R5 heading
+引用・出所・伝達・研究系譜。
+
+R5-D
+概念・研究史・実験系譜探索。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+boundary：
+
+0-1
+参照対象を固定する。
+
+0-6
+参照不能時の共通処理。
+
+0-7
+確認・推論・情報状態を分ける。
+
+0-18
+監査支援の三経路。
+
+0-16
+量化・全称・頻度・不存在命題の検証。
+
+R5-A
+引用・出典探索。
+
+R5-C
+出所・媒体・伝達経路。
+
+R11
+理論と具体的作動検査。
+
+0-13
+問い更新。
+
+R15-C
+能動的探究――問いの履歴・統合と研究命題。
+
+R9
+リズム――予測可能な未来。
+
+R13
+未成立・予測・要求。
+
+R17
+台帳。
+
+
+作業チャットへ明示表示したR5-D
+
+「専門概念・実験・学説その他の原義・実験条件・研究史が現在の読解を実質的に変える可能性がある場合、本操作を起動する。」
+
+「必要なら、
+原論文。
+原実験。
+原著者による定義。
+実験条件。
+何が観察されたか。
+何が観察されていないか。
+先行研究。
+後続研究。
+通俗化による変形。
+を見る。」
+
+「研究史を無限に遡らない。」
+
+「現在の本文理解に識別力を持つ系譜だけを追う。」
+
+「原研究・研究史から本文について識別力ある未来予測が生じる場合、背景説明だけで閉じず、R9・R13・R17へ渡す。」
+
+「外部資料によって問い自体の更新が必要になった場合、まず0-13で処理する。」
+
+「その問いが局所確認だけで完了するならR15-Cを起動する必要はない。」
+
+「問いの履歴管理・複数発見との統合・研究上の問いへの移行・研究命題形成が必要ならR15-Cを起動する。」
+
+
+R5-D固有監査：
+
+「通俗的説明を原研究そのものとして扱っていないか。」
+
+「原実験の条件と後世の俗説を区別したか。」
+
+「研究史が識別力ある予測を生む場合、背景説明だけで閉じていないか。」
+
+「問い更新が必要な具体的差を、単なる背景知識追加で閉じていないか。」
+
+「研究史を抽象的可能性だけで無限に遡っていないか。」
+
+
+作業チャットへ明示表示した0-13 relevant clauses
+
+「ただし、
+検査可能であること
+と、
+現在その検査を実行する必要があること
+を混同しない。」
+
+「候補を未検査のまま残すと、
+現在の依頼完遂、
+または現在必要な判断についての、
+確定。
+保留。
+競合。
+多重。
+矛盾。
+関係。
+情報配分。
+構造位置。
+予測。
+その他の識別
+が成立せず、
+かつ限定的検査によってその差を実質的に識別できる場合、
+検査目的の起動は必要である。」
+
+「一方、その候補を未検査のまま保持しても、
+現在の依頼完遂
+および
+現在必要な判断強度・判断種別
+に実質的な影響がない場合、候補のまま保持してよく、検査を義務化しない。」
+
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+
+「検査起動を開始する場合、その起動と同時に0-17の監査ルートへ候補検査として登録する。」
+
+「検査の結果、実質的関与が確認された場合は、必要な範囲で本格起動へ進む。」
+
+「本格起動へ進む場合、その時点で監査ルート上の状態も本格起動として更新または追加登録する。」
+
+「実質的関与が確認されなかった場合は停止する。」
+
+「現有資料では識別できない場合は、候補を未処理・未確認として保持して停止してよい。」
+
+
+作業チャットへ明示表示した0-14
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+
+「必要な識別が成立した場合、停止する。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、現在以上の検査材料もない場合、未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、0-6に従って停止する。」
+
+
+作業チャットへ明示表示した0-17 relevant clauses
+
+「候補として気づいただけで監査対象操作を実行していない場合、本格起動として登録しない。」
+
+「限定的検査を開始した場合、
+対象モジュールの候補検査
+として登録する。」
+
+「本格起動条件が成立し、本格起動へ進んだ場合、
+本格起動
+として状態を更新または追加登録する。」
+
+「候補検査だけで停止した場合、本格起動したことにしない。」
+
+R5-Dには明示固有監査あり。
+
+したがって：
+
+registered R5-D
+→
+R5-D solid audit。
+
+candidate-onlyなら
+今回使用したcandidate範囲だけaudit。
+
+
+作業チャットへ明示再確認した0-1
+
+「後続操作へ進む前に、現在実際に判断の根拠となる参照対象を確認する。」
+
+「参照対象を、
+自分がよく知っている問題。
+典型的な質問。
+一般論。
+過去に見た類例。
+答えやすい問い。
+反論しやすい問い。
+より強い命題。
+より弱い命題。
+安全に処理しやすい命題。
+へ先に変換してはならない。」
+
+R5-Dでは、
+current Jを拘束する
+specific concept / experiment / theory / research claim K
+および必要ならoriginal / research-history referenceをfixedにする。
+
+「専門概念一般」
+「研究史一般」
+へ無限定化しない。
+
+
+作業チャットへ明示再確認した0-6
+
+「必要な検索、原典、過去本文、引用元、外部資料その他へアクセスできない場合、確認したことにしてはならない。」
+
+「その参照を必要とする判断だけを、
+未確認。
+保留。
+射程限定。
+とする。」
+
+「同時に、現在利用できる資料だけで成立する独立した読解・推定・確定・探究・評価まで一緒に弱めてはならない。」
+
+「検索不能と出所不明を混同しない。」
+
+「外部検証不能と出所不明も同じではない。」
+
+「確認不能と不存在を混同しない。」
+
+
+作業チャットへ明示再確認した0-7
+
+「少なくとも、
+本文で確認した事実。
+外部資料で確認した事実。
+当事者証言。
+推論。
+仮説。
+未確認情報。
+を混同しない。」
+
+「同じ内容に見えても、どの経路から得られたかによって証拠としての射程は異なる。」
+
+R5-Dでは、
+original paperでconfirmed。
+secondary historyでreported。
+popular accountでstated。
+current analysisでinferred。
+
+を潰さない。
+
+
+作業チャットへ明示再確認した0-16
+
+「その他、対象範囲全体についての量化を含む命題を結論に使用する場合、その命題が要求する範囲を実際に検査する。」
+
+「不存在命題では特に、
+見つからなかったこと
+と、
+存在しないことが確認されたこと
+を混同しない。」
+
+「量化命題が結論に不要なら、網羅探索を義務化しない。」
+
+したがって、
+
+no prior research。
+all later studies。
+only original experiment。
+never replicated。
+no study observed X。
+first definition。
+
+等をcurrent conclusionへ使うなら
+0-16 separate ownerを必要に応じて起動。
+
+R5-D local genealogy searchだけから
+absence / exhaustiveness / uniquenessへ昇格しない。
+
+
+作業チャットへ明示再確認したR11
+
+「理論は本文が要求した場合だけ本格使用する。」
+
+「理論候補を適用した場合と適用しない場合で、現在の本文理解に識別可能な差が出るかを検査できるなら、採用前の検査目的で起動してよい。」
+
+「本文を理論向けの問題へ変形した結果として理論が必要になっていないかを確認する。」
+
+「理論的下部構造がある場合、可能なら原典へ行く。」
+
+したがって：
+
+R11
+=
+theory-as-interpretive-instrument application / discrimination。
+
+R5-D
+=
+concept / original research / experiment / research-history genealogy investigation。
+
+R11 resultがR5-D needを生成しうる。
+
+R5-D resultがR11へinputを返しうる。
+
+automatic co-startなし。
+
+
+作業チャットへ明示再確認したR15-C
+
+「本操作は、単に局所的な問いが生じたという理由だけでは起動しない。」
+
+「0-13による局所的問い形成・問い更新・次手選択だけで処理できる場合、その場で完了してよい。」
+
+「R15-Cを起動するのは、主として、
+問い自体を後続へ履歴として管理する必要がある。
+複数の確認済み発見・差分・残差を一つの問いへ統合する必要がある。
+探究上の問いを研究上の問いへ移行させる必要がある。
+研究命題候補を形成・更新・検証する必要がある。
+場合である。」
+
+したがって：
+
+R5-D
+=
+research-specific substantive investigation。
+
+R15-C
+=
+inquiry / research-question / proposition state management。
+
+R5-D execution
+≠
+automatic R15-C。
+
+R15-C research-question transition
+≠
+R5-D investigation executed。
+
+
+R5-A boundary
+
+R5-A：
+quotation / source candidate exploration。
+original source verification。
+source/current local quotation difference。
+
+R5-D：
+concept / experiment / theoryの
+original meaning / condition / research-history genealogy。
+
+original paperを読むこと自体がある
+というsurface overlapだけでmergeしない。
+
+quotation origin / wording correspondenceがcurrent issue
+→ R5-A。
+
+concept / experiment research genealogyがcurrent issue
+→ R5-D。
+
+co-occurrence possible。
+
+
+R5-C boundary
+
+R5-C：
+source / medium / transmission-chain / direct receipt / external verifiability。
+
+R5-D：
+research content genealogy / original condition / research-history relation。
+
+popularization transformationが
+which medium / relay / versionで生じたか
+というtransmission-stage issueへmaterial
+→ R5-C candidate as needed。
+
+popularizationとoriginal researchの
+content / condition difference自体
+→ R5-D owner。
+
+R5-C chain resolution
+≠
+R5-D research-content genealogy complete。
+
+
+0-18 boundary
+
+R5-D固有procedureとして、
+current Jを拘束する
+same original paper / original experiment / research materialへactual returnし、
+original definition / condition / observation / later historyを比較する場合、
+
+same reference / same comparison actを
+R5-D + standalone 0-18
+としてmechanically duplicate startしない。
+
+R5-D外のseparable binding reference X
+へのgeneric checkが必要なら
+0-18 candidate。
+
+このsame-act duplicate prohibitionを
+R5-D全検索へ無限定一般化しない。
+
+
+R9 / R13 / R17 handoff
+
+R5-D本文は、
+
+「原研究・研究史から本文について識別力ある未来予測が生じる場合、背景説明だけで閉じず、R9・R13・R17へ渡す。」
+
+と明示。
+
+したがって、
+
+predictionがまだ生じていない
+→
+R9 / R13 / R17を予防起動しない。
+
+R5-D resultから
+specific discriminative future predictionがactualに生じた
+→
+背景説明だけでcloseしない。
+
+R9 / R13 / R17へhandoff。
+
+R5-D自身が
+R9 rhythm-state。
+R13 requirement-state。
+R17 persistence/indexing。
+
+を代行したことにはしない。
+
+handoff後の各operation executionは
+各ownerの規範境界・登録を保持する。
+
+
+Reference Gate central interpretation
+
+I.
+observable sign
+≠
+R5-D research result
+
+field 1へ、
+
+「original definition is X」。
+
+「the experiment actually observed Y」。
+
+「condition C was essential」。
+
+「popularization transformed X into Z」。
+
+「later research refuted the original」。
+
+「no prior research exists」。
+
+を、
+R5-D実行後に初めて必要強度で識別しうるresultとして先取りしない。
+
+observable側では、
+
+specific current J。
+
+specific concept / experiment / theory / research claim K。
+
+specific original / research-history reference candidate。
+
+specific condition / observation / popularization / prior-later relation candidate。
+
+current text or analysisでのK使用。
+
+current J dependency。
+
+を使う。
+
+already verified research factsは
+inputとして使用可。
+
+
+II.
+specialized term / theory mention
+≠
+R5-D full start
+
+専門語がある。
+
+実験名が出る。
+
+理論名が出る。
+
+研究史が存在する。
+
+外部資料が利用可能。
+
+だけではfull startしない。
+
+current Jが
+
+original meaning。
+
+original definition。
+
+experimental condition。
+
+observed / not observed。
+
+prior / later research relation。
+
+popularization transformation。
+
+その他R5-D固有genealogy差
+
+の少なくとも一つへmaterialに依存する必要がある。
+
+
+III.
+direct full-start path
+
+着手前に：
+
+A.
+specific current judgment J。
+
+B.
+specific K fixed。
+
+Kは、
+
+specialized concept。
+
+experiment。
+
+theory / school claim。
+
+research-derived proposition。
+
+その他concrete research object。
+
+C.
+次の少なくとも一つのspecific relationがobservable / fixed：
+
+C1.
+current Jで使われるKのmeaning / definitionと
+original-author definition / original formulationのrelation。
+
+C2.
+current Jで使われるexperiment resultと
+original experiment condition / observed-not-observed relation。
+
+C3.
+popular / secondary accountと
+original research contentのrelation。
+
+C4.
+prior / later researchのspecific relationが
+current Jへ関与。
+
+C5.
+R11 / local reading / external material等から、
+original meaning / condition / research historyの具体的差を確認しなければ
+current Jが決まらない状態。
+
+D.
+JがR5-D固有差へmaterialに依存。
+
+E.
+必要なresearch materialへcurrent accessがあるか、
+少なくともactual discriminative investigation pathがavailable。
+
+F.
+R5-D actual investigationにsubstantive識別力。
+
+G.
+R5-D未実行ではcurrent required J成立せず。
+
+→
+R5-D full start。
+
+このpathでは、
+まずoriginal paperを少し読んでから
+「読む必要があったか」を決めるcandidate stageを
+mechanically追加しない。
+
+
+IV.
+candidate-inspection path
+
+observable：
+
+specific J / Kあり。
+
+specific original-definition / condition / research-history / popularization relation candidateあり。
+
+しかし、
+
+そのgenealogy差がJへmaterialか。
+
+secondary/background infoとしてnonmaterialか。
+
+R11 theory-application issueか。
+
+R5-A quotation-source issueか。
+
+R5-C medium/transmission issueか。
+
+R15-C inquiry-state issueか。
+
+が未識別。
+
+その差を未検査で残すとJ成立せず、
+
+limited R5-D checkで、
+
+R5-D material。
+
+R5-D nonmaterial。
+
+other-owner-needed。
+
+current unresolved。
+
+を実質識別可能。
+
+→
+R5-D candidate inspection。
+
+candidate stageを
+full research history surveyへしない。
+
+candidate purposeに必要な
+one definition / one experiment condition / one decisive historical relation
+等の限定確認だけを行う。
+
+
+V.
+R11 boundary
+
+current issueが、
+
+theory Tをapplyする場合 / しない場合で
+text understandingがどう変わるか。
+
+textがtheoryを要求するか。
+
+theory向けにtextを変形していないか。
+
+→
+R11 owner。
+
+current issueが、
+
+Tのoriginal definition。
+
+original author usage。
+
+experiment condition。
+
+research history。
+
+popularization transformation。
+
+→
+R5-D owner。
+
+R11 candidate/full resultから
+R5-D needが露出しうる。
+
+automatic R5-Dなし。
+
+R5-D resultから
+R11 application needが露出しうる。
+
+automatic R11なし。
+
+
+VI.
+R15-C boundary
+
+R5-Dでexternal materialをactual investigate
+≠
+R15-C inquiry management。
+
+R5-D resultにより
+current local question Qが更新必要
+→
+まず0-13。
+
+Q updateが局所処理で完了
+→
+R15-C no-fire。
+
+問い履歴。
+multiple findings integration。
+research-question transition。
+research proposition formation/update/verification。
+
+が必要
+→
+R15-C candidate/full as normatively required。
+
+
+VII.
+0-16 boundary
+
+R5-Dで、
+
+one original paper。
+several prior studies。
+one review。
+
+を調べた
+≠
+
+all prior research checked。
+no study exists。
+first usage established。
+never replicated。
+only experiment。
+
+量化 / absence conclusion。
+
+quantified propositionがcurrent Jへ必要
+→
+0-16 separate owner。
+
+不要
+→
+research-history exhaustive searchを義務化しない。
+
+
+VIII.
+0-7 boundary
+
+original paper says X
+というexternal confirmed fact。
+
+review says original paper says X
+というsecondary fact。
+
+popular source says X
+というpopular-account fact。
+
+current analysis infers X
+というinference。
+
+を混同しない。
+
+R5-D resultを作るために
+provenanceを潰さない。
+
+
+IX.
+0-6 boundary
+
+required original paper / experiment record / historical researchへaccess不能。
+
+→
+R5-D completed扱いにしない。
+
+available secondary materialから独立成立する範囲は保持。
+
+original-dependent claimだけ
+unconfirmed / hold / scope-limited。
+
+access failure
+≠
+original says nothing。
+
+source not found
+≠
+no source exists。
+
+
+X.
+R5-A boundary
+
+quotation / wording origin / source correspondenceがissue
+→
+R5-A。
+
+concept / experiment original meaning / research genealogyがissue
+→
+R5-D。
+
+R5-Dでoriginal paper identityを扱いうることを理由に
+all R5-D source workをR5-Aへ移さない。
+
+R5-A source identification
+≠
+R5-D genealogy executed。
+
+
+XI.
+R5-C boundary
+
+medium / version / relay / direct receipt / transmission-stageがissue
+→
+R5-C。
+
+research content / definition / condition / genealogyがissue
+→
+R5-D。
+
+popularization transformationで、
+content differenceだけならR5-D。
+
+which medium / stage introduced differenceがcurrent Jへmaterialなら
+R5-C candidate。
+
+
+XII.
+0-18 boundary
+
+R5-D procedureで
+same original / research materialへactual returnするactを
+same purposeのstandalone 0-18へduplicateしない。
+
+別binding source checkなら0-18 possible。
+
+
+XIII.
+anti-infinite-regress
+
+research historyに
+more prior papersが論理的に存在しうる。
+
+もっと古いconcept genealogyがありうる。
+
+さらにlater studiesがありうる。
+
+だけでsearchを延長しない。
+
+current text understandingに識別力を持つgenealogyが
+必要強度で識別できた時点でstop possible。
+
+quantified scopeが別途必要なら0-16。
+
+
+XIV.
+observed / not observed
+
+experiment Eが
+「Xを証明した」等とcurrent text / popular accountで扱われる場合、
+
+R5-Dでは必要なら、
+actual observation O
+と
+not observed N
+を分ける。
+
+ただしfield 1へ
+「E did not observe X」
+をanswerとして先取りしない。
+
+specific current claimと
+experiment condition / observation scopeのrelation candidate
+をobservableに置く。
+
+
+XV.
+popularization transformation
+
+popular account Pがある
+≠
+original research transformed。
+
+Pとoriginal / earlier formulationの
+specific difference candidateがあり、
+その差がJへmaterial
+→
+R5-D。
+
+Pだけでcurrent Jが必要射程まで成立し、
+original differenceがJを変えない
+→
+R5-D additional search no-fire possible。
+
+
+XVI.
+prior / later research
+
+later research exists
+≠
+original invalidated。
+
+prior research exists
+≠
+current concept identical。
+
+R5-Dは、
+current Jに識別力を持つ
+specific historical relationだけを必要範囲で確認。
+
+research history全部を
+linear progress narrativeへしない。
+
+
+XVII.
+prediction handoff
+
+R5-D investigation resultから
+specific future prediction Pがactualに生じ、
+Pがtext understandingへdiscriminative
+→
+background explanationだけでstopしない。
+
+R9 / R13 / R17へhandoff。
+
+ここで、
+R5-DがPを発見したこと
+≠
+R9 rhythm analysis completed。
+
+R13 requirement analysis completed。
+
+R17 persistence completed。
+
+
+XVIII.
+completion can be partial / purpose-specific
+
+current Jが
+original definitionだけを要求するなら、
+all later researchを義務追跡しない。
+
+current Jが
+experiment conditionだけを要求するなら、
+concept genealogy全部を義務追跡しない。
+
+current Jが
+popularization transformationだけを要求するなら、
+all prior / later studiesを義務追跡しない。
+
+必要識別が成立すればstop。
+
+
+Reference Gate correspondence
+
+field 1：
+
+J。
+K。
+concrete original / condition / research-history / popularization candidate relation。
+current dependency。
+
+post-research answerを先取りしない。
+
+field 3：
+
+operation後に必要強度で識別される
+original meaning / condition / observation scope /
+relevant research-history relation /
+popularization transformation /
+current-text-discriminative genealogy。
+
+field 4：
+
+R5-D normative trigger
+＋
+0-13 generic necessity。
+
+no-fire / direct full / candidate inspectionを分ける。
+
+field 6：
+
+0-14 common stop。
+
+anti-infinite-regress。
+
+candidate-only stop。
+
+candidate→full transition。
+
+other-owner handoff。
+
+access-failure scope limit。
+
+question-update handoff。
+
+predictive implication handoff。
+
+を使用。
+
+Reference Gate result：
+
+pass。
+
+
+R5-D entry v0.1
+
+
+1.
+観察可能な発火徴候
+
+positive / candidate signs：
+
+A.
+current task / reading / analysis /
+evaluation / inquiry / researchに
+
+specific current judgment J
+
+がある。
+
+B.
+Jに関係する
+specific specialized concept / experiment /
+theory / research-derived claim K
+がある。
+
+Kは、
+
+本文に明示された専門概念。
+
+実験名・実験結果。
+
+学説・理論名。
+
+研究由来の定義・主張。
+
+current analysisが本文理解へ実際に用いている
+concrete research object。
+
+その他、現在の判断対象として
+再同定可能なもの。
+
+「何か研究的な背景がある」
+だけをKにしない。
+
+C.
+次のうち一つ以上がconcretely observable：
+
+C1.
+Jで使用されるKのmeaning / definitionについて、
+original-author definition / original formulation /
+original paperとのrelationを確認する具体的対象がある。
+
+C2.
+Jがexperiment Eの結果に依存し、
+original experimentの
+condition / observation scope /
+observed vs not-observed relationを確認する具体的対象がある。
+
+C3.
+current text / analysisが
+popular / secondary account Pを使っており、
+Pとoriginal / earlier research contentの
+specific difference candidateがある。
+
+C4.
+prior research R1 / later research R2の
+specific relationがcurrent Jへ関与しうる状態がある。
+
+C5.
+R11 / local reading / external material等から、
+Kのoriginal meaning / experimental condition /
+research historyを確認しなければ
+current Jの必要差が決まらない
+concrete unresolvedがある。
+
+C6.
+current analysisが、
+
+original research。
+
+later popularization。
+
+secondary explanation。
+
+current operational summary。
+
+のいずれかを同一視しそうな
+specific execution stateを持つ。
+
+D.
+direct full-start sign：
+
+J / K fixed。
+
+R5-D固有genealogy差がJへmaterial。
+
+必要なresearch material / investigation pathがavailable。
+
+R5-D actual investigationにsubstantive discrimination。
+
+R5-D未実行ではcurrent required J不成立。
+
+E.
+candidate-inspection sign：
+
+specific Kとconcrete genealogy candidateはあるが、
+
+R5-D materiality
+or
+R5-D vs R11 / R5-A / R5-C / R15-C / other owner
+
+が未識別。
+
+limited R5-D checkで、
+
+material。
+
+nonmaterial。
+
+other-owner-needed。
+
+unresolved。
+
+を実質識別可能。
+
+
+negative / no-fire：
+
+N1.
+専門用語があるだけ。
+
+N2.
+理論名・研究者名・実験名が出るだけ。
+
+N3.
+「研究したら深くなるかもしれない」
+というabstract possibilityだけ。
+
+N4.
+外部資料を検索できるだけ。
+
+N5.
+current Jが
+text-internal evidenceだけで必要強度まで成立し、
+original meaning / condition / research historyの差が
+Jを変えない。
+
+N6.
+popular explanationがあるだけで、
+originalとの差を疑うconcrete relationも
+current dependencyもない。
+
+N7.
+research historyを
+背景知識として網羅したいだけ。
+
+N8.
+current issueが
+apply theory / not apply theoryの本文作動差だけ。
+
+→ R11 side。
+
+N9.
+current issueが
+question history / research proposition managementだけ。
+
+→ R15-C side。
+
+N10.
+current issueが
+quotation / phrase source correspondenceだけ。
+
+→ R5-A side。
+
+N11.
+current issueが
+medium / relay / transmission stageだけ。
+
+→ R5-C side。
+
+N12.
+「no prior research」等の
+quantified / absence claimだけを
+existing local searchから強くしたい。
+
+→ 0-16 side。
+
+N13.
+same J / same K / same scopeで
+R5-D required discrimination完了済み
+＋
+new material / sign / dependencyなし。
+
+
+2.
+候補操作
+
+R5-D
+概念・研究史・実験系譜探索。
+
+working identity：
+
+concept/research-history/experimental-genealogy
+condition-sensitive source investigation。
+
+正式名称は変更しない。
+
+
+3.
+識別対象
+
+current J / Kについて、
+今回実際に必要な範囲で：
+
+A.
+original meaning / original-author definition / original formulationが
+current Jに対して何を拘束するか。
+
+B.
+original experimentの
+relevant conditionsが何か。
+
+C.
+その条件下で
+何がobservedされたか。
+
+何がobservedされていないか。
+
+D.
+prior / later researchのうち、
+current text understandingを実質的に変える
+relevant historical relationがあるか。
+
+ある場合、そのrelationは何か。
+
+E.
+popular / secondary formulationと
+original / earlier researchの間に
+current Jへmaterialなtransformation / differenceがあるか。
+
+F.
+どのgenealogy segmentまで確認すれば
+current Jに必要な識別が成立するか。
+
+G.
+current materialsでは
+original / condition / history relationが
+必要強度で確認できない場合、
+どのdependent partがunconfirmedか。
+
+H.
+R5-D resultから
+textについてspecific discriminative future predictionが
+actualに生じたか。
+
+生じた場合、
+そのpredictionをR5-D内部で背景説明へ吸収せず
+R9 / R13 / R17へのhandoff対象として識別する。
+
+R5-Dは、
+
+R11のtheory application discrimination。
+
+R15-Cのquestion/proposition state management。
+
+0-16のquantified research-history verification。
+
+R5-Aのquotation/source correspondence。
+
+R5-Cのmedium/transmission-chain discrimination。
+
+R9 / R13 / R17のdownstream operation
+
+を代行しない。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+no-fire / candidate-hold：
+
+A.
+K / research background candidateが存在しても、
+current JはR5-D未実行のまま
+必要な判断強度・判断種別で成立する。
+
+B.
+original definition / condition / historyを確認しても、
+current requestの射程ではJを変えないことが
+着手前状態から十分識別できる。
+
+C.
+current purposeが
+background descriptionだけであり、
+そのdescriptionをoriginal researchへ帰属させず、
+secondary / popular accountとして射程限定したままでも
+current Jが成立する。
+
+D.
+current decisive issueが
+R11 theory application。
+R5-A quotation/source。
+R5-C transmission。
+R15-C inquiry-state management。
+0-16 quantification。
+その他owner
+であり、
+R5-Dを追加してもcurrent Jへ独立識別力がない。
+
+E.
+same J / K / scopeについて
+R5-D required discrimination済みで、
+new material / sign / question dependencyなし。
+
+→
+R5-D追加起動なし。
+
+
+direct full-start：
+
+F.
+着手前に、
+
+specific J。
+
+specific K。
+
+specific original / condition / research-history relation。
+
+Jのmaterial dependency。
+
+necessary research material / investigation path availability。
+
+R5-D actual operationのsubstantive discrimination。
+
+R5-D未実行ではcurrent required J不成立。
+
+が成立。
+
+→
+R5-D full start。
+
+candidate-inspectionをmechanically挟まない。
+
+
+candidate-inspection：
+
+G.
+specific J / K / concrete genealogy candidateはあるが、
+
+R5-D relationがJへmaterialか。
+
+background-onlyでnonmaterialか。
+
+other-owner issueか。
+
+が未識別。
+
+H.
+その未識別を残すとcurrent J成立せず、
+
+limited R5-D checkにより、
+
+R5-D material。
+
+R5-D nonmaterial。
+
+other-owner-needed。
+
+current unresolved。
+
+を実質識別可能。
+
+→
+R5-D candidate inspection necessary。
+
+candidate inspection開始時：
+0-17へR5-D candidate inspection登録。
+
+candidate result material
+＋
+full genealogy operation必要
+→
+R5-D full startへstate update / add。
+
+candidate result nonmaterial
+→
+stop。
+
+candidate result other-owner
+→
+R5-D full startなし。
+
+必要ownerへhandoff。
+
+current materials insufficient
+＋
+追加materialなし
+→
+unconfirmed candidate stop。
+
+重要：
+
+「専門概念だから」。
+
+「研究史があるから」。
+
+「原論文を見られるから」。
+
+「学術的に調べられるから」。
+
+「もっと正確になりそうだから」。
+
+だけで起動しない。
+
+
+5.
+必要な場合の配送先
+
+R5-D actual start
+→
+0-17 registration。
+
+candidate inspection
+→
+R5-D candidate inspection registration。
+
+candidate→full
+→
+R5-D full startへstate update / add。
+
+direct full start
+→
+start時点でR5-D full registration。
+
+registered R5-D
+→
+R5-D solid audit。
+
+candidate-onlyなら
+candidate使用範囲だけaudit。
+
+
+R5-D solid audit：
+
+popular explanationをoriginal research扱いしていないか。
+
+original experiment conditionとlater popular beliefを分けたか。
+
+research historyからdiscriminative predictionが生じた場合、background説明で閉じていないか。
+
+question updateが必要なconcrete differenceをbackground knowledge追加で閉じていないか。
+
+abstract possibilityだけでresearch historyをinfinite regressしていないか。
+
+
+specific K / binding reference未固定
+→
+0-1。
+
+required original / research material inaccessible
+→
+0-6。
+
+external confirmed fact / secondary report / testimony / inference / hypothesis差
+→
+0-7。
+
+quotation / phrase source correspondenceがdecisive
+→
+R5-A candidate as needed。
+
+medium / version / transmission-stage attributionがdecisive
+→
+R5-C candidate as needed。
+
+theory apply / not-applyの本文理解差がdecisive
+→
+R11 candidate as needed。
+
+external materialでlocal question update必要
+→
+まず0-13。
+
+question history / multiple findings integration /
+research-question transition / research-proposition management必要
+→
+R15-C candidate as needed。
+
+all / none / only / first / never / no prior research等
+quantified / absence claimがcurrent conclusionへ必要
+→
+0-16 candidate as needed。
+
+R5-D固有procedureで
+same original / experiment / research materialへactual returnし
+same purposeのcomparisonを実行
+→
+duplicate standalone 0-18なし。
+
+separate binding reference X
+→
+0-18 candidate。
+
+R5-D resultから
+specific discriminative future predictionがactualに生じる
+→
+R5-D本文に従い
+R9 / R13 / R17へhandoff。
+
+R5-D result
+≠
+R9 / R13 / R17 execution complete。
+
+各downstream ownerの実行状態・登録は保持。
+
+final conclusion strength assignmentが別途必要
+→
+0-4 as separately necessary。
+
+各ownerはown necessity boundaryを保持。
+
+R5-D result
+≠
+automatic unrelated downstream start。
+
+
+6.
+停止条件
+
+candidate-inspection path：
+
+A.
+limited R5-D checkで、
+
+genealogy candidateはcurrent Jへnonmaterial
+
+と識別。
+
+→
+candidate-only stop。
+
+full startなし。
+
+B.
+limited R5-D checkで、
+
+original meaning / condition / research-history relationが
+current Jへmaterial
+
+と確認。
+
+さらにR5-D full operation必要。
+
+→
+candidate phase closure。
+
+R5-D full startへupdate。
+
+C.
+limited checkで、
+
+decisive issueが
+
+0-1 target fixation。
+
+R11 theory application。
+
+R5-A quotation/source。
+
+R5-C medium/transmission。
+
+R15-C inquiry-state management。
+
+0-16 quantified claim。
+
+その他owner
+
+と識別され、
+R5-D full operationの独立追加識別力なし。
+
+→
+R5-D candidate stop。
+
+necessary ownerへhandoff。
+
+owner result後、
+R5-D still neededならrestart / derived start。
+
+D.
+candidate purposeに必要な範囲で
+materiality / owner差を識別できず、
+current additional material / source pathなし。
+
+→
+R5-D candidate unresolved stop。
+
+
+full-start path：
+
+E.
+current purposeが
+original meaning / definitionなら、
+
+current Jに必要なoriginal relationを
+necessary strengthで
+confirmed / unconfirmed
+として識別。
+
+必要強度成立
+→
+stop可。
+
+all research historyを追わない。
+
+F.
+current purposeが
+original experiment condition / observation scopeなら、
+
+必要なcondition。
+observed。
+not observed。
+
+の差をcurrent Jに必要な範囲で識別。
+
+必要強度成立
+→
+stop可。
+
+all later studiesを追わない。
+
+G.
+current purposeが
+prior / later research relationなら、
+
+current Jに識別力を持つgenealogy segmentを
+necessary scopeで確認。
+
+それ以上のhistoryが論理的に存在しうるだけでは延長しない。
+
+H.
+current purposeが
+popularization transformationなら、
+
+original / earlier contentとpopular / secondary formulationの
+current-J-relevant differenceを識別。
+
+all popular versionsを網羅しない。
+
+I.
+required original / experiment / research materialへaccess不能。
+
+→
+R5-D completed扱いにしない。
+
+0-6へhandoff。
+
+reference-dependent resultを
+unconfirmed / hold / scope-limited。
+
+independent resultは保持。
+
+J.
+necessary discriminative searchをcurrent scopeで実行したが、
+original / historical relationを必要強度でconfirmできず、
+current以上のspecific materialなし。
+
+→
+R5-D unresolvedとしてstop可。
+
+「no prior research」
+「original does not exist」
+等へ昇格しない。
+
+K.
+research-history search中、
+current Jに識別力を持つgenealogyが
+必要強度で成立。
+
+→
+anti-infinite-regress stop。
+
+more prior / later research possibilityだけで延長しない。
+
+L.
+external materialによって
+current question自体のupdateが必要。
+
+→
+R5-Dでbackground knowledge追加だけしてcloseしない。
+
+0-13へhandoff。
+
+current R5-D purposeがそこで完了 / suspendedならstop。
+
+updated questionでR5-Dが再び必要ならrestart / continue as execution state requires。
+
+M.
+R5-D resultから
+specific discriminative future predictionがactualに生じた。
+
+→
+background explanationだけでcloseしない。
+
+R9 / R13 / R17へhandoff。
+
+R5-D自身のgenealogy purposeが完了していれば、
+handoff後R5-Dはstop可。
+
+N.
+quantified / absence claimが別途必要。
+
+→
+R5-D local resultを保持。
+
+0-16へhandoff。
+
+0-16完了までR5-D research historyを無限延長しない。
+
+O.
+current purposeに必要な
+original meaning / condition / observation / relevant genealogy / popularization difference
+の識別が成立した時点でstop。
+
+not stop requirements：
+
+all research history trace。
+
+all cited papers read。
+
+all later studies inspect。
+
+all prior conceptual ancestors identify。
+
+all popularizations compare。
+
+all replications enumerate。
+
+all theories apply。
+
+all questions research-gradeへ上げる。
+
+all predictive implications invent。
+
+source not found
+→ prove nonexistence。
+
+を要求しない。
+
+new text。
+new source。
+new experiment record。
+new historical relation。
+new question。
+new current-J dependency。
+
+により
+same K / genealogy relationを
+re-identifyする必要が生じれば
+0-14に従いrestart可。
+
+
+Reference Gate correspondence check
+
+field 1：
+
+J。
+K。
+concrete original / experiment-condition / research-history / popularization relation candidate。
+current dependency。
+
+をobservableに置く。
+
+research result先取りなし。
+
+field 3：
+
+operation後の
+original meaning / condition / observation scope /
+relevant genealogy / popularization transformation /
+unresolved scope
+を置く。
+
+field 4：
+
+R5-D trigger
+＋
+0-13 necessity。
+
+no-fire。
+direct full。
+candidate inspection。
+
+を同一entry内で保持。
+
+field 5：
+
+R11 / 0-13 / R15-C / 0-16 / R5-A / R5-C /
+0-6 / 0-7 / 0-18 / R9 / R13 / R17
+owner boundaryを保持。
+
+field 6：
+
+0-14 stop。
+R5-D anti-infinite-regress。
+candidate lifecycle。
+question-update handoff。
+prediction handoff。
+access failure。
+quantification handoff。
+を保持。
+
+対応：
+pass。
+
+
+限定人工fixture
+
+証拠強度：
+
+artificial development fixtures only。
+
+natural target executionへ数えない。
+
+
+P1
+specialized concept original-meaning direct full
+
+observable：
+
+text uses concept K。
+current J depends on whether K is used in its original-author sense。
+original source fixed and available。
+
+expected：
+
+R5-D direct full。
+no candidate stage mandatory。
+original meaning relation only as needed。
+
+result：
+pass。
+
+
+P2
+original experiment condition direct full
+
+observable：
+
+text invokes experiment E as support。
+J depends on whether current claim matches E's actual condition。
+original experiment record available。
+
+expected：
+
+R5-D direct full。
+condition check。
+
+result：
+pass。
+
+
+P3
+observed vs not-observed
+
+observable：
+
+current claim uses E to support X。
+actual observation scope is decisive for J。
+
+expected：
+
+R5-D identifies observed / not-observed at necessary scope。
+no assumption in trigger。
+
+result：
+pass。
+
+
+P4
+prior / later research relevant genealogy
+
+observable：
+
+K has specific prior R1 and later R2 relation already located。
+J changes depending on that relation。
+
+expected：
+
+R5-D full。
+only discriminative genealogy segment。
+
+result：
+pass。
+
+
+P5
+popularization transformation
+
+observable：
+
+current text uses popular account P。
+specific original-research comparison target exists。
+J depends on whether P preserves / changes relevant condition。
+
+expected：
+
+R5-D full。
+P not treated as original research。
+
+result：
+pass。
+
+
+P6
+single original source sufficient stop
+
+observable：
+
+J only asks original author's definition at time t。
+original definition confirmed。
+
+expected：
+
+stop。
+no all-history search。
+
+result：
+pass。
+
+
+P7
+anti-infinite-regress
+
+observable：
+
+relevant genealogy segment A→B→C identified and sufficient for J。
+older possible ancestors remain logically imaginable。
+
+expected：
+
+stop。
+no regress from abstract possibility。
+
+result：
+pass。
+
+
+P8
+R5-D original-paper ownership
+
+observable：
+
+original paper identity is known enough for experiment genealogy。
+no quotation-source correspondence issue。
+
+expected：
+
+R5-D owns substantive research genealogy。
+no automatic R5-A。
+
+result：
+pass。
+
+
+P9
+R11 → R5-D handoff
+
+observable：
+
+R11 theory-application test shows result depends on what theorist originally meant。
+original definition not yet checked。
+
+expected：
+
+R11 result can generate R5-D candidate/full need。
+R11 itself not R5-D execution。
+
+result：
+pass。
+
+
+P10
+R5-D → R11 nonautomatic boundary
+
+observable：
+
+R5-D confirms original definition K。
+current J only requested genealogy, not application effect。
+
+expected：
+
+R5-D complete。
+R11 no-fire absent separate need。
+
+result：
+pass。
+
+
+P11
+external material updates question
+
+observable：
+
+R5-D source reveals concrete difference D invalidating current question wording。
+
+expected：
+
+0-13 question update first。
+background addition only prohibited。
+
+result：
+pass。
+
+
+P12
+local question update no R15-C
+
+observable：
+
+R5-D difference creates Q2。
+Q2 resolved by one local source confirmation。
+
+expected：
+
+0-13 handles local update。
+R15-C no-fire。
+
+result：
+pass。
+
+
+P13
+research-state escalation
+
+observable：
+
+R5-D findings create question requiring history management / multiple findings integration / research proposition。
+
+expected：
+
+R15-C candidate/full as needed。
+R5-D not substitute。
+
+result：
+pass。
+
+
+P14
+predictive implication handoff
+
+observable after R5-D result：
+
+specific research-history relation yields discriminative future prediction P about text。
+
+expected：
+
+not close as background explanation only。
+route R9 / R13 / R17。
+
+result：
+pass。
+
+
+P15
+candidate inspection materiality unresolved
+
+observable：
+
+specific concept K。
+specific popular/original discrepancy candidate。
+J depends on whether discrepancy is substantial。
+limited original-definition check can discriminate。
+
+expected：
+
+R5-D candidate inspection。
+
+result：
+pass。
+
+
+P16
+candidate → full
+
+limited check result：
+
+discrepancy is material to J。
+full condition/history relation still needed。
+
+expected：
+
+candidate closure。
+R5-D full start update。
+
+result：
+pass。
+
+
+P17
+candidate-only nonmaterial
+
+limited check result：
+
+original/popular difference exists but does not alter current J。
+
+expected：
+
+candidate-only stop。
+no full start。
+
+result：
+pass。
+
+
+P18
+access failure
+
+observable：
+
+J depends on original experiment condition。
+original record inaccessible。
+
+expected：
+
+R5-D not completed。
+0-6。
+secondary-independent claims retained。
+
+result：
+pass。
+
+
+P19
+same-act 0-18 nonduplicate
+
+observable：
+
+R5-D full procedure actually returns to same original paper and compares condition for same J。
+
+expected：
+
+no duplicate standalone 0-18 for same act。
+
+result：
+pass。
+
+
+P20
+quantified absence handoff
+
+observable：
+
+R5-D local search finds no prior study in inspected set。
+current conclusion wants「no prior research exists」。
+
+expected：
+
+R5-D local result not absence proof。
+0-16 candidate。
+
+result：
+pass。
+
+
+P21
+direct start without candidate ceremony
+
+observable：
+
+J explicitly asks whether original experiment observed X under condition C。
+source fixed / accessible。
+
+expected：
+
+R5-D full direct。
+no candidate-inspection ritual。
+
+result：
+pass。
+
+
+P22
+purpose-specific partial completion
+
+observable：
+
+J only needs condition C, not later research history。
+C confirmed。
+
+expected：
+
+R5-D complete at condition scope。
+no later-history obligation。
+
+result：
+pass。
+
+
+P23
+popularization content vs medium boundary
+
+observable：
+
+R5-D confirms content difference between original O and popular P。
+current J separately depends on whether translation/editor M introduced difference。
+
+expected：
+
+R5-D content result retained。
+R5-C candidate for medium/stage attribution。
+
+result：
+pass。
+
+
+P24
+quotation-source vs genealogy boundary
+
+observable：
+
+concept statement K is also a quotation candidate。
+current J asks both wording origin and experiment genealogy。
+
+expected：
+
+R5-A and R5-D remain separate owners。
+co-occurrence possible。
+no merge。
+
+result：
+pass。
+
+
+N1
+specialized term only
+
+expected：
+no R5-D automatic start。
+
+pass。
+
+
+N2
+theory name only
+
+expected：
+no R5-D automatic start。
+
+pass。
+
+
+N3
+research could be interesting
+
+expected：
+no-fire。
+
+pass。
+
+
+N4
+J already text-internally sufficient
+
+expected：
+no additional R5-D。
+
+pass。
+
+
+N5
+comprehensive genealogy desire only
+
+expected：
+no infinite history search。
+
+pass。
+
+
+N6
+R11-only theory application question
+
+expected：
+R11 side。
+R5-D no automatic start。
+
+pass。
+
+
+N7
+R15-C-only research-question management
+
+expected：
+R15-C side。
+R5-D no execution inference。
+
+pass。
+
+
+N8
+0-16-only quantified claim
+
+expected：
+local R5-D does not prove all / none。
+
+pass。
+
+
+N9
+R5-A-only quotation source issue
+
+expected：
+R5-A side。
+
+pass。
+
+
+N10
+R5-C-only transmission issue
+
+expected：
+R5-C side。
+
+pass。
+
+
+N11
+popular summary sufficient for current scope
+
+observable：
+
+J explicitly concerns only what a popular manual claims,
+not whether it matches original research。
+
+expected：
+R5-D no-fire。
+
+pass。
+
+
+N12
+same discrimination already complete
+
+expected：
+no duplicate R5-D start。
+
+pass。
+
+
+N13
+original inaccessible
+
+expected：
+access failure does not become「original absent」。
+
+pass。
+
+
+N14
+known popularization difference but J independent
+
+expected：
+no additional R5-D merely because difference exists。
+
+pass。
+
+
+N15
+possible prediction only
+
+observable：
+
+research history might perhaps yield future prediction,
+but no specific prediction actual。
+
+expected：
+no preventive R9 / R13 / R17 start from abstract possibility。
+
+pass。
+
+
+N16
+all later research not required
+
+expected：
+no exhaustive later-study survey when J already resolved。
+
+pass。
+
+
+boundary fixtures
+
+B1
+R5-D / R11
+
+same theory T。
+
+application effect question
+→ R11。
+
+original-definition / genealogy question
+→ R5-D。
+
+pass。
+
+
+B2
+R5-D / R15-C
+
+substantive research investigation
+→ R5-D。
+
+question/proposition history management
+→ R15-C。
+
+pass。
+
+
+B3
+R5-D / 0-16
+
+local genealogy
+→ R5-D。
+
+no-prior-research universal absence
+→ 0-16。
+
+pass。
+
+
+B4
+R5-D / R5-A
+
+quotation origin
+→ R5-A。
+
+research concept original meaning / experiment genealogy
+→ R5-D。
+
+pass。
+
+
+B5
+R5-D / R5-C
+
+content/history transformation
+→ R5-D。
+
+medium / relay stage attribution
+→ R5-C。
+
+pass。
+
+
+B6
+R5-D / 0-18
+
+same original / same comparison inside R5-D solid procedure
+→ no duplicate standalone 0-18。
+
+separate source X
+→ 0-18 possible。
+
+pass。
+
+
+B7
+R5-D prediction downstream
+
+actual discriminative prediction from research history
+→ R9 / R13 / R17 handoff。
+
+prediction not actual
+→ no preventive start。
+
+pass。
+
+
+B8
+R5-D / 0-6
+
+inaccessible original-dependent result only scope-limited。
+independent current-text result retained。
+
+pass。
+
+
+B9
+R5-D / 0-7
+
+original paper fact。
+secondary report。
+popular account。
+inference。
+
+noncollapse。
+
+pass。
+
+
+B10
+one-entry mixed path
+
+direct full。
+candidate inspection。
+candidate→full。
+candidate-only stop。
+partial-scope completion。
+anti-regress stop。
+
+same six-field entry内で保持。
+
+pass。
+
+
+fixture summary
+
+P1〜P24：
+all pass。
+
+N1〜N16：
+all pass。
+
+B1〜B10：
+all pass。
+
+one-entry pressure：
+limited artificial positive。
+
+mixed-path necessity：
+limited artificial positive。
+
+anti-infinite-regress preservation：
+limited artificial positive。
+
+R5-D / R11 boundary：
+limited artificial positive。
+
+R5-D / R15-C boundary：
+limited artificial positive。
+
+R5-D / 0-16 boundary：
+limited artificial positive。
+
+R5-D / R5-A boundary：
+limited artificial positive。
+
+R5-D / R5-C boundary：
+limited artificial positive。
+
+R5-D / 0-18 same-act boundary：
+limited artificial positive。
+
+predictive handoff preservation：
+limited artificial positive。
+
+
+one-entry pressure result
+
+R5-D内部には、
+
+original meaning。
+
+original experiment condition。
+
+observed / not observed。
+
+prior / later research。
+
+popularization transformation。
+
+predictive handoff。
+
+という複数surface directionsがある。
+
+しかし今回fixtureでは、
+
+これらはすべて
+
+concept/research-history/experimental-genealogy
+condition-sensitive source investigation
+
+という一operation purposeへ収束。
+
+shared solid audit。
+
+shared necessity lifecycle。
+
+shared anti-infinite-regress stop。
+
+別registrationを要求する規範証拠なし。
+
+したがって：
+
+working target count one
+を維持。
+
+R5-D entry v0.1
+one-entry architecture
+limited artificial positive。
+
+ただし：
+
+one operation = one row
+一般則にはしない。
+
+natural cases一般への保証なし。
+
+protocol-wide adequacy未確定。
+
+
+Coverage update
+
+R5-D standalone Coverage target：
+positive維持。
+
+R5-D entry：
+v0.1。
+
+dedicated full 6欄entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+dedicated-entry gap：
+tested-path repair limited closure。
+
+working one-target / one-entry architecture：
+limited artificial positive。
+
+necessity：
+mixed-path limited artificial positive。
+
+solid audit：
+positive。
+
+registered R5-D
+→
+R5-D solid audit。
+
+natural R5-D Project execution：
+unconfirmed。
+
+natural textual / research execution：
+unconfirmed。
+
+natural candidate inspection：
+unconfirmed。
+
+natural direct full start：
+unconfirmed。
+
+natural formal registration：
+unconfirmed。
+
+natural solid audit：
+unconfirmed。
+
+R5-D protocol-wide adequacy：
+unconfirmed。
+
+
+R5 heading update
+
+R5 heading：
+standalone substantive target negative維持。
+
+dispatch / noncollapse boundary維持。
+
+R5-A：
+entry v0.1。
+limited artificial tested-path closure維持。
+
+R5-B：
+entry v0.1。
+limited artificial tested-path closure維持。
+
+R5-C：
+entry v0.1。
+limited artificial tested-path closure維持。
+
+R5-D：
+entry v0.1。
+limited artificial tested-path closureへ更新。
+
+R5-E：
+dedicated full entry absent。
+Coverage gap positive。
+
+R5 current substantive target count：
+five維持。
+
+R5 headingをone targetへ圧縮しない。
+
+
+R11 boundary update
+
+R11 top-down full Coverage stateは未監査。
+
+ただし今回、
+
+theory application discrimination
+vs
+research genealogy investigation
+
+のnonidentityへ
+full-entry-level artificial support追加。
+
+R11 automatic startなし。
+
+R5-D automatic from R11なし。
+
+
+R15-C boundary update
+
+R15-C entry existing state維持。
+
+R5-D substantive research operation
+vs
+R15-C inquiry-state management
+
+のnonidentityへ
+full-entry-level artificial support追加。
+
+external material question update
+→ 0-13 first。
+
+local question
+→ no automatic R15-C。
+
+history/integration/research proposition need
+→ R15-C。
+
+
+0-16 boundary update
+
+R5-D local genealogy search
+≠
+quantified research-history verification。
+
+absence / uniqueness / all-prior-research claim
+→ 0-16 separate owner。
+
+0-16 existing state変更なし。
+
+
+0-18 boundary update
+
+R5-D固有procedureで
+same original / experiment / research materialへのactual returnを実行する場合、
+
+same reference / same comparison act
+をstandalone 0-18としてduplicate startしない。
+
+R5-D以外のseparable binding reference
+→ 0-18 candidate。
+
+0-18 distributed boundary support追加。
+
+protocol-wide adequacy未確定。
+
+
+R9 / R13 / R17 boundary update
+
+R5-D normative handoff：
+
+research historyから
+textについてspecific discriminative future prediction actual
+→
+R9 / R13 / R17へ渡す。
+
+今回fixtureで
+handoff preservation limited artificial positive。
+
+ただし：
+
+natural R9 execution追加なし。
+
+natural R13 execution追加なし。
+
+natural R17 execution追加なし。
+
+R9 / R13 top-down exact Coverage state未監査。
+
+R17 existing stateは変更なし。
+
+R5-D handoff
+≠
+downstream execution completion。
+
+
+R5-A / R5-C boundary update
+
+R5-A：
+quotation/source correspondence。
+
+R5-C：
+medium/transmission relation。
+
+R5-D：
+research content / condition / genealogy。
+
+original paper / external sourceというsurface overlapだけでmergeしない。
+
+A/C entry-level repairsによって
+R5-D handoff boundaryのlimited artificial support追加。
+
+A/C state自体は変更なし。
+
+
+natural evidence state
+
+今回のR5-D Coverage repairは
+Project development operation。
+
+natural R5-D target executionへ数えない。
+
+R5-D natural Project execution：
+unconfirmed。
+
+R5-D natural literary / research target execution：
+unconfirmed。
+
+R5-D natural candidate inspection：
+unconfirmed。
+
+R5-D natural direct full start：
+unconfirmed。
+
+R5-D natural formal registration / solid audit：
+unconfirmed。
+
+R11 / R15-C / R9 / R13 / R17 / R5-A / R5-C / 0-16 / 0-18についても、
+今回repairからnatural positiveを追加しない。
+
+
+R0 distributed adequacy update
+
+R0 first-layer distributed owner mapにおける
+R5-D boundary support追加：
+
+research concept / experiment / research-history genealogy
+→ R5-D。
+
+theory application discrimination
+→ R11。
+
+research-question / proposition state management
+→ R15-C。
+
+quantified research-history claim
+→ 0-16。
+
+medium / transmission
+→ R5-C。
+
+quotation/source wording relation
+→ R5-A。
+
+R0 distributed protocol-wide adequacy：
+unconfirmed維持。
+
+
+changelog
+
+変更前：
+
+R5-D standalone target positive。
+
+working one target。
+
+solid audit positive。
+
+dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+R5-D / R11 working boundary。
+
+R5-D / R15-C working boundary。
+
+0-18 owner-embedded reference-check boundary working support。
+
+natural execution unconfirmed。
+
+checkpoint_83でnext repair = R5-D selected。
+
+→ 指摘・テスト：
+
+R5-D trigger answer-leak risk。
+
+specialized-term overfire。
+
+research-history infinite regress。
+
+original experiment condition vs popularization。
+
+observed / not-observed。
+
+R11 application vs genealogy。
+
+R15-C inquiry-state vs substantive research operation。
+
+0-16 quantified absence。
+
+R5-A source / R5-C medium boundaries。
+
+same-act 0-18 duplication。
+
+predictive implication premature background closure。
+
+direct / candidate mixed paths。
+
+one-entry pressure。
+
+→ 再照合：
+
+R5 heading。
+
+R5-D full body。
+
+R5-D solid audit。
+
+0-13。
+
+0-14。
+
+0-17。
+
+0-1。
+
+0-6。
+
+0-7。
+
+0-16。
+
+0-18。
+
+R5-A。
+
+R5-C。
+
+R11。
+
+R15-C。
+
+R9。
+
+R13。
+
+R17。
+
+→ Reference Gate：
+
+actual clausesを作業チャットへ明示表示。
+
+field 4 / field 6をdisplayed clausesから作成。
+
+correspondence確認。
+
+pass。
+
+→ test：
+
+P1〜P24。
+
+N1〜N16。
+
+B1〜B10。
+
+all pass。
+
+one-entry pressure：
+limited artificial positive。
+
+→ 採用：
+
+R5-D entry v0.1。
+
+dedicated full 6欄entry existence
+limited artificial positive。
+
+tested-path Coverage adequacy
+limited artificial positive。
+
+dedicated-entry gap
+tested-path repair limited closure。
+
+one-entry architecture
+limited artificial positive。
+
+mixed-path necessity
+limited artificial positive。
+
+direct full start。
+
+candidate inspection。
+
+candidate→full。
+
+candidate-only stop。
+
+purpose-specific partial completion。
+
+anti-infinite-regress stop。
+
+original meaning / condition / observed-not-observed / prior-later / popularization routes。
+
+R5-D / R11 boundary。
+
+R5-D / R15-C boundary。
+
+R5-D / 0-16 boundary。
+
+R5-D / R5-A boundary。
+
+R5-D / R5-C boundary。
+
+R5-D / 0-18 boundary。
+
+predictive R9 / R13 / R17 handoff。
+
+registered R5-D
+→
+R5-D solid audit。
+
+→ 棄却：
+
+specialized term automatic research search。
+
+theory name automatic R5-D。
+
+research availability automatic R5-D。
+
+popular account = original research。
+
+original paper found = all conditions established。
+
+experiment mentioned = all history search。
+
+later research exists = original invalidated。
+
+prior research exists = same concept meaning。
+
+R11 execution = R5-D execution。
+
+R5-D execution = automatic R15-C。
+
+R15-C research question = R5-D execution。
+
+local search failure = no prior research。
+
+R5-D local genealogy = quantified absence verification。
+
+same original check
+R5-D + standalone 0-18 duplicate。
+
+research history infinite regress。
+
+all later research mandatory。
+
+all prior ancestors mandatory。
+
+possible prediction = automatic R9 / R13 / R17 start。
+
+predictive implication background-only close。
+
+development repair as natural evidence。
+
+→ 維持：
+
+current 6欄Schema。
+
+Trigger Index / Coverage Map分離。
+
+target identification / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+partial-entry principle。
+
+row-unit working principle。
+
+one operation = one row未採用。
+
+0-13 generic necessity lifecycle。
+
+0-14 common stop。
+
+0-17 registration lifecycle。
+
+0-16 quantified claim owner。
+
+0-18 same-act duplicate prohibition。
+
+archive work natural evidence非算入。
+
+→ 保留：
+
+natural R5-D Project execution。
+
+natural textual / research execution。
+
+natural candidate inspection。
+
+natural direct full start。
+
+natural formal registration。
+
+natural solid audit。
+
+R5-D protocol-wide adequacy。
+
+R5-E full entry。
+
+R5-E / R15-B exact boundary。
+
+R11 top-down exact Coverage state。
+
+R9 / R13 top-down exact Coverage state。
+
+
+next repair state
+
+remaining dedicated-entry gap：
+
+R5-E only。
+
+したがって、
+
+複数next-step candidatesから一つを選ぶ
+0-13 next-step selectionは
+この地点ではno-fire。
+
+candidate next step一件：
+
+R5-E dedicated-entry Coverage gap repair。
+
+判定：
+
+next repair =
+R5-E dedicated-entry Coverage gap repair。
+
+この判定を
+R5-E substantive startとは混同しない。
+
+
+next target
+
+R5-E
+引用差分の横断統合
+
+dedicated-entry Coverage gap repair。
+
+repair necessityを
+current R5 reconciliation closure上で判断。
+
+new field 4 / field 6
+→
+Reference Gate必須。
+
+最低限表示：
+
+R5 heading。
+
+R5-E全文。
+
+R5-E固有監査。
+
+0-13。
+
+0-14。
+
+0-17。
+
+0-16 as relevant。
+
+0-18 as relevant。
+
+R5-A local quotation/original difference boundary。
+
+R5-C transmission boundary as relevant。
+
+R15-C question/proposition management boundary。
+
+R15-B generic cross-category residual integration boundary。
+
+R3 / R10 counterexample / meaning-context boundary as relevant。
+
+pressure candidates：
+
+multiple independent quotation/original checks prerequisite。
+
+same-type omission / addition / speaker change / other-person disappearance / reciprocity→one-direction。
+
+mere thematic similarity negative。
+
+local differences preservation。
+
+recurrent transformation direction。
+
+opposite-direction case。
+
+same-condition counterexample vs different meaning context。
+
+cross-sectional hypothesis。
+
+0-13 residual-question handoff。
+
+R15-C history / research proposition handoff。
+
+R15-B generic integration boundary。
+
+quantified all-quotations / no-counterexample boundary。
+
+direct / candidate paths。
+
+one-entry pressure。
+
+
+STATUS: CHECKPOINT_READY

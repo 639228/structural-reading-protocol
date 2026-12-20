@@ -1,0 +1,240 @@
+Trigger_Index_seed_checkpoint_196
+
+保存構造基準
+
+current normative source:
+構造的読解プロトコル v8.3.18。
+
+current preferred lookup:
+PREFERRED_CURRENT_LOOKUP_V0.6_PROMOTED。
+
+current Project-source stability:
+PASS_POST_RETIREMENT_PROJECT_SOURCE_STABILITY_V0.6
+at saved source-management strength。
+
+current semantic delta:
+PASS_INTELLECTUAL_PRODUCT_MULTI_AXIS_EVALUATION_COMPOSITION_7_LIMITED_ARTIFICIAL
+56 / 56 PASS = 32 positive + 24 negative。
+
+current artifact fragmentation:
+RF-IP7 56 identities exist in Pass 7 but are not yet integrated into current Regression/Retrieval owners。
+
+checkpoint logical historyを後知恵で上書きしない。
+capacity repairをsemantic evidenceへ数えない。
+search hit / nested bodyをstandalone membershipへ数えない。
+free capacityをowner retirement justificationへ変換しない。
+
+WORK-UNIT START
+
+Intellectual_Product_Multi_Axis_Evaluation_Composition_Stress_Pass_7_v0.1.txt:
+direct Project-source rediscovery PASS。
+
+Trigger_Index_seed_checkpoint_195.txt:
+direct Project-source rediscovery PASS。
+
+current v0.6 owner set:
+direct Project-source rediscovery PASS。
+
+actual Project source count:
+25 / 25。
+
+free slots:
+0。
+
+SAVED NEXT FROM CHECKPOINT_195
+
+Before RF-IP7 integration:
+perform only necessary physical source-capacity repair sufficient for the complete refresh set。
+
+Required complete successor refresh set:
+1. Regression_Fixtures_candidate_v0.7.txt
+2. Artifact_Retrieval_Index_candidate_v0.7.txt
+3. Cross_Artifact_Consistency_Audit_v0.8.txt
+4. Post_Materialization_Composition_Delta_Integration_Audit_v0.6.txt
+5. Trigger_Index_seed_checkpoint_197.txt
+
+Required free slots:
+5。
+
+CAPACITY CLASS 1 — CHECKPOINT HISTORY
+
+Current:
+checkpoint_archive_ultravolume_001_193.txt
+Trigger_Index_seed_checkpoint_194.txt
+Trigger_Index_seed_checkpoint_195.txt
+
+This checkpoint_196 is the current physical-capacity work unit and will be embedded together with
+checkpoint_194 / checkpoint_195 into the successor checkpoint archive.
+
+Planned successor:
+checkpoint_archive_ultravolume_001_196.txt
+
+Physical effect:
+remove 3 current checkpoint sources + add 1 successor checkpoint source = net -2。
+
+Logical checkpoints 194 / 195 / 196 remain byte-recoverable as distinct bodies。
+checkpoint_001–193 remains byte-preserved through the existing nested ultravolume。
+
+CAPACITY CLASS 2 — CLOSED PROJECT-SOURCE AUDIT HISTORY
+
+Created:
+Project_Source_Audit_Superarchive_v0.4.txt
+
+bytes:
+221343。
+
+SHA-256:
+36dcbfb4a9c6a55215afb85b87822602786f9d112fe437d5cd92325a43f0765d。
+
+It byte-preserves:
+- Project_Source_Audit_Superarchive_v0.3.txt
+- Project_Source_Refreshed_v0.6_Discovery_Audit_v0.1.txt
+- Project_Source_Predecessor_Retirement_Audit_v0.5.txt
+- Project_Source_Post_Retirement_Stability_Audit_v0.4.txt
+
+Physical effect:
+remove 4 current audit-history carriers + add 1 successor audit superarchive = net -3。
+
+Combined physical effect:
+net -5 Project sources。
+
+Expected Project state after complete transaction:
+25 / 25 → 20 / 25。
+
+free slots:
+5。
+
+Reserve exactly for the complete RF-IP7 integration refresh set:
+1. Regression_Fixtures_candidate_v0.7.txt
+2. Artifact_Retrieval_Index_candidate_v0.7.txt
+3. Cross_Artifact_Consistency_Audit_v0.8.txt
+4. Post_Materialization_Composition_Delta_Integration_Audit_v0.6.txt
+5. Trigger_Index_seed_checkpoint_197.txt
+
+DO NOT REMOVE / DO NOT ARCHIVE IN THIS WORK UNIT
+
+- Regression_Fixtures_candidate_v0.6.txt
+- Artifact_Retrieval_Index_candidate_v0.6.txt
+- Cross_Artifact_Consistency_Audit_v0.7.txt
+- Post_Materialization_Composition_Delta_Integration_Audit_v0.4.txt
+- Post_Materialization_Composition_Delta_Integration_Audit_v0.5.txt
+- Cross_Artifact_Consistency_Audit_v0.1.txt
+- Project_Source_Integration_Provenance_Archive_v0.1.txt
+- all Pass 1–7 stress artifacts
+- Trigger_Index_candidate_v0.1.txt
+- Coverage_Map_candidate_v0.1.txt
+- Materialization_Source_Manifest_v0.1.txt
+- normative protocol v8.3.18
+
+No semantic/provenance retirement is authorized。
+
+REFERENCE GATE
+
+new field 4:
+none。
+
+new field 6:
+none。
+
+existing field 4 / field 6 rewrite:
+none。
+
+new Trigger row:
+none。
+
+new Coverage target:
+none。
+
+new runtime operation:
+none。
+
+new Schema:
+none。
+
+Reference Gate:
+not used。
+
+CURRENT EVIDENCE BOUNDARY
+
+Pass 7:
+limited artificial positive at 56 tested states only。
+
+current Regression:
+v0.6 / 73 blocks / 1,507 RF identities。
+
+current Retrieval:
+v0.6 / 61 / 366 / 80 / 73 / 1,507 / 61。
+
+current consistency:
+Cross v0.7 / 53 / 53 PASS at saved ER6 local refresh strength。
+
+current runtime Coverage gap:
+none discovered。
+
+six-column Schema:
+unchanged。
+
+natural intellectual-product evaluation:
+unconfirmed。
+
+full 1,507 semantic dispatcher replay:
+unconfirmed。
+
+protocol-wide adequacy:
+unconfirmed。
+
+RF-IP7 integration:
+not yet executed。
+
+PROJECT TRANSACTION
+
+REMOVE exactly:
+1. checkpoint_archive_ultravolume_001_193.txt
+2. Trigger_Index_seed_checkpoint_194.txt
+3. Trigger_Index_seed_checkpoint_195.txt
+4. Project_Source_Audit_Superarchive_v0.3.txt
+5. Project_Source_Refreshed_v0.6_Discovery_Audit_v0.1.txt
+6. Project_Source_Predecessor_Retirement_Audit_v0.5.txt
+7. Project_Source_Post_Retirement_Stability_Audit_v0.4.txt
+
+ADD exactly:
+1. checkpoint_archive_ultravolume_001_196.txt
+2. Project_Source_Audit_Superarchive_v0.4.txt
+
+Expected:
+20 / 25。
+free 5。
+
+Trigger_Index_seed_checkpoint_196.txt:
+logical checkpoint body only。
+It is embedded byte-identically inside checkpoint_archive_ultravolume_001_196.txt and is NOT a separate Project addition。
+
+NEXT REQUIRED WORK UNIT
+
+First direct Project-source rediscovery of:
+- checkpoint_archive_ultravolume_001_196.txt
+- Project_Source_Audit_Superarchive_v0.4.txt
+- Pass 7 artifact
+- current v0.6 owner set
+
+Verify actual Project count:
+20 / 25。
+free 5。
+
+If PASS:
+execute exactly one complete RF-IP7 artifact-integration refresh set,
+without partial promotion:
+- Regression v0.7
+- Retrieval v0.7
+- Cross v0.8
+- Integration Audit v0.6
+- checkpoint_197
+
+Integrate only exact RF-IP7 fixture-definition range.
+Preserve all 73 predecessor Regression v0.6 blocks byte-identically.
+Preserve all 1,507 predecessor RF identities.
+Do not count integration as semantic replay or natural evidence.
+
+STATUS:
+CAPACITY_REPAIR_READY
+CHECKPOINT_196_TO_BE_EMBEDDED_IN_SUCCESSOR_ULTRAVOLUME

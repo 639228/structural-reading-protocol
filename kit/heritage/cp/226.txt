@@ -1,0 +1,95 @@
+Trigger_Index_seed_checkpoint_226
+
+STATUS: LOGICAL CHECKPOINT / V1.1 PROMOTION PERSISTENCE + V1.0 PREDECESSOR RETIREMENT AUTHORIZATION
+
+Normative source:
+構造的読解プロトコル v8.3.18
+
+WORK-UNIT START
+- current attached Project inventory authority: 25 / 25, free0.
+- Project_Source_Refreshed_v1.1_Discovery_Audit_v0.1 current: PASS.
+- Composition_Stress_Source_Superarchive_v0.3 current: PASS.
+- checkpoint_archive_ultravolume_001_225 current: PASS.
+- complete v1.1 owner set current: PASS.
+- retained v1.0 predecessor set current: PASS.
+- Integration Audit v0.9 and v0.10 current before capacity repair: PASS.
+
+PROMOTION PERSISTENCE
+Saved v1.1 discovery condition is now satisfied.
+Adopt:
+PREFERRED_CURRENT_LOOKUP_V1.1_PROMOTED
+at Project-source retrieval / source-selection strength.
+
+CURRENT OWNER SET
+- Regression -> Regression_Fixtures_candidate_v1.1.txt sha256=43c2b3747379f48edb2f798fb53b438a7a792f6d501a531223d794fb97efc9fc
+- Retrieval -> Artifact_Retrieval_Index_candidate_v1.1.txt sha256=22390aa40a66ada5b86028b5d881988d83b1d0df4a8b6d609be907d4e2f91d57
+- Cross -> Cross_Artifact_Consistency_Audit_v0.12.txt sha256=e422a9754a7de624e7c9ab1babdd371ca2422f29018d6a7d0c6b19e38fd834df
+- Integration provenance -> Post_Materialization_Composition_Delta_Integration_Audit_v0.10.txt sha256=aa3767cd68f1d9f20d94850845ae8e448b302d5fea5bbf6e3a8832c0a6537bd6
+
+CAPACITY REPAIR
+Selected physical-only history consolidation:
+Project_Source_History_Superarchive_v0.4.txt
+bytes=442730
+sha256=3b9a098e419bfb0b06cba21926612f31e284ed0b3459fe47255f3da4dfbf617d
+
+It preserves exactly once:
+- Project_Source_History_Superarchive_v0.3.txt sha256=ca6ea11d9d7f12c1e0d70d330b75c3a71f3bcf56be8613c072d7039987135aa5
+- Post_Materialization_Composition_Delta_Integration_Audit_v0.9.txt sha256=04ba7e928f554664569aab8e5b306810f259cfa480f027e98b24f9f39d3d628d
+
+Effect:
+25 / 25 -> 24 / 25, free1.
+Semantic retirement: none.
+Provenance retirement: none.
+
+RETIREMENT AUDIT
+Created:
+Project_Source_Predecessor_Retirement_Audit_v0.10.txt
+bytes=20679
+sha256=ee35a5347795534ca592486abcd485e52cd6950278a0aaa86d93997e52d16e4a
+result=20 / 20 PASS.
+
+Authorized exact set:
+1. Regression_Fixtures_candidate_v1.0.txt
+2. Artifact_Retrieval_Index_candidate_v1.0.txt
+3. Cross_Artifact_Consistency_Audit_v0.11.txt
+
+Judgment:
+PASS_PREDECESSOR_RETIREMENT_AUDIT_V1.0
+RETIREMENT_AUTHORIZED_FOR_THREE_V1.0_PREDECESSORS
+POST_RETIREMENT_STABILITY_PENDING
+
+Evidence basis:
+- Regression predecessor blocks 77 / 77 byte-identical in v1.1.
+- predecessor RF identities 1,743 / 1,743 preserved; current v1.1 RF 1,811 unique.
+- Retrieval pre-Regression structural section 67483 bytes byte-identical; sha256=b573458f33dc3a56d9ac10f74e4e9da8146b62c4fe608883776c868fd3547f80.
+- Cross v0.12 retains v0.11 historical 72 / 72 predecessor result.
+- complete Cross v0.11 body byte-preserved in retirement audit.
+- predecessor Integration Audit v0.9 byte-preserved in History Superarchive v0.4 while v0.10 remains current.
+
+BOUNDARIES
+- retirement not yet physically executed.
+- v1.0 historical semantics not invalidated.
+- Trigger / Coverage / Manifest unchanged.
+- six-column Schema unchanged.
+- current runtime Coverage gap: none discovered.
+- field4/6 change: none.
+- Reference Gate: not used.
+- Pass1-11 evidence strengths unchanged.
+- full 1,811 semantic replay not claimed.
+- natural/runtime/protocol-wide adequacy not claimed.
+
+PROJECT PERSISTENCE TRANSACTION
+remove History Superarchive v0.3 + Integration Audit v0.9; add History Superarchive v0.4.
+add retirement audit v0.10.
+replace archive001-225 with archive001-226.
+checkpoint_226 not standalone.
+Expected persisted count: 25 / 25, free0.
+
+NEXT
+After direct persistence rediscovery, remove the authorized three v1.0 predecessors only.
+Expected after physical retirement: 22 / 25, free3.
+Then run post-retirement v1.1 Project-source stability audit before semantic frontier continuation.
+
+REFERENCE_GATE_NOT_USED
+PREFERRED_CURRENT_LOOKUP_V1.1_PROMOTED
+RETIREMENT_AUTHORIZED_FOR_THREE_V1.0_PREDECESSORS

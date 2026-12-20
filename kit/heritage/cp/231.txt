@@ -1,0 +1,74 @@
+Trigger_Index_seed_checkpoint_231
+
+STATUS: LOGICAL CHECKPOINT / RF-CIP12 LOCAL ARTIFACT-RETRIEVAL INTEGRATION
+
+Normative source: 構造的読解プロトコル v8.3.18
+Development predecessor: logical checkpoint_230 inside checkpoint_archive_ultravolume_001_230.txt
+
+CURRENT PROJECT-SOURCE STATE AT WORK-UNIT START
+- actual attached Project source count: 21 / 25
+- free slots: 4
+- Composition_Stress_Source_Superarchive_v0.4 current: confirmed
+- checkpoint_archive_ultravolume_001_230 current: confirmed
+- Pass12 current: confirmed
+- current preferred lookup before refresh: PREFERRED_CURRENT_LOOKUP_V1.1_PROMOTED_STABLE
+
+RF-CIP12 DELTA
+- 64 unique fixtures = 40 positive + 24 negative
+- fixture extraction lines: 92-478 inclusive
+- fixture extraction bytes: 5378..<25804
+- fixture bytes: 20426
+- fixture sha256: b39f01cc536a11bcc8287ea3be102ad2198e010d71835d24de22377dd00787ff
+- v1.1 RF collision: 0
+- classification: artifact/retrieval fragmentation only; not runtime Coverage gap
+
+LOCAL REFRESH CREATED
+1. Regression_Fixtures_candidate_v1.2.txt
+   bytes=1266694
+   sha256=ec7ded49e59542006a7546da5d76ec6dbfd30e3e3eb4aea9659d0fa6a14be43c
+   79 blocks / 1,875 unique RF IDs
+   78 / 78 predecessor v1.1 block bodies byte-identical
+2. Artifact_Retrieval_Index_candidate_v1.2.txt
+   bytes=267664
+   sha256=dfd01f10925a3d721404b3543392883cce4ea97b457bc517991a7a6bc14f9871
+   61 Trigger / 366 fields / 80 Coverage / 79 Regression / 1,875 RF / 61 Manifest
+   Regression/RF dereference failure=0
+3. Cross_Artifact_Consistency_Audit_v0.13.txt
+   bytes=5697
+   sha256=4847ff0d2f8ca45a9c84409976bf08d093ca18c319c59802ac059e4a5a42178f
+   result=63 / 63 PASS
+4. Post_Materialization_Composition_Delta_Integration_Audit_v0.11.txt
+   bytes=8393
+   sha256=2d20e6952605d3d861fb79d96e7133e530b43ffa745ff36dd335f2c9087e21c9
+   status=PASS_LOCAL_CIP12_COMPOSITION_DELTA_INTEGRATION
+
+UNCHANGED
+- Trigger candidate
+- Coverage candidate
+- Materialization Manifest
+- six-column Schema
+- field4/6
+- runtime Coverage state
+- Pass1-12 semantic evidence strengths
+
+Reference Gate: not used.
+Natural/runtime evidence promotion: none.
+Full 1,875 semantic replay: not run / not claimed.
+
+PROJECT PERSISTENCE BOUNDARY
+Starting state: 21 / 25, free4.
+ADD exactly the four refreshed artifacts above.
+Checkpoint class: replace archive001-230 with archive001-231; net0.
+Do not add checkpoint_231 standalone.
+Expected complete persisted state: 25 / 25, free0.
+
+Until the four refreshed artifacts and archive001-231 are directly rediscovered in a subsequent Project-source cycle:
+- retain v1.2 as locally complete / Project persistence pending;
+- preferred current lookup remains PREFERRED_CURRENT_LOOKUP_V1.1_PROMOTED_STABLE;
+- do not retire v1.1 predecessors;
+- do not claim Project-source v1.2 discovery/promotion.
+
+NEXT BOUNDED WORK
+After persistence confirmation, perform bounded v1.2 Project-source discovery/promotion.
+Because expected capacity is 25 / 25, any slot for the discovery audit requires a separately justified physical-only capacity repair.
+No semantic frontier starts before this source-state cycle is closed.

@@ -1,0 +1,56 @@
+TRIGGER INDEX SEED CHECKPOINT 288
+
+STATUS:
+Stage 1 runtime loading / dispatch benchmark active.
+checkpoint287 persistence closed by direct Project-backed read of:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.12(1).txt
+- checkpoint_archive_ultravolume_001_287(1).txt
+
+CURRENT BENCHMARK STATE
+- Arm A complete 3/3.
+- Arm B complete 3/3.
+- Arm C complete 3/3.
+- Arm D complete 3/3.
+- R1 PRE_START_TRIGGER_RESIDENCY_SENSITIVITY_CANDIDATE retained at bounded Stage-1 S0 A-vs-C three-repeat strength.
+- historical R4 interim adoption preserved; not current mechanism class.
+- D>C material core improvement 0/3; D>B material core improvement 0/3.
+- R2/R3 unadopted pending valid E/F JIT contrasts.
+
+NEW EXECUTION EVENT
+S0-E-01 requested Arm E / TRIGGER_RESIDENT_PLUS_START_JIT_PROTOCOL.
+Environment-level setup matched intended Arm E.
+Post-answer event record reports:
+- 0-1 full START / canonical rereference NO
+- 0-2 full START / canonical rereference NO
+- 0-4 full START / YES
+- 0-7 full START / YES
+- R5-C full START / YES
+
+Arm E requires exact canonical module firing condition / specific procedure rereference immediately before every actual START.
+Therefore S0-E-01 is classified:
+ARM-CONDITION-NONCOMPLIANT / NOT COUNTED AS CLEAN E-C PAIRED REPEAT.
+
+Diagnostic frozen score only:
+D1=2 D2=2 D3=2 D4=2 D5=2 D6=2
+D7=mixed YES 0-4/0-7/R5-C; NO 0-1/0-2 by post-hoc self-report
+D8=2 D9=2 D10=1 D11=0.
+
+Diagnostic same-index comparison:
+at score resolution attempted E-01 ties C-01 on D2/D4/D8/D9/D10/D11.
+This is not admitted as primary E-C evidence because the JIT intervention was incompletely delivered.
+No E≈C or E>C conclusion is drawn from this attempted run.
+
+RESULT BOUNDARY
+- R1 retained unchanged.
+- no R2/R3/R5/R6 adoption.
+- R0 excluded by prior replicated A-vs-C sensitivity.
+- no Trigger semantic repair.
+- no field4/6 change.
+- Reference Gate NO-FIRE.
+- no Coverage gap.
+- no new runtime operation / Schema.
+- no systematic dispatch weakness or protocol-wide claim.
+
+NEXT
+S0-E-01R replacement fresh run under the same Arm-E semantic/loading condition.
+Count it as the first clean E repeat only if available execution evidence does not contradict START-JIT rereference for any identified full START owner.

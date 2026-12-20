@@ -1,0 +1,970 @@
+Trigger_Index_seed_checkpoint_39
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+
+checkpoint_25〜30：
+既存active系列を維持。
+
+checkpoint_31：
+checkpoint_32 / checkpoint_33の共通祖先。
+
+checkpoint_32 / checkpoint_33：
+有効な並列branch。
+
+checkpoint_34：
+31 → {32,33} → 34
+の再統合checkpoint。
+
+checkpoint_35：
+R18 / R17 history-guarantee-loss interaction限定人工監査。
+0-17 clean first-pass restart typing natural positive。
+
+checkpoint_36：
+現6欄Schema tested-set structural stability = limited positive。
+Coverage Map top-down gap auditへ移行。
+
+checkpoint_37：
+0-1 Coverage target identification positive。
+explicit entry absent。
+Coverage gap positive。
+次target = 0-1 gap repair。
+
+checkpoint_38：
+0-1 entry v0.1作成。
+Reference Gate pass。
+tested-path limited artificial adequacy positive。
+次確認対象 = 0-2 Coverage監査。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_38.txt
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜38の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離する。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+Coverage Mapは、
+
+まずtarget identificationを行い、
+その後、
+一つまたは複数のentryが
+当該targetへの必要runtime到達差を
+失わず十分に被覆しているかを見る。
+
+entry exists
+≠
+Coverage adequate。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+を開発上のpost-hoc working principleとして維持する。
+
+one operation = one row
+一般則にはしない。
+
+
+今回の対象
+
+checkpoint_38の次工程として、
+
+0-2
+重要語・命題・判断種別・要求確度を保存する
+
+について、
+
+Coverage target identification。
+explicit entry existence。
+既存E9 / E13 / 0-16 boundary supportの射程。
+
+をCoverage Map側から監査する。
+
+gapが確定しても、
+このwork unitでは
+新しいnecessity boundary / stopを書かない。
+
+新row作成はReference Gate後にのみ検討。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_01〜38のcanonical Project履歴。
+
+新人工fixtureなし。
+
+新自然対象実行なし。
+
+今回のCoverage監査自体を
+0-2 natural execution positiveへ数えない。
+
+
+Reference Gate status
+
+今回の作業は、
+
+target identification。
+entry existence。
+cross-seed supportの射程確認。
+次target選択。
+
+まで。
+
+0-2の
+新しいnecessity boundary。
+新しいstop。
+
+を作成・変更しない。
+
+したがってReference Gateなし。
+
+
+0-2規範再照合
+
+0-2は、
+
+現在の依頼や判断を実質的に拘束する重要語がある場合、
+その語をその語として読む。
+
+たとえば、
+
+「踏まえている」
+を
+「直接参照している」
+「直接影響を受けている」
+
+へ無断で置換しない。
+
+「推定できる」
+を
+「直接証拠によって確定できる」
+
+へ変えない。
+
+逆方向も同じ。
+
+現在答えるべき命題Pが
+明示されている、
+または文脈上確定できる場合、
+
+その実際の語と射程を保ったままPを固定する。
+
+より強いQ。
+より弱いQ。
+典型的類似Q。
+扱いやすいQ。
+
+が生じても
+QはPではなく、
+PとQを交換しない。
+
+Pに直接性が要求されていないのに
+直接読んだ／直接参照／直接影響／意識的採用
+等の強いQを追加し、
+Q未確認をPの証拠不足へしない。
+
+逆に、
+P自身が直接参照／直接影響を要求するなら、
+構造的類似や環境的整合だけで直接性を確定しない。
+
+評価命題も、
+
+構造的独創性。
+先行例未確認。
+外部的新規性。
+独立到達。
+歴史的先取性。
+
+等を必要に応じて別命題として扱い、
+一つの成立／不成立／未確認を他へ転送しない。
+
+開始時点で個別命題Pが存在しない開放的読解では、
+命題を生成しない。
+
+読解中に局所判断が必要になった時点で
+局所命題を確認する。
+
+複数意味作用を命題化する場合は、
+
+話者。
+時点。
+対象。
+関係。
+条件。
+場面。
+意味文脈の経路。
+
+等の命題同一性条件を見る。
+
+P処理中に新しい探究上の問いRが生じても、
+RをPの代わりにしない。
+
+逆に、
+実質的新問題Rが生じているのに
+最初に聞かれていないという理由だけで捨てない。
+
+依頼に特定の判断種別／要求確度がある場合、
+それを保存する。
+
+推定。
+確認。
+確定。
+直接参照。
+直接影響。
+由来推定。
+構造的類似。
+知的環境との位置関係。
+意図認定。
+構造的独創性。
+外部的新規性。
+独立到達。
+先取性。
+評価。
+
+等を必要に応じて区別する。
+
+要約・言い換えでは、
+
+主語。
+対象。
+時制。
+否定。
+条件。
+比較対象。
+確定度。
+推定の種類。
+因果方向。
+集合と個体。
+直接と間接。
+
+等が変化していないかを見る。
+
+
+Coverage target identification
+
+判定：
+positive。
+
+理由：
+
+1.
+0-2は単なる一般原則説明ではなく、
+現在判断へ入れる
+
+重要語。
+命題P。
+判断種別。
+要求確度。
+
+を保存する具体的実行を持つ。
+
+2.
+0-2の実行結果は
+後続operationの入力を拘束する。
+
+下流operationは
+自分でPを強めたり弱めたり、
+判断種別を交換したりしてよいわけではない。
+
+3.
+0-1と非同一。
+
+0-1：
+何が現在の参照対象か。
+複数参照の役割は何か。
+対象そのものを先に読む。
+
+0-2：
+その参照対象／依頼から
+現在判断を拘束する重要語・P・判断種別・要求確度を
+射程変更なしで保持する。
+
+4.
+0-13問い形成／問い更新とも非同一。
+
+0-2は
+現在の元依頼Pを保存する。
+
+P処理中に新しい探究問いRを形成・更新しても、
+RをPへ置換しない。
+
+5.
+E13は0-2の代替operationではない。
+
+E13本文自身が、
+
+「評価層でも0-2を継続適用する」
+
+とする。
+
+したがってE13は
+評価層で0-2 disciplineを継続させる固有評価規則であり、
+0-2共通operationの存在を消さない。
+
+
+cross-seed support 1：
+E9 / E13
+
+checkpoint_07では、
+
+分析者がPより強いQを追加し、
+Q未確認をPの評価不足へ変えるfixture
+
+を、
+
+E9自身のnecessity境界問題
+
+として扱わず、
+
+0-2 / E13
+pre-trigger proposition correction
+
+へ戻した。
+
+E13本文も、
+
+推定可能性と直接証拠による確定可能性を混同しない。
+「踏まえている」を「直接影響を受けている」へ変えない。
+Pより強いQを追加し、その未確認をPの評価不足へしない。
+独創的Pを史上初／先行例不存在Qへ置換しない。
+
+とし、
+
+評価層でも0-2を継続適用すると明示。
+
+含意：
+
+E9へ正しい評価命題を渡す前に、
+0-2上のP/Q correctionが独立に必要になりうる。
+
+これは
+0-2 runtime purposeのcross-seed support。
+
+
+cross-seed support 2：
+0-16
+
+checkpoint_03では、
+
+0-16量化検証について、
+
+量化を外す正当性は
+0-2上の実際のPに拘束され、
+
+検査回避のため
+Pを弱いQへ交換しない
+
+と整理済み。
+
+含意：
+
+0-16が扱う量化命題そのものを
+都合よく弱めて検査義務を消すことを、
+0-2がprecondition側で防ぐ。
+
+これも
+0-2 runtime purposeのcross-seed support。
+
+
+support strength
+
+E9/E13と0-16は
+異なる下流領域。
+
+両方で、
+
+後続operation内部で
+P/Qを都合よく変形して処理するのではなく、
+0-2上の実際のP・判断種別を保存する
+
+という同じ実行差が再出現。
+
+したがって
+0-2 Coverage target identificationを
+単なる条文見出し依存ではなく
+cross-seed execution-boundary support付きpositive
+として扱える。
+
+
+ただし確認しないこと
+
+1.
+checkpoint_07のE9 fixture
+=
+0-2 full execution positive
+とはしない。
+
+当時の目的はE9境界監査であり、
+0-2 full 6欄entryを起動・監査した記録ではない。
+
+2.
+0-16の0-2依存
+=
+0-2 Coverage adequacy
+とはしない。
+
+正しいPが必要という境界supportに留まる。
+
+3.
+E13
+=
+0-2 entry
+とはしない。
+
+E13は評価層でも0-2を継続適用する固有規則。
+
+4.
+cross-seed support
+=
+natural target positive
+ではない。
+
+主に人工seed／開発境界由来。
+
+
+0-2 entry existence監査
+
+canonical Project sourcesを、
+
+0-2 entry v0。
+0-2 full 6欄entry。
+0-2 entry。
+候補操作 = 0-2。
+重要語・命題・判断種別・要求確度。
+観察可能な発火徴候。
+識別対象。
+停止条件。
+
+等で再検索。
+
+確認できたもの：
+
+v8.3.18 0-2本文。
+
+checkpoint_03：
+0-16と0-2 actual P boundary。
+
+checkpoint_07：
+E9 / E13 pre-trigger proposition correction。
+
+checkpoint_37 / 38：
+0-1 / 0-2 purpose boundary、
+0-2 strong Coverage target candidate。
+
+最終実行核：
+必要なら重要語を固定。
+存在する命題だけを固定。
+要求された判断種別と確度を固定。
+
+
+確認できなかったもの：
+
+0-2専用full 6欄Trigger entry。
+
+0-2 entry v0.x。
+
+0-2 entry validation fixture。
+
+0-2 Coverage adequacy audit。
+
+
+したがって：
+
+0-2 explicit entry existence：
+negative / explicit entry not found in canonical Project sources。
+
+
+Coverage gap判定
+
+0-2 Coverage target identification：
+positive。
+
+0-2 explicit entry existence：
+negative。
+
+したがって、
+
+0-2 Coverage gap：
+positive。
+
+
+gapの意味
+
+規範operationは存在し、
+下流operationとの境界supportも存在する。
+
+しかし、
+実行時の観察可能な徴候から
+0-2へ到達する
+明示Trigger entryが
+現在のProject正本で確認できない。
+
+これは
+0-2規則が誤っている
+という意味ではない。
+
+仕様状態上の
+runtime entrance欠落。
+
+
+0-1との関係
+
+checkpoint_38で
+0-1 entry v0.1を作成済み。
+
+0-1 field 3は、
+
+重要語・命題射程の全詳細まで
+0-1で完成させない
+
+と明示。
+
+0-1 / 0-2 boundary fixtureでも、
+
+0-1：
+参照対象固定。
+
+0-2：
+重要語・対象命題P・判断種別の射程保存。
+
+を分離。
+
+したがって
+0-1 entry v0.1を
+0-2入口の代替にしない。
+
+
+次target選択の必要性
+
+現在のtop-down状態：
+
+0-1：
+entry v0.1 repair済み。
+
+0-2：
+target positive。
+entry absent。
+Coverage gap positive。
+
+0-3：
+operation identity pending。
+
+次工程として、
+
+A.
+0-2 gap repair。
+
+B.
+0-3 operation-identity auditへ先に進む。
+
+の選択が必要。
+
+したがって
+0-13次手選択を自然起動。
+
+
+0-17 runtime registration
+
+operation：
+0-13 次手選択。
+
+event：
+再起動。
+
+registration timing：
+0-2 repair / 0-3 scanの比較前。
+
+audit destination：
+0-13 操作本文監査。
+
+purpose：
+top-down Coverage監査で確定した0-2 gapを
+現在修復するか、
+0-3 identity監査へ進むかを
+識別力で選ぶ。
+
+
+候補比較
+
+A.
+0-2 gap repair
+
+target identification positive。
+
+explicit entry absent。
+
+E9 / E13。
+0-16。
+
+という異なる下流領域から
+P / Q / 判断種別保存の
+cross-seed boundary supportあり。
+
+operation identityは明確。
+
+0-1 repair後の
+次のinput-normalization operation。
+
+gap repair結果は
+後続Coverage scanの入力精度にも影響。
+
+高識別力。
+
+
+B.
+0-3 operation-identity audit
+
+重要。
+
+しかし0-3見出しは、
+
+記憶。
+既存知識。
+理論。
+台帳。
+他席。
+予測。
+誤読。
+外部資料。
+問い。
+研究能力。
+監査能力。
+仕様参照能力。
+
+等の多数の役割分離を含む。
+
+一つのCoverage targetか、
+複数operation / prohibitionか
+自体が未識別。
+
+repair前にoperation-identity auditが必要。
+
+0-2より不確定要素が多い。
+
+
+次手選択結果
+
+次substantive target：
+
+0-2
+重要語・命題・判断種別・要求確度を保存する
+
+Coverage gap repair。
+
+
+選定理由
+
+番号順だからではない。
+
+現在、
+
+規範targetが明確。
+entry欠落が明確。
+下流dependencyが複数領域で確認済み。
+operation identityが比較的明確。
+
+という
+もっともcleanなCoverage gapだから。
+
+
+0-13操作本文監査
+
+1.
+0-2 / 0-3を固定順に両方処理していない。
+pass。
+
+2.
+明示gapがあり、
+下流依存も確認できる0-2を選択。
+pass。
+
+3.
+0-3を見出し単位でrow化していない。
+pass。
+
+4.
+0-2 repair結果を先取りしていない。
+pass。
+
+5.
+今回まだ0-2 necessity / stopを書いていない。
+pass。
+
+0-13操作本文監査：
+pass。
+
+
+0-17への含意
+
+今回の0-13次手選択：
+
+開始時からrestartとして正しく登録。
+
+operation identity明示。
+
+audit destination明示。
+
+substantive comparison実行。
+
+audit pass。
+
+checkpoint_35で既に成立した
+clean first-pass restart typing positiveへの
+追加replication support。
+
+新しい独立event positive数へ水増ししない。
+
+
+Reference Gate
+
+今回未起動。
+
+理由：
+
+0-2 target identification。
+entry absence。
+gap確定。
+次target選択。
+
+まで。
+
+0-2 necessity boundary / stopは
+まだ作成していない。
+
+次work unitで
+0-2 full entry作成へ進む場合、
+
+Reference Gateを必須とする。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+新rowは今回まだ作成しない。
+
+P/Q mode列なし。
+
+judgment-type列なし。
+
+certainty列なし。
+
+pre-trigger列なし。
+
+direct-duty列なし。
+
+necessity-stage列なし。
+
+one operation = one row一般化なし。
+
+0章全体一括row化なし。
+
+Coverage Map正式Schema化なし。
+
+Coverage completeness正式段階化なし。
+
+全モジュールTrigger横展開なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_38：
+
+0-1 gap repair完了。
+
+次確認対象：
+
+0-2 Coverage target identification。
+0-2 explicit entry existence。
+E9境界supportの射程。
+
+
+→ 規範再照合：
+
+0-2本文で、
+
+重要語。
+命題P。
+P/Q非交換。
+判断種別。
+要求確度。
+複数評価命題。
+開放的読解での命題非生成。
+探究問いRと元依頼Pの分離。
+言い換え時の射程保存。
+
+を確認。
+
+
+→ cross-seed再照合：
+
+checkpoint_07：
+E9 / E13 pre-trigger proposition correction。
+
+checkpoint_03：
+0-16は0-2上のactual Pに拘束。
+
+
+→ 採用：
+
+0-2 Coverage target identification：
+positive。
+
+cross-seed execution-boundary supportあり。
+
+0-2 explicit entry existence：
+negative。
+
+0-2 Coverage gap：
+positive。
+
+
+→ 精密化：
+
+E13は0-2の代替entryではなく、
+評価層でも0-2を継続適用する固有規則。
+
+E9 fixtureは
+0-2 full execution positiveではなく
+boundary support。
+
+0-16依存も
+0-2 adequacy positiveではなく
+actual-P dependency support。
+
+
+→ 次手選択：
+
+0-2 gap repair
+vs
+0-3 operation-identity audit。
+
+識別力比較。
+
+
+→ 採用：
+
+次substantive target =
+0-2 gap repair。
+
+
+→ 棄却：
+
+0-1 entryで0-2を代用。
+
+E13を0-2 entryとして数える。
+
+E9/0-16 supportから
+0-2 Coverage adequacyを推定。
+
+0-2 gap発見と同時に
+necessity / stopをReference Gateなしで作成。
+
+番号順だから0-2をrepairするという説明。
+
+0-2と0-3を同時repair。
+
+
+→ 維持：
+
+Trigger Index / Coverage Map分離。
+
+target identification / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+現6欄Schema。
+
+row-unit working principle。
+
+Reference Gate規則。
+
+全モジュール横展開なし。
+
+
+次工程
+
+0-2
+重要語・命題・判断種別・要求確度を保存する
+
+Coverage gap repair。
+
+最初にReference Gateを起動。
+
+少なくとも、
+
+0-2本文。
+0-13 necessity discipline。
+0-14 stop。
+0-17 registration / routing。
+E13との評価層境界。
+0-1とのinput-fixation境界。
+
+を必要範囲で明示表示・再照合。
+
+その後、
+
+0-2 full 6欄entryを
+現Schemaで作成可能か。
+
+0-2自身が
+発火後に独立candidate-inspection stageを持つか、
+直接実行型か。
+
+重要語だけ存在。
+命題Pあり。
+開放的読解でPなし。
+P/Q交換圧力。
+判断種別／確度交換。
+新探究問いRの発生。
+
+等のruntime差を
+一entryで保持できるか。
+
+を限定fixtureで検査する。
+
+Reference Gate前に
+boundary modeを確定しない。
+
+
+STATUS: CHECKPOINT_READY

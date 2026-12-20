@@ -1,0 +1,1580 @@
+Trigger_Index_seed_checkpoint_108
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+checkpoint_archive_077_093.txt
+
+standalone logical checkpoints：
+Trigger_Index_seed_checkpoint_94.txt
+Trigger_Index_seed_checkpoint_95.txt
+Trigger_Index_seed_checkpoint_96.txt
+Trigger_Index_seed_checkpoint_97.txt
+Trigger_Index_seed_checkpoint_98.txt
+Trigger_Index_seed_checkpoint_99.txt
+Trigger_Index_seed_checkpoint_100.txt
+Trigger_Index_seed_checkpoint_101.txt
+Trigger_Index_seed_checkpoint_102.txt
+Trigger_Index_seed_checkpoint_103.txt
+Trigger_Index_seed_checkpoint_104.txt
+Trigger_Index_seed_checkpoint_105.txt
+Trigger_Index_seed_checkpoint_106.txt
+Trigger_Index_seed_checkpoint_107.txt
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_107.txt
+
+第五archiveはphysical container integrationのみ。
+checkpoint_77〜93のlogical checkpoint identity / historical stateはarchive内で維持。
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜107の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+一routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_107時点
+
+R15-B
+残差再統合とカテゴリー横断同一性検査：
+
+entry v0.1。
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+residual-reintegration /
+cross-category identity-mechanism hypothesis
+formation and discrimination action。
+
+working target count：
+one。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+dedicated-entry gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+mixed-path necessity：
+limited artificial positive。
+
+local explanation / residual noncollapse：
+limited artificial positive。
+
+residual / similarity / identity noncollapse：
+limited artificial positive。
+
+prediction generation / verification noncollapse：
+limited artificial positive。
+
+lower-path preservation：
+limited artificial positive。
+
+R15-B solid audit：
+positive。
+
+registered R15-B
+→ R15-B solid audit。
+
+natural R15-B execution：
+unconfirmed。
+
+R15-B protocol-wide adequacy：
+unconfirmed。
+
+checkpoint_107次工程：
+
+R15-C
+能動的探究――問いの履歴・統合と研究命題
+
+current-standard top-down Coverage reconciliation。
+
+R15-Cにはcheckpoint_25由来の既存full 6欄entry v0.1と、
+checkpoint_25〜28を中心とする複数のlimited artificial validation、
+checkpoint_26のnatural Project necessity / inquiry-management pattern positive 1主例がある。
+
+しかしcheckpoint_36以降のcurrent-standard top-down Coverage sequence上、
+standalone target / current working identity / target count / current entry adequacy / updated owner boundaries / current gap state
+を上から再統合するreconciliationは未実施。
+
+今回candidate next stepはこのreconciliation一件。
+複数候補からの0-13次手選択はno-fire。
+
+
+今回の対象
+
+1.
+R15-C全文再照合。
+
+2.
+heading / operation identity。
+
+3.
+standalone Coverage target identification。
+
+4.
+working target count。
+
+5.
+問い履歴管理。
+
+6.
+複数確認済み発見・差分・残差の問い統合。
+
+7.
+探究上の問いから研究上の問いへの移行。
+
+8.
+研究命題候補の形成・更新・検証・棄却・保留・再形成。
+
+9.
+問い形成 ≠ 結論。
+
+10.
+question existence ≠ R15-C necessity。
+
+11.
+local one-step question vs R15-C nonidentity。
+
+12.
+question history relation vs simple storage/indexing。
+
+13.
+question/research-state management vs old→trigger→new update history。
+
+14.
+research-question migration vs actual research-specific investigation。
+
+15.
+multiple findings existence vs integration necessity。
+
+16.
+branch / parallel / merge / higher-order question handling。
+
+17.
+research proposition new-in-current-inquiry vs external novelty / priority / independent arrival / originality evaluation。
+
+18.
+independent evidence / competitor / falsifier / scope as proposition-management support without mandatory all-scan。
+
+19.
+R15-B object-side residual identity integration boundary。
+
+20.
+R15-A hypothesis-strength boundary。
+
+21.
+R5-D research-history / original-study investigation boundary。
+
+22.
+R5-E quotation-specific cross-integration boundary。
+
+23.
+R17 persistence / retrieval / indexing boundary。
+
+24.
+R18 update-history boundary。
+
+25.
+0-13 local question formation / update / next-step boundary。
+
+26.
+0-4 final conclusion-strength boundary as relevant。
+
+27.
+0-7 provenance / information-state boundary as relevant。
+
+28.
+0-16 quantified novelty / absence / priority scope boundary as relevant。
+
+29.
+E9 structural originality evaluation boundary。
+
+30.
+0-17 / R20-B routing。
+
+31.
+R15-C explicit solid audit。
+
+32.
+legacy/current entry existence audit。
+
+33.
+current-standard tested-path adequacy / gap。
+
+34.
+natural / artificial evidence strength。
+
+35.
+R0 distributed adequacy update。
+
+36.
+next target state。
+
+をtop-downで監査する。
+
+今回、
+新しいfield 4 necessity boundary。
+新しいfield 6 stop。
+full 6欄entry。
+既存entry v0.1の改稿。
+
+は作成しない。
+
+したがってReference Gateは起動しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+checkpoint_archive_025_043。
+checkpoint_archive_044_060。
+checkpoint_archive_061_076。
+checkpoint_archive_077_093。
+checkpoint_94〜107。
+
+特に：
+
+checkpoint_10：
+R15-Cの問い履歴管理 / 複数発見統合 / 研究問い移行 / 研究命題管理を一entry内部へ保持可能とするrow-unit限定falsification support。
+
+checkpoint_15：
+0-13 local question-update natural positive候補からR15-C confoundを除外するnatural boundary regression。
+Q-history visible ≠ 0-13 local update positive。
+
+checkpoint_22：
+R15-C inquiry-state management
+vs
+R17 persistence / retrieval / indexing
+のinteraction限定閉包。
+同一eventからco-occur可能だが一方を他方の実行証明にしない。
+
+checkpoint_25：
+Reference Gate通過後、R15-C entry v0.1作成。
+四主要発火方向、0-13 / R17 / R18 / research-operation boundary、direct / candidate-inspection route、主要negativeを限定人工validation。
+entry existence limited artificial positive。
+限定tested-path adequacy positive。
+
+checkpoint_26：
+checkpoint_09→10を主例として、
+R15-C natural Project necessity / inquiry-management pattern positive 1主例。
+確認できた自然path：
+問い履歴管理。
+複数確認済み発見統合。
+両者のco-occurrence。
+現在の探究前進への実質的必要性。
+一方、formal R15-C execution / 0-17 registration / solid auditはunconfirmed。
+
+checkpoint_27：
+research-proposition longitudinal patternを限定人工で圧力試験。
+P形成 / 射程狭化 / 棄却 / 保留 / replacement / reformation / repeated managementを同一entryで保持可能。
+R18とのco-occurrence / nonidentityも限定人工support。
+
+checkpoint_28：
+research-question branching / parallel active questions / branch-specific resolution / higher-order integration / true merge / premature merge negativeを限定人工で圧力試験。
+同一R15-C entry v0.1変更不要。
+R18 / R17 boundary維持。
+
+checkpoint_84 / 85：
+R5-D / R5-E substantive research-object operation
+vs
+R15-C inquiry-state management
+のnonidentityへfull-entry-level / entry-level limited artificial support。
+
+checkpoint_97：
+R11からlocal questionなら0-13、history / multiple-findings / research propositionならR15-Cというboundaryをentry-level fixtureで再確認。
+
+checkpoint_104 / 105：
+R15-A general hypothesis strength
+vs
+R15-C inquiry/research-state management
+のnonidentityをcurrent-standard top-downで再確認。
+
+checkpoint_106 / 107：
+R15-B object-side residual identity/mechanism integration
+vs
+R15-C inquiry-state integration
+のnonidentityをcurrent-standard top-down / entry-level repair fixtureで再確認。
+multiple residuals exist ≠ automatic R15-C。
+residual questionは0-13 first。
+question history / multiple-findings-to-question / research proposition managementが必要な時だけR15-C。
+
+今回新人工fixtureなし。
+新自然対象本文実行なし。
+
+今回のCoverage / operation-identity reconciliation自体を、
+R15-C natural Project positive追加。
+R15-C natural target positive。
+R15-C formal execution positive。
+R15-C natural 0-17 registration positive。
+R15-C natural solid-audit positive。
+R15-B / R15-A / R17 / R18 / R5-D / R5-E / 0-13 / E9その他natural positive追加。
+へ数えない。
+
+
+Reference Gate status
+
+今回扱うのは：
+
+operation identity。
+Coverage target identification。
+working target count。
+owner / boundary。
+registration status。
+audit destination。
+entry existence。
+existing entry adequacy。
+Coverage gap。
+natural / artificial evidence state。
+next target。
+
+既存R15-C entry v0.1のfield 1〜6を変更しない。
+新necessity boundary / stopなし。
+
+したがって：
+
+Reference Gate
+not used。
+
+
+R15-C規範再照合
+
+見出し：
+
+R15-C
+能動的探究――問いの履歴・統合と研究命題。
+
+発火条件：
+
+単に局所的な問いが生じたという理由だけでは起動しない。
+0-13による局所的問い形成・問い更新・次手選択だけで処理できる場合、その場で完了してよい。
+
+R15-Cを起動するのは主として：
+
+問い自体を後続へ履歴として管理する必要。
+複数の確認済み発見・差分・残差を一つの問いへ統合する必要。
+探究上の問いを研究上の問いへ移行させる必要。
+研究命題候補を形成・更新・検証する必要。
+
+がある場合。
+
+問いの形成・更新では：
+
+現在までに何が確定しているか。
+何がまだ説明されていないか。
+既存の問いではなぜその未解決を扱えないか。
+新しい問いによって何が識別可能になるか。
+
+を見る。
+
+問いは結論ではない。
+問いを形成したことを、その問いが前提とする構造の証明にしてはならない。
+
+問い自体も可謬的であり、後続証拠により：
+
+前提誤り。
+射程過大 / 過小。
+二択が多重。
+別変数が必要。
+問い自体が解消。
+
+等なら更新・棄却してよい。
+
+Q1
+→ 新証拠・新残差
+→ Q2
+
+として保存する。
+
+研究上の問いへの移行：
+
+探究上の問いが、
+原典・版・伝達経路。
+研究史・原研究。
+先行研究。
+学界的新規性。
+複数資料を用いた研究命題形成。
+その他の研究固有操作
+なしには十分処理できない場合、研究上の問いとして扱ってよい。
+
+研究上の問いは探究上の問いより偉い問いではない。
+必要とする操作が異なる。
+
+研究命題候補Pについて必要に応じ：
+
+Pは何を新しく言っているか。
+どの問いに答えるか。
+Pなしでも説明できる別命題。
+独立した本文事実。
+局所文再確認。
+全文状態遷移への依存。
+下位意味経路保存 / 再同定可能性。
+外部資料が確認したもの / していないもの。
+新しい予測。
+最強反証本文事実。
+Pの射程。
+
+を見る。
+
+第一層での「現在の探究で新しく成立したP」と、
+学界未発見。
+先行例不存在。
+歴史上最初。
+独立到達。
+先取性。
+を混同しない。
+
+構造的独創性の価値評価は第二層E9へ渡す。
+
+R15-C固有監査：
+
+局所的問いを不必要にR15-Cへ格上げしていないか。
+問いを作るために問題を生成していないか。
+新しい問いが具体的差分・残差から生じているか。
+元依頼・問いを上書きしていないか。
+排他的でない多重状態を二択として問い続けていないか。
+研究という名のためだけに研究上の問いへ格上げしていないか。
+研究命題を作るために新奇さを生成していないか。
+探究内で新しく成立した命題と外部的新規性を混同していないか。
+先行例の存在によって現在の探究内発見を消していないか。
+先行例の不在だけで独立到達・先取性を確定していないか。
+構造的独創性の価値評価を第一層内部で済ませていないか。
+独立証拠・競合説明・反証条件・射程を必要に応じて確認したか。
+
+
+central observation 1
+R15-C is an independent substantive operation
+
+R15-Cは、
+
+問いが一つ生じた。
+未解決がある。
+複数の発見がある。
+研究という語が出た。
+論文風の命題を作れる。
+外部資料が利用できる。
+
+というquestion / research availability collectionではない。
+
+R15-Cが独立に扱うruntime objectは少なくとも：
+
+A.
+現在活動中の問いと過去問いの関係を、後続探究のために管理すること。
+
+B.
+複数の確認済み発見・差分・残差を、必要なら一つの統合問いへ関係づけること。
+
+C.
+現在の探究上の問いが、研究固有操作を必要とする研究上の問いへ移行する必要を識別すること。
+
+D.
+研究命題候補Pを、形成・更新・検証・棄却・保留・再形成など現在必要な状態へ置くこと。
+
+E.
+問い・研究命題を作ったことを、その前提構造や外部的新規性の証明へ変換しないこと。
+
+F.
+現在の探究内新規性と、先行関係・独立到達・先取性・構造的独創性評価を分離すること。
+
+を持つ。
+
+explicit solid auditもある。
+
+したがって：
+
+R15-C standalone substantive Coverage target
+positive。
+
+
+central observation 2
+working operation identity
+
+R15-Cの中心は、
+
+specific inquiry stateについて、
+
+question history relation。
+confirmed-findings integration。
+research-question migration。
+research-proposition formation / update / validation。
+
+を必要範囲で管理し、
+
+local one-step question。
+simple persistence / retrieval。
+old-state update history。
+actual source/research-history investigation。
+external novelty / priority / originality evaluation。
+
+へ潰さず、
+現在の探究が次へ進める問い・研究命題状態を識別・更新すること。
+
+working identity：
+
+inquiry-state history / multi-finding integration /
+research-question and research-proposition management action。
+
+日本語圧縮：
+
+局所確認だけでは処理できない探究状態について、問いの履歴関係と複数確認済み発見の統合を管理し、必要なら探究上の問いを研究上の問いへ移行させ、研究命題候補を形成・更新・検証・棄却・保留・再形成しつつ、探究内新規性を外部的新規性・先取性・独創性評価へ混同しない操作。
+
+
+central observation 3
+working target count = one
+
+分割候補：
+
+A.
+question-history target。
+
+B.
+multi-finding-integration target。
+
+C.
+research-question-migration target。
+
+D.
+research-proposition-management target。
+
+を別Coverage targetへ分ける案。
+
+しかしv8.3.18は、
+
+四方向を同一R15-C発火条件に配置し、
+問い形成・更新、research-question migration、research-proposition management、newness/priority separationを同一R15-C本文へ統合している。
+
+R15-C固有監査も、
+local-question overpromotion、problem invention、question overwrite、false binary、research-name escalation、novelty invention、internal/external novelty conflation、priority overclaim、first-layer originality evaluation、evidence/falsifier/scope
+を一つのauditとして保持する。
+
+checkpoint_25 entry v0.1は四routeを一entryへ保持。
+checkpoint_27は研究命題のlongitudinal changesを同一entryで保持可能と確認。
+checkpoint_28は複数研究問いのbranch / parallel / mergeを同一entryで保持可能と確認。
+
+別registrationを要求する規範証拠なし。
+
+したがってcurrent top-down working stateでは：
+
+working target count
+=
+one。
+
+same target substantive routes / supports：
+
+question-history management route。
+multiple-confirmed-findings integration route。
+research-question migration route。
+research-proposition management route。
+question branching / parallel / merge support。
+internal-newness / external-novelty noncollapse support。
+
+一routeのstartは他routeのmandatory scanを意味しない。
+R15-C本文の全機能を一回で走査する必要なし。
+
+one operation = one row
+一般則はここから導かない。
+
+
+central observation 4
+question existence ≠ R15-C necessity
+
+R15-Cは明示的に、
+単に局所的な問いが生じたという理由だけでは起動しない。
+
+したがって：
+
+question exists
+≠
+R15-C candidate result。
+
+unresolved exists
+≠
+R15-C full start。
+
+one-step local clarification needed
+≠
+R15-C mandatory。
+
+0-13だけで現在必要なquestion formation / update / next-step selectionと局所確認が完了するならR15-C no-fireでよい。
+
+既存entry field 4はこのnecessity boundaryを明示保持している。
+current-standard再照合で欠落なし。
+
+
+central observation 5
+0-13 / R15-C boundary
+
+0-13：
+current-local question formation / question update / next-step selection共通rule。
+
+R15-C：
+question history / multi-finding integration / researchization / research-proposition managementというhigher-order inquiry-state operation。
+
+したがって：
+
+local Q resolved by one passage / speaker / time / path / source check
+→ 0-13。
+
+local question exists
+→ automatic R15-Cなし。
+
+question history relation itself becomes necessary。
+multiple confirmed findings must be integrated into one inquiry。
+research-specific operations are required to process Q。
+research proposition state must be formed / updated / validated。
+→ R15-C candidate。
+
+checkpoint_15 natural regressionとcheckpoint_25 / 28 / 97 fixturesがこのboundaryをsupport。
+
+
+central observation 6
+R15-C / R17 boundary
+
+R15-C：
+現在どの問いを形成・分岐・統合・活動中として扱うか。
+複数発見をどう問いへ統合するか。
+研究問い / 研究命題を現在どう管理するか。
+
+R17：
+後続判断で必要な状態・根拠・参照位置へ、必要判別力で再到達できるよう保存・索引する。
+
+したがって：
+
+question history management
+≠
+simple persistence。
+
+R15-C branch / merge management complete
+≠
+future retrieval guarantee complete。
+
+R17 ledger exists
+≠
+R15-C inquiry management complete。
+
+co-occurrence possible。
+automatic co-startなし。
+
+checkpoint_22 interaction supportとcheckpoint_28 branch-storage fixture supportを維持。
+
+
+central observation 7
+R15-C / R18 boundary
+
+R15-C：
+現在の問い・研究問い・研究命題状態をどう形成・分岐・統合・活動中として扱うか。
+
+R18：
+old state → update trigger → new stateを後知恵で上書きせず更新履歴として扱う。
+
+Q1→E→Q2の表面形だけでDispatch identityを決めない。
+
+P1→E→P2でも：
+
+current P revision / validationが研究工程の目的
+→ R15-C。
+
+previous P1 / E / P2 transition historyを保持することが目的
+→ R18。
+
+両方が現在必要
+→ co-occurrence可。
+
+checkpoint_16 / 27 / 28のsupport維持。
+
+
+central observation 8
+research-question migration ≠ research operation completion
+
+R15-Cは、
+探究上のQがresearch-specific operationsなしには処理不能かを識別し、research questionへ移行させうる。
+
+しかし：
+
+R15-C says Q requires original paper / research history / prior literature
+≠
+those investigations completed。
+
+R5-D等actual research-object operationが別途必要なら、その固有trigger / necessity boundaryを確認し、actual start時に別registrationする。
+
+研究問いへの移行は、研究を偉い状態へ昇格させる操作でもない。
+
+R5-D / R15-C current boundaryはfull-entry-level limited artificial supportあり。
+
+
+central observation 9
+R15-C / R15-B boundary
+
+R15-B：
+local explanation後にも残るsame-type residualについてhigher-order identity / mechanismをobject-sideに形成・比較するowner。
+
+R15-C：
+その残差・発見群が作るquestion history / multi-finding inquiry / research propositionをinquiry-sideに管理するowner。
+
+したがって：
+
+multiple residuals exist
+≠
+automatic R15-C。
+
+R15-B higher-order identity result
+≠
+R15-C question integration completed。
+
+R15-Bから「なぜ同型か」というlocal question
+→ まず0-13。
+
+history / multiple findings into one question / research proposition managementが必要
+→ R15-C。
+
+checkpoint_106 / 107 current-standard boundary維持。
+
+
+central observation 10
+R15-C / R15-A boundary
+
+R15-A：
+formed interpretation hypothesis Hのgeneral explanatory strength。
+
+R15-C：
+question / research proposition Pのhistory / integration / research-state management。
+
+research proposition Pがあること
+≠
+R15-A automatic full start。
+
+R15-CでPのindependent evidence / competitor / falsifier / scopeを必要に応じて確認することは、R15-C固有proposition managementの一部として本文に明示される。
+
+一方、formed Hのgeneral explanatory strength自体がcurrent Jへseparately materialならR15-Aが別候補になりうる。
+
+automatic co-startなし。
+
+checkpoint_104 / 105 boundary維持。
+
+
+central observation 11
+R15-C / R5-E boundary
+
+R5-E：
+confirmed quotation/original differencesのcross transformation-direction integration。
+
+R15-C：
+その横断結果から生じるinquiry history / multiple-findings question / research proposition management。
+
+R5-E cross pattern
+≠
+R15-C completed。
+
+R5-E result produces local residual question
+→ 0-13 first。
+
+history / integration into inquiry / research proposition required
+→ R15-C。
+
+entry-level limited artificial boundary support維持。
+
+
+central observation 12
+research proposition management and internal newness
+
+R15-Cは第一層で、
+current inquiryでPが新しく成立したことを保持できる。
+
+しかしこれを：
+
+academic novelty。
+no prior art。
+historical first。
+independent arrival。
+priority。
+structural originality value。
+
+へ自動変換しない。
+
+先行例が見つかってもcurrent inquiryでPが成立した事実は消えない。
+先行例が見つからなくてもsearch scope以上にnovelty / priorityを強く確定しない。
+
+structural originality evaluationはE9 owner。
+
+必要なquantified absence / all-prior-literature / no-counterexample type claimは0-16別ownerになりうる。
+
+information source / confirmed-inferred-unconfirmed distinctionは0-7と整合させる。
+
+R15-C itself ≠ external novelty certification。
+
+
+central observation 13
+research proposition support criteria are not a mandatory checklist
+
+R15-C本文はPについて必要に応じて：
+
+alternative proposition。
+independent text facts。
+local recheck。
+whole-text transition dependency。
+meaning-path preservation / re-identifiability。
+external material state。
+prediction。
+falsifier。
+scope。
+
+を見る。
+
+しかし「必要に応じて」であり、
+全R15-C startで全項目を固定scanする規範ではない。
+
+current proposition-management Jが必要とするcriterion subsetだけで停止可能。
+
+checkpoint_25 entry v0.1 field 6も、R15-C本文の全機能を一回の起動で全部実行することを停止条件にしていない。
+
+したがってfixed checklist化しない。
+
+
+central observation 14
+branching / parallel / merging stay inside same target
+
+checkpoint_28で：
+
+research-question branching。
+parallel active questions。
+branch-specific resolution / rejection。
+higher-order integrative question。
+true merge after subsumption。
+premature-merge negative。
+branch candidate inspection。
+merge candidate inspection。
+
+を同一R15-C entry v0.1で保持できた。
+
+したがってcurrent-standard target count oneと整合。
+
+ただし：
+
+multiple questions exist
+≠
+merge required。
+
+branch exists
+≠
+all branches must be followed。
+
+higher-order integrative question imaginable
+≠
+R15-C necessity。
+
+current Jに必要な管理だけを行う。
+
+
+central observation 15
+longitudinal research proposition management stays inside same target
+
+checkpoint_27で：
+
+P1 formation。
+P1 scope narrowing to P2。
+P2 rejection。
+hold。
+replacement proposition。
+verification-retain。
+P3 reformation。
+longitudinal repeated management。
+
+を同一entry v0.1で保持可能。
+
+したがって：
+
+formation row。
+update row。
+rejection row。
+reformation row。
+
+へmandatory splitしない。
+
+new proposition-state columnも不要。
+
+one operation = one row一般則にはしない。
+
+
+central observation 16
+direct / candidate mixed lifecycle already represented
+
+checkpoint_25 entry v0.1は、
+0-13 necessity boundaryを使い：
+
+candidate sign exists but R15-C involvement unclear
+→ candidate inspection。
+
+current request / execution stateからhistory-management / multi-finding integration / research migration / proposition management needがalready concrete
+→ direct full start可。
+
+candidate→material
+→ full update。
+
+candidate nonmaterial / 0-13 only / current material insufficient
+→ stop。
+
+を保持。
+
+checkpoint_28ではbranch / merge necessityについてcandidate-inspection routeもpositive。
+
+current-standard scanでdirect / candidate route欠落なし。
+
+field 4 / field 6の変更不要。
+
+
+central observation 17
+0-17 / R20-B routing
+
+R15-Cにはexplicit solid auditがある。
+
+R15-C candidate inspection / full startをactual実行する場合：
+
+candidate-only
+→ candidate registration。
+
+candidate→full
+→ full state update / add。
+
+direct full
+→ start時点でfull registration。
+
+R20-B：
+
+registered R15-C
+→ R15-C explicit solid audit。
+
+candidate-onlyなら今回使用したcandidate scopeだけaudit。
+
+今回のcurrent-standard top-down reconciliationはR15-C substantive executionではないため、
+R15-C natural formal registration / solid audit positiveへ数えない。
+
+
+central observation 18
+R15-C solid audit state
+
+R15-C explicit solid audit：
+positive。
+
+current audit scopeは少なくとも：
+
+local question overpromotion。
+problem invention。
+question concrete-residual grounding。
+original request/question non-overwrite。
+false binary of nonexclusive multiple state。
+research-label escalation。
+novelty invention for proposition creation。
+internal-newness / external novelty noncollapse。
+prior-example non-erasure of current inquiry discovery。
+absence-of-prior-example nonproof of independent arrival / priority。
+first-layer structural originality evaluation prohibition。
+independent evidence / competitor / falsifier / scope as needed。
+
+したがって：
+
+registered R15-C
+→ R15-C solid audit。
+
+operation-text auditへ置換しない。
+
+
+central observation 19
+legacy / current entry existence audit
+
+canonical Project sourcesで確認：
+
+checkpoint_25：
+R15-C full 6欄entry v0.1。
+Reference Gate PASS historical。
+四主要path＋major boundaries＋direct/candidate lifecycle＋solid audit routing。
+
+checkpoint_27：
+longitudinal proposition-management expansion。
+entry v0.1 unchanged。
+
+checkpoint_28：
+branch / parallel / merge expansion。
+entry v0.1 unchanged。
+
+subsequent R5-D / R5-E / R11 / R15-A / R15-B fixtures：
+current boundary support additions。
+
+したがって：
+
+current dedicated full 6欄entry existence
+=
+limited artificial positive。
+
+entry v0.1をcurrent-standard名義で作り直さない。
+
+
+central observation 20
+current-standard adequacy audit
+
+current-standard Coverage target：
+positive。
+
+working target count：
+one。
+
+existing R15-C entry v0.1：
+present。
+
+entry field1は：
+question-history / multiple-findings / research migration / proposition managementのobservable routesとmajor negativesを持つ。
+
+field2：
+R15-C operation identity明示。
+
+field3：
+四routeの識別対象をresult-preemptionなしで保持。
+R17 / R18 / 0-13 nonidentityも明示。
+
+field4：
+0-13 local sufficiency / persistence-only / separate findings / nonresearch Q / stable Q/P等のno-startと、current inquiry stateが成立しない時のcandidate/full necessityを保持。
+
+field5：
+research-specific substantive operations、R17、R18その他をseparate startとして扱い、R15-Cを代替監査destinationにしない。
+
+field6：
+current purpose completionでstopし、四全機能mandatory completionを要求しない。
+candidate nonmaterial / insufficient / prerequisite failure stopとrestartを保持。
+
+checkpoint_27 / 28でlongitudinal proposition / branching-mergingもfield変更なしで保持できた。
+
+checkpoint_84 / 85 / 97 / 104〜107でcurrent boundary additionsがentry architectureと矛盾していない。
+
+今回のtop-down scanで、
+既存entryが規範上保存すべき独立runtime routeを欠落している具体的証拠は見つからない。
+
+したがって：
+
+current-standard tested-path Coverage adequacy
+=
+limited artificial positive維持。
+
+current dedicated-entry gap
+=
+negative at current tested paths。
+
+repair required
+=
+no。
+
+ただし：
+
+entry exists ≠ protocol-wide adequate。
+unseen route guaranteeなし。
+natural target未確認。
+formal actual registration / audit chain未確認。
+
+よってprotocol-wide adequacyは確定しない。
+
+
+central observation 21
+natural / artificial evidence strength
+
+artificial/development evidence：
+
+checkpoint_25：
+four main routes / boundaries / direct-candidate / negatives。
+
+checkpoint_27：
+longitudinal research proposition management。
+
+checkpoint_28：
+branch / parallel / merge management。
+
+checkpoint_84 / 85：
+R5-D / R5-E boundaries。
+
+checkpoint_97：
+R11→0-13/R15-C boundary。
+
+checkpoint_104 / 105：
+R15-A / R15-C boundary。
+
+checkpoint_106 / 107：
+R15-B / R15-C boundary。
+
+natural Project evidence：
+
+checkpoint_26：
+R15-C natural Project necessity / inquiry-management pattern
+positive 1主例。
+
+主例：
+checkpoint_09→10 row-unit / operation-identity履歴。
+確認path：
+question-history management。
+multiple-confirmed-findings integration。
+co-occurrence。
+current inquiry progressへのmaterial necessity。
+
+ただし：
+
+formal R15-C actual execution
+=
+unconfirmed。
+
+natural 0-17 registration
+=
+unconfirmed。
+
+natural solid audit execution
+=
+unconfirmed。
+
+research-question migration natural path
+=
+unconfirmed。
+
+research-proposition management natural path
+=
+unconfirmed。
+
+branch / merge natural path
+=
+unconfirmed。
+
+natural literary / external research target
+=
+unconfirmed。
+
+今回reconciliation自体はnatural evidenceへ追加しない。
+
+
+R15-C Coverage result
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+inquiry-state history / multi-finding integration /
+research-question and research-proposition management action。
+
+working target count：
+one。
+
+same target substantive routes / supports：
+
+question-history management route。
+multiple-confirmed-findings integration route。
+research-question migration route。
+research-proposition management route。
+question branching / parallel / merge support。
+internal-newness / external-novelty noncollapse support。
+
+entry：
+v0.1。
+
+current dedicated full 6欄entry existence：
+limited artificial positive。
+
+current-standard tested-path Coverage adequacy：
+limited artificial positive。
+
+current dedicated-entry gap：
+negative at current tested paths。
+
+repair necessity：
+no current repair required。
+
+one-entry architecture：
+limited artificial positive。
+
+mixed-path necessity：
+limited artificial positive。
+
+longitudinal proposition management：
+limited artificial positive。
+
+question branching / merging：
+limited artificial positive。
+
+0-13 boundary：
+strong normative nonidentity
+＋ artificial support
+＋ natural Project boundary support。
+
+R17 boundary：
+limited artificial interaction support
+＋ natural co-occurrence support at nonformal-execution strength。
+
+R18 boundary：
+limited artificial positive。
+
+R5-D boundary：
+full-entry-level limited artificial positive。
+
+R5-E boundary：
+entry-level limited artificial positive。
+
+R15-A boundary：
+current-standard limited artificial positive at tested paths。
+
+R15-B boundary：
+current-standard entry-level limited artificial positive at tested paths。
+
+E9 / internal-external novelty boundary：
+strong normative positive at operation-boundary level。
+
+R15-C explicit solid audit：
+positive。
+
+registered R15-C
+→ R15-C solid audit。
+
+natural Project necessity / inquiry-management pattern：
+positive 1主例。
+
+formal R15-C execution / registration / solid audit：
+unconfirmed。
+
+natural target：
+unconfirmed。
+
+R15-C protocol-wide adequacy：
+unconfirmed。
+
+
+R0 distributed adequacy update
+
+R15-Cは既存entry v0.1がcurrent-standard top-down scanでもtested-path上adequateと再確認された。
+
+したがってR0 distributed Coverage stateでは：
+
+R15-C dedicated-entry gapを新規repair対象へ戻さない。
+
+ただし：
+
+R15-C protocol-wide adequacy未確定。
+formal natural execution chain未確認。
+natural research-question transition / research-proposition / branch-merge path未確認。
+R16 onward current-standard top-down scan未完了。
+
+R0 protocol-wide adequacy：
+unconfirmed維持。
+
+
+Coverage Map update
+
+R15-C：
+
+standalone target：
+positive。
+
+working target count：
+one。
+
+entry：
+v0.1 existing。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+dedicated-entry gap：
+negative at current tested paths。
+
+solid audit：
+positive。
+
+natural Project necessity / inquiry-management：
+positive 1主例。
+
+formal natural execution / registration / solid audit：
+unconfirmed。
+
+natural target：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+question-history列なし。
+multi-finding列なし。
+research-question列なし。
+research-proposition列なし。
+branch列なし。
+merge列なし。
+novelty列なし。
+priority列なし。
+route-mode列なし。
+owner列なし。
+
+question-history separate mandatory rowなし。
+multiple-findings separate mandatory rowなし。
+research-question migration separate mandatory rowなし。
+research-proposition formation/update/rejection separate mandatory rowsなし。
+branch / merge separate mandatory rowsなし。
+
+question exists → automatic R15-Cなし。
+multiple findings exist → automatic R15-Cなし。
+research word exists → automatic R15-Cなし。
+research proposition exists → automatic R15-Aなし。
+R15-B residuals → automatic R15-Cなし。
+R5-E cross result → automatic R15-Cなし。
+R5-D research result → automatic R15-Cなし。
+R15-C → automatic R17なし。
+R15-C → automatic R18なし。
+R15-C → external novelty certificationなし。
+R15-C → E9 originality evaluation completionなし。
+no prior example found → priority / independent arrival確定なし。
+internal newness → external noveltyなし。
+
+formal I/II分類なし。
+one operation = one row一般化なし。
+Coverage Map正式Schema化なし。
+automatic natural positiveなし。
+
+
+changelog
+
+変更前：
+
+checkpoint_107：
+R15-B dedicated-entry repair current tested-path scopeでlimited closure。
+next = R15-C current-standard top-down Coverage reconciliation。
+R15-Cにはlegacy/current existing entry v0.1と複数supportがあるが、current-standard target count / current adequacy / current boundary integration未監査。
+
+→ 指摘・テスト：
+
+v8.3.18 R15-C full normative text / explicit solid audit。
+checkpoint_25 R15-C entry v0.1。
+checkpoint_26 natural Project necessity / inquiry-management main example。
+checkpoint_27 longitudinal proposition management。
+checkpoint_28 research-question branch / merge。
+0-13 / R17 / R18 boundaries。
+R5-D / R5-E / R11 / R15-A / R15-B later boundary support。
+internal newness / external novelty / E9 separation。
+entry field1〜6 current-standard fit audit。
+
+→ 再照合：
+
+R15-Cはlocal question generalityではなく、question history relation / confirmed-findings integration / research-question migration / research-proposition managementのinquiry-state owner。
+四routeはshared purpose / shared solid audit / shared lifecycleを持ち、別registration要求なし。
+existing entry v0.1は四route・direct/candidate・major boundaries・purpose-complete stopを保持。
+longitudinal proposition changesとbranch/mergeもentry変更なしで保持可能。
+0-13 / R17 / R18 / R5-D / R5-E / R15-A / R15-Bとのcurrent boundaryに矛盾なし。
+internal inquiry newnessをexternal novelty / priority / originality valueへ変換しない。
+
+→ 採用：
+
+R15-C standalone target positive。
+working identity = inquiry-state history / multi-finding integration / research-question and research-proposition management action。
+working target count one。
+entry v0.1 current dedicated entryとして維持。
+entry existence limited artificial positive。
+current-standard tested-path Coverage adequacy limited artificial positive。
+current dedicated-entry gap negative at current tested paths。
+repair not required。
+one-entry architecture limited artificial positive。
+longitudinal proposition management limited artificial positive。
+question branching / merging limited artificial positive。
+R15-C explicit solid audit positive。
+natural Project necessity / inquiry-management pattern positive 1主例維持。
+formal natural execution / registration / solid audit unconfirmed維持。
+protocol-wide adequacy unconfirmed維持。
+
+→ 棄却：
+
+R15-C entry rewrite without demonstrated gap。
+four-route mandatory row split。
+question existence automatic R15-C。
+multiple findings automatic integration。
+research-label automatic research migration。
+R15-C / R17 / R18 merge。
+R15-C / R5-D merge。
+R15-C / R15-B merge。
+research proposition automatic R15-A。
+internal newness automatic external novelty / priority / E9 originality value。
+all proposition-support criteria mandatory checklist。
+formal I/II。
+new schema columns。
+reconciliation itself natural positive化。
+protocol-wide adequacy確定。
+
+→ 保留：
+
+natural research-question migration execution。
+natural research-proposition management execution。
+natural branch / merge execution。
+natural target。
+formal R15-C actual 0-17 registration / solid audit chain。
+unseen runtime routes guarantee。
+protocol-wide adequacy。
+
+→ 更新後：
+
+R15-C current-standard top-down reconciliation complete。
+existing entry v0.1 current tested-path scopeでrepair不要。
+
+
+next target state
+
+規範順の次target：
+R16
+判定を急がない。
+
+次work unit：
+R16 current-standard top-down Coverage reconciliation。
+
+R16は、
+回途中のglobal premature-finalization禁止、
+既確定local factの不必要な保留禁止、
+後の到達点から現在到達を不足としてのみ記述しないこと、
+multiple-candidate永久多義停止禁止、
+問い形成too-early / never-formの双方回避、
+0-13 / R15-C boundary
+を持つ。
+
+ただしR16が
+common disciplineのみか、
+standalone runtime discrimination targetを持つか、
+working target count / existing entry / Coverage gap
+はまだcurrent-standard top-downで全面監査していない。
+
+次reconciliationでは新field4 / field6/full entryをprecommitしない。
+standalone target positiveかつentry gapが露出した場合のみ次repair工程を設定する。
+
+candidate next stepはこのreconciliation一件。
+複数候補からの0-13次手選択はno-fire。
+
+
+validation requirements
+
+header：
+Trigger_Index_seed_checkpoint_108。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_107.txt。
+
+Reference Gate：
+not used。
+
+R15-C standalone target：
+positive。
+
+working target count：
+one。
+
+entry：
+v0.1 existing。
+
+entry existence：
+limited artificial positive。
+
+current-standard tested-path Coverage adequacy：
+limited artificial positive。
+
+current dedicated-entry gap：
+negative at current tested paths。
+
+repair required：
+no。
+
+one-entry architecture：
+limited artificial positive。
+
+longitudinal proposition management：
+limited artificial positive。
+
+question branching / merging：
+limited artificial positive。
+
+solid audit：
+positive。
+
+natural Project necessity / inquiry-management：
+positive 1主例。
+
+formal natural execution / registration / solid audit：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+next：
+R16 current-standard top-down Coverage reconciliation。
+
+STATUS: CHECKPOINT_READY

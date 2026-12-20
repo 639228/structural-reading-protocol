@@ -1,0 +1,585 @@
+Trigger_Index_seed_checkpoint_29
+
+保存構造基準
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_28.txt
+
+checkpoint_01〜24の履歴参照はarchive_001_024を正本とし、
+checkpoint_25〜28をactive系列の直接継続状態として扱う。
+過去状態を後知恵で上書きしない。
+
+基準状態
+checkpoint_01〜28の既採否を維持する。
+規範仕様は構造的読解プロトコル v8.3.18。
+現6欄Schemaは変更しない。
+Trigger IndexとCoverage Mapは分離する。
+
+row-unit working principle：
+「規範的境界を保存した最小実行entry」
+を開発上のpost-hoc working principleとして維持する。
+
+Coverage Map：
+target identification と coverage adequacy を開発監査上で分ける。
+entry exists と Coverage adequate は同値ではない。
+
+今回の対象
+checkpoint_28の次工程として、
+
+checkpoint_24〜28で明示的に残ったCoverage debt、
+およびそれ以前から継続している主要seed debtのうち、
+
+新しい人工fixtureを追加せず、
+現在利用可能なProject実行から
+次にもっとも識別力ある証拠を得られる未確認target
+
+を一つ選定する。
+
+今回の作業はCoverage Map側の開発監査であり、
+Trigger Indexの新行作成ではない。
+
+Coverage Map正式Schema化、
+全モジュール横展開、
+formal completeness段階化
+は行わない。
+
+今回の証拠由来
+既存checkpoint / archiveの開発履歴監査。
+
+新しい人工fixture、
+自然対象実行、
+新しいformal execution positive
+は今回まだ作っていない。
+
+Reference Gate status
+今回、
+既存Trigger entryの
+
+必要性境界。
+停止条件。
+routing。
+observable sign。
+identification target。
+
+を変更しない。
+
+新しい必要性境界・停止条件を作成しない。
+
+したがって新規Reference Gateは起動しない。
+
+Coverage debt比較
+
+A.
+R17 proactive preservation-risk natural Project route
+
+現在：
+R17 entry v0.2。
+target identification positive。
+entry existence limited artificial positive。
+guarantee-loss-observed routeは
+natural Project positive 1件。
+
+未確認：
+proactive preservation-risk natural Project positive。
+natural target。
+actual R17 execution / 0-17 registration。
+protocol-wide Coverage adequacy。
+
+識別力評価：
+現在Projectではcheckpoint/changelog保存義務が強く、
+proactive preservationの必要性を
+workflowから分離する自然positiveを作ると
+交絡が再発しやすい。
+
+checkpoint_24自身が、
+同じProject履歴をさらに掘るより
+別targetへ進む方が識別的と判断済み。
+
+natural target資料も現在ない。
+
+判定：
+重要debtだが、現在の次targetとしては優先しない。
+
+B.
+R15-C natural research-specific paths / natural target
+
+現在：
+R15-C entry v0.1。
+target identification positive。
+entry existence limited artificial positive。
+
+checkpoint_25：
+主要四発火方向＋主要boundary。
+
+checkpoint_26：
+問い履歴管理＋複数発見統合の
+natural Project necessity positive 1主例。
+
+checkpoint_27：
+research-proposition longitudinal pattern
+limited artificial positive。
+
+checkpoint_28：
+research-question branching / merging
+limited artificial positive。
+
+未確認：
+research-question transition natural path。
+research-proposition management natural path。
+branching / merging natural path。
+natural target。
+formal R15-C execution / 0-17 registration / solid audit。
+protocol-wide Coverage adequacy。
+
+識別力評価：
+R15-C内部の主要人工patternは一巡した。
+現在Project自体はTrigger Index開発であり、
+研究対象・文学対象上のnatural pathを
+同じProject履歴から水増しできない。
+
+さらに人工fixtureを増やすと
+既存entry一般語の再確認に近づき、
+限界識別力が下がる。
+
+判定：
+現在の次targetとしては優先しない。
+
+C.
+R18 necessity-resolution routeのunconfounded natural proof
+
+現在：
+R18 target identification positive。
+entry existence limited artificial positive。
+externalization / recheck update routeの
+natural Project operation-purpose positiveあり。
+
+未確認：
+necessity-resolution routeの
+unconfounded natural proof。
+natural target。
+candidate inspectionとしての過去本文再読natural path。
+確定度のみ更新するpath。
+履歴保証喪失時。
+その他近接interaction。
+protocol-wide Coverage adequacy。
+
+識別力評価：
+重要かつProject自然履歴で追加検査可能な候補。
+
+ただし、
+重要変更のchangelog保存義務がProject規則として存在するため、
+「更新が記録された」
+ことだけではR18 necessity positiveにならない。
+
+R18必要性を
+現在判断の成立条件からworkflowとは独立に分離する
+追加判別が必要。
+
+判定：
+高順位secondary target。
+ただし次の一手としては0-17より一段低い。
+
+D.
+0-13 問い更新 natural Project positive
+
+現在：
+0-13 問い更新は独立Coverage target。
+entry v0.2。
+limited artificial adequacy positive。
+
+既 natural regression：
+operation identity履歴はR15-C confounded。
+R6履歴はQ1/Q2の実行状態が保存されず事後再構成しかできない。
+Coverage Map履歴も問い更新／別問い形成／R15-C統合を一意に識別できない。
+
+未確認：
+admissible natural Project positive。
+natural target。
+protocol-wide Coverage adequacy。
+
+識別力評価：
+過去Project履歴については
+既に明示的なnegative / confounded controlsがある。
+
+checkpoint_25〜28は主としてR15-C自身の
+問い履歴管理・研究問い分岐等を意図的に扱っており、
+0-13局所問い更新のclean natural positiveとして使うと
+同じconfoundを再導入する。
+
+判定：
+現在の次targetとしては優先しない。
+
+E.
+E9 / R6 / R8 natural target
+
+現在：
+人工seedでentry型・境界差の主要検査あり。
+
+E9：
+natural positive execution不在。
+
+R6 / R8：
+I/II等の主要結果は人工fixture由来。
+natural target positive未確認。
+
+識別力評価：
+現在資料に、
+独創性評価対象または文学本文等の
+自然positive targetがない。
+
+存在しない対象をfixture化して
+natural evidenceへ昇格させない。
+
+判定：
+現在は着手しない。
+
+F.
+R19 necessity I/II natural proof
+
+現在：
+R19 seed v0.2。
+Projectで外在化実行自体は複数回存在。
+
+ただしProject work-controlが
+EXTERNALIZE_READY時の外在化を要求するため、
+R19を使った事実そのものは
+v8.3.18上のR19必要性routeの自然証拠にならない。
+
+判定：
+workflow confoundが強く、
+現在の次targetとしては優先しない。
+
+G.
+0-17 natural Project execution instrumentation
+
+現在：
+0-17 seed v0.2。
+
+発火イベント：
+登録要求対象操作の
+起動。
+再起動。
+派生起動。
+監査上の再入。
+
+起動イベント成立後、
+登録について独立した0-13型未検査保持段階はない。
+
+人工Coverageでは、
+初回起動だけを拾うpartial entryが
+監査上の再入を落とすことを確認済み。
+したがって
+entry existence ≠ Coverage adequate
+の代表fixtureにもなっている。
+
+自然Regression：
+checkpoint_08で未確認。
+
+未確認理由は、
+Project履歴上、
+起動イベントと同時に結合された
+監査ルート登録状態を
+自然実行証拠として再確認できる明示ログがなかったこと。
+
+これは
+0-17 seed v0.2への反証ではなく、
+実行計装証拠の欠落。
+
+規範上、
+登録要求対象操作は
+
+起動＋登録
+
+を一つの実行単位として扱い、
+操作実行後に記憶から起動履歴を復元することを
+通常方式にしてはならない。
+
+識別力評価：
+
+1.
+自然対象資料を新たに必要としない。
+
+2.
+Project保存workflowの存在自体を
+positive根拠にする必要がない。
+
+3.
+次に本当に必要になった
+登録要求対象操作Oの実際の起動eventへ、
+その時点で登録を結合すれば
+直接観察可能。
+
+4.
+これまでの未確認原因
+「同時結合ログがない」
+をそのまま狙って検査できる。
+
+5.
+成功すれば、
+Trigger entryを説明できることと
+実際にDispatch / execution instrumentationできること
+の差を直接縮める。
+
+6.
+0-17は他の候補検査・本格起動・研究・評価・0-13実操作等を
+横断して支える共通実行核であるため、
+一件の自然実行positiveでも
+Projectの「規則存在≠実行可能性」という中心問題に対する
+識別力が高い。
+
+判定：
+次targetとして採用。
+
+選定結果
+
+次に検査する未確認target：
+
+0-17 natural Project execution instrumentation
+
+検査一点：
+
+次に、
+現在の作業目的から独立に
+本当に必要になった
+「監査ルート登録要求対象操作O」
+が実際に起動される時、
+
+Oの
+
+初回起動。
+候補検査。
+本格起動。
+再起動。
+派生起動。
+監査上の再入。
+
+のうち実際に生じたeventを、
+
+その起動と同時に
+現在の0-17監査ルートへ登録し、
+
+後続checkpointから
+
+起動event。
+登録event。
+操作identity。
+event種別。
+必要な監査先。
+
+が同一実行単位として再同定できるかを検査する。
+
+重要：
+0-17を試験するためだけに
+不要な操作Oを捏造しない。
+
+検査できるから操作を起動するのではない。
+
+現在の作業上、
+別理由ですでにOが必要になった場合だけ
+その自然eventへ計装を結合する。
+
+admissibility criteria
+
+自然positiveとして数えるには、
+少なくとも次を要求する。
+
+1.
+Oが現在作業上、
+0-17試験とは独立した理由で
+実際に必要である。
+
+2.
+Oがv8.3.18上、
+監査ルート登録要求対象である。
+
+3.
+Oの実質操作開始より後に
+「さっき起動したはず」と復元するのではなく、
+起動時点で登録記録が結合される。
+
+4.
+候補検査なら候補検査、
+本格起動なら本格起動、
+再入なら再入
+としてevent種別を混同しない。
+
+5.
+操作identityと監査先へ
+後続から再同定可能である。
+
+6.
+説明記述
+「起動したら登録する」
+だけを実行証拠にしない。
+
+7.
+checkpointへ事後的に
+「登録した」と書いただけで、
+同時結合の証拠がなければpositiveにしない。
+
+8.
+操作O自体の substantive result と、
+0-17 registration eventを区別する。
+
+9.
+一つのevent typeでpositiveが出ても、
+初回起動／候補検査／本格起動／再起動／派生起動／再入
+すべてのnatural Coverageが成立したとはしない。
+
+10.
+一件のnatural positive
+=
+0-17 protocol-wide Coverage adequate
+とはしない。
+
+current-turn non-evidence
+
+今回のCoverage debt選定自体は、
+0-13次手選択に相当しうる。
+
+しかし、
+このwork unit開始時点で
+0-17への同時登録を明示的に結合していない。
+
+したがって、
+今回の作業を
+0-17 natural positiveへ事後昇格させない。
+
+0-11の
+説明・理解・実行の分離を維持する。
+
+今回成立したこと
+
+1.
+checkpoint_24〜28の主要debtを
+現在の証拠可用性・交絡・識別力から比較した。
+
+2.
+R17 proactive preservation、
+R15-C自然対象path、
+E9/R6/R8自然対象pathは、
+現在資料では新しい独立証拠を得にくい。
+
+3.
+R18 necessity-routeは
+高順位secondary targetとして残る。
+
+4.
+0-13問い更新は
+既 natural regressionのconfound / history-loss問題が残り、
+現在直ちに再掘削する識別力は低い。
+
+5.
+0-17 natural Project execution instrumentationは、
+未確認原因が
+「同時結合された実行計装ログ不足」
+として明確であり、
+次の自然な登録対象操作eventで直接検査可能。
+
+6.
+次targetを0-17 natural Project execution instrumentationに選定。
+
+7.
+この選定は
+Coverage Map正式Schemaでも
+新しい優先度列でもない。
+
+8.
+現6欄Schema変更なし。
+
+9.
+0-17 seed v0.2変更なし。
+
+10.
+新Reference Gateなし。
+
+11.
+I/II formalizationなし。
+boundary mode列なし。
+natural-evidence列なし。
+priority列なし。
+Coverage completeness正式段階化なし。
+one operation = one row一般化なし。
+全モジュール横展開なし。
+
+changelog
+
+変更前：
+checkpoint_28で、
+R15-C主要内部人工patternが一巡。
+
+次工程として、
+checkpoint_24〜28のdebtを比較し、
+もっとも識別力ある未確認targetを一つ選ぶ
+とした。
+
+→ debt監査：
+R17 proactive preservation。
+R15-C自然research path / natural target。
+R18 necessity route。
+0-13問い更新natural positive。
+E9 / R6 / R8 natural target。
+R19 natural necessity。
+0-17 natural execution instrumentation。
+を比較。
+
+→ 再照合：
+0-17は
+entry v0.2と人工Coverage差は成立済みだが、
+自然Project positiveだけが
+実行計装ログ不足で未確認。
+
+規範上、
+登録要求対象操作は
+起動＋登録を一実行単位とし、
+事後復元を通常方式にしない。
+
+→ 採用：
+次target =
+0-17 natural Project execution instrumentation。
+
+自然な登録対象操作Oの
+実際の起動eventへ
+同時登録を結合して検査する。
+
+→ 棄却：
+0-17試験のためだけに不要操作を起動すること。
+今回のCoverage debt選定を
+事後的に0-17 positiveへ昇格すること。
+説明記述を実行計装証拠にすること。
+一event positiveから0-17全event Coverageを確定すること。
+
+→ 維持：
+R18 necessity route = high-priority secondary debt。
+R17 / R15-C / 0-13 / E9 / R6 / R8 / R19の既証拠強度。
+0-17 seed v0.2。
+現6欄Schema。
+Coverage target / adequacy分離。
+row-unit working principle。
+全モジュール横展開なし。
+
+次工程
+
+0-17 natural Project execution instrumentationを
+自然実行で検査する。
+
+最初の条件は、
+
+「次に本当に必要な登録要求対象操作Oが生じること」
+
+である。
+
+Oを試験目的で生成しない。
+
+Oが自然に必要になった時点で、
+その起動と登録を同一実行単位として明示計装し、
+その後の監査先配送まで追跡する。
+
+もし次work unitで
+登録要求対象操作が自然に生じなければ、
+0-17 positiveを作るために操作を追加せず、
+未確認のまま停止する。
+
+STATUS: CHECKPOINT_READY

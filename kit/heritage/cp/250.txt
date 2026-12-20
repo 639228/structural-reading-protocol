@@ -1,0 +1,143 @@
+TRIGGER INDEX SEED CHECKPOINT 250
+
+STATUS: CHECKPOINT_READY / SLAYERS V1.5 SOURCE-SELECTION PROMOTION LOCAL / PROJECT PERSISTENCE PENDING
+
+Normative source: 構造的読解プロトコル v8.3.18
+Current Trigger semantics: Trigger_Index_candidate_v0.1.txt unchanged.
+Development predecessor: logical checkpoint_249, byte-preserved in checkpoint_archive_ultravolume_001_249.txt.
+
+================================================================
+1. COMPLETE REFRESH PERSISTENCE CLOSURE
+================================================================
+
+Current attached Project inventory authority: 25 / 25, free0.
+
+Direct current membership/exact identity confirmed for:
+- Project_Source_Projection_Predecessor_Superarchive_v0.2.txt bytes=723244 sha256=a7835c11226cbeeb24709b1b34f59fcb9ec4cbaebe32199d69a377f425b7c80d
+- Coverage_Map_candidate_v0.4.txt bytes=36630 sha256=4d30ad44d9fb9969832b592bc54fea4e936122a15e3affb8a60bba5a3aadd008
+- Materialization_Source_Manifest_v0.4.txt bytes=48079 sha256=3df0a9a9a2998dc649395ff74d0979c33322219b80352849a31c57acb093b644
+- Artifact_Retrieval_Index_candidate_v1.5.txt bytes=269063 sha256=e85cc64a7416974ec84c38c787dee34011cb09019d20cd33983c7c7a206a881b
+- Cross_Artifact_Consistency_Audit_v0.16.txt bytes=8222 sha256=184222c53c18d849a6d5d438d7667177b8bfb93f98b3fdec286f6bb212ab2017
+- checkpoint_archive_ultravolume_001_249.txt bytes=7113272 sha256=af880f27870e44acaa5b27d96ca236074c2e65a6def7bdff0622e863ec4ee0de
+
+The five carrier-v0.2 inputs selected at checkpoint249 are not current standalone Project members.
+
+ADOPTED PROJECT-PERSISTED AT SAVED BOUNDED STRENGTH:
+PASS_SLAYERS_NATURAL_NEGATIVE_PROJECTION_COMPLETE_REFRESH_LOCAL
+
+Strength:
+artifact-projection / retrieval-consistency only.
+LOCAL no longer means persistence pending.
+
+Preferred Project-persisted lookup remains:
+PREFERRED_CURRENT_LOOKUP_V1.4_PROJECTION_REFRESH_PROMOTED
+until separate source-selection persistence closes.
+
+================================================================
+2. PHYSICAL CAPACITY REPAIR
+================================================================
+
+Created Project_Source_History_Superarchive_v0.12.txt
+bytes=693485
+sha256=5c1b9ac488dfc51831a91d7e736955f437940c3894659209c69dea08d5176d5a
+
+Exact-byte 2->1 inputs:
+- Project_Source_History_Superarchive_v0.11.txt
+- Slayers_Natural_Negative_Projection_Refresh_Necessity_Audit_v0.1.txt
+
+Both exact original payloads occur exactly once.
+Physical effect: 25 -> 24 / 25, free1.
+Semantic retirement: none.
+Provenance retirement: none.
+The one slot is reserved exactly for the source-selection audit below.
+
+================================================================
+3. LOCAL V1.5 SOURCE-SELECTION AUDIT
+================================================================
+
+Created Project_Source_Slayers_Natural_Negative_Projection_Refresh_Discovery_Audit_v0.1.txt
+bytes=12489
+sha256=8583ac64d94dd130288b3bb9f5dd9dfeaf03a3d9b25c6df506d0439510112250
+
+result=44 / 44 PASS local.
+
+LOCAL JUDGMENT:
+PASS_PROJECT_SOURCE_SLAYERS_NATURAL_NEGATIVE_PROJECTION_REFRESH_DISCOVERY
+
+LOCAL PROMOTION CANDIDATE:
+PREFERRED_CURRENT_LOOKUP_V1.5_PROJECTION_REFRESH_PROMOTED_PENDING_PROJECT_PERSISTENCE
+
+Reason:
+- v0.4/v1.5 is the complete Project-persisted projection of current bounded natural evidence including Slayers negative evidence for exactly 0-2 / 0-4 / 0-7.
+- v0.3/v1.4 remains historically correct but is one projection generation older and does not include those current-state records.
+- Retrieval v1.5 points to Coverage v0.4 / Manifest v0.4 while retaining Regression v1.2 and immediate predecessor v1.4.
+- no source-role ambiguity requires v1.4 to remain preferred after v1.5 promotion itself becomes Project-persisted.
+
+Promotion strength:
+Project-source retrieval / source-selection / artifact-projection only.
+
+================================================================
+4. UNCHANGED BOUNDARIES
+================================================================
+
+NATURAL_NEGATIVE_SLAYERS_REFERENCE_SCOPE_DISPATCH_FAILURE_CANDIDATE_REPLAYED remains at prior bounded strength.
+No systematic natural dispatch weakness established.
+No Trigger row defect established.
+Trigger v0.1 unchanged.
+Regression v1.2 unchanged / 79 blocks / 1,875 RF.
+Integration v0.11 unchanged.
+No field4/6 rewrite.
+Reference Gate not used.
+No new Trigger row.
+No new Coverage target.
+No runtime Coverage gap discovered.
+No new runtime operation.
+No Schema change.
+No second natural replay started.
+No full 1,875 semantic replay performed.
+No predecessor semantic/provenance retirement.
+PROMOTED_STABLE not inferred.
+
+================================================================
+5. EXPECTED PROJECT TRANSACTION AFTER CHECKPOINT250
+================================================================
+
+History/source-management class:
+REMOVE:
+- Project_Source_History_Superarchive_v0.11.txt
+- Slayers_Natural_Negative_Projection_Refresh_Necessity_Audit_v0.1.txt
+ADD:
+- Project_Source_History_Superarchive_v0.12.txt
+
+Physical effect:
+25 -2 +1 = 24 / 25, free1.
+
+Then ADD:
+- Project_Source_Slayers_Natural_Negative_Projection_Refresh_Discovery_Audit_v0.1.txt
+
+Physical effect:
+24 +1 = 25 / 25, free0.
+
+Checkpoint class separately:
+REMOVE checkpoint_archive_ultravolume_001_249.txt
+ADD checkpoint_archive_ultravolume_001_250.txt
+net0.
+
+DO NOT ADD Trigger_Index_seed_checkpoint_250.txt standalone.
+
+================================================================
+6. NEXT REQUIRED WORK
+================================================================
+
+1. Confirm current/exact History v0.12 + discovery audit + archive001-250.
+2. Confirm History v0.11 and standalone Slayers projection-necessity audit v0.1 absent from current standalone membership.
+3. Confirm v0.4/v1.5 successor set remains directly current.
+4. If persistence passes, adopt:
+   PASS_PROJECT_SOURCE_SLAYERS_NATURAL_NEGATIVE_PROJECTION_REFRESH_DISCOVERY
+   and
+   PREFERRED_CURRENT_LOOKUP_V1.5_PROJECTION_REFRESH_PROMOTED
+   at bounded Project-source discovery / source-selection / artifact-projection strength.
+5. Do not infer PROMOTED_STABLE, predecessor retirement/consolidation, Trigger repair, systematic natural dispatch weakness, or natural literary adequacy/inadequacy.
+6. After promotion persistence, re-run 0-13 necessity against current sources; do not generate work solely because free capacity is zero or predecessor files exist.
+
+REFERENCE GATE: not used.

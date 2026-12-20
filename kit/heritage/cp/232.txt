@@ -1,0 +1,84 @@
+Trigger_Index_seed_checkpoint_232
+
+WORK UNIT:
+v1.2 Project-source discovery/promotion audit + minimal one-slot physical history capacity repair.
+
+WORK-UNIT START / CURRENT ATTACHED PROJECT INVENTORY
+- 25 / 25, free0.
+- complete v1.2 refresh set directly rediscovered:
+  Regression v1.2 / Retrieval v1.2 / Cross v0.13 / Integration v0.11.
+- checkpoint_archive_ultravolume_001_231 directly rediscovered.
+- current fully persisted preferred lookup before this audit remains PREFERRED_CURRENT_LOOKUP_V1.1_PROMOTED_STABLE.
+
+V1.2 DIRECT DISCOVERY
+Regression v1.2:
+- bytes=1266694
+- sha256=ec7ded49e59542006a7546da5d76ec6dbfd30e3e3eb4aea9659d0fa6a14be43c
+- 79 blocks / 1,875 unique RF IDs
+- 1,811 / 1,811 predecessor v1.1 RF identities preserved
+- CIP12=64 = 40 positive +24 negative
+
+Retrieval v1.2:
+- bytes=267664
+- sha256=dfd01f10925a3d721404b3543392883cce4ea97b457bc517991a7a6bc14f9871
+- 61 Trigger /366 fields /80 Coverage /79 Regression /1,875 RF /61 Manifest
+- saved pointer dereference failure=0
+
+Cross v0.13:
+- bytes=5697
+- sha256=4847ff0d2f8ca45a9c84409976bf08d093ca18c319c59802ac059e4a5a42178f
+- 63 /63 PASS
+
+Integration v0.11:
+- bytes=8393
+- sha256=2d20e6952605d3d861fb79d96e7133e530b43ffa745ff36dd335f2c9087e21c9
+- PASS_LOCAL_CIP12_COMPOSITION_DELTA_INTEGRATION
+
+CAPACITY REPAIR
+Selected minimal physical-only repair:
+Project_Source_History_Superarchive_v0.5.txt
+- bytes=458288
+- sha256=674e8273b9f2c6f72dbef06baeae5deb80dd7d7e5897f5b3f2e29f6f0ca35f44
+- exact once embeds History v0.4 + historical v1.0 discovery audit.
+- remove2 + add1 = net -1.
+- 25 /25 ->24 /25, free1.
+- semantic retirement none; provenance retirement none.
+
+DISCOVERY AUDIT
+Created:
+Project_Source_Refreshed_v1.2_Discovery_Audit_v0.1.txt
+- bytes=11927
+- sha256=6e8338ea50d6d0b98a80cc553a9fad061f3fab6fd72dd260d187e44002a67d94
+- 40 /40 PASS
+- PASS_PROJECT_SOURCE_V1.2_REFRESH_DISCOVERY
+- PREFERRED_CURRENT_LOOKUP_V1.2_PROMOTED_PENDING_PROJECT_PERSISTENCE
+
+PERSISTENCE BOUNDARY
+After history repair and adding discovery audit:
+expected 25 /25, free0.
+Checkpoint class: replace archive001-231 with archive001-232; net0.
+Do not add checkpoint_232 standalone.
+
+Until subsequent direct Project-source rediscovery of:
+- History Superarchive v0.5,
+- v1.2 discovery audit,
+- archive001-232,
+- complete v1.2 owner set,
+retain PREFERRED_CURRENT_LOOKUP_V1.1_PROMOTED_STABLE as last fully persisted promotion.
+
+V1.1 PREDECESSORS
+No retirement executed.
+Regression v1.1 / Retrieval v1.1 / Cross v0.12 retained pending separate judgment.
+Integration v0.10 retained.
+
+UNCHANGED
+Trigger / Coverage / Manifest semantics.
+six-column Schema.
+field4/6.
+runtime Coverage state.
+Pass1-12 semantic evidence strengths.
+
+Reference Gate: not used.
+Natural/runtime evidence promotion: none.
+Full 1,875 semantic replay: not run / not claimed.
+Next semantic frontier: blocked until v1.2 promotion persistence cycle is closed.

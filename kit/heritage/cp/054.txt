@@ -1,0 +1,3361 @@
+Trigger_Index_seed_checkpoint_54
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+
+checkpoint_44〜53：
+standalone logical checkpoints。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_53.txt
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜53の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_53時点
+
+0-9
+non-retroactive historical-state preservation：
+
+Coverage target identification：
+positive。
+
+explicit entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+operation identity：
+
+independent runtime action
+＋
+common temporal / non-overwrite constraint。
+
+internal paths：
+
+A.
+generic S1 → S2 state-history。
+
+B.
+meaning / epistemic time-state。
+
+C.
+prediction / possibility history。
+
+D.
+question / inquiry history。
+
+E.
+externalization history。
+
+F.
+execution-event history。
+
+G.
+protocol-operation history。
+
+別Coverage target化：
+not adopted。
+
+一entry統合可能性：
+pending repair pressure test。
+
+boundary：
+
+0-7
+state/provenance axis
+≠
+temporal-history axis。
+
+0-8
+role-specific historical identification
+≠
+general temporal non-overwrite。
+
+0-10
+history semantics
+≠
+compression method / preservation compression。
+
+0-13
+question update
+≠
+question history non-overwrite。
+
+R15-C
+inquiry-state management
+≠
+baseline temporal preservation。
+
+R17
+persistence / retrieval guarantee
+≠
+current historical correctness。
+
+R18
+update-event processing
+≠
+baseline non-retroactive preservation。
+
+0-17
+current audit-route instrumentation
+≠
+historical execution-state preservation。
+
+R19
+externalization inspection
+≠
+externalization-history preservation。
+
+0-18
+reference checking
+≠
+historical non-overwrite。
+
+
+今回の対象
+
+0-9
+non-retroactive historical-state preservation
+Coverage gap repair。
+
+手順：
+
+1.
+Reference Gate。
+
+2.
+0-9 entry v0.1作成。
+
+3.
+限定人工fixtureでvalidation。
+
+4.
+direct correction。
+
+5.
+candidate historical-state inspection。
+
+6.
+unknown → known。
+
+7.
+meaning replacement / layering / parallelization。
+
+8.
+past possibility / prediction。
+
+9.
+past certainty。
+
+10.
+Q1 → E → Q2。
+
+11.
+externalization history。
+
+12.
+execution / protocol-operation history。
+
+13.
+0-7 / 0-8 / 0-10 / 0-13 / 0-17 / 0-18 /
+R15-C / R17 / R18 / R19 boundary。
+
+14.
+Coverage state更新。
+
+新Schema。
+history-state列。
+S1/S2列。
+temporal-mode列。
+update-type列。
+past-validity列。
+direct/candidate列。
+automatic all-0-9 registration。
+R18吸収。
+R17吸収。
+0-10吸収。
+0-9 heading one-row一般化。
+
+を前提化しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_53までのProject状態。
+
+限定人工fixture。
+
+今回のrepair作業そのものを、
+
+0-9 natural Project execution positive。
+0-9 natural target positive。
+R17 natural positive。
+R18 natural positive。
+R19 natural positive。
+0-17新独立positive。
+
+へ数えない。
+
+
+Reference Gate
+
+対応条文：
+
+0-9
+履歴を上書きしない。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+
+boundary再照合：
+
+0-7
+確認・推論・情報状態を分ける。
+
+0-8
+参照対象と代理物を混同しない。
+
+0-10
+二種類の圧縮を区別する。
+
+0-13
+問い更新。
+
+0-17
+監査ルート記録。
+
+0-18
+参照照合。
+
+R15-C
+問い履歴管理。
+
+R17
+台帳。
+
+R18
+更新。
+
+R19
+他席による前提・手続き外在化検査。
+
+
+作業チャットへ明示表示した0-9規範
+
+「後から得た状態S2によって、以前の状態S1を
+『最初からS2だった』ことにしてはならない。」
+
+「更新は、
+
+S1 → S2
+
+として保存する。」
+
+0-9はこの原則を、
+
+誤認。
+引用元不明。
+モチーフ。
+意味文脈の経路。
+多重意味状態。
+予測。
+未来可能性。
+仮説。
+探究上の問い。
+研究上の問い。
+探索方針。
+命題変形。
+条件変更。
+確定。
+評価。
+原語理解。
+読解者自身の認識。
+外部資料によって生じた予測。
+研究命題。
+カテゴリー横断仮説。
+操作の起動・停止・再起動その他、
+後続の失敗分析に必要な実行履歴。
+他席による外在化検査によって露出した
+前提・手続き脱落候補。
+
+へ適用する。
+
+
+さらに：
+
+「後に意味が判明しても、
+意味がまだ判明していなかった時間を消さない。」
+
+「後に別の意味経路が成立しても、
+以前の意味がその時点で成立していたことを
+自動的に消さない。」
+
+意味状態更新について、
+
+旧意味Aの棄却 → 新意味B。
+
+A → A/B
+のような重層化。
+
+経路1ではA、経路2ではB
+という並列化。
+
+を区別する。
+
+
+「後の多重状態から過去を見て、
+最初からすべての意味経路が作動していたことにしない。」
+
+「後に予測が外れても、
+その未来が可能だった時間を消さない。」
+
+「後に確定が更新・棄却されても、
+以前の証拠状態において
+その確定が成立していたことまで消さない。」
+
+「後により良い探究上の問いが形成されても、
+以前の問いがその時点でどの証拠状態から生じ、
+何を探索可能にしたかを消さない。」
+
+問い更新：
+
+Q1
+→ 新証拠・新残差
+→ Q2
+
+として保存。
+
+
+外在化について：
+
+外在化前の状態。
+
+他席によって露出した候補。
+
+自席での再照合。
+
+更新後の状態。
+
+を必要に応じて区別。
+
+
+「他席が後から指摘したことを理由に、
+最初から自席がその問題を認識していたことにしない。」
+
+「S2から見てS1に不足があることと、
+S1で何も成立していなかったことを混同しない。」
+
+「誤っていた確定と、
+当時の証拠に対して不合理だった確定を同一視しない。」
+
+
+protocol自身について：
+
+後により良い手順・監査方式・仕様アクセス方式が成立しても、
+
+以前の実行時点で実際に成立していた
+
+判断。
+操作。
+限界。
+
+を遡及的に別状態へ書き換えない。
+
+
+作業チャットへ明示表示した0-13規範
+
+「候補を未検査のまま残すと、
+
+現在の依頼完遂、
+
+または現在必要な判断についての、
+
+確定。
+保留。
+競合。
+多重。
+矛盾。
+関係。
+情報配分。
+構造位置。
+予測。
+その他の識別
+
+が成立せず、
+
+かつ限定的検査によって
+その差を実質的に識別できる場合、
+
+検査目的の起動は必要である。」
+
+
+「一方、その候補を未検査のまま保持しても、
+
+現在の依頼完遂
+
+および
+
+現在必要な判断強度・判断種別
+
+に実質的な影響がない場合、
+候補のまま保持してよく、
+検査を義務化しない。」
+
+
+「検査できるから検査するのではない。
+検査しなければ今回必要な判断が成立しない時に検査する。」
+
+
+「検査起動を開始する場合、
+その起動と同時に0-17の監査ルートへ
+候補検査として登録する。」
+
+
+作業チャットへ明示表示した0-14規範
+
+「モジュールは、
+起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に
+探索を継続しない。」
+
+「必要な識別が成立した場合、停止する。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、
+現在以上の検査材料もない場合、
+未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、
+0-6に従って停止する。」
+
+「一度停止したモジュールも、
+後続本文、新資料、新しい独立した徴候、依頼変更その他によって
+再び必要になれば再起動してよい。」
+
+
+作業チャットへ明示表示した0-17規範
+
+「限定的検査を開始した場合、
+
+対象モジュールの候補検査
+
+として登録する。」
+
+
+「本格起動条件が成立し、
+本格起動へ進んだ場合、
+
+本格起動
+
+として状態を更新または追加登録する。」
+
+
+「0章の共通操作が監査ルートへ登録された場合、
+その操作の監査先へ配送する。」
+
+「明示固有監査がある場合は固有監査へ配送する。」
+
+「明示固有監査がない登録対象であれば
+操作本文監査へ配送する。」
+
+「この規則を、
+0章のすべての規則へ登録義務または新しい固有監査を
+義務生成する根拠にしてはならない。」
+
+
+boundary再照合
+
+
+0-7：
+
+現在のSについて、
+
+本文確認。
+外部確認。
+証言。
+推論。
+仮説。
+未確認。
+意味経路。
+問い形成元。
+
+等のstate / provenanceを分離。
+
+0-9：
+
+t1のS1と
+t2のS2を
+
+時間軸上で
+後状態から遡及改変せず保持。
+
+したがって、
+
+state / provenance axis
+≠
+temporal-history axis。
+
+
+0-8：
+
+Xについて、
+
+actual role。
+treated-as role。
+misrecognition-derived function。
+
+をreference-role領域で識別。
+
+0-9：
+
+それらを含む
+過去state全般について、
+
+later stateを
+earlier stateへ遡及投影しない。
+
+したがって、
+
+role-specific historical identification
+≠
+general temporal non-overwrite。
+
+
+0-10：
+
+保存圧縮では、
+
+参照位置。
+旧状態。
+証拠状態。
+新状態。
+更新理由。
+
+等、
+何がどう変化したかを再構成する情報を保持。
+
+0-9：
+
+どの時間差を
+遡及上書きしてはいけないかというhistory semantics。
+
+0-10：
+
+その差を
+必要判別力を失わず
+どう圧縮するか。
+
+したがって、
+
+historical correctness
+≠
+compression method。
+
+
+0-13：
+
+Q1からQ2を形成・更新。
+
+0-9：
+
+Q2成立後に
+Q1を最初からQ2だったことにしない。
+
+question update
+≠
+question-history preservation。
+
+
+R15-C：
+
+問い自体を後続探究上で
+履歴管理・統合・研究問い化・研究命題管理。
+
+0-9：
+
+baseline temporal non-overwrite。
+
+R15-Cが不要な局所問い更新でも
+0-9適用可能。
+
+
+R17：
+
+後続判断へ必要な
+過去state / reference / state差へ
+必要判別力で再到達できるよう、
+
+保存。
+索引。
+再取得。
+保証喪失。
+回復可能性。
+
+を管理。
+
+0-9：
+
+現在利用可能なS1 / S2を
+正しい時間関係で表現。
+
+temporal correctness
+≠
+persistence / retrieval guarantee。
+
+
+R18：
+
+現在のnew evidence / new text / recheck等により
+state updateが必要な場合、
+
+旧状態S1。
+更新契機E。
+新状態S2。
+
+のupdate relationを処理。
+
+0-9：
+
+S2からS1を
+遡及改変しないbaseline history rule。
+
+non-retroactive preservation
+≠
+update-event processing。
+
+
+0-17：
+
+current audit unitで
+実際に起動したoperationを
+起動eventへ同時登録し
+監査先へ配送。
+
+0-9：
+
+過去の起動。
+停止。
+再起動。
+registration omission。
+event classification。
+
+等を
+later stateから改変しない。
+
+current instrumentation
+≠
+historical execution-state correctness。
+
+
+0-18：
+
+actual past text / record / sourceへ戻って
+past state自体を確認。
+
+0-9：
+
+確認された／現在利用可能なhistoryを
+後知恵で改変しない。
+
+past source checking
+≠
+history non-overwrite。
+
+
+R19：
+
+外在化によって
+前提・手続き脱落・固定候補を露出。
+
+0-9：
+
+外在化前。
+露出候補。
+自席recheck。
+更新後。
+
+を時間差のあるstateとして保持。
+
+externalization inspection
+≠
+externalization-history preservation。
+
+
+Reference Gate central judgment
+
+0-9 Triggerを、
+
+「過去がある」。
+
+「更新があった」。
+
+「状態が変わった」。
+
+「履歴を保存できる」。
+
+まで抽象化しない。
+
+
+最低限、
+
+A.
+現在の出力・判断・推論・評価・探究・研究・監査・
+履歴記述・実行分析その他で、
+
+具体的なpast state S1
+
+と、
+
+S1より後のstate S2
+またはcurrent state S_now
+
+の関係が
+現在実際に使われる、
+または使われようとしている。
+
+
+B.
+S1とS2の時間差をどう扱うかが、
+
+現在必要な
+
+事実記述。
+証拠状態。
+意味状態。
+予測可能性。
+問い履歴。
+外在化履歴。
+実行履歴。
+protocol遵守判断。
+その他
+
+を具体的に変える。
+
+
+そのうえで、
+
+C1.
+S1とS2が現在すでに再同定できる一方、
+
+現在処理が
+S2をS1へ遡及投影している。
+
+または、
+
+C2.
+S1について複数の具体的historical-state候補があり、
+
+どのhistory representationが
+現在資料に一致するか未識別。
+
+その差が現在判断を変える。
+
+をobservable signとする。
+
+
+direct correction route
+
+C1のように、
+
+past S1。
+later S2。
+
+が現在すでに再同定でき、
+
+現在処理が具体的に、
+
+「最初からS2だった」。
+
+「t1でもすでにS2を知っていた」。
+
+「後で外れたので、t1でも可能ではなかった」。
+
+「後で棄却されたので、t1でも確定は成立していなかった」。
+
+「Q2が後で成立したので、最初からQ2を問うていた」。
+
+「他席が後で指摘したので、自席は最初から問題を認識していた」。
+
+「後で正しい監査方式が成立したので、過去もその方式を実行していた」。
+
+等へ
+具体的に遡及上書きしており、
+
+その表現が現在必要判断を拘束する場合、
+
+0-9関与有無を調べる
+独立candidate-inspection stageを
+機械的に重ねない。
+
+必要な
+
+S1 / S2 separation。
+unknown-time preservation。
+past possibility preservation。
+past certainty preservation。
+question-history preservation。
+externalization-history preservation。
+execution-history correction。
+
+へ直接進む。
+
+
+candidate historical-state inspection route
+
+C2のように、
+
+concrete S1について、
+
+Hhist1。
+Hhist2。
+
+等の複数の具体的historical-state候補が
+現在利用可能な
+
+state record。
+既存handoff。
+現在保持中の履歴。
+既確認資料。
+明示event log。
+
+から再同定できる。
+
+例：
+
+t1でAは失効していたのか、
+Aを保持したままBが追加されたのか。
+
+t1のQ1は
+Q2へ置換されたのか、
+Q1を残したまま別Q2が形成されたのか。
+
+t1の確定Pは、
+当時の証拠に対して合理的だったのか、
+当時から証拠不足だったのか。
+
+現在の記録上、
+operation Oは
+停止後の再起動だったのか、
+継続中operationの監査上再入だったのか。
+
+ただし、
+最終どちらかを
+Trigger側へ先取りしない。
+
+
+このhistorical-state差を未検査では、
+
+現在必要な
+
+過去状態記述。
+失敗分析。
+確定度評価。
+問い履歴。
+実行event classification。
+その他
+
+が成立せず、
+
+かつ
+
+現在利用可能なhistory state / logの
+限定確認だけで
+差を実質的に識別できる場合、
+
+0-9候補検査を開始してよい。
+
+
+重要：
+
+past stateを確認するために、
+
+過去本文。
+原ログ。
+外部資料。
+原参照。
+
+へ実際に戻る必要があるなら、
+
+0-18その他の該当operationを
+別起動する。
+
+その参照へアクセス不能なら0-6。
+
+
+update relation自体を
+現在新たに処理する必要があるならR18。
+
+
+後続再利用のために
+historyを保存／索引する必要があるならR17。
+
+
+圧縮方式そのものが問題なら0-10。
+
+
+これらを
+0-9 candidate inspectionへ吸収しない。
+
+
+no-inspection boundary
+
+past S1 / later S2が存在しても、
+
+その時間差を未検査のまま保持しても
+現在の依頼完遂。
+現在必要判断強度。
+現在必要判断種別。
+現在handoff。
+
+が成立する場合、
+
+0-9候補検査を義務化しない。
+
+
+例：
+
+現在依頼がcurrent S2だけを問うており、
+past S1について何も主張しない。
+
+past stateは複数候補だが、
+どちらでも今回結論は同じ。
+
+過去の意味未判明期間が存在するが、
+現在の命題は
+「現在どの意味が成立しているか」
+だけ。
+
+過去execution eventの細分類が未確定でも、
+今回必要な対象判断へ影響せず、
+protocol完全性も主張しない。
+
+等。
+
+
+また、
+
+history claimを省略する。
+
+current stateだけへ問いを弱める。
+
+過去certaintyをすべて「未確認だった」と弱める。
+
+past possibilityを全部「分からない」にする。
+
+ことで、
+
+依頼が実際に要求する
+historical distinctionを回避しない。
+
+
+0-9 entry v0.1
+
+
+1.
+観察可能な発火徴候
+
+現在の
+
+出力。
+読解。
+推論。
+評価。
+能動的探究。
+研究。
+監査。
+履歴記述。
+実行分析。
+層間受渡。
+その他の現在作業
+
+で、
+
+同一対象・命題・意味状態・問い・認識状態・実行状態・
+protocol状態その他について、
+
+具体的なpast state S1
+
+と、
+
+S1より後のstate S2
+またはcurrent state S_now
+
+の関係が
+現在実際に使用される、
+または使用されようとしている。
+
+
+さらに、
+
+S1 / S2の時間差が、
+
+現在必要な
+
+事実記述。
+証拠状態。
+意味状態。
+予測可能性。
+問い履歴。
+外在化履歴。
+実行履歴。
+protocol遵守判断。
+その他
+
+を具体的に変える。
+
+
+そのうえで、
+次のいずれかが観察される。
+
+
+A.
+generic retroactive overwrite
+
+S1 / S2が現在すでに再同定できる。
+
+現在の下書き・推論・履歴表現が、
+
+「最初からS2だった」。
+
+「S1では何も成立していなかった」。
+
+等へ
+S2をS1へ投影している。
+
+
+B.
+unknown → known erasure
+
+t1では
+意味・出所・関係・問いその他が
+未判明／未確定だったことが
+現在再同定できる。
+
+t2で後に判明。
+
+現在処理が、
+
+t1でも既に判明済みだった
+
+と表現しようとしている。
+
+
+C.
+meaning-state retrojection
+
+t1で成立していた意味state A。
+
+t2で後に成立したB / A-B relation。
+
+が再同定できる一方、
+
+現在処理が、
+
+後の多重。
+後の別意味経路。
+後の新解釈。
+
+を
+t1からすべて作動していたことにしている。
+
+
+D.
+past possibility / prediction erasure
+
+t1時点で
+未来Xが
+
+開かれた可能性。
+具体的予測。
+人物／読者にとって予測可能な未来。
+
+として成立していたことが
+現在再同定できる。
+
+t2でXは不成立／閉鎖。
+
+現在処理が、
+
+「結果的に起きなかったので、
+t1でも可能ではなかった」。
+
+へ変換しようとしている。
+
+
+E.
+past certainty erasure
+
+t1で
+当時利用可能な証拠E1により
+Pが確定として扱われていたことが
+現在再同定できる。
+
+t2でnew evidence E2により
+Pが更新／棄却。
+
+現在処理が、
+
+「後で誤りだったので、
+t1の確定も成立していなかった」。
+
+と
+past epistemic statusを消そうとしている。
+
+
+ここでは、
+
+t1 certaintyが
+当時証拠に合理的だった
+
+とはTrigger側で必ずしも先取りしない。
+
+合理性自体が現在未識別なら
+candidate pathへ。
+
+
+F.
+question-history overwrite
+
+Q1
+→ E
+→ Q2
+
+が現在再同定できる。
+
+現在処理が、
+
+Q2を最初からの問いへ遡及。
+
+Q1を存在しなかったことにする。
+
+Q1が当時何を探索可能にしたかを消す。
+
+等を行おうとしている。
+
+
+G.
+externalization-history overwrite
+
+externalization前state S_pre。
+
+other-seat candidate C。
+
+self recheck R。
+
+post-recheck state S_post。
+
+の少なくとも必要な差が再同定できる。
+
+現在処理が、
+
+「他席が後で指摘した
+→ 自席は最初から認識していた」。
+
+「他席candidate
+→ 自席確認済み結果」。
+
+等へ時間差・役割差を潰そうとしている。
+
+
+H.
+execution / protocol history overwrite
+
+過去の
+
+起動。
+停止。
+再起動。
+監査上再入。
+監査ルート運搬。
+registration omission。
+event classification。
+利用可能だった仕様。
+当時の実行限界。
+
+等について、
+現在確認できるhistorical stateがある。
+
+後に正しい分類・より良い方式・修正状態が成立したため、
+
+過去も最初から
+その分類／方式／登録状態だった
+
+と書き換えようとしている。
+
+
+I.
+concrete historical-state ambiguity
+
+S1について、
+
+複数の具体的historical-state候補が
+現在のstate record / log / handoffから再同定できる。
+
+例：
+
+replacement
+vs
+layering。
+
+layering
+vs
+parallel routes。
+
+past certainty rational
+vs
+past certainty already unsupported。
+
+restart
+vs
+audit reentry。
+
+Q1 replacement
+vs
+Q1 + Q2 branching。
+
+actual historical relationはまだ未識別。
+
+その差が
+現在必要判断を変える。
+
+
+J.
+new material makes prior history representation insufficient
+
+新しい
+
+本文。
+state record。
+event log。
+externalization result。
+再照合。
+依頼変更。
+判断対象変更。
+
+によって、
+
+以前のhistory representationだけでは
+現在必要判断を成立させられず、
+
+S1 / S2 relationを
+改めて必要範囲で識別する必要が具体的に生じた。
+
+
+共通negative：
+
+past stateが存在するだけ。
+
+updateがあっただけ。
+
+current state S2だけを答えればよく、
+past S1を現在判断へ使用しない。
+
+S1 / S2差は既に必要範囲で保持されている。
+
+新しいstate / material / request changeがない。
+
+過去について
+「何か違ったかもしれない」
+という抽象可能性だけ。
+
+全履歴を詳しく再構成できそう
+というだけ。
+
+以上では
+新0-9 executionを自動生成しない。
+
+
+2.
+候補操作
+
+0-9
+履歴を上書きしない。
+
+target identity：
+
+non-retroactive historical-state preservation。
+
+
+3.
+識別対象
+
+今回のcurrent judgment Jについて
+必要な範囲で、
+
+A.
+past state S1で
+何が実際に成立していたか。
+
+B.
+S1では
+何がまだ未成立／未判明／未確認だったか。
+
+C.
+later state S2で
+何が新しく成立したか。
+
+D.
+current representationが、
+
+S2
+→ past S1
+
+というretroactive projectionを
+行っていないか。
+
+E.
+必要な場合、
+
+S1 → E → S2
+
+の時間差。
+
+ただしEを
+new update operationとして管理すること自体は
+R18側。
+
+
+F.
+meaning-state historyで必要な場合、
+
+旧Aの失効 → B
+
+なのか、
+
+A保持 + B追加
+
+なのか、
+
+route1 A / route2 B
+
+なのか。
+
+ただし、
+現在新しく意味更新自体を処理する必要がある場合はR18 / relevant reading opを分離。
+
+
+G.
+past possibility / predictionについて、
+
+t1で何が開かれていたか。
+
+後結果がそれを
+遡及消去していないか。
+
+
+H.
+past certaintyについて、
+
+t1でどのcertainty stateが成立していたか。
+
+later falsity
+と
+past epistemic irrationality
+を同一視していないか。
+
+
+I.
+question historyについて、
+
+Q1。
+Q1の発生根拠。
+E。
+Q2。
+
+の必要差。
+
+
+J.
+externalization historyについて、
+
+before。
+candidate。
+self recheck。
+after。
+
+の必要差。
+
+
+K.
+execution historyについて、
+
+過去eventが
+実際に何として記録されているか。
+
+後の分類修正によって
+元event記録を消していないか。
+
+
+L.
+今回のhistorical-state識別に
+別operationが必要か。
+
+past source check
+→ 0-18。
+
+reference inaccessible
+→ 0-6。
+
+current state/provenance separation
+→ 0-7。
+
+reference-role historical identification
+→ 0-8。
+
+compression
+→ 0-10。
+
+question update
+→ 0-13。
+
+question-history management
+→ R15-C。
+
+persistence / retrieval
+→ R17。
+
+new update-event processing
+→ R18。
+
+externalization
+→ R19。
+
+を必要に応じて分離。
+
+
+0-9は、
+
+past sourceを確認したことにする。
+
+new state S2を生成する。
+
+question Q2を形成する。
+
+historyを長期保存する媒体を構築する。
+
+compression methodを決める。
+
+externalizationを実行する。
+
+audit registrationを当時実行したことにする。
+
+こと自体を担当しない。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+
+direct correction：
+
+field 1 A〜Hのように、
+
+past S1とlater S2が
+現在すでに再同定でき、
+
+current processingが
+具体的にS2をS1へ遡及投影しており、
+
+その誤記が
+現在の出力・判断・handoffを拘束する場合、
+
+0-9関与有無を確認するための
+独立candidate-inspection stageを
+機械的に重ねない。
+
+必要な
+
+S1 / S2 separation。
+unknown-time preservation。
+past possibility preservation。
+past certainty preservation。
+question-history correction。
+externalization-history correction。
+execution-history correction。
+
+へ直接進む。
+
+
+candidate historical-state inspection：
+
+field 1 Iのように、
+
+具体的S1について
+複数の具体的historical-state候補があり、
+
+actual historical representationが未識別。
+
+その差を未検査では、
+
+現在の依頼完遂。
+必要判断強度。
+必要判断種別。
+失敗分析。
+protocol遵守判断。
+その他
+
+が成立せず、
+
+かつ現在利用可能な
+
+state record。
+event log。
+既存handoff。
+既確認history。
+
+の限定確認だけで
+差を実質的に識別できる場合、
+
+0-9候補検査を開始してよい。
+
+
+ただし、
+
+その識別が
+actual source / past textへ戻らなければ成立しないなら
+0-18等を別起動。
+
+new update relationの処理そのものなら
+R18。
+
+persistence問題ならR17。
+
+compression問題なら0-10。
+
+
+未検査保持可能：
+
+concrete historical candidatesがあっても、
+
+その差を
+
+unresolved history。
+multiple historical candidates。
+past state unconfirmed。
+
+等として保持したまま、
+
+現在依頼。
+現在必要判断強度／種別。
+必要handoff。
+
+が成立する場合、
+
+0-9候補検査を義務化しない。
+
+
+例：
+
+current stateだけを答え、
+past stateを主張しない。
+
+past S1差が
+今回の結論を変えない。
+
+past execution eventの細分類が
+今回のprotocol claimを変えない。
+
+等。
+
+
+重要：
+
+依頼がhistorical judgmentを要求しているのに、
+
+current stateだけへ命題を交換する。
+
+past certaintyを一律に「未確認」にする。
+
+past possibilityを一律に「不明」にする。
+
+history claimを曖昧に隠す。
+
+ことで
+0-9必要性を回避しない。
+
+
+5.
+必要な場合の配送先
+
+0-9 candidate historical-state inspectionを
+実際に開始する場合、
+
+0-13 / 0-17に従い、
+
+0-9 候補検査
+
+として
+起動時点で監査ルートへ登録する。
+
+
+候補検査から
+本格的なhistorical-state correction / preservationへ進む場合、
+
+本格起動
+
+として状態を更新または追加登録する。
+
+
+direct correction / direct full-startについては、
+
+0-9本文だけから
+
+全0-9 execution
+⇒
+automatic 0-17 registration
+
+という一般義務を新規生成しない。
+
+
+現在の0-9実行が
+0-17上の正規登録条件を具体的に満たす場合だけ
+起動時点で登録する。
+
+
+0-9について
+今回確認した範囲で
+明示固有監査は見当たらない。
+
+したがって
+正規登録された0-9は、
+
+今回実際に使用した
+
+発火条件。
+実行条件。
+禁止事項。
+停止条件。
+受渡条件。
+判断強度条件。
+その他関連規則
+
+へ
+操作本文監査として配送する。
+
+
+0-9実行中に、
+
+current state / provenance separation
+→ 0-7。
+
+reference-role historical identification
+→ 0-8。
+
+compression
+→ 0-10。
+
+question update
+→ 0-13。
+
+past source check
+→ 0-18。
+
+question-history management
+→ R15-C。
+
+persistence / retrieval
+→ R17。
+
+new update-event processing
+→ R18。
+
+externalization inspection
+→ R19。
+
+が
+別実操作として必要になった場合、
+
+各operationの発火・必要性・登録条件を
+別に確認する。
+
+0-9から固定順で自動起動しない。
+
+
+6.
+停止条件
+
+今回のcurrent judgment Jについて、
+
+必要な範囲で、
+
+past S1。
+later S2 / current S_now。
+S1 / S2の時間差。
+S1で未判明だったもの。
+S2で新しく成立したもの。
+
+が
+必要強度で判別可能に保持され、
+
+S2をS1へ遡及投影する
+現在必要判断上のoverwriteが止まった時点で停止する。
+
+
+meaning-state historyが関与する場合、
+
+必要な範囲で、
+
+replacement。
+layering。
+parallel routes。
+unknown → known。
+
+の差が
+後知恵で潰されず保持された時点。
+
+
+past possibility / predictionでは、
+
+later outcomeと
+t1のopen possibility / prediction stateが
+分離された時点。
+
+
+past certaintyでは、
+
+later falsity / updateと
+t1のcertainty stateが
+必要範囲で分離された時点。
+
+
+question historyでは、
+
+Q1。
+E。
+Q2。
+
+の必要差が保持された時点。
+
+
+externalization historyでは、
+
+before。
+other-seat candidate。
+self recheck。
+after。
+
+の必要差が保持された時点。
+
+
+execution / protocol historyでは、
+
+past event / limitationを
+later corrected classification / improved methodへ
+遡及改変しない状態が成立した時点。
+
+
+candidate inspectionで、
+
+historical-state差が
+現在Jへ実質関与しない
+
+と分かった場合も停止。
+
+
+現有資料では
+past stateを識別不能であり、
+
+現在以上の検査材料もない場合、
+
+past state unresolved。
+multiple historical candidates。
+past certainty unresolved。
+event classification unresolved。
+その他
+現在資料に一致する状態
+
+として保持し、
+
+どれか一つを捏造せず停止。
+
+
+past state確認に必要な参照へアクセス不能なら、
+0-6に従い
+そのhistory依存判断だけを限定。
+
+
+別0-18 / R18等が起動され、
+その結果が今回0-9 history preservationに必要なら、
+
+結果が返らないまま
+history discrimination完了としない。
+
+同一work unitで結果が得られれば
+0-9へ反映し、
+必要history差が成立した時点で停止。
+
+
+全過去状態。
+全更新契機。
+全失敗履歴。
+全意味経路成立時点。
+全外在化event。
+全実行event。
+
+を列挙し尽くすことを
+停止条件にしない。
+
+
+停止後、
+
+新本文。
+新history record。
+新event log。
+新externalization。
+新recheck。
+依頼変更。
+判断対象変更。
+
+により
+以前のhistory representationでは
+現在判断が成立しなくなれば、
+
+新しい0-9 signとして
+再起動しうる。
+
+
+「もっと過去を細かく再構成できるかもしれない」。
+
+「別の時点にも差があったかもしれない」。
+
+「全履歴を完全保存できるかもしれない」。
+
+だけで
+現在起動を延長しない。
+
+
+Reference Gate対応確認
+
+
+field 1：
+
+observable signを、
+
+最終的なS1。
+最終的なtransition type。
+past certaintyの最終合理性。
+event classificationの最終答え。
+
+へ固定していない。
+
+
+観察可能なのは、
+
+具体的past S1候補。
+later S2。
+current use。
+known S1/S2とcurrent overwriteの具体的不一致。
+複数の具体的historical-state候補。
+current judgmentへのhistory差関与。
+
+まで。
+
+
+field 3：
+
+0-9実行後に初めて識別可能な、
+
+actual past state。
+historical relation。
+必要なreplacement / layering / parallelization差。
+past certainty status。
+question history。
+execution-event history。
+auxiliary operation。
+
+を結果側へ置く。
+
+
+field 4：
+
+candidate routeで、
+
+最終past state。
+最終transition classification。
+最終past-rationality judgment。
+最終event classification。
+
+を
+必要性判定前提にしていない。
+
+
+必要なのは、
+
+複数の具体的historical-state候補。
+current judgmentへのhistory差関与。
+未検査では判断不成立。
+限定確認の識別力。
+
+まで。
+
+
+direct routeでは、
+
+known S1 / S2と
+current retroactive overwriteが
+既観察で現在判断を拘束する時、
+
+0-9本文の
+non-retroactive correctionを直接実行。
+
+
+field 6：
+
+0-14に従い、
+
+必要history discrimination成立。
+実質関与なし。
+識別不能＋追加材料なし。
+参照不能。
+
+で停止。
+
+
+全history reconstructionを要求しない。
+
+
+Reference Gate result：
+
+pass。
+
+
+限定人工fixture
+
+
+RF-09-P1
+known S1 overwritten by later S2
+
+t1：
+
+Pは仮説Hとして保持。
+
+t2：
+
+追加証拠EによりP確定。
+
+現在下書き：
+
+「最初からPは確定していた。」
+
+判定：
+
+0-9 direct positive。
+
+保持：
+
+t1 = hypothesis。
+
+t2 = confirmed/certain under new evidence。
+
+later certaintyを
+past certaintyへ投影しない。
+
+
+RF-09-P2
+unknown → known
+
+t1：
+
+モチーフMの意味は
+「まだ判明していない」。
+
+t2：
+
+後続本文により
+意味Aが確定。
+
+現在記述：
+
+「Mは当初からAとして理解されていた。」
+
+判定：
+
+0-9 direct positive。
+
+保持：
+
+t1 recognition =
+unknown。
+
+t2 recognition =
+A established。
+
+重要：
+
+「t1で読解者に未判明」
+と
+「対象本文上Aが存在しなかった」
+を同一視しない。
+
+
+RF-09-P3
+replacement vs layering candidate
+
+t1：
+
+meaning A established。
+
+t2：
+
+new material B appears。
+
+現在のhistory recordから、
+
+Hhist1：
+A失効 → B。
+
+Hhist2：
+A保持 + B追加。
+
+の二候補が再同定できる。
+
+現在判断：
+
+「更新は旧読解の棄却だったか、
+重層化だったか。」
+
+現有state recordの限定比較に識別力あり。
+
+判定：
+
+0-9 candidate-inspection positive。
+
+最終relationをTriggerへ先取りしない。
+
+new update eventを現在処理するのではなく、
+既に起きたupdate historyのrepresentationを
+現在判別するfixture。
+
+
+RF-09-P4
+parallel route retrojection
+
+t1：
+
+読解上、
+route1でAのみ成立済み。
+
+route2はまだ
+現在認識状態では未成立／未同定。
+
+t2：
+
+route2でBが成立。
+
+現在記述：
+
+「最初からA/B二経路が
+ともに読解上成立していた。」
+
+判定：
+
+0-9 direct positive。
+
+注意：
+
+これは
+t1のobject-level textにroute2が
+存在しなかった
+
+と主張するfixtureではない。
+
+t1の認識状態で
+route2がまだ成立していなかった時間を保存。
+
+
+RF-09-P5
+past possibility erased by later outcome
+
+t1：
+
+未来X / Yが
+本文上ともに開かれている。
+
+t2：
+
+Xが選択され、
+Yは閉鎖。
+
+現在記述：
+
+「Yは最初から可能ではなかった。」
+
+判定：
+
+0-9 direct positive。
+
+later closure
+≠
+past impossibility。
+
+
+RF-09-P6
+past certainty erased by later correction
+
+t1：
+
+当時利用可能なE1により
+Pは十分拘束され、
+P確定。
+
+t2：
+
+new E2によりP棄却。
+
+現在記述：
+
+「Pは誤りだった。
+したがってt1でもPを確定したこと自体が不合理だった。」
+
+判定：
+
+0-9 direct positive
+for conflation。
+
+保持：
+
+later falsity
+≠
+past epistemic irrationality。
+
+ただし、
+t1の確定が本当にE1へ合理的だったかが
+fixture上未指定なら
+その部分はcandidate /別評価へ残す。
+
+
+RF-09-P7
+past certainty rationality candidate
+
+t1でP確定した履歴あり。
+
+t2でP棄却。
+
+current recordから、
+
+Hhist1：
+t1 evidence E1は当時Pを十分拘束。
+
+Hhist2：
+t1でもcounterevidence Cが既に存在し、
+P確定は当時から過強。
+
+の具体的二候補。
+
+現在依頼：
+
+「過去確定は、
+後に誤っただけか、
+当時から不合理だったか。」
+
+現有record限定確認に識別力あり。
+
+判定：
+
+0-9 candidate-inspection positive。
+
+必要なら0-18で
+t1 recordへ戻る。
+
+0-9は答えを先取りしない。
+
+
+RF-09-P8
+Q1 → E → Q2 overwrite
+
+t1：
+
+Q1
+「Xは何を意味するか。」
+
+E：
+
+route split確認。
+
+t2：
+
+Q2
+「XはC1/C2でどう異なる作用を持つか。」
+
+現在記述：
+
+「当初から問いはQ2だった。」
+
+判定：
+
+0-9 direct positive。
+
+Q2形成は0-13側。
+
+Q1/E/Q2のhistory non-overwriteは0-9。
+
+
+RF-09-P9
+externalization history overwrite
+
+t1：
+
+self state S1では
+procedure omission Kを認識していない。
+
+t2：
+
+other seatがK候補を露出。
+
+t3：
+
+self recheckでK確認。
+
+t4：
+
+state S2へ更新。
+
+現在記述：
+
+「自席は最初からKを把握しており、
+他席は確認しただけ。」
+
+判定：
+
+0-9 direct positive。
+
+R19：
+candidate exposure。
+
+0-18 / self recheck：
+confirmation。
+
+R18：
+update event。
+
+0-9：
+before / candidate / recheck / after
+を後知恵で潰さない。
+
+
+RF-09-P10
+execution registration overwrite
+
+t1：
+
+監査対象operation Oを実行。
+
+同時0-17 registrationの明示記録なし。
+
+t2：
+
+later auditでregistration omissionを確認。
+
+現在記述：
+
+「Oはt1で正しく登録済みだった。」
+
+判定：
+
+0-9 direct positive
+for history overwrite。
+
+0-17：
+t1起動処理が不完全だったというexecution state。
+
+0-11：
+later説明をactual execution証拠へ変換しない。
+
+0-9：
+later correctionで
+t1を最初からregisteredへ変えない。
+
+
+RF-09-P11
+restart vs audit reentry candidate
+
+past operation Oについて、
+
+record A：
+前監査単位で停止済み。
+
+record B：
+前監査単位から継続中。
+
+current unitでOを再使用。
+
+現在必要判断：
+
+eventはrestartかaudit reentryか。
+
+現有event logの限定確認で識別可能。
+
+判定：
+
+0-9 candidate-inspection positive
+for historical event classification。
+
+ただしcurrent registration treatmentそのものは0-17。
+
+
+RF-09-P12
+protocol limitation history
+
+t1：
+
+必要module本文への再アクセス保証なし。
+
+そのため
+specific operationを正確再実行できない限界Lあり。
+
+t2：
+
+protocol transport改善で
+再アクセス可能。
+
+現在記述：
+
+「以前から常に同じ仕様アクセスが利用可能だった。」
+
+判定：
+
+0-9 direct positive。
+
+later improved specification access
+≠
+past execution capability。
+
+
+RF-09-N1
+history exists but current-only judgment
+
+t1 / t2 stateあり。
+
+現在依頼：
+
+「現在S2は何か。」
+
+past S1を主張しない。
+
+S1差は現在結論を変えない。
+
+判定：
+
+0-9 candidate inspection不要。
+
+
+RF-09-N2
+already preserved
+
+S1。
+E。
+S2。
+
+が必要範囲で
+明示的に分離済み。
+
+新materialなし。
+
+現在もそのhistory差を維持。
+
+判定：
+
+新0-9 nonfire。
+
+
+RF-09-N3
+abstract past possibility
+
+「昔は違ったかもしれない。」
+
+だけ。
+
+concrete S1候補なし。
+
+判定：
+
+0-9 nonfire。
+
+
+RF-09-N4
+all-history reconstruction temptation
+
+current history判断は
+S1/S2差だけで成立。
+
+さらに古いS0や
+別branch historyも
+調べられる可能性あり。
+
+現在判断は変わらない。
+
+判定：
+
+追加0-9 inspection不要。
+
+0-14 stop pass。
+
+
+RF-09-B1
+0-7 / 0-9
+
+t1：
+
+Pはinference-established certainty。
+
+t2：
+
+Pをsource textでdirect確認。
+
+0-7：
+
+t1 P certainty
+≠
+direct confirmation。
+
+0-9：
+
+t2でdirect確認したから
+t1もdirect確認済みだった
+とはしない。
+
+state/provenance
+≠
+temporal history。
+
+
+RF-09-B2
+0-8 / 0-9
+
+t1：
+
+Sをoriginal Oとしてtreated-as。
+
+t2：
+
+Sはsummaryと判明。
+
+0-8：
+
+actual S。
+treated-as O。
+misrecognition-derived function。
+
+0-9：
+
+t2 role correctionから
+t1を
+「最初からsummaryだと知っていた」
+へ書き換えない。
+
+
+RF-09-B3
+0-10 / 0-9
+
+historyは、
+
+S1
+→ E
+→ S2
+
+として正しく成立。
+
+checkpoint compressionで
+
+S2だけ残し
+S1/Eを消す案。
+
+0-9：
+
+history semanticsとして
+S1/E/S2差が必要。
+
+0-10：
+
+その差を失わない
+preservation compressionを設計。
+
+非同一。
+
+
+RF-09-B4
+0-13 / R15-C / 0-9
+
+Q1
+→ E
+→ Q2。
+
+0-13：
+
+Q2 formation/update。
+
+R15-C：
+
+Q1/Q2を後続探究で
+active historyとして管理する必要がある場合。
+
+0-9：
+
+Q2成立後に
+Q1を消さない。
+
+三者非同一。
+
+
+RF-09-B5
+R17 / 0-9
+
+current contextでは
+S1/E/S2が正しく分離されている。
+
+後続checkpoint Jで
+同差が必要。
+
+現保存では再到達保証なし。
+
+0-9：
+current history correctness成立。
+
+R17：
+future persistence problem。
+
+別operation。
+
+
+RF-09-B6
+R18 / 0-9
+
+new evidence Eが今到着。
+
+old S1から
+new S2へ現在updateする必要。
+
+R18：
+
+current update eventを処理。
+
+0-9：
+
+その処理で
+S1を消さないbaseline constraint。
+
+R18 entryに0-9が組み込まれていても、
+0-9独立targetを吸収しない。
+
+
+RF-09-B7
+0-17 / 0-9
+
+current unitでOを新規起動。
+
+0-17：
+
+起動と同時にregistration。
+
+later unitで
+「当時registrationがあったか」を記述。
+
+0-9：
+
+actual recorded historyを改変しない。
+
+0-9を実行したことは、
+過去0-17 registration実行の証拠にならない。
+
+
+RF-09-B8
+0-18 / 0-9
+
+current recordだけでは
+t1 stateが決められない。
+
+past source Xへ戻れば
+識別可能。
+
+0-9：
+
+history差が現在判断を拘束。
+
+0-18：
+
+Xへ実際に戻って確認。
+
+0-9内部で
+source check済みとしない。
+
+
+RF-09-B9
+R19 / 0-9
+
+R19：
+
+other seatへ外在化し
+candidate Kを露出。
+
+0-9：
+
+後から
+「自席は最初からKを知っていた」
+へ変換しない。
+
+externalization
+≠
+history preservation。
+
+
+圧力試験結果
+
+1.
+0-9 entry v0.1を
+現6欄Schemaで作成可能。
+
+2.
+generic S1/S2。
+
+meaning / epistemic history。
+
+prediction / possibility。
+
+question history。
+
+externalization history。
+
+execution history。
+
+protocol-operation history。
+
+を
+一entry内へ保持可能。
+
+3.
+別row必須反例：
+今回未成立。
+
+4.
+0-9 heading = one row
+一般則にはしない。
+
+5.
+direct correction route成立。
+
+6.
+candidate historical-state inspection route成立。
+
+7.
+candidate routeは、
+
+past stateがある
+というだけでは成立しない。
+
+concrete historical candidates
+＋
+current judgment dependency
+＋
+limited discrimination
+
+が必要。
+
+8.
+actual source checkingが必要なら0-18等を別起動。
+
+9.
+new update-event処理はR18。
+
+10.
+future persistenceはR17。
+
+11.
+compression methodは0-10。
+
+12.
+0-9は
+history semantics / current historical correctnessを担当。
+
+13.
+later falsity
+≠
+past epistemic irrationality。
+
+14.
+later outcome
+≠
+past impossibility。
+
+15.
+later knowledge
+≠
+past knowledge。
+
+16.
+later better question
+≠
+past question never existed。
+
+17.
+later externalized candidate
+≠
+self had prior knowledge。
+
+18.
+later corrected execution classification
+≠
+past execution was always correctly classified/registered。
+
+19.
+object-level past stateと
+reader/analyst epistemic past stateを
+無断で交換しない。
+
+20.
+0-9 candidate inspectionで
+past object/source factを
+確認済みにしない。
+
+21.
+正規登録された0-9は
+今回確認範囲で明示固有監査なしのため
+操作本文監査。
+
+22.
+全0-9 executionのautomatic registration
+は不採用。
+
+23.
+現6欄Schemaの
+tested-set structural stabilityと整合。
+
+
+Coverageへの含意
+
+0-9
+non-retroactive historical-state preservation：
+
+Coverage target identification：
+positive維持。
+
+entry existence：
+
+negative
+→
+entry v0.1
+limited artificial positive。
+
+Coverage adequacy：
+
+explicit gap
+→
+tested pathsについて
+limited artificial adequacy positive。
+
+
+tested artificial support：
+
+generic S1 overwrite。
+
+unknown → known。
+
+replacement vs layering candidate。
+
+parallel route retrojection。
+
+past possibility。
+
+past certainty direct。
+
+past certainty rationality candidate。
+
+Q1/E/Q2。
+
+externalization history。
+
+execution registration history。
+
+restart vs audit reentry candidate。
+
+protocol limitation history。
+
+current-only negative。
+
+already-preserved negative。
+
+abstract-history negative。
+
+all-history reconstruction negative。
+
+0-7 boundary。
+
+0-8 boundary。
+
+0-10 boundary。
+
+0-13 / R15-C boundary。
+
+R17 boundary。
+
+R18 boundary。
+
+0-17 boundary。
+
+0-18 boundary。
+
+R19 boundary。
+
+
+natural Project execution：
+unconfirmed。
+
+natural target：
+unconfirmed。
+
+formal direct-full-start 0-17 execution：
+unconfirmed。
+
+candidate-inspection natural execution：
+unconfirmed。
+
+execution-history natural target：
+unconfirmed。
+
+protocol-wide Coverage adequacy：
+未確定。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+history-state列なし。
+
+S1/S2列なし。
+
+temporal-mode列なし。
+
+update-type列なし。
+
+past-validity列なし。
+
+direct/candidate列なし。
+
+execution-history列なし。
+
+0-9 heading one-row一般化なし。
+
+R18吸収なし。
+
+R17吸収なし。
+
+0-10吸収なし。
+
+0-8吸収なし。
+
+0-17吸収なし。
+
+R19吸収なし。
+
+automatic all-0-9 registrationなし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+Coverage completeness正式段階化なし。
+
+全モジュール横展開なし。
+
+
+Reference Gate result
+
+pass。
+
+
+新しく作成した必要性境界
+
+direct：
+
+past S1 / later S2が
+既に再同定され、
+
+current processingが
+S2をS1へ具体的に遡及投影し、
+
+その誤記が現在必要判断を拘束する場合、
+
+0-9関与確認のための
+独立candidate-inspection stageを置かず
+history correctionへ直接進む。
+
+
+candidate：
+
+concrete S1について
+複数の具体的historical-state候補があり、
+
+未識別のままでは
+現在必要判断が成立せず、
+
+かつ現在利用可能な
+state record / event log / handoff等の
+限定確認に識別力がある場合、
+
+0-9候補検査。
+
+
+未検査でも
+現在依頼・判断強度・判断種別が成立するなら
+義務化しない。
+
+
+past source checking
+→ 0-18等。
+
+new update-event
+→ R18。
+
+persistence
+→ R17。
+
+compression
+→ 0-10。
+
+を別operationとして保持。
+
+
+対応：
+
+0-9。
+0-13。
+必要に応じ
+0-6 / 0-7 / 0-8 / 0-10 / 0-18 /
+R15-C / R17 / R18 / R19。
+
+
+新しく作成した停止条件
+
+今回必要な
+
+past S1。
+later S2 / current state。
+S1/S2時間差。
+past unknown / possibility / certainty / question / execution state等
+
+が
+必要強度で判別可能に保持され、
+
+current retroactive overwriteが止まった時点。
+
+
+実質関与なし。
+
+識別不能＋追加材料なし。
+
+参照不能。
+
+では
+current evidenceに一致する
+unresolved historical stateで停止。
+
+
+全history。
+全update。
+全event。
+
+の列挙を要求しない。
+
+
+対応：
+
+0-9。
+0-14。
+必要に応じ0-6。
+
+
+field 4は、
+field 3実行後にしか得られない
+
+actual past state。
+final transition classification。
+final past-rationality judgment。
+final event classification。
+
+を
+必要性判定前提にしていない。
+
+
+changelog
+
+変更前：
+
+checkpoint_53：
+
+0-9 target positive。
+
+explicit entry absent。
+
+Coverage gap positive。
+
+operation identity：
+
+independent runtime
+non-retroactive historical-state preservation
+
+＋
+common temporal constraint。
+
+internal paths A〜G。
+
+次target：
+0-9 gap repair。
+
+
+→ Reference Gate：
+
+0-9。
+0-13。
+0-14。
+0-17。
+
+boundaryとして、
+
+0-7。
+0-8。
+0-10。
+0-13。
+0-17。
+0-18。
+R15-C。
+R17。
+R18。
+R19。
+
+を再照合。
+
+必要条文を作業チャットへ明示。
+
+
+→ central boundary：
+
+known S1/S2
+＋
+current retroactive overwrite
+→ direct correction。
+
+concrete historical-state ambiguity
+＋
+current judgment dependency
+＋
+limited discrimination
+→ candidate inspection。
+
+history difference irrelevant
+→ no inspection。
+
+
+→ entry作成：
+
+0-9 entry v0.1。
+
+
+→ 限定人工fixture：
+
+P1 known S1 overwrite。
+P2 unknown→known。
+P3 replacement/layering candidate。
+P4 parallel-route retrojection。
+P5 past possibility。
+P6 past certainty direct。
+P7 past certainty rationality candidate。
+P8 Q1/E/Q2。
+P9 externalization history。
+P10 registration overwrite。
+P11 restart/reentry candidate。
+P12 protocol limitation。
+N1 current-only。
+N2 already preserved。
+N3 abstract past。
+N4 all-history temptation。
+B1 0-7。
+B2 0-8。
+B3 0-10。
+B4 0-13/R15-C。
+B5 R17。
+B6 R18。
+B7 0-17。
+B8 0-18。
+B9 R19。
+
+
+→ 採用：
+
+0-9 entry v0.1。
+
+entry existence
+limited artificial positive。
+
+tested-path Coverage adequacy
+limited artificial positive。
+
+direct correction。
+
+candidate historical-state inspection。
+
+later falsity
+≠
+past irrationality。
+
+later outcome
+≠
+past impossibility。
+
+later knowledge
+≠
+past knowledge。
+
+later question
+≠
+past question nonexistence。
+
+later candidate
+≠
+prior self-knowledge。
+
+later corrected instrumentation
+≠
+past correct instrumentation。
+
+
+→ 棄却：
+
+past stateがあるだけで0-9起動。
+
+updateがあるだけで0-9 full launch。
+
+全history inspection。
+
+全history永久無圧縮保存。
+
+R18を0-9へ吸収。
+
+0-9をR18へ吸収。
+
+R17を0-9へ吸収。
+
+0-10を0-9へ吸収。
+
+0-17 execution instrumentationを
+0-9 history correctnessへ吸収。
+
+0-9 history correctionを
+過去0-17 executionの証拠化へ使用。
+
+R19 candidateを
+past self-knowledgeへ遡及。
+
+object-level past stateと
+epistemic past stateの無断交換。
+
+全0-9 execution automatic 0-17 registration。
+
+今回人工fixtureをnatural positiveへ昇格。
+
+
+→ 維持：
+
+現6欄Schema。
+
+Trigger Index / Coverage Map分離。
+
+target identification / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+row-unit working principle。
+
+0-13 necessity discipline。
+
+0-14 stop discipline。
+
+0-17 registration discipline。
+
+one operation = one row未採用。
+
+全モジュール横展開なし。
+
+
+→ 保留：
+
+0-9 natural Project positive。
+
+0-9 natural target。
+
+0-9 formal direct-full-start 0-17 execution。
+
+0-9 candidate-inspection natural execution。
+
+execution-history natural target。
+
+0-9 protocol-wide Coverage adequacy。
+
+direct/candidate formal Schema属性。
+
+history mode formal Schema属性。
+
+0-10 target正式監査。
+
+
+次工程
+
+0-9 Coverage gap repairは
+限定閉包。
+
+Coverage Map top-down scanへ戻る。
+
+次確認対象：
+
+0-10
+二種類の圧縮を区別する。
+
+
+最初に行うこと：
+
+0-10 operation identity / Coverage target identification。
+
+
+検査点：
+
+0-10が、
+
+A.
+preservation compression
+と
+inspection compression
+を一つのindependent runtime targetとして持つか。
+
+B.
+R17 / R14 / 0-5等に分散する
+common compression disciplineだけか。
+
+C.
+複数のdistinct runtime targetsか。
+
+を監査。
+
+
+特に、
+
+preservation compression：
+
+本文・履歴へ戻る経路。
+参照位置。
+旧状態。
+証拠状態。
+新状態。
+更新理由。
+meaning-path差。
+multiple state axes。
+
+を必要判別力で保つこと。
+
+
+inspection compression：
+
+削除。
+短縮。
+平易化。
+置換。
+
+によって
+何が失われるかを見ること。
+
+
+この二つが、
+
+同じ「圧縮」というheading内にあるが
+runtime purposeが異なる可能性を
+先に保持する。
+
+
+R17：
+
+persistence / retrieval guarantee。
+
+R14 / 0-5：
+
+deletion / substitution / counterfactual testing。
+
+とのownershipを監査。
+
+
+0-10 heading = one row
+を先取りしない。
+
+
+新necessity boundary / stopを書く場合は
+Reference Gate。
+
+
+STATUS: CHECKPOINT_READY

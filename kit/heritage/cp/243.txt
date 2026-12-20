@@ -1,0 +1,200 @@
+Trigger_Index_seed_checkpoint_243
+
+STATUS: LOGICAL CHECKPOINT / R17 NATURAL PILOT PERSISTENCE CLOSED + R17 NATURAL-EVIDENCE PROJECTION REFRESH NECESSITY LOCAL PASS
+
+Normative source:
+構造的読解プロトコル v8.3.18
+
+================================================================
+WORK-UNIT START / PERSISTENCE CLOSURE
+================================================================
+
+Current attached Project inventory authority:
+24 / 25, free1.
+
+Direct current rediscovery confirmed:
+- Project_Ledger_Persistence_Natural_Execution_Pilot_v0.1.txt
+  bytes=19096
+  sha256=4e06025218cdaa89d14325c2c7e9ba190917d7dabb74201c12a67b00a71d24f4
+- checkpoint_archive_ultravolume_001_242.txt
+  bytes=7032155
+  sha256=c0f92589263ff6af3b395bdfcf7a2b87c10e95bf333e3d0e5bdf2acbd6f03e0a
+- current v1.3 projection-refresh owner/role set remains available at required strength.
+
+Therefore checkpoint_242 persistence boundary is closed.
+
+PROJECT-PERSISTED ADOPTION
+
+PASS_LIVE_PROJECT_LEDGER_PERSISTENCE_NATURAL_EXECUTION_LIMITED
+
+at exactly the saved bounded strength:
+- one live R17 ledger/persistence direct full-start occurrence;
+- one live R17 preservation/retrieval discrimination;
+- one live R17 monitored 0-17 registration -> R17 solid audit -> finite closure event;
+- R17/R18 purpose separation positive at that state;
+- R17/0-15 purpose separation positive at that state.
+
+No general R17 / 0-17 natural adequacy is inferred.
+No natural literary/research/serial-literary/whole-protocol execution is inferred.
+No protocol-wide adequacy or full 1,875 replay is inferred.
+
+PREFERRED_CURRENT_LOOKUP_V1.3_PROJECTION_REFRESH_PROMOTED_STABLE remains Project-persisted at bounded source-management/artifact-projection stability strength.
+
+================================================================
+CURRENT PROJECTION STALENESS JUDGMENT
+================================================================
+
+Coverage_Map_candidate_v0.2 and Materialization_Source_Manifest_v0.2 predate Project persistence of the R17 pilot.
+
+Concrete underprojection now exists in exactly four target natural-state records:
+
+1. 0-15 protocol transport block
+current projection remains unconfirmed, while one live no-start purpose-separation observation is now Project-persisted.
+Standalone natural 0-15 execution remains unconfirmed.
+
+2. 0-17
+current projection records only the prior R18 monitored event.
+A second bounded monitored event is now Project-persisted:
+R17 direct full-start -> R17 solid audit -> finite closure.
+General natural adequacy across operations remains unconfirmed.
+
+3. R17
+current projection remains unconfirmed.
+One live Project ledger/persistence direct full-start + preservation/retrieval discrimination is now Project-persisted.
+General natural adequacy across preservation classes remains unconfirmed.
+
+4. R18
+current projection correctly records one live direct full-start update.
+A later R17-pilot no-start purpose-separation observation is additionally Project-persisted:
+R17 storage/retrieval does not itself create a second R18 start.
+The R18 execution count is not increased.
+
+0-7 and 0-9 receive no new independent natural-state promotion from this pilot.
+
+================================================================
+NECESSITY AUDIT
+================================================================
+
+Created locally:
+Natural_Evidence_State_Projection_Refresh_Necessity_Audit_v0.2.txt
+bytes=16159
+sha256=1aab5bc27163712ff4371e2188f0b95d6823d262be9194d8666cd7185f97a0e0
+
+result:
+12 / 12 PASS.
+
+LOCAL JUDGMENT
+
+PASS_R17_NATURAL_EVIDENCE_STATE_PROJECTION_REFRESH_NECESSITY
+
+Selected complete later refresh set:
+1. Coverage_Map_candidate_v0.3.txt
+2. Materialization_Source_Manifest_v0.3.txt
+3. Artifact_Retrieval_Index_candidate_v1.4.txt
+4. Cross_Artifact_Consistency_Audit_v0.15.txt
+
+Do not partially promote this set.
+
+Unchanged:
+- Trigger_Index_candidate_v0.1.txt
+- Regression_Fixtures_candidate_v1.2.txt / 1,875 RF
+- Post_Materialization_Composition_Delta_Integration_Audit_v0.11.txt
+- six-column Schema
+- current runtime Coverage target set
+- current evidence strengths outside the four intended projection deltas.
+
+Reference Gate:
+not used.
+No field 4 / field 6 creation or rewrite.
+No new Trigger row.
+No new Coverage target.
+No new runtime operation.
+No Schema change.
+
+Current concrete runtime Coverage gap:
+none discovered.
+
+================================================================
+CAPACITY / PERSISTENCE BOUNDARY
+================================================================
+
+Current physical count before persisting the necessity audit:
+24 / 25, free1.
+
+Persistence transaction for this work unit:
+ADD exactly:
+- Natural_Evidence_State_Projection_Refresh_Necessity_Audit_v0.2.txt
+
+Checkpoint continuation:
+replace checkpoint_archive_ultravolume_001_242.txt
+with checkpoint_archive_ultravolume_001_243.txt,
+which byte-preserves archive001-242 + logical checkpoint_243.
+
+checkpoint_243 must NOT be added standalone.
+
+Expected persisted state:
+25 / 25, free0.
+
+Do not execute the four-artifact refresh before this necessity audit itself becomes Project-persisted.
+
+================================================================
+SELECTED LATER PHYSICAL-ONLY CAPACITY REPAIR
+================================================================
+
+After necessity-audit persistence, create:
+Project_Source_History_Superarchive_v0.8.txt
+
+Planned 5 -> 1 exact-byte consolidation:
+- Project_Source_History_Superarchive_v0.7.txt
+  bytes=553794 sha256=148a3b8060b1440be6df72e77c81b46d68370e930d4d40296b92b6c944db0712
+- Project_Source_Refreshed_v1.2_Discovery_Audit_v0.1.txt
+  bytes=11927 sha256=6e8338ea50d6d0b98a80cc553a9fad061f3fab6fd72dd260d187e44002a67d94
+- Project_Source_Predecessor_Retirement_Audit_v0.11.txt
+  bytes=20091 sha256=8f1da8bf045ba0119cc9a996c7163bb4242cc69e1e8d5acd6a7e5fb98eaaaa40
+- Project_Source_Post_Retirement_Stability_Audit_v0.10.txt
+  bytes=9724 sha256=cdb3299dc993da67e0522db61108ff7292a35b256719b7c7c839ece0a44bfe81
+- Project_Source_Natural_Evidence_Projection_Refresh_Discovery_Audit_v0.1.txt
+  bytes=11934 sha256=44a2b182c3705a9436d9fbde58f489f2c76f18038c33fe1b6a5122443f9cef41
+
+Expected physical capacity after that consolidation:
+25 / 25 -> 21 / 25, free4.
+
+Reserve those four slots exactly for the complete Coverage v0.3 / Manifest v0.3 / Retrieval v1.4 / Cross v0.15 refresh set.
+After adding all four:
+expected 25 / 25, free0.
+
+Physical consolidation only.
+Semantic retirement: none.
+Provenance retirement: none.
+
+Retain standalone through that later refresh work unit:
+- Project_Source_Post_Projection_Predecessor_Consolidation_Stability_Audit_v0.1.txt
+- Project_Source_Projection_Predecessor_Superarchive_v0.1.txt
+- Project_Persistence_State_Update_Natural_Execution_Pilot_v0.1.txt
+- Project_Ledger_Persistence_Natural_Execution_Pilot_v0.1.txt
+- current Trigger / Coverage / Manifest / Retrieval / Regression / Cross / integration sources.
+
+================================================================
+NEXT WORK UNIT
+================================================================
+
+1. Treat current attached Project inventory as membership authority.
+2. Verify direct current rediscovery / exact identity of:
+   - Natural_Evidence_State_Projection_Refresh_Necessity_Audit_v0.2.txt
+     expected bytes=16159
+     sha256=1aab5bc27163712ff4371e2188f0b95d6823d262be9194d8666cd7185f97a0e0
+   - checkpoint_archive_ultravolume_001_243.txt
+     exact identity saved by this checkpoint's successor archive.
+3. Verify actual Project state expected 25 / 25, free0.
+4. If persistence closes, adopt PASS_R17_NATURAL_EVIDENCE_STATE_PROJECTION_REFRESH_NECESSITY as Project-persisted at evidence-state projection necessity strength only.
+5. Only then execute the planned History v0.8 physical-only 5->1 consolidation and create the complete four-artifact refresh together.
+6. Do not partially promote Coverage v0.3 / Manifest v0.3 / Retrieval v1.4 / Cross v0.15.
+7. Do not refresh Regression.
+8. Do not rewrite Trigger.
+9. Do not create a new Coverage target.
+10. Do not use Reference Gate unless a field4/6 defect is actually discovered.
+11. Do not perform full 1,875 semantic replay merely because it is held.
+12. Preserve exact natural evidence strengths and no-start vs execution distinctions.
+13. Preferred current lookup remains PREFERRED_CURRENT_LOOKUP_V1.3_PROJECTION_REFRESH_PROMOTED_STABLE until a complete successor set is later rediscovered and separately promoted.
+
+STATUS: CHECKPOINT_243_LOCAL_SAVED

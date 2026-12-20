@@ -1,0 +1,28 @@
+Trigger_Index_seed_checkpoint_06
+基準状態
+checkpoint_01〜05の既採否をすべて維持する。初期seed第一巡は完了済み。現6欄はseed範囲で破綻未確認。Trigger_Index_seed_checkpoint_05.txtTXT
+Seed Cross-Comparison 01 確定状態
+横断比較用のpost-hoc階層として、
+Trigger validity
+→ necessity-stage presence
+→ stageがある場合のnecessity-resolution route
+
+を保持する。
+これはTrigger行作成順序・固定チェックリスト・正式Schema列ではない。
+Trigger validity
+IIIはI/IIと同軸ではない。IIIは過抽象な徴候によるover-trigger failureを示す開発試験語彙。結果先取り・循環その他のinvalidityは別failureとして扱いうる。
+Necessity-stage presence
+0-16 / 0-17で「Trigger成立後に独立した必要性判定段階なし」が二件再現。実行差として保持するが、正式Schema軸化しない。二件とも直接義務型条文であるため、一般構造か記述形式依存かは未確定。
+Necessity resolution
+段階が存在する経路では、
+external judgment相当
+candidate inspection相当
+が確認される。
+R6とR19で同一モジュール内I/II分岐が再現。R8-N4'はIIの追加独立例。I/IIをモジュール一値へしない。
+6欄
+変更なし。boundary mode等の新列は追加しない。
+使用規則
+この横断階層を先に選んでTrigger行を書かない。徴候・対象状態・実行状態から行を構築・試験した後に、開発監査として分類する。
+未確定
+E9の必要性境界をこの横断整理の観点から再圧力試験した結果、自然実行での再現性、Trigger行一般単位、formal Schema semantics、新列、全モジュール一般化。
+次工程としては、E9を遡及分類するのではなく、E9の必要性境界を改めてfixtureで圧力試験するのが最も識別的。checkpoint_01ではE9について判断種別の外部観察可能性までしか固定しておらず、後から成立したI/II等を遡及適用していないため、この空白を直接検査できる。Trigger_Index_seed_checkpoint_04.txtTXT

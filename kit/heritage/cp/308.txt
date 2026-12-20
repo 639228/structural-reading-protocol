@@ -1,0 +1,76 @@
+TRIGGER INDEX SEED CHECKPOINT 308
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT307 PERSISTENCE CLOSED /
+POST-STAGE2 FRONTIER CLOSED /
+STAGE2 MATCHED-SYNTHETIC BRANCH BOUNDEDLY CLOSED /
+R1 RETAINED AT PRIOR STAGE-1 S0 THREE-REPEAT STRENGTH ONLY /
+NATURALISTIC SYNTHETIC CANDIDATE RETAINED / IMPLEMENTATION NO-START /
+EXTERNAL START-LINKED JIT HARNESS CANDIDATE RETAINED / IMPLEMENTATION NO-START /
+0-13 NEXT-STEP SELECTION NO-START /
+NO ACTIVE BENCHMARK RUN NECESSARY /
+NO SEMANTIC REPAIR /
+CHECKPOINT308 PERSISTENCE PENDING
+
+Normative source:
+構造的読解プロトコル v8.3.18
+sha256=ea0f05e0b0a87868e92c35a2f4ce38b456fb9980b304c48cf72331a388b618cd
+
+Runtime Trigger source:
+Trigger_Index_candidate_v0.1.txt
+sha256=78f37f241d092c93490301d73396c102f0c248df3f9c48d88302db1e99147146
+
+Predecessor ledger:
+Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.32.txt
+bytes=430408
+sha256=dff8d270c670a2d448b4688bcdbca88c0234fad1986755dcee2895747fe8fdea
+
+Successor ledger:
+Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.33.txt
+bytes=434742
+sha256=07dd0ff34923a421924a7018fe3072765286f441ebe4c475cfd0284484b90dc3
+
+Predecessor archive:
+checkpoint_archive_ultravolume_001_307.txt
+bytes=7593501
+sha256=2ab3f38f0e327e771042f2aa64d75eacea0a4938811eeb7bb8bd239327053719
+
+Persistence closure:
+- v0.32 directly rediscovered Project-backed.
+- archive001-307 directly rediscovered Project-backed.
+- therefore checkpoint307 persistence is closed.
+
+Current frontier:
+- Stage2 remains boundedly closed.
+- R1 remains bounded to S0 A-vs-C three-repeat strength.
+- naturalistic synthetic candidate remains future-only / NO-START.
+- external JIT harness remains future-only / NO-START.
+- both may remain in parallel hold because current required judgment is already complete.
+- 0-13 next-step selection therefore NO-START.
+- no 0-17 registration from this no-start.
+- no active benchmark run necessary.
+
+Reopen only on a new concrete necessity:
+- natural runtime conflict/extension;
+- concrete R1 naturalistic-generalization decision;
+- concrete actual-JIT identification decision;
+- new matched target exposing a material unresolved loading/dispatch distinction.
+
+Reference Gate:
+NO-FIRE.
+
+No field4/6 change.
+No Trigger/Coverage/Manifest/Retrieval/Regression semantic change.
+No new runtime operation or Trigger Schema.
+No natural evidence promotion.
+No systematic weakness.
+No protocol-wide adequacy/inadequacy.
+No PROMOTED_STABLE.
+
+Persistence condition:
+checkpoint308 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+1. Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.33.txt
+2. checkpoint_archive_ultravolume_001_308.txt
+
+Do not add checkpoint308 standalone.

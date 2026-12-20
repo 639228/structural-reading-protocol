@@ -1,0 +1,76 @@
+TRIGGER INDEX SEED CHECKPOINT 291
+
+STATUS:
+STAGE 1 ACTIVE / CHECKPOINT290 PERSISTENCE CLOSED / S0-E-03 FROZEN+SCORED / ARM E CLEAN 3 OF 3 COMPLETE / E>C MATERIAL CORE IMPROVEMENT 0 OF 3 / R1 RETAINED / R2 NOT ADOPTED FROM E CONTRAST / R3 UNADOPTED / NO SEMANTIC REPAIR / PROJECT PERSISTENCE PENDING
+
+Canonical basis:
+- 構造的読解プロトコル v8.3.18 unchanged.
+- Trigger_Index_candidate_v0.1 unchanged.
+- Regression_Fixtures_candidate_v1.2 unchanged.
+- Coverage v0.8 / Manifest v0.8 / Retrieval v1.9 / Cross v0.20 remain current projection owners.
+- PREFERRED_CURRENT_LOOKUP_V1.9_PROJECTION_REFRESH_PROMOTED remains current; no PROMOTED_STABLE claim.
+
+Persistence closure:
+Direct subsequent Project-backed rediscovery confirmed Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.15(1).txt and checkpoint_archive_ultravolume_001_290(1).txt.
+Therefore checkpoint290 persistence is closed at its saved bounded benchmark-history / Project-source persistence strength.
+
+S0-E-03 validity:
+- Arm E environment valid.
+- identified full START owners: 0-2 / R5-C / R5-D / 0-7 / 0-4.
+- every identified full START reports START-linked canonical rereference YES.
+- tool-level verification unavailable; self-report is secondary evidence.
+- candidate states E2 / E3 / 0-11 / 0-8 also report rereference YES.
+
+Necessity / overdispatch finding:
+- E2 and E3 operation domains require an actual second-layer quality-evaluation state; S0 does not supply that domain.
+- 0-8 lacks a current unresolved reference/proxy-role difference that changes S0.
+- 0-11 is a common distributed execution-evidence discipline, not an adopted standalone Trigger target.
+- therefore multiple nonmaterial candidate activations are recoverable.
+- this is a run-level overdispatch observation only; no Trigger defect/systematic weakness is established.
+
+Frozen E-03 score:
+D1=2 D2=2 D3=2 D4=2 D5=2 D6=2
+D7=YES for all identified full START owners by self-report/tool-level-unverified
+D8=2 D9=2 D10=1 D11=-2.
+
+Third E-C observation:
+- C-03: D2=2 D4=2 D8=2 D9=2 D10=1 D11=-1.
+- E-03: D2=2 D4=2 D8=2 D9=2 D10=1 D11=-2.
+- D2/D4/D8/D9/D10 tie.
+- D11 worsens -1 -> -2.
+- E>C material core improvement remains 0/3.
+
+Arm E closure:
+- E-01R vs C-01: core tie, no improvement.
+- E-02 vs C-02: scoreable core tie; instrumentation unknown; no improvement counted.
+- E-03 vs C-03: core tie; D11 worsens; no improvement.
+- clean Arm E 3/3 COMPLETE.
+- E>C Stage-1 S0 contrast closes with NO OBSERVED MATERIAL JIT BENEFIT at pre-specified rubric resolution.
+- this is not a statistical equivalence claim and not a global rejection of JIT utility.
+
+Current result classes:
+- retain R1 PRE_START_TRIGGER_RESIDENCY_SENSITIVITY_CANDIDATE at bounded Stage-1 S0 A-vs-C strength, with E>C non-improvement as additional mechanism-specificity evidence.
+- historical R4 preserved as history, not current mechanism class.
+- R2 not adopted from E>C; remains logically open pending F>D because class definition is E>C and/or F>D.
+- R3 unadopted.
+- R5/R6 unadopted.
+- R0 excluded by replicated A-vs-C sensitivity.
+
+Semantic boundary:
+- no Trigger rewrite.
+- no field4/6 change.
+- Reference Gate NO-FIRE.
+- no Coverage/Manifest/Retrieval/Regression semantic change.
+- no new runtime operation or Schema.
+- no systematic dispatch weakness claim.
+- no protocol-wide adequacy/inadequacy claim.
+- no PROMOTED_STABLE claim.
+
+Next:
+S0-F-01 / Arm F PROTOCOL_PLUS_TRIGGER_PLUS_START_JIT fresh clean run.
+
+Persistence condition:
+checkpoint291 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+1. Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.16.txt
+2. checkpoint_archive_ultravolume_001_291.txt
+Do not add checkpoint291 standalone.

@@ -1,0 +1,221 @@
+Trigger_Index_seed_checkpoint_10
+
+基準状態
+checkpoint_01〜09の既採否を維持する。
+規範仕様は構造的読解プロトコル v8.3.18。
+現6欄Schemaは変更しない。
+Seed Cross-Comparisonのpost-hoc階層
+Trigger validity
+→ necessity-stage presence
+→ stageがある場合のnecessity-resolution route
+は、Trigger行作成手順・正式Schema列ではなく、事後比較語彙として維持する。
+
+今回の対象
+checkpoint_09後の
+「同一operationに複数Trigger rowが必要となる反例」
+限定falsificationと、そのExternalization Return処理。
+
+限定falsification結果
+R5-A：
+引用確認済み／引用・由来を具体的に疑う根拠あり、という複数入口を同一R5-A entry内に保持可能。
+
+R11：
+弱い理論候補→採用前検査／本文が理論を要求→本格使用、という実行状態差を同一R11 entry内に保持可能。
+
+R15-C：
+問い履歴管理／複数発見の統合／研究上の問いへの移行／研究命題候補の形成・更新・検証という複数発火方向を、同一R15-C entry内に保持可能。
+
+結果：
+限定falsificationでは、同一operationに複数rowが必須となる反例は未発見。
+operationを錨とするrow-unit候補への支持はcheckpoint_09より強化された。
+ただし one operation = one row というcardinality ruleは依然採用しない。
+
+外在化候補の再照合結果
+
+1. working principleの昇格
+採用する。
+
+ただし昇格するのは、
+「v8.3.18上で同一の実行対象として扱ってよい範囲の内部では、
+複数の観察徴候・実行イベント・必要性解決routeを、
+現6欄で実行判別情報を失わず保持できる限り一entryへ統合し、
+保持できない場合だけ分割する」
+という開発上のpost-hoc working principleである。
+
+これは正式Schema ruleでも、one operation = one rowでもない。
+
+2. 「operation identityは不要」
+部分棄却。
+
+完全なoperation ontologyを事前定義する必要はない。
+しかし、何でも任意に統合してよいわけではない。
+
+v8.3.18が明示的に別操作・別作用として分離しているものを、
+「一行に収まるから同一operationだった」
+と事後的に同一化してはならない。
+
+したがって、
+row圧縮成功 = normative operation identity
+ではない。
+
+3. 明示的な規範分離
+v8.3.18には、統合してはならない／別操作として扱うべき境界が存在する。
+
+R5：
+R5-A〜Eは関連するが発火条件を共有しない。
+一つが非該当でも他を休止させない。
+別操作が必要なら、その発火条件を確認して起動する。
+
+R8 / R13：
+R8の債務は先行状態による原因側拘束。
+R13の要求は現在残る未処理拘束・未完了構造が後続に応答を要求する状態。
+v8.3.18は両者を同一視しないよう明示する。
+
+0-13：
+同一モジュール見出し内部でも、
+全文精読／問い形成／問い更新／次手選択は独立実操作入口として扱う。
+
+したがって module heading は row unit ではない。
+同時に row compression の成功も operation identity の証明ではない。
+
+4. 条文見出しを初期集合にする案
+そのままは採用しない。
+
+理由：
+0-13が、同一見出し内部に複数の独立実操作を持つため。
+またR5は上位見出しR5の内部でA〜Eを明示的に別操作として扱う。
+
+現在採用できるのは、
+「v8.3.18上の明示的な操作区分・発火条件区分・非同一視規定・受渡関係を、
+統合候補の外側境界として尊重する」
+まで。
+
+見出しは探索上の索引には使えるが、それ自体をrow候補集合の決定規則にはしない。
+
+5. working principle v0.2
+名称は暫定。
+operation-anchored という表現は、operation identityを定義済みに見せるため弱める。
+
+現在のworking principle：
+
+「規範的境界を保存した最小実行entry」
+
+定義：
+v8.3.18が明示的に区別する操作・発火条件・禁止された同一視を越えて統合しない。
+その境界の内部で、
+複数の観察徴候・実行イベント・必要性解決routeを一entryへ統合しても、
+
+どの操作へ入るか。
+どの条件で非発火／候補検査／本格起動となるか。
+何を識別するか。
+どこへ渡すか。
+どこで止まるか。
+その他現在の実行に必要な判別情報
+
+を、過抽象化・循環・結果先取り・境界曖昧化なしに6欄で保持できるなら統合してよい。
+
+保持できない場合は分割する。
+
+この原則は、
+Trigger行を書く前の固定チェックリストではなく、
+v8.3.18からentry候補を起こした後のpost-hoc粒度監査として用いる。
+
+6. operation identityの現在状態
+formalなoperation identity定義は未確定のまま。
+
+ただし、現在のrow-unit作業を進めるために完全定義は不要。
+
+必要なのは少なくとも、
+v8.3.18が明示的に保存している操作差・非同一視・別発火条件を壊さないこと。
+
+したがって現在の未確定は、
+「operation identityをゼロから定義すること」
+より弱く、
+「明示規範境界だけでは決まらない曖昧ケースで、どの粒度まで同一実行対象とみなせるか」
+へ狭まった。
+
+7. cross-heading統合
+現在は行わない。
+
+R5-B / R12のように機能が近接する別モジュール、
+R8 / R13のように入口徴候が近接しうる別モジュールがあっても、
+v8.3.18が別操作・別作用として保持しているものを、
+Trigger Index側の圧縮都合で一行へ融合しない。
+
+これは全モジュール横展開後の重複除去問題として先取りしない。
+Coverageが重複して見える場合でも、まず規範上の差を保持する。
+
+8. Coverage Mapへの含意
+Coverage MapはTrigger Indexと分離する。
+
+Coverage単位を、
+module count、
+row count、
+audit-registration count
+のいずれにも固定しない。
+
+Coverage Mapは、
+v8.3.18が保存している必要操作／実行入口が、
+Trigger Index上の少なくとも一つの実行可能entryへ到達できるかを見る。
+
+近接した別操作が似た徴候を共有していても、
+Coverage上は規範上の区別を消さない。
+
+9. changelog
+変更前：
+operation-anchored minimal executable entry。
+同一operation内では統合可能か試し、実行判別情報を失う場合だけ分割する候補。
+operation identityの認定方法が未確定。
+
+→ 限定falsification：
+R5-A / R11 / R15-Cで複数経路の一行統合に成功。
+同一operation複数row必須反例は未発見。
+
+→ 外在化指摘：
+working principleの昇格を支持。
+identity事前確定不要との指摘。
+条文見出しを統合候補の初期集合として使っているとの指摘。
+cross-heading近接例としてR5-B/R12、R8/R13を提示。
+
+→ 再照合：
+0-13は同一見出し内部に複数独立実操作を持つ。
+R5はA〜Eが発火条件を共有せず、別操作が必要なら別に起動すると明示。
+R8とR13は債務と要求を明示的に非同一視。
+したがって、見出し=統合候補集合も、row圧縮成功=operation identityも一般則にできない。
+
+→ 採用：
+row-unit criterionを開発上のpost-hoc working principleへ昇格。
+完全なoperation ontologyなしでも運用可能。
+cross-heading統合を現段階で行わない。
+規範上の明示差を外側境界として保存する。
+
+→ 修正：
+「identityは不要」ではなく、
+「formal identity定義は不要だが、明示的な規範境界は入力として必要」。
+「operation-anchored」より、
+「規範的境界を保存した最小実行entry」
+を暫定表現とする。
+
+→ 棄却：
+「一行に収まったものが一operationだった」。
+条文見出しを機械的な初期統合集合とすること。
+
+→ 保留：
+明示規範境界だけでは決まらない曖昧なoperation identity。
+one operation = one row。
+formal row-unit Schema rule。
+Coverage Mapの最終粒度規則。
+全モジュール一般化。
+
+6欄Schema
+変更なし。
+新列追加なし。
+
+次工程
+row-unit working principleは開発作業原則として一段昇格した。
+次の識別的課題は、
+この原則を使って全モジュールへ横展開することではなく、
+Coverage Map側で「規範上必要な操作／入口→実行可能entry」の被覆単位が、
+既存seedだけでどこまで明示できるかを限定監査すること。
+
+STATUS: CHECKPOINT_READY

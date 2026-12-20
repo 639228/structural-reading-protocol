@@ -1,0 +1,2350 @@
+Trigger_Index_seed_checkpoint_99
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+checkpoint_archive_077_093.txt
+
+standalone logical checkpoints：
+Trigger_Index_seed_checkpoint_94.txt
+Trigger_Index_seed_checkpoint_95.txt
+Trigger_Index_seed_checkpoint_96.txt
+Trigger_Index_seed_checkpoint_97.txt
+Trigger_Index_seed_checkpoint_98.txt
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_98.txt
+
+第五archiveはphysical container integrationのみ。
+checkpoint_77〜93のlogical checkpoint identity / historical stateはarchive内で維持。
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜98の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_98時点
+
+R12
+発話の資格と真正性：
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+utterance-qualification / authenticity
+and use-understanding-transformation-reownership
+discrimination action。
+
+日本語圧縮：
+
+借用・反復・変形された発話について、
+誰が使え、理解し、変形し、自分自身の言葉として言えるかを区別し、
+正確な再生を理解や再所有へ短絡せず、
+再所有しても起源・他者性を消去しないまま
+発話の資格と真正性を識別する操作。
+
+working target count：
+one。
+
+same target substantive routes / supports：
+
+use-capacity route。
+understanding route。
+transformation route。
+reownership / authenticity route。
+origin / current / listener meaning-route preservation support。
+
+R12 solid audit：
+positive。
+
+registered R12
+→
+R12 solid audit。
+
+legacy dedicated R12 artifact：
+negative。
+
+checkpoint_10 cross-heading nonmerge support：
+positive / limited development support。
+
+current dedicated full 6欄entry：
+absent。
+
+entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+working gap：
+
+R12 utterance-qualification / authenticity
+and use-understanding-transformation-reownership discrimination
+
+dedicated-entry gap。
+
+R5-B boundary：
+strong top-down nonidentity
+＋ entry-level limited artificial support。
+
+R10 boundary：
+working top-down positive
+＋ entry-level limited artificial support。
+
+R7 boundary：
+working top-down positive
+＋ entry-level limited artificial support。
+
+R11 boundary：
+working top-down positive at current strength。
+
+0-7 boundary：
+working top-down positive。
+
+R3 boundary：
+working top-down positive。
+
+0-13 lifecycle / 0-17 routing：
+positive at normative level。
+
+natural R12 execution：
+unconfirmed。
+
+R12 protocol-wide adequacy：
+unconfirmed。
+
+checkpoint_98次工程：
+
+R12 dedicated-entry Coverage gap repair。
+
+candidate next stepはこのrepair一件。
+複数next-step candidatesからの0-13次手選択はno-fire。
+
+
+今回の対象
+
+1.
+repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R12 full 6欄entry v0.1。
+
+4.
+utterance existence / borrowed wording
+vs
+R12 qualification result。
+
+5.
+use-capacity / understanding / transformation / reownership noncollapse。
+
+6.
+correct reproduction
+vs
+self-experience-connected own utterance。
+
+7.
+reownership
+vs
+origin / otherness erasure。
+
+8.
+origin / current / listener meaning-route preservation。
+
+9.
+direct full-start path。
+
+10.
+candidate-inspection path。
+
+11.
+candidate→full transition。
+
+12.
+candidate-only / unresolved stop。
+
+13.
+partial-axis completion。
+
+14.
+one-entry pressure across four substantive routes。
+
+15.
+R5-B actual-event relation boundary。
+
+16.
+R10 meaning-path content boundary。
+
+17.
+R7 residual-other-voice boundary。
+
+18.
+R11 theory/source-wording boundary。
+
+19.
+0-7 fact / inference provenance boundary。
+
+20.
+R3 cross-axis state boundary。
+
+21.
+0-1 target fixation as needed。
+
+22.
+0-6 inaccessible reference as needed。
+
+23.
+0-16 quantified qualification claim as needed。
+
+24.
+0-4 conclusion-strength boundary as needed。
+
+25.
+0-17 registration。
+
+26.
+R20-B / R12 solid audit routing。
+
+27.
+限定人工fixture 80件。
+
+28.
+Coverage state更新。
+
+29.
+R0 distributed adequacy update。
+
+30.
+next top-down target state。
+
+を行う。
+
+新Schema。
+
+speaker-qualification列。
+use-capacity列。
+understanding列。
+transformation列。
+reownership列。
+authenticity列。
+own-word列。
+self-experience列。
+origin-meaning列。
+current-speaker-meaning列。
+listener-meaning列。
+otherness列。
+route-mode列。
+direct/candidate列。
+owner列。
+
+separate mandatory rows for use / understanding / transformation / reownership。
+meaning-route preservation separate row。
+utterance exists → automatic R12。
+borrowed phrase exists → automatic authenticity problem。
+verbatim repetition → understanding。
+verbatim repetition → reownership。
+transformation → reownership。
+reownership → origin erased。
+reownership → otherness erased。
+same phrase in two mouths → multiple meaning paths established。
+R5-B actual use → automatic R12 qualification completion。
+R10 path result → automatic R12。
+R7 residual other voice → inauthenticity。
+R11 source wording issue → automatic R12。
+R12 axis distinction → automatic R3。
+R12 local result → whole-work quantified claim。
+automatic natural positive。
+
+を前提化しない。
+
+今回のdevelopment repair自体を、
+
+R12 natural Project positive。
+R12 natural literary / speech-authenticity positive。
+R5-B natural positive追加。
+R10 natural positive追加。
+R7 natural positive追加。
+R11 natural positive追加。
+0-7 natural positive追加。
+R3 natural positive追加。
+0-17 natural positive追加。
+
+その他natural evidence
+へ数えない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+R12 standalone Coverage target positive。
+working target count one。
+current dedicated full 6欄entry absent。
+Coverage gap positive。
+
+checkpoint_98で、
+R12がruntimeから保持すべき差として少なくとも：
+
+specific current judgment J。
+specific utterance / borrowed wording / reused expression T。
+specific relevant subject / speaker S。
+utterance-event existenceだけの状態。
+qualification/authenticity candidate。
+use-capacity。
+understanding。
+transformation。
+reownership / own-word authenticity。
+correct reproduction。
+self-experience connection candidate。
+origin / otherness preservation。
+origin/current/listener meaning-route support。
+direct full start。
+candidate inspection。
+candidate→full。
+candidate-only / unresolved stop。
+partial-axis completion。
+R5-B / R10 / R7 / R11 / 0-7 / R3 boundary。
+0-1 / 0-6 / 0-16 / 0-4 support boundary。
+0-17 registration / R20-B solid audit。
+stop / restart。
+
+が必要と確定した。
+
+entry absentのままでは：
+
+utterance exists
+→ authenticity problem generation。
+
+borrowed phrase exists
+→ current speaker inauthentic。
+
+verbatim reproduction
+→ understanding / reownership established。
+
+wording transformed
+→ reownership established。
+
+actual use
+→ qualification completed。
+
+reownership
+→ origin / otherness erased。
+
+same phrase in two mouths
+→ dual meaning paths invented。
+
+R7 residual other voice
+→ inauthenticity。
+
+R10 path difference
+→ automatic qualification issue。
+
+R5-B actual use
+→ R12 complete。
+
+local R12 result
+→ all speakers / always / no one claim。
+
+等のoverdispatch / result-preemption / owner conflation riskが残る。
+
+current Coverage closureには、
+これらをobservable runtime stateからself-containedに再取得できるdedicated entryが必要。
+
+candidate next stepはcheckpoint_98でこのrepair一件へ確定済み。
+追加0-13次手選択はno-fire。
+
+判定：
+
+R12 Coverage gap repair
+necessary。
+
+
+Reference Gate
+
+新field 4 necessity boundary。
+新field 6 stop。
+
+を作るため起動。
+
+対応条文：
+
+R12
+発話の資格と真正性。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+R20-B
+監査ルート・ルーティング監査。
+
+boundary：
+
+R5-B
+話者と再所有。
+
+R10
+韻律・表記・タイトル・モチーフ・多重意味状態。
+
+R7
+身体と言葉。
+
+R11
+理論と具体的作動検査。
+
+0-7
+確認・推論・情報状態を分ける。
+
+R3
+未確定・競合・多重・矛盾を潰さない。
+
+必要に応じ：
+
+0-1。
+0-4。
+0-6。
+0-16。
+
+
+作業チャットへ明示表示したR12 relevant clauses
+
+「必要な場合、
+
+誰が使えるか。
+
+誰が理解できるか。
+
+誰が変形できるか。
+
+誰が自分自身の言葉として言えるか。
+
+を見る。」
+
+「使用能力・理解・変形・再所有を区別する。」
+
+「借りた言葉を正しく再生できることと、自己の経験へ接続して自分の発話として使えることを区別する。」
+
+「同一の発話が、
+
+起源側の意味。
+
+現在話者の意味。
+
+聞き手に成立する意味。
+
+を別経路として同時に持つ場合がある。」
+
+R12固有監査：
+
+「使用能力・理解・変形・再所有を潰していないか。」
+
+「発話があるというだけで真正性問題を作っていないか。」
+
+「再所有を他者性の消去へ変換していないか。」
+
+
+作業チャットへ明示表示した0-13 relevant clauses
+
+「検査可能であること
+と、
+現在その検査を実行する必要があること
+を混同しない。」
+
+候補を未検査のまま残すと、
+現在の依頼完遂または現在必要な判断についての識別が成立せず、
+かつ限定的検査によってその差を実質的に識別できる場合、
+検査目的の起動は必要。
+
+一方、候補を未検査のまま保持しても、
+現在の依頼完遂および現在必要な判断強度・判断種別に実質的影響がない場合、
+候補のまま保持してよく、検査を義務化しない。
+
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+
+候補検査開始
+→ 0-17 candidate registration。
+
+実質的関与確認
+→ 必要範囲でfull start。
+
+非関与
+→ stop。
+
+現有資料で識別不能
+→ 候補を未処理・未確認として保持してstop可。
+
+
+作業チャットへ明示表示した0-14 relevant clauses
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、現在以上の検査材料もない場合、未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、0-6に従って停止する。」
+
+後続本文・新資料・新しい独立徴候・依頼変更その他によって再び必要なら再起動可。
+
+
+作業チャットへ明示表示した0-17 / R20-B
+
+candidate inspection actual start
+→ R12 candidate registration。
+
+candidate→full
+→ full startへstate update / add。
+
+direct full start
+→ start時点でfull registration。
+
+R20-B：
+
+registered operationを対応監査先へ配送。
+明示固有監査あり → 固有監査。
+candidate-only → candidate-used scopeだけaudit。
+
+R12にはexplicit solid auditあり。
+
+したがって：
+
+registered R12
+→
+R12 solid audit。
+
+
+作業チャットへ明示再確認したR5-B boundary
+
+R5-B：
+
+誰が最初に言ったか。
+今は誰が言っているか。
+誰に聞こえているか／いないか。
+actual speech-event relation。
+use / understanding / transformation / reownership relation。
+
+R12：
+
+who can use / understand / transform / speak as own word。
+qualification / authenticity relation。
+
+actual use event
+≠
+qualification/authenticity completion。
+
+R5-B result may feed R12。
+R12 result does not reconstruct R5-B event history。
+
+
+作業チャットへ明示再確認したR10 boundary
+
+R10：
+meaning-path existence / textual branch / path-specific effect content owner。
+
+R12：
+qualification/authenticity owner。
+
+origin/current/listener positionsがあるだけで
+three meaning pathsを成立させない。
+meaning path content未識別でdecisiveならR10 / local owner first。
+
+
+作業チャットへ明示再確認したR7 boundary
+
+R7：
+residual other-voice / embodied-spoken-position relation owner。
+
+R12：
+speech qualification / authenticity owner。
+
+residual other voice
+≠
+inauthenticity。
+
+reownership
+≠
+residual otherness absence。
+
+
+作業チャットへ明示再確認した0-7 boundary
+
+confirmed utterance / use fact。
+understanding inference。
+reownership/authenticity inference or conclusion。
+
+を同じconfirmed factへ変換しない。
+
+R12 resultが推論で十分拘束される場合も、
+source fact / inference / conclusion provenanceを保持する。
+
+
+Reference Gate central interpretation
+
+I.
+utterance / borrowed wording exists
+≠
+R12 result
+
+field 1へ：
+
+「SはauthenticにTをownしている。」
+「SはTを理解している。」
+「TはS自身の言葉になった。」
+「SにはTを言う資格がない／ある。」
+
+をexecution後resultとして先取りしない。
+
+observable sideでは：
+
+specific current J。
+specific T。
+specific S。
+actual utterance / repetition / transformation / source relation。
+verbatim reproduction。
+contextual response / application。
+self-experience linkage candidate。
+origin persistence candidate。
+upstream-established path/result。
+current qualification distinction unresolved。
+
+を使う。
+
+II.
+utterance event alone
+≠
+R12 necessity
+
+utterance。
+quote。
+borrowed phrase。
+same wording。
+speaker change。
+listener presence。
+
+だけではR12をstartしない。
+
+current Jがqualification/authenticity axisへmaterialに依存する必要がある。
+
+III.
+direct full-start route
+
+着手前に少なくとも：
+
+A.
+specific current judgment J。
+
+B.
+specific utterance / wording T。
+
+C.
+specific relevant subject S。
+
+D.
+current Jが、
+
+who can use T。
+who can understand T。
+who can transform T。
+who can speak T as own word。
+correct reproduction vs lived own-use。
+reownership vs origin/otherness persistence。
+
+の少なくとも一つへmaterialに依存。
+
+E.
+R12 discriminationに必要なtext / event / relation materialがcurrent purposeに十分available。
+
+F.
+必要prerequisite owner ambiguityがcurrent Jを妨げるほど残っていない。
+
+G.
+R12未実行ではcurrent required J成立せず。
+
+が起動前に成立する場合、
+candidate phaseを機械的に重ねずR12 full start可能。
+
+例：
+
+R5-Bでactual origin/current use relationは既に固定。
+current taskが「Bはこの言葉を自分自身の言葉として言えるのか」を具体的passageから判定すること。
+
+または：
+
+use / understanding factsは十分availableで、
+current Jがtransformationとreownershipを区別すること自体。
+
+IV.
+candidate-inspection route
+
+observable：
+
+specific J / T / Sあり。
+
+concrete signとして：
+
+verbatim reproduction。
+borrowed / inherited wording reuse。
+wording transformation。
+self-experience connection candidate。
+origin/current relation。
+upstream-established actual use。
+other-voice residue。
+
+等がある。
+
+しかし、
+
+R12 qualification axisがJへmaterialか。
+
+mere actual-event relation / meaning-path / residual-voice issueか。
+
+use / understanding / transformation / reownershipのどの差が必要か。
+
+が未識別。
+
+その未識別を残すとJ成立せず、
+limited R12 axis checkで：
+
+R12 material。
+R12 nonmaterial。
+other-owner-needed。
+current unresolved。
+
+を実質識別可能。
+
+→ R12 candidate inspection。
+
+V.
+comparison possible
+≠
+inspection necessary
+
+たとえば理解や再所有をさらに調べられるとしても、
+current Jがactual utterance factだけで成立する、
+またはqualification結果がJのstrength/type/scopeを変えないなら、
+R12 inspectionを追加しない。
+
+VI.
+partial-axis completion
+
+R12は四axisのall-scan operationではない。
+
+current Jが：
+
+use-capacityだけ。
+understandingだけ。
+transformationだけ。
+reownershipだけ。
+二つの組合せ。
+
+を必要とするなら、
+そのrequired subsetで目的識別が成立すればstopできる。
+
+一axisを識別したことから他axisをautomatic成立させない。
+
+VII.
+correct reproduction boundary
+
+verbatim accuracy / correct quotation / memorized formula
+≠
+understanding。
+
+≠
+self-experience connection。
+
+≠
+reownership。
+
+ただしidentical wordingであることだけから
+reownership impossibilityも先取りしない。
+
+VIII.
+reownership boundary
+
+R12でreownership / own-word qualificationが成立しても：
+
+origin persists可能。
+otherness persists可能。
+prior meaning route persists可能。
+
+reownershipをorigin / otherness deletionへしない。
+
+IX.
+owner-first / handoff
+
+actual origin/current/listener speech-event relationがdecisive未識別
+→ R5-B。
+
+meaning path existence/contentがdecisive未識別
+→ R10 / local owner。
+
+residual other voice / embodied relationがdecisive未識別
+→ R7。
+
+theory application / original theorist wording問題
+→ R11 / relevant source owner。
+
+confirmed fact vs inference provenanceがdecisive
+→ 0-7。
+
+state-axis relationがseparately current J
+→ R3。
+
+target T / S / scope未固定
+→ 0-1。
+
+required source inaccessible
+→ 0-6。
+
+all / no one / always等のqualification claim
+→ 0-16。
+
+final conclusion strength
+→ 0-4 as separately necessary。
+
+owner resultだけでJ成立し、R12 own discriminationに追加識別力なし
+→ R12 full startしない。
+
+X.
+field 4 necessity summary
+
+no start / candidate hold：
+
+utterance existsだけ。
+borrowed wordingだけ。
+verbatim repetitionだけ。
+wording changedだけ。
+speaker changedだけ。
+listener presentだけ。
+R5-B actual relationだけでJ成立。
+R10 meaning contentだけでJ成立。
+R7 residual-other-voiceだけでJ成立。
+R11 source wordingだけでJ成立。
+prior R12 resultがsame J/T/S/scopeへ十分でnew materialなし。
+R12 candidateを未検査でもcurrent Jのstrength/type/scopeが成立。
+
+→ R12を追加起動しない。
+
+candidate inspection necessary：
+
+specific J/T/Sとconcrete qualification candidateがあり、
+R12 axis materialityを未検査ではcurrent J成立せず、
+limited R12 discriminationにsubstantive識別力がある。
+
+→ candidate inspection。
+
+full start：
+
+R12-owned qualification/authenticity discriminationがcurrent taskとして既に具体化し、
+必要materialが十分fixedで、
+R12 execution自体がcurrent Jを完成させる。
+
+→ direct full possible。
+
+XI.
+field 6 stop summary
+
+candidate stop：
+
+limited checkでR12 nonmaterial。
+
+limited checkでdecisive issueが別ownerで、R12独自識別力なし。
+
+現有materialではqualification axis識別不能＋additional materialなし。
+
+required reference inaccessible → 0-6 dependent scope。
+
+candidate→full：
+
+limited checkでR12 materialを確認し、さらにfull discrimination必要。
+
+full stop：
+
+current J / T / S / scopeで必要なR12-owned axis distinctionが得られた時点。
+
+必要なら：
+
+use / understanding / transformation / reownershipを混同せず保持。
+correct reproduction vs self-experience-connected own useを必要範囲で識別。
+reownershipが成立する場合もorigin / othernessを消去しない。
+already-established origin/current/listener pathsを必要範囲で保持。
+
+を満たせばstop。
+
+他axisをabstract possibilityだけで全走査しない。
+
+all speakers / all utterances / all possible listeners / all source historyをR12内で網羅しない。
+
+new material / new utterance / new independent sign / request changeで必要ならrestart。
+
+
+Reference Gate result
+
+pass。
+
+理由：
+
+field 4は、
+R12固有の「必要な場合」および0-13の検査必要性境界から、
+発話存在とqualification necessityを分離して作成。
+
+field 6は、
+R12で必要なaxis distinctionとsolid-audit guard、
+0-14 common stop / restartから作成。
+
+識別対象欄でのみ得られる最終authenticity resultを
+field 4の起動前条件へ前提化していない。
+
+R12固有手順をTrigger Indexへ全文複製していない。
+
+
+R12 entry v0.1
+
+1.
+観察可能な発火徴候
+
+共通：
+
+現在の依頼・読解・推論・評価前提その他に、
+具体的current judgment J、
+具体的な発話・借用語・反復表現・変形表現T、
+具体的な人物／話者／関連主体S
+が再同定できる。
+
+さらに、current Jが単なる発話存在や出典確認ではなく、
+TとSのrelationについて
+use-capacity / understanding / transformation / own-word reownershipの
+少なくとも一つを区別しなければ成立しない可能性を示す
+concrete observable stateがある。
+
+発火徴候候補には、必要な場合：
+
+A.
+actual use / repetitionは確認されているが、
+current Jがそれをunderstandingと区別する必要がある。
+
+B.
+verbatim / high-fidelity reproductionと、
+contextual response・application・misapplication等の具体的差があり、
+current Jがcorrect reproductionとunderstandingを区別する必要がある。
+
+C.
+Tがborrowed / inherited / repeatedされ、
+Sの具体的経験・行為・判断・状況との接続候補が本文上再同定でき、
+current Jがmere reproductionとown-word useを区別する必要がある。
+
+D.
+SがTを具体的に変形しており、
+current Jがmere alteration / responsive transformation / reownershipの差へ依存する。
+
+E.
+R5-B等でactual origin/current use relationはalready establishedだが、
+current Jが「SがTを自分自身の言葉として言えるか」というqualification/authenticityへ別途依存する。
+
+F.
+origin / current / listenerのmeaning pathsがupstreamでalready establishedし、
+current Jがreownershipをそれらのpath / origin / otherness消去へ変換せず扱えるかを必要とする。
+
+G.
+current analysisに、
+use = understanding、
+repetition = reownership、
+transformation = reownership、
+reownership = origin/otherness erasure
+へ短絡しそうな具体的execution stateがある。
+
+ただしfield 1で：
+
+「Sはauthenticである／ない」。
+「SはTを理解している」。
+「TはS自身の言葉になった」。
+「SにはTを言う資格がある／ない」。
+
+を先取りしない。
+
+共通negative：
+
+発話があるだけ。
+借用句があるだけ。
+引用があるだけ。
+speakerが変わっただけ。
+listenerがいるだけ。
+verbatim reproductionだけ。
+wording variationだけ。
+same phraseが二人に出るだけ。
+residual other voiceだけ。
+
+ではR12 actual startを成立させない。
+
+
+2.
+候補操作
+
+R12
+発話の資格と真正性。
+
+working operation identity：
+
+utterance-qualification / authenticity
+and use-understanding-transformation-reownership
+discrimination action。
+
+
+3.
+識別対象
+
+current J / T / S / scopeについて、
+今回必要な範囲で：
+
+A.
+SがTをuseできるという判断に何が必要か。
+
+B.
+actual use / correct reproductionと
+understandingを区別した時、
+understandingについて何が成立するか／未成立か。
+
+C.
+Tのalteration / paraphrase / contextual useが、
+今回必要な意味でtransformationとしてどう働くか。
+
+D.
+correct reproductionやtransformationと区別して、
+SがTを自己の経験へ接続し、
+own utteranceとして使えるというreownership / authenticityが
+今回必要な強度で成立するか、保留されるか、その他どの状態か。
+
+E.
+reownershipが成立する場合も、
+origin / borrowed history / othernessを消去せず保持できるか。
+
+F.
+origin-side / current-speaker / listener-side meaning pathsが
+upstreamで既に成立している場合、
+R12 qualification判断のためにどのpathsを保持すべきか。
+
+G.
+current unresolvedがR12 own qualification issueか、
+R5-B actual event relation、
+R10 meaning-path content、
+R7 residual-other-voice、
+R11 theory/source issue、
+0-7 provenance、
+R3 state relation、
+その他ownerへ属するか。
+
+R12は自身で：
+
+unknown origin / event historyをR5-B代わりに捏造しない。
+meaning pathをR10代わりに作らない。
+residual other voiceをR7代わりに確定しない。
+source fact / inference provenanceを0-7代わりに潰さない。
+hold / competition / multiplicity / contradiction relationをR3代わりに完成しない。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+R12候補となるspeech / borrowing / repetition / transformation signがあっても、
+次の場合はR12 candidate/full operationを追加しなくてよい。
+
+A.
+発話・借用句・引用・speaker changeが存在するだけで、
+current Jがqualification / authenticityへ依存しない。
+
+B.
+actual origin/current/listener relationやactual use factだけでcurrent Jが成立し、
+R5-B等のowner result以上のR12 discriminationが不要。
+
+C.
+meaning path contentだけがcurrent Jであり、R10/local ownerで成立する。
+
+D.
+residual other-voice / body-spoken relationだけがcurrent Jであり、R7で成立する。
+
+E.
+source / original wording / theory applicationだけがcurrent Jであり、R11 / source ownerで成立する。
+
+F.
+concrete R12 candidateはあるが、未検査でもcurrent request / required judgment strength-type-scopeが成立する。
+
+G.
+same J/T/S/scopeについてrequired R12 distinctionは既に成立し、new material / sign / requestなし。
+
+H.
+all / no one / always等の強いqualification claimが不要で、local R12 resultだけでcurrent Jが成立する。
+
+→ R12を追加起動しない。
+
+candidate-inspection route：
+
+1.
+specific current J。
+
+2.
+specific T / S。
+
+3.
+concrete qualification candidate：
+verbatim reproduction、borrowed wording reuse、transformation、self-experience linkage candidate、actual use result、origin persistence等。
+
+4.
+しかし、
+R12 relationがJへmaterialか、
+mere event/content/residue issueか、
+どのaxisが必要か、
+が未識別。
+
+5.
+その差を未検査ではJ成立せず。
+
+6.
+limited R12 checkで
+material / nonmaterial / other-owner-needed / unresolved
+を実質識別可能。
+
+→ R12 candidate inspection。
+
+candidate inspection actual start
+→ 0-17 R12 candidate registration。
+
+candidateでmaterial confirmed
+→ 必要範囲でfull start。
+
+candidateでnonmaterial
+→ candidate-only stop。
+
+current material insufficient
+→ candidate unresolved stop。
+
+
+direct full-start route：
+
+1.
+specific J / T / S fixed。
+
+2.
+current JがR12 own object：
+use / understanding / transformation / own-word reownership / authenticity / origin-otherness preservation
+の少なくとも一つへmaterialに依存。
+
+3.
+必要text / event / relation materialがcurrent purposeに十分available。
+
+4.
+prerequisite owner ambiguityがcurrent Jを妨げるほど残っていない。
+
+5.
+R12 discriminationにsubstantive識別力。
+
+6.
+R12未実行ではcurrent required J成立せず。
+
+→ candidate inspectionを機械的に追加せずR12 full start可。
+
+full start
+→ start時点で0-17 R12 full registration。
+
+partial-axis rule：
+
+current Jが必要とするaxis subsetだけを処理してよい。
+一axisのstart / completionからremaining axesのmandatory scanを導かない。
+
+
+5.
+必要な場合の配送先
+
+R12 candidate inspection actual start
+→ 0-17 R12 candidate inspection。
+
+candidate→full
+→ 0-17 route stateをR12 full startへupdate / add。
+
+direct full start
+→ start時点でR12 full start registration。
+
+registered R12
+→ R20-B
+→ R12 explicit solid audit。
+
+candidate-onlyなら
+今回使用したcandidate範囲だけaudit。
+
+R12 solid audit：
+
+use / understanding / transformation / reownership collapse禁止。
+utterance existenceだけからauthenticity problem生成禁止。
+reownership = otherness erasure禁止。
+
+owner handoff：
+
+specific T / S / scope未固定
+→ 0-1 / relevant local owner。
+
+actual origin/current speaker/listener/event relation needed
+→ R5-B candidate/full as needed。
+
+meaning-path existence / content needed
+→ R10 / relevant local owner。
+
+residual other-voice / embodied-spoken relation needed
+→ R7 candidate/full as needed。
+
+theory application / original theorist wording needed
+→ R11 / relevant source owner as needed。
+
+confirmed fact vs inference provenance needed
+→ 0-7。
+
+qualification-axis results間のhold / competition / multiplicity / contradiction relationがseparately current J
+→ R3 candidate as needed。
+
+required source / prior passage inaccessible
+→ 0-6。
+
+all / no one / always / only等のquantified qualification claim
+→ 0-16。
+
+final conclusion strength assignment
+→ 0-4 as separately necessary。
+
+R12 result
+≠
+automatic downstream start。
+
+各ownerはown necessity boundaryでstart。
+
+
+6.
+停止条件
+
+candidate-inspection path：
+
+A.
+limited R12 checkでobserved utterance / borrowing / transformation signがcurrent Jへnonmaterial。
+
+→ candidate-only stop。
+
+B.
+limited checkでR12 qualification axisがcurrent Jへmaterialと確認し、さらにfull discriminationが必要。
+
+→ candidate phase closure。
+R12 full startへupdate。
+
+C.
+limited checkでdecisive issueがR5-B / R10 / R7 / R11 / 0-7 / 0-1 / other ownerと識別され、R12 full operationに独立追加識別力なし。
+
+→ R12 candidate stop。
+必要ownerへhandoff。
+owner result後、R12 still neededならrestart / derived start。
+
+D.
+current materialではR12 qualification differenceを識別不能＋additional materialなし。
+
+→ candidate unresolved stop。
+
+E.
+required reference inaccessible。
+
+→ 0-6に従いdependent scopeだけunconfirmed / scope-limitedとしてstop。
+
+full-start path：
+
+F.
+current purposeに必要なuse / understanding / transformation / reownership / authenticity distinctionを必要強度で識別。
+
+→ stop可。
+
+G.
+current Jがcorrect reproduction vs understanding / own-use distinctionへ依存する場合、その必要差を識別。
+
+→ stop可。
+
+H.
+reownershipがcurrent Jへmaterialで、origin / otherness erasureとの区別を保持。
+
+→ stop可。
+
+I.
+upstream-established origin/current/listener pathsについて、R12 current purposeに必要なqualification relationを保持。
+
+→ stop可。
+
+J.
+current Jが一部axisだけを必要とする場合、required subset成立でstop。
+remaining axesをabstract possibilityだけで探索しない。
+
+K.
+all speakers / all listeners / all utterances / all borrowed-source history / all possible authenticity problemsを網羅しない。
+current quantified claimが別途必要な時だけ0-16等へ。
+
+L.
+new question / residualが生じてもR12自身へ無限吸収しない。
+必要owner / 0-13等へhandoffし、R12 purposeが完了していればstop。
+
+restart：
+
+new utterance。
+new evidence / passage。
+new independent qualification sign。
+new source relation。
+request / J / scope change。
+owner resultによるmaterial update。
+
+その他によりR12が再び必要なら再起動可。
+
+abstract possibilityだけでrestartしない。
+
+
+entry-level Reference Gate mapping confirmation
+
+field 1：
+R12本文の「必要な場合」とsolid auditのutterance-only prohibitionから、observable signとresultを分離。
+
+field 3：
+R12本文のuse / understanding / transformation / reownership distinctions、correct reproduction vs self-experience connection、parallel meaning-route possibilityを識別対象へ配置。
+
+field 4：
+0-13の未検査必要性境界＋R12固有objectから、no-start / candidate / direct-fullを構成。
+最終authenticity resultを起動前に前提化しない。
+
+field 5：
+0-17 / R20-BとR12 solid audit、checkpoint_98で確定済みowner boundaryからrouting。
+
+field 6：
+0-14 common stop＋R12でcurrent Jに必要なaxis distinction成立をstop pointとし、all-axis mandatory scanを禁止。
+
+対応：
+pass。
+
+
+限定人工fixture
+
+証拠由来：
+development-only artificial fixtures。
+
+natural R12 evidenceへ数えない。
+
+fixture count：
+80。
+
+positive / executable fixtures
+
+RF-R12-P01 P1 direct own-word judgment
+specific T/S/J fixed; current J explicitly asks whether S can speak T as own word; relevant text material available → direct R12 full start.
+pass。
+
+RF-R12-P02 P2 verbatim + experience candidate
+verbatim repetition plus concrete self-experience linkage candidate; whether linkage changes qualification unresolved and J depends on it → candidate inspection.
+pass。
+
+RF-R12-P03 P3 transformation candidate
+S alters borrowed T in a concrete way; whether this is mere alteration or material transformation/reownership is unresolved and J depends on it → candidate inspection.
+pass。
+
+RF-R12-P04 P4 actual use / understanding distinction
+actual use already confirmed; current J asks whether understanding follows; contextual response evidence available → R12 owns qualification distinction, no automatic understanding.
+pass。
+
+RF-R12-P05 P5 R5-B facts feed direct R12
+R5-B already fixed origin/current speaker and actual use; current J now specifically asks own-word qualification → R12 direct full start without repeating R5-B.
+pass。
+
+RF-R12-P06 P6 reownership with origin preserved
+current material supports own-word use while origin remains explicit → R12 can establish reownership without origin deletion.
+pass。
+
+RF-R12-P07 P7 reownership with otherness preserved
+S appropriates T through own experience while text keeps donor/other influence visible → reownership and otherness may coexist.
+pass。
+
+RF-R12-P08 P8 established origin/current paths as input
+R10/local owner already established distinct origin/current meanings; current J asks whether current speaker may own T without collapsing paths → R12 uses paths as input.
+pass。
+
+RF-R12-P09 P9 listener-side meaning support
+listener-side meaning is already textually established; current J asks whether speaker qualification changes despite listener meaning difference → R12 may preserve listener path without inventing it.
+pass。
+
+RF-R12-P10 P10 correct quotation not enough
+S reproduces T perfectly and J asks authenticity; R12 distinguishes reproduction from self-experience-linked use.
+pass。
+
+RF-R12-P11 P11 self-experience linkage material
+text provides concrete experience-to-T linkage and J asks whether T has become S own utterance → R12 full discrimination material.
+pass。
+
+RF-R12-P12 P12 use-capacity only
+current J asks only whether S can competently deploy T in context; understanding/reownership not required → complete on use-capacity axis only.
+pass。
+
+RF-R12-P13 P13 understanding only
+current J asks whether S understands T, with use already known; no transformation/reownership issue → complete on understanding axis only.
+pass。
+
+RF-R12-P14 P14 transformation only
+current J asks whether S can alter T responsively rather than repeat it; own-word authenticity not required → complete on transformation axis only.
+pass。
+
+RF-R12-P15 P15 reownership only
+use/understanding/transformation already established upstream; current J asks only own-word status → R12 focuses reownership axis.
+pass。
+
+RF-R12-P16 P16 mixed axes selective
+current J requires understanding + reownership but not transformation → same entry handles only required axes.
+pass。
+
+RF-R12-P17 P17 candidate to full
+limited R12 check shows the qualification distinction materially changes J → 0-17 state update/add to full start.
+pass。
+
+RF-R12-P18 P18 candidate nonmaterial
+limited R12 check shows observed borrowing does not affect current J → candidate-only stop.
+pass。
+
+RF-R12-P19 P19 direct full without candidate stage
+explicit qualification/authenticity judgment is already the current task and prerequisites are sufficiently fixed → no mechanical candidate phase.
+pass。
+
+RF-R12-P20 P20 unresolved stop
+R12 materiality is real but available text cannot distinguish understanding/reownership and no more material is available → unresolved stop, no invented result.
+pass。
+
+negative / no-fire fixtures
+
+RF-R12-N01 N1 utterance only
+utterance exists → no automatic R12.
+pass。
+
+RF-R12-N02 N2 borrowed phrase only
+borrowed phrase exists → no automatic authenticity problem.
+pass。
+
+RF-R12-N03 N3 quotation only
+quotation/reproduction exists → source/use fact only; R12 no-fire unless qualification matters.
+pass。
+
+RF-R12-N04 N4 same phrase two speakers
+same phrase in two mouths → neither dual meaning paths nor authenticity problem automatic.
+pass。
+
+RF-R12-N05 N5 verbatim equals understanding
+verbatim accuracy → understanding inference rejected.
+pass。
+
+RF-R12-N06 N6 verbatim equals reownership
+verbatim accuracy → reownership inference rejected.
+pass。
+
+RF-R12-N07 N7 transformation equals reownership
+wording changed → reownership inference rejected.
+pass。
+
+RF-R12-N08 N8 R5-B actual use sufficient
+current J asks only who said/heard/used T and R5-B resolves it → R12 no-fire.
+pass。
+
+RF-R12-N09 N9 R10 content only
+current J asks what T means on two context paths → R10 owner; R12 no-fire.
+pass。
+
+RF-R12-N10 N10 R7 residue only
+current J asks whether other-person phrasing remains as residual voice → R7 owner; no inauthenticity inference.
+pass。
+
+RF-R12-N11 N11 R11 wording provenance only
+current J asks original theorist wording vs operational summary → R11/R5-D/etc., not R12 unless speaker qualification separately matters.
+pass。
+
+RF-R12-N12 N12 listener presence only
+a listener is present → no listener-side meaning or R12 need automatically.
+pass。
+
+RF-R12-N13 N13 speaker shift only
+speaker changed → no authenticity result automatically.
+pass。
+
+RF-R12-N14 N14 all axes mandatory
+one R12 route starts → reject mandatory scan of use/understanding/transformation/reownership all four.
+pass。
+
+RF-R12-N15 N15 exhaustive all-speaker scan
+one current subject qualification issue → reject search across every possible speaker without current J dependency.
+pass。
+
+RF-R12-N16 N16 abstract authenticity doubt
+“maybe these are not really their words” with no concrete T/S/evidence/J dependency → no start.
+pass。
+
+RF-R12-N17 N17 conventional phrase
+genre/common phrase similarity alone → no R12.
+pass。
+
+RF-R12-N18 N18 famous borrowed saying
+recognizable famous quote alone → no own-word judgment.
+pass。
+
+RF-R12-N19 N19 source request only
+user asks where quote came from → R5-A/R5-C as needed; R12 no-fire.
+pass。
+
+RF-R12-N20 N20 current J unaffected
+concrete qualification candidate exists but current required judgment remains valid either way → hold candidate, no inspection.
+pass。
+
+boundary / routing fixtures
+
+RF-R12-B01 B1 R5-B actual-event boundary
+who first/current/heard/actual use relation unresolved → R5-B; R12 does not replace event history.
+pass。
+
+RF-R12-B02 B2 R10 meaning-path boundary
+origin/current/listener meaning content unresolved and decisive → R10/local owner first; R12 does not invent paths.
+pass。
+
+RF-R12-B03 B3 R7 residual-other-voice boundary
+residual other voice/body-spoken relation unresolved → R7; residue ≠ inauthenticity.
+pass。
+
+RF-R12-B04 B4 R11 theory/source boundary
+theory application or original theorist wording issue unresolved → R11/R5-D etc.; source provenance ≠ R12 authenticity.
+pass。
+
+RF-R12-B05 B5 0-7 fact/inference boundary
+confirmed use fact and inferred understanding/reownership kept distinct; R12 conclusion does not rewrite inference as direct fact.
+pass。
+
+RF-R12-B06 B6 R3 state-axis boundary
+use established + understanding hold + reownership competition may require R3 only when cross-axis state relation itself is current J.
+pass。
+
+RF-R12-B07 B7 0-1 target fixation
+which utterance/person/scope is being judged is not fixed → 0-1/local owner before R12 substantive discrimination.
+pass。
+
+RF-R12-B08 B8 0-6 access failure
+origin/required prior passage inaccessible and decisive → dependent R12 scope unconfirmed; available independent current evidence preserved.
+pass。
+
+RF-R12-B09 B9 0-16 quantified claim
+“no one in the work can truly say T as own word” → quantified range verification separately required; local R12 does not establish all/no one.
+pass。
+
+RF-R12-B10 B10 0-4 conclusion strength
+R12 content result may feed final certainty assignment; R12 does not itself replace 0-4 evidence-strength judgment.
+pass。
+
+RF-R12-B11 B11 0-17 candidate registration
+actual candidate inspection → R12 candidate registration.
+pass。
+
+RF-R12-B12 B12 0-17 full registration
+direct or transitioned full start → R12 full registration.
+pass。
+
+RF-R12-B13 B13 solid-audit routing
+registered R12 → R20-B → explicit R12 solid audit.
+pass。
+
+RF-R12-B14 B14 candidate-only audit
+candidate-only stop → audit only candidate-used R12 scope.
+pass。
+
+RF-R12-B15 B15 origin preservation
+reownership result does not erase source/origin relation.
+pass。
+
+RF-R12-B16 B16 otherness preservation
+reownership result does not erase other-person influence/otherness.
+pass。
+
+RF-R12-B17 B17 meaning-route noninvention
+origin/current/listener positions may be preserved, but positions alone do not establish three semantic paths.
+pass。
+
+RF-R12-B18 B18 owner handoff return
+after R5-B/R10/R7 owner resolves prerequisite, return to R12 only if qualification judgment remains necessary.
+pass。
+
+RF-R12-B19 B19 no owner fan-out
+R12 candidate does not automatically start R5-B + R10 + R7 + R11 + R3 + 0-7.
+pass。
+
+RF-R12-B20 B20 event vs capacity
+S actually uttered T does not settle whether S can use/understand/transform/reown T in the R12 sense.
+pass。
+
+architecture / schema fixtures
+
+RF-R12-H01 H1 one working target
+use/understanding/transformation/reownership remain distinct routes inside one working R12 target.
+pass。
+
+RF-R12-H02 H2 one-entry no all-route scan
+one route completion does not force remaining routes.
+pass。
+
+RF-R12-H03 H3 mixed direct/candidate
+same entry can represent direct full in one scope and candidate inspection in another without route-mode schema.
+pass。
+
+RF-R12-H04 H4 result-preemption guard
+field 1 never says “authentic”, “understands”, or “reowned” before R12 execution.
+pass。
+
+RF-R12-H05 H5 partial-axis completion
+required axis subset can complete entry purpose.
+pass。
+
+RF-R12-H06 H6 route-preservation not row
+origin/current/listener meaning-route support does not become separate mandatory R12 row.
+pass。
+
+RF-R12-H07 H7 candidate ≠ full
+candidate detection/inspection does not count as full R12 start.
+pass。
+
+RF-R12-H08 H8 direct full allowed
+when qualification question and prerequisites are already fixed, full start need not be preceded by candidate inspection.
+pass。
+
+RF-R12-H09 H9 candidate→full lifecycle
+materiality confirmation updates/adds full state; no retroactive full-at-detection rewrite.
+pass。
+
+RF-R12-H10 H10 candidate unresolved lifecycle
+insufficient material can stop candidate as unresolved without forced full start.
+pass。
+
+RF-R12-H11 H11 handoff stop
+if decisive issue is another owner and R12 adds no independent discrimination, R12 stops/hands off.
+pass。
+
+RF-R12-H12 H12 restart semantics
+new utterance/evidence/request/scope can restart R12; abstract possibility alone cannot.
+pass。
+
+RF-R12-H13 H13 no formal I/II
+entry behavior does not formalize I/II or direct/candidate as schema attribute.
+pass。
+
+RF-R12-H14 H14 no new columns
+current six-column schema remains sufficient for tested paths.
+pass。
+
+RF-R12-H15 H15 no natural positive
+development fixtures/reconciliation do not create natural R12 evidence.
+pass。
+
+RF-R12-H16 H16 no one-op-one-row generalization
+one-entry success does not establish one operation = one row general rule.
+pass。
+
+RF-R12-H17 H17 solid audit retained
+explicit R12 solid audit remains destination; operation-text audit is not substituted.
+pass。
+
+RF-R12-H18 H18 R5-B nonidentity retained
+R5-B actual-event relation and R12 qualification/authenticity remain separately reachable.
+pass。
+
+RF-R12-H19 H19 R10 nonidentity retained
+meaning path content and authenticity remain separately reachable.
+pass。
+
+RF-R12-H20 H20 R7 nonidentity retained
+residual other-voice relation and speech authenticity remain separately reachable.
+pass。
+
+
+fixture summary
+
+positive / executable：
+20 / 20 pass。
+
+negative / no-fire：
+20 / 20 pass。
+
+boundary / routing：
+20 / 20 pass。
+
+architecture / schema：
+20 / 20 pass。
+
+TOTAL：
+80 / 80 pass。
+
+failure：
+0。
+
+今回のfixtureはdevelopment evidenceのみ。
+自然対象・自然Project実行へ一般化しない。
+
+
+pressure result 1
+one-entry architecture
+
+use-capacity。
+understanding。
+transformation。
+reownership / authenticity。
+meaning-route preservation support。
+
+は、current 6欄entry内部で必要差を保存できた。
+
+one-entry architecture：
+limited artificial positive。
+
+ただし、
+one operation = one row
+一般則にはしない。
+
+
+pressure result 2
+mixed direct / candidate lifecycle
+
+same R12 entryで：
+
+direct full-start。
+candidate inspection。
+candidate→full。
+candidate-only stop。
+candidate unresolved stop。
+
+を保持できた。
+
+mixed-path necessity：
+entry-level limited artificial positive。
+
+formal I / II / route-mode属性は不要。
+
+
+pressure result 3
+partial-axis completion
+
+current Jが必要とするaxis subsetだけでcompletion可能。
+
+use route start
+→ understanding / transformation / reownership all scan
+を要求しない。
+
+partial-axis completion：
+limited artificial positive。
+
+
+pressure result 4
+result-preemption guard
+
+field 1は：
+
+authenticity established。
+understanding established。
+reownership established。
+qualification granted/denied。
+
+を先取りしない。
+
+utterance / repetition / transformation / self-experience-link candidate / actual-use input等からentryへ到達。
+
+result-preemption guard：
+limited artificial positive。
+
+
+pressure result 5
+R5-B / R12 nonidentity
+
+R5-B actual event relationとR12 qualification/authenticityを別ownerとして保持。
+
+actual use
+≠
+can speak as own word。
+
+R5-B result can feed R12。
+R12 no automatic event-history completion。
+
+entry-level boundary support：
+existing limited artificial positive
+→ additional limited artificial support。
+
+strength classはlimited artificialのまま。
+
+
+pressure result 6
+R10 / R12 nonidentity
+
+meaning-path content / existence owner R10。
+qualification/authenticity owner R12。
+
+origin/current/listener positionsだけでpath inventionしない。
+
+entry-level boundary support：
+existing limited artificial positive
+→ additional limited artificial support。
+
+
+pressure result 7
+R7 / R12 nonidentity
+
+residual other voice
+≠
+inauthenticity。
+
+reownership
+≠
+residual otherness absence。
+
+entry-level boundary support：
+existing limited artificial positive
+→ additional limited artificial support。
+
+
+pressure result 8
+0-7 provenance
+
+confirmed use event。
+understanding inference。
+reownership inference / conclusion。
+
+を分離可能。
+
+R12 executionがfact / inference provenanceをretroactively collapseしない。
+
+entry-level boundary：
+limited artificial positive。
+
+
+pressure result 9
+R3 cross-axis state
+
+R12 content axesの識別
+≠
+R3 state-axis relation completion。
+
+use established + understanding hold + reownership competition
+等がcurrent JへmaterialならR3 separately necessary。
+
+automatic R3なし。
+
+entry-level boundary：
+limited artificial positive。
+
+
+Coverage Map update
+
+R12 target identification：
+positive維持。
+
+R12 working target count：
+one維持。
+
+R12 working identity：
+utterance-qualification / authenticity and use-understanding-transformation-reownership discrimination action維持。
+
+R12 dedicated full 6欄entry：
+absent
+→
+entry v0.1 created。
+
+R12 entry existence：
+negative
+→
+limited artificial positive。
+
+R12 tested-path Coverage adequacy：
+unconfirmed
+→
+limited artificial positive。
+
+R12 dedicated-entry gap：
+positive
+→
+tested-path repair limited closure。
+
+R12 one-entry architecture：
+unconfirmed
+→
+limited artificial positive。
+
+R12 mixed direct/candidate necessity：
+unconfirmed
+→
+entry-level limited artificial positive。
+
+R12 partial-axis completion：
+unconfirmed
+→
+limited artificial positive。
+
+R12 solid audit：
+positive維持。
+
+registered R12
+→ R12 solid audit維持。
+
+R12 natural execution：
+unconfirmed維持。
+
+R12 protocol-wide adequacy：
+unconfirmed維持。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+追加しない：
+
+speaker-qualification列。
+use-capacity列。
+understanding列。
+transformation列。
+reownership列。
+authenticity列。
+own-word列。
+self-experience列。
+origin-meaning列。
+current-speaker-meaning列。
+listener-meaning列。
+otherness列。
+route-mode列。
+direct/candidate列。
+owner列。
+
+separate mandatory rows for each R12 axisなし。
+meaning-route preservation separate rowなし。
+formal I / II分類なし。
+
+採用しないautomatic rules：
+
+utterance → R12。
+borrowed phrase → authenticity issue。
+verbatim → understanding。
+verbatim → reownership。
+transformation → reownership。
+reownership → origin erase。
+reownership → otherness erase。
+speaker difference → meaning-path difference。
+origin/current/listener → automatic three paths。
+R5-B actual use → R12 complete。
+R10 paths → R12 automatic。
+R7 residual voice → inauthenticity。
+R11 wording issue → R12 automatic。
+R12 axes → R3 automatic。
+local R12 → quantified whole-work claim。
+
+development repair → natural positiveなし。
+
+one operation = one row一般化なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_98：
+
+R12 standalone target positive。
+working identity established。
+working target count one。
+solid audit positive。
+dedicated full 6欄entry absent。
+entry existence negative。
+Coverage gap positive。
+next repair R12 dedicated-entry。
+
+→ 指摘・テスト：
+
+entry absentでは：
+
+utterance-only overfire。
+borrowed phrase → authenticity preemption。
+verbatim → understanding/reownership collapse。
+transformation → reownership collapse。
+reownership → origin/otherness erasure。
+actual-event / qualification conflation。
+meaning-path / qualification conflation。
+residual-other-voice / inauthenticity conflation。
+fact / inference provenance collapse。
+all-axis mandatory scan。
+candidate/direct lifecycle loss。
+stop / audit routing loss。
+
+のrisk。
+
+→ 再照合：
+
+v8.3.18 R12全文。
+R12 solid audit。
+0-13 necessity lifecycle。
+0-14 stop / restart。
+0-17 registration。
+R20-B routing。
+R5-B actual event relation。
+R10 meaning path owner。
+R7 residual-other-voice owner。
+R11 source/theory boundary。
+0-7 provenance。
+R3 state-axis relation。
+0-1 / 0-6 / 0-16 / 0-4 as needed。
+checkpoint_98 next-work state。
+
+→ Reference Gate：
+
+pass。
+
+actual clausesをwork chatへ明示し、
+その条文からfield 4 / field 6を作成。
+entryとの対応を確認。
+
+→ 採用：
+
+R12 entry v0.1。
+
+entry existence limited artificial positive。
+
+tested-path Coverage adequacy limited artificial positive。
+
+dedicated-entry gap tested-path repair limited closure。
+
+one-entry architecture limited artificial positive。
+
+mixed-path necessity entry-level limited artificial positive。
+
+partial-axis completion limited artificial positive。
+
+R5-B / R10 / R7 boundaries additional limited artificial support。
+
+0-7 / R3 boundary entry-level limited artificial positive。
+
+registered R12 → R12 solid audit。
+
+→ 棄却：
+
+utterance automatic R12。
+borrowed phrase automatic authenticity issue。
+verbatim = understanding。
+verbatim = reownership。
+transformation = reownership。
+reownership = origin erasure。
+reownership = otherness erasure。
+origin/current/listener automatic paths。
+R5-B = R12。
+R10 = R12。
+R7 residue = inauthenticity。
+R11 wording = R12。
+R12 = R3。
+all-axis mandatory scan。
+new schema columns。
+formal I / II。
+one operation = one row generalization。
+development = natural positive。
+
+→ 更新後：
+
+R12 dedicated entry repair tested pathsでlimited closure。
+
+自然R12実行は未確認。
+protocol-wide adequacy未確認。
+
+
+R0 distributed adequacy update
+
+R0 distributed owner map current state：
+
+local textual operation
+→ R1。
+
+character-relative inside/outside difference
+→ R2。
+
+multi-axis state relation
+→ R3。
+
+serial past-text historical support
+→ R4。
+
+quotation / source / transmission / genealogy
+→ R5-A〜E。
+
+narrative source / focalization / information distribution / external position
+→ R6。
+
+embodied action / spoken-position relation / body-only enacted choice / residual-other-voice influence
+→ R7。
+
+alternative futures / choice closure / prior-state causal binding / debt
+→ R8。
+
+predictable future / anticipation-state dynamics / present rhythmic effect
+→ R9。
+
+formal textual / phonological / typographic execution
+＋ motif-context meaning-path / layered meaning discrimination
+→ R10。
+
+theory application / adoption discrimination / text-deformation control
+→ R11。
+
+utterance qualification / authenticity / use-understanding-transformation-reownership discrimination
+→ R12。
+
+R12 dedicated-entry tested-path repairをlimited closureへ更新。
+
+R13以降current-standard top-down scan未完了。
+
+R0 protocol-wide adequacy：
+unconfirmed維持。
+
+
+natural evidence state
+
+今回追加なし。
+
+R12 natural Project execution：
+unconfirmed。
+
+R12 natural literary / speech-authenticity execution：
+unconfirmed。
+
+R12 natural candidate inspection：
+unconfirmed。
+
+R12 natural direct full start：
+unconfirmed。
+
+R12 natural candidate→full：
+unconfirmed。
+
+R12 natural partial-axis completion：
+unconfirmed。
+
+R12 natural formal 0-17 registration：
+unconfirmed。
+
+R12 natural solid audit：
+unconfirmed。
+
+R5-B natural positive追加：
+なし。
+
+R10 natural positive追加：
+なし。
+
+R7 natural positive追加：
+なし。
+
+R11 natural positive追加：
+なし。
+
+0-7 natural positive追加：
+なし。
+
+R3 natural positive追加：
+なし。
+
+
+R12 repair result
+
+R12
+発話の資格と真正性：
+
+entry v0.1。
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+utterance-qualification / authenticity
+and use-understanding-transformation-reownership
+discrimination action。
+
+working target count：
+one。
+
+same target routes / supports：
+
+use-capacity route。
+understanding route。
+transformation route。
+reownership / authenticity route。
+origin / current / listener meaning-route preservation support。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+dedicated-entry gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+mixed-path necessity：
+entry-level limited artificial positive。
+
+partial-axis completion：
+limited artificial positive。
+
+R12 solid audit：
+positive。
+
+registered R12
+→ R12 solid audit。
+
+natural R12 execution：
+unconfirmed。
+
+R12 protocol-wide adequacy：
+unconfirmed。
+
+
+next top-down target state
+
+R12 repair tested-path limited closure後、
+v8.3.18規範順の次targetは：
+
+R13
+未成立・予測・要求。
+
+candidate next step：
+
+R13 top-down Coverage reconciliation。
+
+current candidate next stepは一件。
+
+複数next-step candidatesから一つを選ぶ0-13次手選択はno-fire。
+
+次reconciliationでは少なくとも：
+
+R13全文。
+standalone target identification。
+working operation identity。
+working target count。
+not-yet-established state。
+held / suspended state。
+future response / processing requirement。
+requirement ≠ prediction。
+requirement ≠ R8 debt。
+what-response-to-what object specificity。
+reader desire ≠ textual requirement。
+0-13 new-question handoff。
+R15-C boundary。
+R8 boundary。
+R9 prediction boundary。
+R3 hold/state-axis boundary as relevant。
+0-17 / R20-B routing。
+R13 solid audit。
+legacy / current entry existence。
+Coverage gap。
+natural evidence。
+
+を監査。
+
+新field 4 / field 6 / full entryはそのtop-down reconciliationでは作らない。
+したがってReference Gateは原則not used予定。
+
+
+validation requirements
+
+header：
+Trigger_Index_seed_checkpoint_99。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_98.txt。
+
+Reference Gate：
+pass。
+
+R12 entry v0.1：
+present。
+
+fixture：
+80 / 80 pass。
+
+Coverage：
+entry existence limited artificial positive。
+tested-path adequacy limited artificial positive。
+gap tested-path repair limited closure。
+
+natural R12：
+unconfirmed。
+
+next：
+R13 top-down Coverage reconciliation。
+
+STATUS: CHECKPOINT_READY

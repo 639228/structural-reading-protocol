@@ -1,0 +1,1137 @@
+Trigger_Index_seed_checkpoint_28
+
+保存構造基準
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_27.txt
+
+checkpoint_01〜24の履歴参照はarchive_001_024を正本とし、
+checkpoint_25〜27をactive系列の直接継続状態として扱う。
+過去状態を後知恵で上書きしない。
+
+基準状態
+checkpoint_01〜27の既採否を維持する。
+規範仕様は構造的読解プロトコル v8.3.18。
+現6欄Schemaは変更しない。
+Trigger IndexとCoverage Mapは分離する。
+
+row-unit working principle：
+「規範的境界を保存した最小実行entry」
+を開発上のpost-hoc working principleとして維持する。
+
+Coverage Map：
+target identification と coverage adequacy を開発監査上で分ける。
+entry exists と Coverage adequate は同値ではない。
+
+R15-C：
+entry v0.1。
+
+Coverage target identification = positive。
+entry existence = limited artificial positive。
+
+checkpoint_25まで：
+問い履歴管理。
+複数確認済み発見統合。
+研究上の問いへの移行。
+研究命題候補の形成・更新・検証。
+0-13 boundary。
+R17 boundary。
+R18 boundary。
+research-specific operation boundary。
+direct / candidate-inspection route。
+主要negative。
+についてlimited artificial adequacy positive。
+
+checkpoint_26：
+natural Project necessity / inquiry-management pattern positive 1主例。
+確認済み自然path：
+問い履歴管理。
+複数確認済み発見統合。
+両path co-occurrence。
+現在の探究前進への実質的必要性。
+
+checkpoint_27：
+research-proposition management longitudinal patternについて、
+形成。
+検証後維持。
+射程限定更新。
+棄却。
+保留。
+別命題形成。
+candidate inspection。
+R15-C / R18双方向非含意。
+co-occurrence。
+longitudinal stop / restart。
+をlimited artificial adequacy supportへ追加。
+
+formal R15-C execution / 0-17 registration / solid auditは未確認。
+R15-C protocol-wide Coverage adequacyは未確定。
+
+今回の対象
+checkpoint_27の次工程として、
+
+一つの研究上の問いQ1から、
+確認済み差Eによって
+
+Q2a / Q2b
+
+という複数の研究問いが
+別々の識別対象を持って分岐する場合、
+
+または後続確認により
+Q2a / Q2bを一つのQ3へ統合する必要が生じた場合、
+
+R15-C entry v0.1の
+
+問い履歴管理 path
+＋
+複数確認済み発見統合 path
+
+で、
+
+分岐。
+並列継続。
+一方解消・棄却。
+再併合。
+統合せず上位問いだけ追加する状態。
+candidate inspection。
+
+を一つのentry内で保持できるか
+人工限定fixtureで圧力試験する。
+
+単なる
+「問いが二つある」
+「似た問いがある」
+「一つにまとめられそう」
+を分岐・併合へ昇格させない。
+
+別R15-C row。
+branch mode列。
+research-question graph列。
+question cardinality列。
+merge mode列。
+
+を必要と前提化しない。
+
+今回の証拠由来
+人工fixture。
+
+Project自然実行、
+文学本文・研究対象その他の自然実行、
+説明記述・事後再構成
+とは区別する。
+
+Reference Gate status
+今回、
+R15-C entry v0.1の
+
+observable sign。
+identification target。
+necessity boundary。
+routing。
+stop。
+
+を変更しない。
+
+R18 / R17 / 0-13の既存境界・停止も変更しない。
+
+新しい必要性境界・停止条件を作成しない。
+
+したがって新規Reference Gateは起動しない。
+
+規範再照合
+
+R15-Cは、
+単に局所的な問いが生じただけでは起動しない。
+
+0-13の局所問い形成・問い更新・次手選択だけで処理できるなら、
+その場で完了してよい。
+
+R15-Cの主な発火条件には、
+
+問い自体を後続へ履歴として管理する必要。
+複数の確認済み発見・差分・残差を一つの問いへ統合する必要。
+探究上の問いを研究上の問いへ移行する必要。
+研究命題候補を形成・更新・検証する必要。
+
+が含まれる。
+
+R15-Cの問い形成・更新では、
+
+現在までに何が確定しているか。
+何がまだ説明されていないか。
+既存の問いではなぜその未解決を扱えないか。
+新しい問いによって何が識別可能になるか。
+
+を見る。
+
+問い自体も可謬的であり、
+後続証拠によって、
+
+前提が誤っていた。
+射程が広すぎた。
+狭すぎた。
+二択が多重だった。
+別の変数を問う必要が生じた。
+問い自体が解消された。
+
+場合、
+更新・棄却してよい。
+
+Q1
+→ 新証拠・新残差
+→ Q2
+
+として保存する。
+
+checkpoint_25のR15-C entry v0.1は、
+問い履歴管理pathのobservable signとして既に、
+
+同じ問いが更新されたのか。
+問いが分岐したのか。
+旧問いが解消し別問いが形成されたのか。
+どの問い状態を今後の探究で活動中として扱うのか。
+
+を識別対象側へ先取りせず
+runtimeで再同定すべき差として持つ。
+
+複数発見統合pathは、
+
+複数の確認済みFが存在し、
+各Fを別々の局所問いとして処理するだけでは
+共通して残る未解決Rを十分に扱えず、
+
+複数Fの関係を一つの問いへ統合するか、
+どの統合問いが必要か
+
+の識別が現在必要な場合を扱う。
+
+したがって、
+
+branching：
+主として問い履歴管理path。
+
+merging：
+単なる複数問いの存在ではなく、
+各問いに関わる確認済みF群が
+同じ未解決Rへ収束し、
+現在の探究上、一つの統合問いが必要になる場合に
+問い履歴管理＋複数発見統合path。
+
+として検査する。
+
+R18は、
+旧状態→更新契機→新状態を
+後知恵で上書きせず更新履歴として扱う別operation。
+
+R17は、
+後続判断に必要な問い・根拠・参照位置へ
+必要判別力で再到達可能にする別operation。
+
+0-13は、
+現在局所の問い形成・問い更新・次手選択。
+
+同じQ変化eventから
+複数operationがco-occurしうるが、
+一方を他方へ吸収しない。
+
+人工fixtures
+
+RF-R15C-QBR-P1
+genuine branching / Q1→Q2a + Q2b
+
+研究上の問いQ1：
+
+「確認済み変形Xは、
+伝達過程の差によって生じたのか、
+受容段階の再解釈によって生じたのか。」
+
+後続の確認済み差Eにより、
+
+伝達過程については
+版A / 版Bの差を追う必要がある。
+
+受容段階については
+同じ版を前提としても解釈変化が独立に存在することが確認され、
+受容史・先行資料を別に追う必要がある。
+
+ここでQ1の一つの二択を維持すると、
+
+「どちらか一方が原因」
+
+という排他的構造を暗黙に残し、
+現在実際に独立して残る二つの未解決を潰す。
+
+現在の研究工程では、
+
+Q2a：
+伝達過程で何が変形したか。
+
+Q2b：
+受容段階で何が再解釈されたか。
+
+を別々の識別対象として後続管理する必要がある。
+
+判定：
+R15-C positive。
+
+主path：
+問い履歴管理。
+
+Q1→Q2a/Q2bの分岐を同一R15-C entryで扱える。
+
+「問いが二つになった」
+だけでなく、
+
+共通祖先Q1。
+確認済み差E。
+異なる識別対象。
+両方を後続管理する現在必要性。
+
+が観察可能。
+
+RF-R15C-QBR-P2
+parallel continuation / noncompetition
+
+P1の分岐後、
+
+Q2aは版差・伝達経路を扱う。
+Q2bは受容史・解釈変化を扱う。
+
+両方が現在の研究目的に必要。
+
+Q2aが成立することは
+Q2bの不成立を意味しない。
+
+Q2bが成立することも
+Q2aの不成立を意味しない。
+
+現在必要なのは
+「どちらが本当か」
+の排他的競合ではなく、
+二つの研究問いを
+別識別対象として並列に活動中に保つこと。
+
+判定：
+R15-C positive。
+
+問い履歴管理pathは、
+active questionを一つに限定しない。
+
+複数問いが並列に必要なことを
+新しいSchema列へしない。
+
+RF-R15C-QBR-P3
+one branch resolved / one remains active
+
+Q2a / Q2bが並列活動中。
+
+後続確認E2により、
+Q2aは必要強度で解消。
+
+Q2bは未解決のまま残り、
+後続研究を拘束する。
+
+現在必要なのは、
+
+Q2a：
+resolved / inactive。
+
+Q2b：
+active。
+
+として問い状態を後続管理すること。
+
+判定：
+R15-C positive。
+
+Q2aが解消したことを理由に
+Q2bまで閉じない。
+
+逆に、
+Q2bが残ることを理由に
+Q2aを未解決へ戻さない。
+
+R18：
+Q2aが以前どう活動中で、
+E2によりどう解消状態へ変わったか
+という更新履歴自体が現在必要なら別candidate。
+
+RF-R15C-QBR-P4
+branch premise invalid / branch rejection
+
+Q2a / Q2bが存在。
+
+新証拠E3により、
+Q2aはQ2a形成当時に利用可能だった証拠に対しても
+前提設定が不適切だったことが確認される。
+
+Q2bは独立に維持可能。
+
+現在研究工程では、
+Q2aを活動中問いから棄却し、
+Q2bを継続する必要がある。
+
+判定：
+R15-C positive。
+
+R15-C：
+現在どの問いを活動中として管理するか。
+
+R18：
+Q2aの問い設定誤りを
+旧状態・更新契機・新状態として履歴保存する必要が現在あるなら
+別candidate。
+
+R15-C ⇒ R18
+ではない。
+
+RF-R15C-QMR-P1
+genuine merge / Q2a + Q2b → Q3
+
+Q2a / Q2bを別々に研究した結果、
+
+Q2aから確認済みF_a1 / F_a2。
+Q2bから確認済みF_b1 / F_b2。
+
+が得られた。
+
+さらに確認済み差E4により、
+両F群には
+同じ未解決R：
+
+「変形の保持／消去を決める共通条件Cは何か」
+
+が残ることが確認される。
+
+現在研究工程では、
+Q2a / Q2bを別々に継続するだけでは、
+この共通未解決Rを扱えない。
+
+F_a群 / F_b群を統合し、
+
+Q3：
+「伝達過程と受容過程を横断して、
+条件Cは変形の保持／消去へどう作用するか」
+
+という一つの研究問いへ
+現在必要な範囲で統合する必要がある。
+
+判定：
+R15-C positive。
+
+主path：
+問い履歴管理
+＋
+複数確認済み発見統合。
+
+重要：
+positive根拠は
+「二つの問いが似ている」
+ではない。
+
+両問いから得た確認済みF群。
+共通して残る未解決R。
+別々の問いのままではRを扱えない現在必要性。
+
+が必要。
+
+RF-R15C-QMR-P2
+higher-order question added, branches remain
+
+Q2a / Q2bから得たF群に
+共通残差Rが見つかり、
+上位問いQ3を形成する価値がある。
+
+しかし現在、
+Q2a / Q2bには
+Q3だけでは処理できない固有未解決も残る。
+
+したがって、
+
+Q3を形成した
+=
+Q2a / Q2bが消滅して一つへmergeした
+
+とはしない。
+
+現在状態：
+
+Q2a active。
+Q2b active。
+Q3 active as higher-order integrative question。
+
+判定：
+R15-C positive。
+
+「統合問い形成」と
+「旧branch解消」
+を同一視しない。
+
+問い数を減らすこと自体を
+R15-Cの成功条件にしない。
+
+RF-R15C-QMR-P3
+true merge after subsumption
+
+Q2a / Q2bの固有未解決が後続確認で解消し、
+現在残る未解決は
+Q3が扱う共通Rだけ。
+
+Q2a / Q2bを独立activityとして維持しても、
+現在の研究判断・次工程に追加識別力がない。
+
+現在必要なのは、
+
+Q2a / Q2b：
+historical predecessor / inactive。
+
+Q3：
+current active integrative question。
+
+として管理すること。
+
+判定：
+R15-C positive。
+
+ここで初めて、
+現在実行上の意味で
+Q2a / Q2b → Q3
+のmergeが成立。
+
+旧問いを後知恵で
+「最初からQ3だった」
+ことにはしない。
+
+RF-R15C-QBR-C1
+candidate inspection / split necessity unresolved
+
+研究問いQ1と確認済み差Eがある。
+
+Eにより、
+Q1の内部で
+
+変数V1。
+変数V2。
+
+を区別する必要があるように見える。
+
+しかし現時点では、
+
+V1/V2が
+一つの問いの内部条件として保持可能なのか。
+
+それとも
+別々の研究操作・証拠系を必要とする
+Q2a / Q2bへ分岐すべきなのか。
+
+未識別。
+
+この差によって
+次に必要な研究操作・資料・命題形成が変わる。
+
+Q1の射程、
+V1/V2の識別対象、
+現在の確認済みF、
+必要研究操作
+を限定比較すれば識別可能。
+
+A：
+一つのQ1で必要判別力を失わず扱える。
+→ R15-C候補検査で分岐不要と判定し停止可能。
+
+B：
+V1/V2は別識別対象で、
+一つのQでは必要判別力を失う。
+→ R15-C本格起動しQ2a/Q2bへ分岐管理。
+
+判定：
+branchingについてcandidate-inspection route positive。
+
+RF-R15C-QMR-C1
+candidate inspection / merge necessity unresolved
+
+Q2a / Q2bと、
+それぞれから得た確認済みF群が存在。
+
+両者に似た残差があるが、
+
+同じ未解決Rなのか。
+異なる条件下の別問題なのか。
+
+は未識別。
+
+現在判断・次工程は、
+統合問いQ3が必要かどうかで変わる。
+
+F_a / F_bの条件・対象・残差を
+限定比較すれば識別可能。
+
+A：
+残差は別問題。
+→ merge不要。
+各問いを別管理したまま停止。
+
+B：
+同じRへ収束し、
+別々では現在判断が成立しない。
+→ R15-C本格起動しQ3統合を行う。
+
+判定：
+mergeについてcandidate-inspection route positive。
+
+RF-R15C-QBR-N1
+two unrelated stable research questions
+
+研究問いQ_A / Q_Bが
+最初から独立に存在。
+
+両方ともstable。
+
+現在、
+形成。
+更新。
+分岐。
+統合。
+棄却。
+active-state変更。
+
+を行う必要がない。
+
+現在依頼は
+Q_A / Q_Bを別々に用いて
+既定の研究作業を続けるだけ。
+
+判定：
+branch/merge R15-C非発火。
+
+「研究問いが二つある」
+だけをTriggerにしない。
+
+必要なら各研究固有操作を別途確認。
+
+保存・再取得だけならR17候補。
+
+RF-R15C-QMR-N1
+superficial similarity only
+
+Q2a / Q2bは語彙上似ている。
+
+しかし、
+確認済みF群。
+共通未解決R。
+現在統合しなければ成立しない判断。
+
+は存在しない。
+
+「一つにまとめるときれい」
+という編集上の都合だけがある。
+
+判定：
+R15-C merge非発火。
+
+見た目の整理を
+探究上の統合必要性へ変換しない。
+
+RF-R15C-QMR-N2
+premature merge destroys discrimination
+
+Q2a：
+伝達資料の物理的差を問う。
+
+Q2b：
+受容者の解釈変化を問う。
+
+両方に「変化」という語が含まれるため、
+一つのQ3：
+
+「なぜ変化したか」
+
+へまとめようとする。
+
+しかしQ3では、
+証拠種別。
+因果方向。
+必要研究操作。
+反証条件。
+
+の差が消える。
+
+現在、
+共通未解決Rも確認されていない。
+
+判定：
+merge棄却。
+
+row圧縮と同じく、
+問い圧縮によって必要判別力を失ってはならない。
+
+RF-R15C-QINT-B1
+R18 only after branch history established
+
+Q1→Q2a/Q2bの分岐と、
+Q2a解消、
+Q2b継続
+という研究状態は既に成立済み。
+
+現在の依頼は、
+その研究問い管理を新たに行うことではなく、
+
+Q1が当時何を問っていたか。
+Eでなぜ分岐したか。
+Q2aがなぜ解消したか。
+Q2bがなぜ残ったか。
+
+を履歴として再構成・提示すること。
+
+現在active questionの形成・統合・変更は不要。
+
+判定：
+R18 positive。
+R15-C非発火。
+
+問い履歴を扱う
+=
+常にR15-C
+ではない。
+
+中心目的で分ける。
+
+RF-R15C-QINT-B2
+R15-C + R18 co-occurrence
+
+現在Q1を研究管理中。
+
+新しい確認済みEにより、
+Q1をQ2a/Q2bへ分岐させる必要がある。
+→ R15-C。
+
+同時に、
+後続論証では
+
+Q1の旧前提。
+E。
+分岐理由。
+Q2a/Q2bの新状態。
+
+を上書きせず保持することが
+現在判断に実質的に必要。
+→ R18。
+
+判定：
+R15-C + R18 co-occurrence。
+
+同じbranch eventから
+一方だけを自動選択しない。
+
+RF-R15C-QINT-B3
+R17 interaction
+
+R15-Cにより、
+
+Q1→Q2a/Q2b。
+Q2a解消。
+Q2b継続。
+Q3統合。
+
+等の現在必要な問い管理が完了。
+
+現在のR15-C目的も完了。
+
+後続の別研究工程Jで、
+
+各問いの正確な文言。
+分岐／併合理由。
+各問いを支えたF。
+active / inactive差。
+必要研究操作。
+原資料ポインタ。
+
+へ再到達する必要があり、
+現在文脈だけでは保証がない。
+
+判定：
+必要ならR17 candidate。
+
+R15-Cのinquiry management
+と
+R17のpersistence / retrieval
+を分離。
+
+停止圧力試験
+
+A.
+現在目的が
+「Q1を分岐させる必要の有無を識別し、
+必要なら現在activeなQ2a/Q2bを成立させる」
+までなら、
+その状態が成立した時点で停止。
+
+Q2a/Q2bをその起動内で解答し切ることを要求しない。
+
+B.
+現在目的が
+「Q2a/Q2bのうちどれをactiveに残すか管理する」
+なら、
+active / resolved / rejectedの必要状態が成立した時点で停止。
+
+C.
+現在目的が
+「確認済みF群を共通Rへ統合し、
+現在必要な統合問いQ3を成立させる」
+なら、
+merge必要性とQ3が必要強度で成立した時点で停止。
+
+Q3自体の研究解答までR15-Cを延長しない。
+
+D.
+Q3形成後も
+Q2a/Q2bの固有未解決が残るなら、
+「mergeした」として旧branchを消さない。
+
+E.
+Q2a/Q2bが既に十分解消され、
+Q3だけがcurrent active questionとして必要なら、
+その状態を成立させて停止。
+
+F.
+分岐・併合の識別に必要な別研究操作の結果がまだない場合、
+その結果なしにbranch/mergeを確定しない。
+必要な別操作へ受け渡し、
+R15-C自身の現在識別が成立していなければ
+未処理／依存状態として扱う。
+
+G.
+「さらに枝分かれできる」
+「さらに統合できる」
+という抽象可能性だけで継続しない。
+
+判定：
+checkpoint_25の既存stop
+「今回の起動目的に必要な探究状態の識別が得られた時点」
+で保持可能。
+
+新stop不要。
+
+圧力試験結果
+
+1.
+R15-C entry v0.1は、
+一つのentry内で、
+
+genuine branching。
+parallel continuation。
+one-branch resolution。
+one-branch rejection。
+genuine merge。
+higher-order question addition without branch deletion。
+true merge after subsumption。
+branch candidate inspection。
+merge candidate inspection。
+
+を保持できた。
+
+2.
+分岐ごと／問い数ごとの別R15-C row必須反例は未成立。
+
+3.
+branchingについては、
+entry v0.1の問い履歴管理pathに
+「問いが分岐したのか」
+が既に明示されているため、
+新observable signは不要。
+
+4.
+mergeについても、
+新しいmerge専用Triggerは不要。
+
+必要なのは、
+
+Q2a/Q2bが存在すること
+
+ではなく、
+
+各問いに関わる確認済みF群。
+同じ未解決Rへの収束。
+別管理のままでは現在必要な探究判断が成立しないこと。
+一つの統合問いQ3によりその差を実質的に扱える見込み。
+
+であり、
+既存の
+問い履歴管理＋複数発見統合
+で保持できる。
+
+5.
+「Q3を形成した」
+と
+「Q2a/Q2bがinactiveになった」
+は別。
+
+Q3が上位統合問いとして追加されても、
+Q2a/Q2b固有未解決が残るなら
+三問いが並列にactiveでありうる。
+
+したがってmergeを
+問い数削減操作
+へ圧縮しない。
+
+6.
+true mergeは、
+Q2a/Q2bの固有未解決が解消され、
+現在残る未解決がQ3へ十分に統合され、
+独立branchをactiveに維持しても
+現在追加識別力がない場合に成立しうる。
+
+ただしこれはfixture上の識別結果であり、
+Trigger徴候へ結果先取りしない。
+
+7.
+問いbranchは
+競合仮説のbranchと同一ではない。
+
+Q2a/Q2bは、
+異なる識別対象を同時に追う
+非競合の並列研究問いとして成立しうる。
+
+「複数問い」
+=
+「どちらか一つを選ぶ」
+とはしない。
+
+8.
+一方branchの解消・棄却は、
+他branchへ自動波及しない。
+
+各問いの前提・対象・射程・証拠状態に応じて
+active / resolved / rejectedを必要範囲で管理する。
+
+9.
+R15-C / R18は双方向非含意を維持。
+
+R15-C：
+現在どの問いを形成・分岐・統合・活動中として扱うか。
+
+R18：
+旧問い状態→更新契機→新問い状態を
+後知恵で上書きせず更新履歴として扱う。
+
+同じQ graph表面形だけでDispatch identityを決めない。
+
+10.
+R15-C / R17も既存分離を維持。
+
+branch/merge管理が成立した
+=
+後続再取得保証が成立した
+ではない。
+
+11.
+candidate-inspection routeは、
+branch necessityとmerge necessityの双方で限定人工positive。
+
+12.
+R15-C entry v0.1変更なし。
+
+observable sign。
+identification target。
+necessity boundary。
+routing。
+stop。
+
+すべて変更不要。
+
+したがって新Reference Gate不要。
+
+Coverageへの含意
+
+R15-C target：
+
+Coverage target identification：
+positive。
+
+entry existence：
+limited artificial positive。
+
+limited artificial adequacy supportへ今回追加：
+
+research-question branching。
+parallel active questions。
+branch-specific resolution / rejection。
+higher-order integrative question。
+true merge after subsumption。
+premature-merge negative。
+branch candidate inspection。
+merge candidate inspection。
+R15-C / R18 branch-history boundary。
+R15-C / R17 branch-storage boundary。
+
+checkpoint_25〜27の既supportも維持。
+
+natural Project necessity / inquiry-management positive：
+checkpoint_26の1主例を維持。
+
+自然未確認：
+research-question transition natural path。
+research-proposition management natural path。
+research-question branching / merging natural path。
+natural target。
+formal R15-C execution / 0-17 registration / solid audit。
+
+protocol-wide Coverage adequacy：
+未確定。
+
+今回の人工拡張
+=
+protocol-wide adequate
+とはしない。
+
+row-unit / Schemaへの含意
+
+同一R15-C entry v0.1で、
+複数研究問いの分岐・並列・解消・棄却・上位統合・true mergeを保持可能。
+
+branch mode列。
+question graph列。
+question cardinality列。
+merge mode列。
+active-question count列。
+R18-cooccurrence列。
+
+は不要。
+
+現6欄Schema変更なし。
+新列追加なし。
+I/II formalizationなし。
+boundary mode列追加なし。
+natural-evidence列追加なし。
+Coverage Map正式列化なし。
+Coverage completeness正式段階化なし。
+one operation = one row一般化なし。
+全モジュール横展開なし。
+
+changelog
+
+変更前：
+R15-C entry v0.1。
+問い履歴管理・複数発見統合はlimited artificial positive。
+checkpoint_26で両pathのnatural Project necessity positive 1主例。
+複数研究問いの分岐・併合patternは未圧力試験。
+
+→ 規範再照合：
+R15-C発火条件。
+問い形成・更新。
+問いの可謬性。
+前提・射程・二択多重・変数変更・問い解消による更新／棄却。
+Q1→新証拠・新残差→Q2保存。
+entry v0.1の
+「問いが分岐したのか」
+「どの問い状態を活動中として扱うのか」
+および複数F統合path。
+R18 / R17 / 0-13既境界。
+
+→ 人工fixture：
+genuine branching P1。
+parallel continuation P2。
+one branch resolved P3。
+branch premise rejection P4。
+genuine merge P1。
+higher-order question added P2。
+true merge P3。
+branch candidate C1。
+merge candidate C1。
+two stable unrelated questions N1。
+superficial merge N1。
+premature merge N2。
+R18 only B1。
+R15-C + R18 B2。
+R17 interaction B3。
+
+→ 採用：
+branching / parallel continuation / branch-specific resolution or rejectionを
+R15-C entry v0.1の問い履歴管理pathで保持可能。
+
+mergeは、
+複数問いの存在ではなく、
+各branchから得た確認済みF群＋共通未解決R＋統合必要性
+がある場合に
+問い履歴管理＋複数発見統合pathで保持可能。
+
+higher-order Q3追加と
+true mergeを区別。
+
+candidate-inspection routeを
+branch / merge双方で限定人工positive。
+
+→ 棄却：
+問いが二つあるだけでbranch positive。
+似た問いがあるだけでmerge positive。
+Q3形成時点でQ2a/Q2b自動消去。
+一branch解消を他branchへ波及。
+複数研究問いを競合二択へ固定。
+問い数削減をR15-C成功条件にする。
+branch/merge専用rowの自動追加。
+question graph専用Schema列の追加。
+
+→ 維持：
+R15-C entry v0.1。
+R15-C necessity boundary。
+R15-C routing。
+R15-C stop。
+0-13 / R15-C / R17 / R18分離。
+R15-C / R18双方向非含意。
+R15-C / R17双方向非含意。
+現6欄Schema。
+row-unit working principle。
+Coverage target / adequacy分離。
+one operation = one row未採用。
+I/II未formal化。
+全モジュール横展開なし。
+
+→ 保留：
+R15-C protocol-wide Coverage adequacy。
+R15-C natural target positive。
+research-question transition natural path。
+research-proposition management natural path。
+research-question branching / merging natural path。
+formal R15-C execution / 0-17 registration / solid audit。
+R15-Cとその他近接operation interaction。
+Coverage Map正式Schema。
+
+次工程
+
+checkpoint_25で未圧力試験だった
+R15-C主要内部pattern、
+
+長期research-proposition management。
+複数research-question branching / merging。
+
+はcheckpoint_27 / 28で限定人工圧力試験を完了した。
+
+R15-Cをさらに同種人工fixtureで細分化すると、
+既存entryの一般語を個別ケースで再確認するだけになり、
+識別力が下がる。
+
+次に最も識別的なのは、
+R15-C以外のCoverage debtへ戻り、
+
+現在までにentry存在は確認されているが
+protocol-wide adequacyが未確定なseed / 追加target群について、
+
+「どの未検査interactionまたは自然positiveが
+Coverage判断を実質的に変えうるか」
+
+をCoverage Map側から限定監査して
+次targetを選定すること。
+
+ただし、
+Coverage Mapを正式Schema化したり、
+全モジュールへ横展開したりはまだ行わない。
+
+検査一点：
+checkpoint_24〜28までのdebtを並べ、
+新しい人工fixture追加ではなく
+現在もっとも識別力のある未確認targetを一つ選ぶ。
+
+STATUS: CHECKPOINT_READY

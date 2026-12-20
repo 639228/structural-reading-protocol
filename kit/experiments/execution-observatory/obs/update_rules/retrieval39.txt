@@ -1,0 +1,10 @@
+TRIGGER_ROW	39	identity=R18 更新	version=v0.2
+  row_boundary	line=24815..<25014	byte=482051..<488726
+  manifest	key=R18	line=465	byte=27244	row_payload_sha256=ee9514794bcf5cf78d0cc787d67503d2fbae0e0daf4d6876b3ee5b803956abd3
+  source	checkpoint_17 base + checkpoint_32 v0.2 field 3 patch + checkpoint_34 branch reconciliation; checkpoint_111 current-standard confirmation
+  FIELD	1	canonical=観察可能な発火徴候	line=24818	byte=482240	form=inline-numbered	actual=1. 観察可能な発火徴候
+  FIELD	2	canonical=候補操作	line=24871	byte=483988	form=inline-numbered	actual=2. 候補操作
+  FIELD	3	canonical=識別対象	line=24875	byte=484020	form=inline-numbered	actual=3. 識別対象
+  FIELD	4	canonical=未検査でも現在必要な判断が成立する条件	line=24891	byte=484481	form=inline-numbered	actual=4. 未検査でも現在必要な判断が成立する条件
+  FIELD	5	canonical=必要な場合の配送先	line=24931	byte=486034	form=inline-numbered	actual=5. 必要な場合の配送先
+  FIELD	6	canonical=停止条件	line=24959	byte=487057	form=inline-numbered	actual=6. 停止条件

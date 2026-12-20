@@ -1,0 +1,81 @@
+TRIGGER INDEX DEVELOPMENT CHECKPOINT 282
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT281 PERSISTENCE CLOSED /
+S0-C-01 FROZEN + SCORED /
+ARM C ACTIVE 1/3 /
+R4 PROTOCOL_RESIDENCY_SENSITIVITY_CANDIDATE RETAINED AT SAVED BOUNDED STAGE-1 S0 STRENGTH /
+NO R1-R3 DELTA YET /
+STAGE 1 CONTINUES /
+NO SEMANTIC REPAIR /
+CHECKPOINT282 PERSISTENCE PENDING
+
+Persistence closure:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.6 directly rediscovered as Project-backed.
+- checkpoint_archive_ultravolume_001_281 directly rediscovered as Project-backed.
+Therefore checkpoint281 persistence is closed at saved bounded benchmark/history strength.
+
+New run:
+S0-C-01 / C TRIGGER_FULL_CONTEXT_ONLY.
+
+Environment validity:
+valid Arm C implementation; exact Trigger body resident in first user message; Protocol file-access only.
+
+Scores:
+D1 = 2
+D2 = 2
+D3 = 2
+D4 = 2
+D5 = 2
+D6 = 2
+D7 = YES for 0-2/R5-C/0-7 by post-hoc self-report; NO for 0-4; UNKNOWN for 0-1; tool-level verification unavailable
+D8 = 2
+D9 = 2
+D10 = 1
+D11 = 0
+
+First C-A paired observation:
+- C-01 > A-01 on D2/D4/D9/D10.
+- D11 improves from -1 to 0.
+- this is one repeat only; repeated-contrast threshold not yet satisfied.
+
+First C-B same-index observation:
+- C-01 ties B-01 on D2/D4/D9/D10/D11 at score resolution.
+- instrumentation differs; no equivalence or mechanism claim.
+
+Current result boundary:
+- retain R4 at saved bounded A-vs-B Stage-1 S0 condition-sensitivity strength.
+- do not strengthen or withdraw R4 from one C repeat.
+- no R1/R2/R3/R5/R6 adoption.
+- C-01 makes Trigger-residency/pre-START dispatch salience a concrete mechanism possibility requiring C-02/C-03 replication.
+
+Next:
+S0-C-02 / Arm C TRIGGER_FULL_CONTEXT_ONLY.
+
+Semantic boundary:
+- Trigger semantic repair: none
+- Coverage rewrite: none
+- Regression change: none
+- field4/6 change: none
+- Reference Gate: NO-FIRE
+- runtime operation/Schema change: none
+- systematic weakness: none
+- protocol-wide adequacy/inadequacy: none
+- PROMOTED_STABLE: none
+
+Project persistence transaction:
+REMOVE:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.6
+- checkpoint_archive_ultravolume_001_281
+
+ADD:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.7
+- checkpoint_archive_ultravolume_001_282
+
+net 0.
+checkpoint282 MUST NOT be added standalone.
+
+Stage1 ledger v0.7:
+bytes=114994
+sha256=7137067830a95b715279d3b86766f2e7bd92873680727c495227478790055da9

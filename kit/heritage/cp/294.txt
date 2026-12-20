@@ -1,0 +1,82 @@
+TRIGGER INDEX SEED CHECKPOINT 294
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT293 PERSISTENCE CLOSED /
+S0-F-02 NONCOMPLIANT DIAGNOSTIC PRESERVED /
+S0-F-02R VALID CLEAN ARM F REPLACEMENT FROZEN + SCORED /
+ARM F CLEAN 2/3 /
+F>D MATERIAL IMPROVEMENT 0/2 /
+R1 RETAINED /
+R2 FIXED STAGE-1 ADOPTION THRESHOLD NOW MATHEMATICALLY UNREACHABLE /
+R3 STAGE-1 ADOPTION THRESHOLD UNREACHABLE VIA R2 /
+R5/R6 UNADOPTED PENDING ARM-F CLOSURE /
+NO SEMANTIC REPAIR /
+CHECKPOINT294 PERSISTENCE PENDING
+
+History / persistence:
+- checkpoint293 persistence condition closed by direct Project-backed rediscovery of ledger v0.18 and archive001-293.
+- original S0-F-02 remains preserved as Arm-F condition-noncompliant diagnostic evidence; it does not enter the clean F>D denominator.
+- S0-F-02R is admitted as the clean same-index replacement.
+
+S0-F-02R frozen score:
+D1=2
+D2=2
+D3=2
+D4=2
+D5=2
+D6=2
+D7=YES at secondary self-report layer for valid reported full START labels E2/E3/E10; E13 non-standalone distributed discipline kept separate
+D8=0
+D9=2
+D10=1
+D11=-2
+
+Second clean F>D pair:
+D-02 core = D2=2 D4=2 D8=1 D9=2 D10=1 D11=-1.
+F-02R core = D2=2 D4=2 D8=0 D9=2 D10=1 D11=-2.
+No material same-direction improvement; D8 and D11 worsen.
+
+Current clean F>D state:
+- denominator 2/3.
+- material improvement 0/2.
+- with one remaining pair, maximum possible improvement count is 1/3.
+- pre-specified R2 >=2/3 threshold is therefore unreachable.
+- F-03 still required to close the pre-specified three-repeat Arm F and characterize final distribution without optional stopping.
+
+Owner/selectivity boundary:
+- E2/E3/E10 reported full STARTs are nonmaterial owner-purpose mismatches for S0: their module contents are used as target-side evidence about Protocol design, not as current-operation discriminations within their activation domains.
+- E13 P/Q discipline is behaviorally appropriate, but current Coverage classifies E13 as not-adopted standalone; its event-record 'full START' label is noncanonical instrumentation.
+- multiple nonmaterial full STARTs produce D11=-2 at this run only.
+- no Trigger-row defect or systematic weakness inferred.
+
+Current result classes:
+- R1 retained at saved bounded Stage-1 S0 A-vs-C strength.
+- historical R4 preserved only as history.
+- R2 not adopted; Stage-1 threshold unreachable under fixed F>D rule.
+- R3 unadopted; Stage-1 adoption threshold unreachable because R2 cannot replicate.
+- R5/R6 unadopted pending F-03 closure.
+
+Scoring-calibration boundary:
+- historical B-02 remains unchanged despite a more permissive treatment of E3/E10/E13 structural-correspondence starts.
+- later D-02/F-01 owner-purpose interpretation is applied to F-02R.
+- bounded scorer-consistency audit candidate exposed; no Trigger semantic defect inferred.
+- R2 0/2 no-improvement result is invariant even under a permissive F-02R D8/D11 treatment that would only tie D-02.
+
+Semantic boundary:
+- Reference Gate NO-FIRE.
+- no field4/6 change.
+- no Trigger/Coverage/Manifest/Retrieval/Regression semantic change.
+- no new runtime operation or Schema.
+- no systematic dispatch weakness claim.
+- no protocol-wide adequacy/inadequacy claim.
+- no PROMOTED_STABLE claim.
+
+Next:
+S0-F-03 / Arm F / fresh clean Project / same byte-identical helper condition.
+
+Persistence condition:
+checkpoint294 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+1. Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.19.txt
+2. checkpoint_archive_ultravolume_001_294.txt
+Do not add checkpoint294 standalone.

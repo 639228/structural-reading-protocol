@@ -1,0 +1,1544 @@
+Trigger_Index_seed_checkpoint_49
+
+保存構造基準
+
+履歴正本コンテナ：
+
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+
+checkpoint_44：
+第二archive後の単独checkpoint。
+
+checkpoint_45：
+0-5 operation identity / Coverage audit。
+
+checkpoint_46：
+0-5 competitive-hypothesis entry v0.1。
+Reference Gate pass。
+tested-path limited artificial adequacy positive。
+
+checkpoint_47：
+0-6 operation identity / Coverage audit。
+0-6 target positive。
+explicit entry absence。
+Coverage gap positive。
+
+checkpoint_48：
+0-6 entry v0.1。
+Reference Gate pass。
+tested-path limited artificial adequacy positive。
+次確認対象 = 0-7 operation identity / Coverage target identification。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_48.txt
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜48の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_48時点
+
+0-6 required-reference inaccessibility scope processing：
+
+Coverage target identification：
+positive。
+
+entry v0.1。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+Reference Gate：
+pass。
+
+central boundary：
+
+required X
+＋
+current J dependency
+＋
+observed access failure
+
+成立後は0-6 core direct。
+
+dependency scope未識別は
+0-6内部識別。
+
+独立candidate-inspection stageなし。
+
+natural Project execution：
+unconfirmed。
+
+natural target：
+unconfirmed。
+
+formal 0-17 execution：
+unconfirmed。
+
+protocol-wide Coverage adequacy：
+未確定。
+
+次確認対象：
+
+0-7
+確認・推論・情報状態を分ける。
+
+
+今回の対象
+
+0-7について、
+
+1.
+operation identity。
+
+2.
+Coverage target identification。
+
+3.
+independent runtime action
+と
+common state / provenance constraint
+の関係。
+
+4.
+本文確認／外部確認／証言／推論／仮説／未確認
+の情報状態分離。
+
+5.
+意味経路・意味命題identityの分離。
+
+6.
+本文・資料自身の問い
+と
+分析者が形成した問い
+の形成元分離。
+
+7.
+0-2 / 0-4 / 0-5 / 0-6 / 0-8 / 0-18 / R3-R10 / 0-13-R15-Cとのboundary。
+
+8.
+explicit entry existence。
+
+9.
+Coverage gap。
+
+10.
+次target選択。
+
+をtop-down Coverage側から監査する。
+
+新しいnecessity boundary。
+新しいstop。
+
+は今回書かない。
+
+0-7 full 6欄entryは今回作成しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+
+checkpoint_archive_025_043。
+
+Trigger_Index_seed_checkpoint_44〜48。
+
+新人工fixtureなし。
+
+新自然対象実行なし。
+
+今回のCoverage / operation-identity audit自体を、
+
+0-7 natural positive。
+0-17新独立positive。
+R3 / R10 natural positive。
+0-13 / R15-C natural positive。
+
+へ数えない。
+
+
+Reference Gate status
+
+今回、
+
+operation identity。
+Coverage target identification。
+entry existence。
+operation boundary。
+next target selection。
+
+まで。
+
+新しいnecessity boundary。
+新しいstop。
+
+を作成・変更しない。
+
+したがってReference Gateなし。
+
+
+0-7規範再照合
+
+0-7
+確認・推論・情報状態を分ける：
+
+少なくとも、
+
+本文で確認した事実。
+
+外部資料で確認した事実。
+
+当事者証言。
+
+推論。
+
+仮説。
+
+未確認情報。
+
+を混同しない。
+
+同じ内容に見えても、
+どの経路から得られたかによって
+証拠としての射程は異なる。
+
+推論によってある命題を確定した場合も、
+
+何が確認済み事実で、
+
+どこからが推論で、
+
+何が確定された命題なのか
+
+を区別したまま保持する。
+
+意味状態についても、
+
+同一語であること
+
+と、
+
+同一の意味命題であること
+
+を混同しない。
+
+意味経路AでPが成立し、
+意味経路Bで非Pが成立していることを、
+直ちに
+
+「本文がPと非Pを同じ条件で主張している」
+
+と変換しない。
+
+一方、
+意味経路の違いを根拠なく追加し、
+実際に存在する矛盾を回避してはならない。
+
+意味文脈の経路を別経路として扱う場合、
+その分岐が
+本文上の再同定可能な差に基づいているか
+を確認する。
+
+分析者が便宜上
+「経路A」
+「経路B」
+と命名したこと自体は、
+二つの本文上の経路が成立した証拠ではない。
+
+探究上の問いについても、
+
+本文または資料が明示的に問うている問い
+
+と、
+
+現在の分析によって新たに形成された問い
+
+を区別する。
+
+後者を、
+作品自身が明示的に提示した問いとして
+遡及させない。
+
+
+I1との接続
+
+第一層から第二層へ渡してよいものには、
+
+第一層で確認された本文事実。
+
+確認済み外部資料。
+
+出所と射程が明示された証言。
+
+推論によって確定した命題とその推論経路。
+
+仮説。
+
+未確認事項。
+
+意味文脈の経路。
+
+経路を成立させる本文上の再同定可能な差。
+
+探究上の問いと発生根拠。
+
+研究上の問いと発生根拠。
+
+等が別状態として列挙される。
+
+したがって、
+0-7で保持されるstate / provenance differenceは
+単なる説明上の注意ではなく、
+後続層間interfaceで実際に運搬される判別情報。
+
+
+operation identity候補
+
+候補A：
+
+0-7は
+全operationへ埋め込まれた
+common evidence disciplineだけ。
+
+専用runtime targetなし。
+
+候補B：
+
+0-7は
+独立runtime targetだけ。
+
+common constraintではない。
+
+候補C：
+
+0-7は
+independent runtime state-separation action
+＋
+common provenance / non-conflation constraint。
+
+
+判定
+
+C採用。
+
+
+independent runtime purpose
+
+現在の判断・推論・読解・評価・探究・層間受渡に使われている
+具体的な情報状態Sについて、
+
+1.
+Sが
+本文確認事実。
+外部確認事実。
+証言。
+推論。
+仮説。
+未確認情報。
+その他のどの経路で成立しているかを
+必要範囲で分離する。
+
+2.
+推論で成立した命題について、
+
+確認事実F。
+推論I。
+確定命題P。
+
+を一つの「確認済み事実」へ潰さず保持する。
+
+3.
+意味状態について、
+
+同一語。
+同一意味命題。
+意味経路A / B。
+同一条件のP / 非P。
+
+を区別し、
+表面同一／反対だけで
+同一状態・単純矛盾へ変換しない。
+
+4.
+意味経路差を保持する場合、
+分析者のラベルだけを根拠にせず、
+本文上の再同定可能な差へ接続する。
+
+5.
+問いについて、
+
+本文／資料が明示した問い。
+分析者が現在形成した問い。
+
+を区別し、
+後者を前者へ遡及させない。
+
+6.
+以上のstate / provenance / derivation / formation differenceを、
+後続判断・層間受渡で判別可能なまま保持する。
+
+というruntime state-processing。
+
+
+positive理由
+
+1.
+0-7は
+単に「慎重に扱う」ではなく、
+
+何が確認事実か。
+どこからが推論か。
+何が確定命題か。
+
+を
+区別したまま保持する
+と明示する。
+
+これは具体的state transformation / preservation purpose。
+
+2.
+意味経路についても、
+同一語→同一意味命題、
+別経路→自動成立、
+という二方向の誤変換を禁止し、
+再同定可能な差へ戻す。
+
+3.
+問いについても、
+形成元を現在状態として分離し、
+分析者生成問いを作品自身の問いへ
+遡及変換しない。
+
+4.
+I1は、
+
+推論によって確定した命題と推論経路。
+意味文脈の経路と再同定可能な差。
+問いと発生根拠。
+
+を別情報として第二層へ渡す。
+
+したがって0-7の分離結果は
+後続実行で利用される。
+
+5.
+0-4 / 0-5 / 0-6その他は、
+0-7で分離された証拠状態を
+入力として必要としうる。
+
+0-7をそれらへ完全吸収すると、
+state / provenance correction自体へ
+独立runtime dispatchできなくなる。
+
+
+common constraint側
+
+0-7は同時に、
+
+第一層。
+第二層。
+研究。
+評価。
+層間受渡。
+共通operation。
+
+で、
+
+確認事実を推論へ。
+推論を確認事実へ。
+仮説を確定命題へ。
+未確認を不存在へ。
+意味経路差を単一命題へ。
+分析者形成問いを作品自身の問いへ。
+
+等へ誤変換しないための
+common state / provenance disciplineとして働く。
+
+したがって、
+
+common constraintである
+=
+独立runtime targetではない
+
+とはしない。
+
+
+内部path identity監査
+
+0-7本文には少なくとも、
+
+A.
+evidence / derivation-state separation。
+
+B.
+meaning-path / meaning-proposition state separation。
+
+C.
+question-origin / formation-source separation。
+
+がある。
+
+現時点では、
+三者を別Coverage targetへ分離しない。
+
+理由：
+
+三者とも、
+現在使われる状態について
+
+「どの経路で成立した何なのか」
+
+を保持し、
+表面同一性・分析者のラベル・後続利用によって
+別状態へ遡及変換しない
+
+という同一runtime purposeへ収束する。
+
+ただし、
+
+0-7 heading = one row
+
+を確定しない。
+
+次gap repairで、
+三pathを一つの6欄entryへ保持できるか
+限定人工fixtureで圧力試験する。
+
+別row必須反例が出れば再分離する。
+
+
+boundary 1
+0-2
+
+0-2：
+
+現在答えるべきP。
+重要語。
+判断種別。
+要求確度。
+P / Q / R identity。
+命題同一性条件。
+
+を変形せず保持。
+
+0-7：
+
+そのP / F / I / H / Q等が、
+
+本文確認。
+外部確認。
+証言。
+推論。
+仮説。
+未確認。
+分析者形成。
+その他
+
+のどのstate / provenanceから成立しているかを分離。
+
+したがって、
+
+proposition / request identity
+≠
+evidence / formation provenance identity。
+
+同じ命題Pを保持したまま、
+Pの成立経路を0-7で分けることができる。
+
+
+boundary 2
+0-4
+
+0-4：
+
+現在の証拠状態から
+Pへどの結論強度を与えるか。
+
+0-7：
+
+何が確認事実。
+何が推論。
+何が仮説。
+何が未確認。
+どの経路から来た状態か。
+
+を保持。
+
+推論でPが確定していても、
+Pを直接確認事実へ変換しない。
+
+したがって、
+
+evidence / derivation provenance
+≠
+conclusion-strength assignment。
+
+
+boundary 3
+0-5
+
+0-5：
+
+H1 / H2の競合性。
+説明力差。
+同一条件か。
+必要な条件変更。
+
+を識別。
+
+0-7：
+
+比較に使うF / H / condition-change result等の
+情報状態・経路を混同しない。
+
+条件変更結果を
+現実本文確認事実へ変換しない。
+
+意味経路A/Bが別条件なら
+同一条件競合へ潰さない。
+
+したがって、
+
+competitive discrimination
+≠
+state / provenance separation。
+
+
+boundary 4
+0-6
+
+0-6：
+
+required reference Xへのaccess failureが
+どの判断へ波及するかを限定。
+
+0-7：
+
+現在利用できる情報Sが
+どの証拠／導出stateにあるかを分離。
+
+0-6で
+X依存判断を未確認へ落とした後も、
+
+何が未確認。
+何が別資料Yで確認済み。
+どこから推論。
+
+かを0-7上で分ける必要はありうる。
+
+したがって、
+
+access-failure scope processing
+≠
+general state/provenance separation。
+
+
+boundary 5
+0-8
+
+0-8：
+
+現在使っている対象が
+
+本文そのものか。
+要約か。
+台帳か。
+記憶か。
+検索断片か。
+他席の読みか。
+その他proxyか。
+
+を区別し、
+proxyをprimary targetへ置換しない。
+
+0-7：
+
+その対象から得られた情報が
+
+確認事実。
+推論。
+仮説。
+未確認。
+証言。
+その他
+
+のどのstate / provenanceかを保持。
+
+したがって、
+
+reference-object identity / proxy status
+≠
+information-state / derivation provenance。
+
+co-occurrence可能。
+一方を他方へ吸収しない。
+
+
+boundary 6
+0-18
+
+0-18 reference checking：
+
+現在判断・推論・操作を
+拘束参照対象へ実際に戻って照合する。
+
+0-7：
+
+照合結果や既存情報が
+どのstate / provenanceで成立しているかを保持。
+
+参照へ戻れること
+≠
+情報状態が自動的に分離されていること。
+
+情報状態を分けたこと
+≠
+参照照合を実行したこと。
+
+
+boundary 7
+R3 / R10その他の意味分析
+
+0-7は、
+
+意味経路A/Bを
+内容上生成・発見するためだけのoperationではない。
+
+別意味経路が本当に本文上成立するか、
+その意味作用が何か、
+同一語がどの方向へ作動するか、
+等の内容分析が現在未識別なら、
+
+R3。
+R10。
+局所精読。
+その他該当読解operation
+
+を別に確認する。
+
+0-7側は、
+
+同一語
+=
+同一意味命題
+
+としない。
+
+分析者が
+「経路A/B」
+と名付けただけで
+二経路成立済みとしない。
+
+成立済み経路差を
+後続で潰さない。
+
+というstate disciplineを担当。
+
+
+boundary 8
+0-13 / R15-C
+
+0-13：
+
+局所的問い形成。
+問い更新。
+次手選択。
+
+R15-C：
+
+問い履歴管理。
+複数発見統合。
+研究問い移行。
+研究命題管理。
+
+0-7：
+
+現在の問いQが、
+
+本文／資料自身が明示した問いか。
+分析者が形成した問いか。
+
+というformation-sourceを分離。
+
+0-7は問いを形成・更新・統合しない。
+
+0-13 / R15-Cも、
+分析者形成問いを
+作品自身の問いへ遡及させてよいわけではない。
+
+co-occurrence可能。
+purpose nonidentity。
+
+
+Coverage target identification
+
+判定：
+
+positive。
+
+target identity：
+
+0-7
+provenance-preserving information-state separation。
+
+より具体的には：
+
+現在の判断・推論・意味状態・探究問い等について、
+
+何がどの取得／導出／形成経路から成立した状態か
+
+を必要範囲で分離し、
+
+確認事実。
+推論。
+確定命題。
+仮説。
+未確認。
+意味経路。
+問いの形成元。
+
+等の差を
+表面同一性や後続利用によって
+相互変換せず保持すること。
+
+
+entry existence監査
+
+canonical Project sourcesについて、
+
+0-7 entry。
+0-7 entry v0.x。
+0-7 full 6欄entry。
+候補操作 0-7。
+確認・推論・情報状態を分ける。
+evidence provenance。
+information state。
+meaning path。
+question origin。
+validation fixture。
+Coverage adequacy。
+
+等で検索。
+
+確認できたもの：
+
+v8.3.18 0-7本文。
+
+0-4 / checkpoint_43-44からの0-7 boundary。
+
+0-5 / checkpoint_45-46からの0-7 boundary。
+
+0-6 / checkpoint_47-48からの0-7 boundary。
+
+I1の層間受渡での
+推論経路・意味経路・問い発生根拠の保持。
+
+R17等で
+成立済み意味経路・証拠状態を
+後続へ保存する際の近接support。
+
+確認できなかったもの：
+
+0-7 dedicated full 6欄Trigger entry。
+
+0-7 entry v0.x。
+
+0-7 dedicated validation fixture。
+
+0-7 Coverage adequacy audit。
+
+
+したがって、
+
+0-7 provenance-preserving information-state separation：
+
+Coverage target identification：
+positive。
+
+explicit entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+
+重要な限定
+
+既存0-4 / 0-5 / 0-6等で
+0-7がboundary / input disciplineとして使われていることは、
+
+0-7独立target support。
+
+しかし、
+
+0-7 entry存在。
+0-7 Coverage adequate。
+
+の証拠ではない。
+
+I1でstate差が運搬されることも、
+0-7結果が後続で必要なsupportだが、
+0-7 full entry存在の証拠ではない。
+
+今回のoperation-identity audit自体を
+0-7 natural execution positiveへ数えない。
+
+
+第一の次手候補
+
+A.
+0-7 Coverage gap repair。
+
+B.
+0-8 top-down scan。
+
+
+0-13次手選択 restart
+
+0-17 runtime registration：
+
+operation：
+0-13 次手選択。
+
+event：
+再起動。
+
+timing：
+0-7 repair / 0-8 scanの実質比較前。
+
+audit destination：
+0-13操作本文監査。
+
+purpose：
+0-7 targetとentry gapが確定した状態で、
+0-7 repairを先に行うか、
+0-8 scanへ進むかを選ぶ。
+
+
+比較
+
+0-7：
+
+Coverage target identity positive。
+
+internal path identity：
+
+A evidence / derivation state。
+B meaning-path state。
+C question-origin state。
+
+を同一purposeへ暫定収束。
+
+0-2 / 0-4 / 0-5 / 0-6 / 0-8 / 0-18 / R3-R10 / 0-13-R15-C boundary
+限定整理済み。
+
+explicit entry absence confirmed。
+
+Coverage gap positive。
+
+したがって、
+repair architectureを
+直接圧力試験できる状態。
+
+0-8：
+
+次のtop-down targetとして重要。
+
+0-7との境界も今回限定整理できた。
+
+ただし、
+0-7のclean gapを残したまま0-8へ進んでも、
+0-4 / 0-5 / 0-6 / I1等が依存する
+state / provenance separation入口は未修復のまま。
+
+
+選定
+
+A.
+0-7 Coverage gap repair。
+
+
+選定理由
+
+番号順だからではない。
+
+0-7は、
+
+下流の結論強度。
+競合比較。
+access-failure処理。
+層間受渡。
+意味経路保持。
+問い由来保持。
+
+で既に共通に参照される。
+
+しかも、
+operation identityと主要boundary、
+entry absenceが現在十分に明確。
+
+したがって、
+次の識別力ある一手は
+0-7 entry architectureの圧力試験。
+
+
+0-13操作本文監査
+
+1.
+複数候補を固定順に消化していない。
+pass。
+
+2.
+0-8を否定していない。
+次のtop-down targetとして保持。
+pass。
+
+3.
+0-7 repair結果を先取りしていない。
+pass。
+
+4.
+0-7 heading = one row
+を先取りしていない。
+pass。
+
+5.
+意味経路条文を
+R3 / R10から奪っていない。
+pass。
+
+6.
+問い由来条文を
+0-13 / R15-Cへ吸収していない。
+pass。
+
+7.
+既存boundary使用を
+Coverage adequate証拠へ昇格していない。
+pass。
+
+結果：
+pass。
+
+
+0-17への含意
+
+今回の0-13次手選択は、
+既存restart instrumentationのreplication。
+
+新しい独立natural positive数へ水増ししない。
+
+audit reentry。
+candidate inspection。
+candidate→full。
+derived start。
+audit-closure generated operation。
+
+等の未確認eventへ一般化しない。
+
+
+Reference Gate
+
+今回未起動。
+
+理由：
+
+0-7の
+
+operation identity。
+Coverage target。
+entry absence。
+boundary。
+next target。
+
+まで。
+
+necessity boundary。
+stop。
+
+を新規作成／変更していない。
+
+
+Coverage current after checkpoint_49
+
+0-7 provenance-preserving information-state separation：
+
+Coverage target identification：
+positive。
+
+explicit entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+operation identity：
+
+independent runtime state-separation action
+＋
+common state / provenance constraint。
+
+internal paths：
+
+A.
+evidence / derivation-state separation。
+
+B.
+meaning-path / meaning-proposition separation。
+
+C.
+question-origin / formation-source separation。
+
+三pathの別Coverage target化：
+not adopted。
+
+一entry統合可能性：
+pending repair pressure test。
+
+0-2 boundary：
+
+proposition / request identity
+≠
+state / provenance identity。
+
+0-4 boundary：
+
+conclusion-strength assignment
+≠
+evidence / derivation provenance。
+
+0-5 boundary：
+
+competitive discrimination
+≠
+state / provenance separation。
+
+0-6 boundary：
+
+access-failure scope processing
+≠
+general information-state separation。
+
+0-8 boundary：
+
+reference-object / proxy identity
+≠
+information-state provenance。
+
+0-18 boundary：
+
+reference checking
+≠
+state separation。
+
+R3 / R10 boundary：
+
+meaning-content / path analysis
+≠
+state/provenance non-conflation。
+
+0-13 / R15-C boundary：
+
+question formation / update / management
+≠
+question-origin separation。
+
+natural Project execution：
+unconfirmed。
+
+natural target：
+unconfirmed。
+
+formal 0-17 execution：
+unconfirmed。
+
+protocol-wide Coverage adequacy：
+未確定。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+provenance列なし。
+
+evidence-state列なし。
+
+meaning-path列なし。
+
+question-origin列なし。
+
+source-type列なし。
+
+0-7 heading one-row化確定なし。
+
+0-4吸収なし。
+
+0-6吸収なし。
+
+0-8吸収なし。
+
+0-18吸収なし。
+
+R3 / R10吸収なし。
+
+0-13 / R15-C吸収なし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+Coverage completeness正式段階化なし。
+
+全モジュール横展開なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_48：
+
+次確認対象 =
+0-7 operation identity / Coverage target identification。
+
+検査点：
+
+A.
+一般的evidence / information-state separationとして独立runtime targetを持つか。
+
+B.
+0-4 / 0-6 / R15-Aその他に共通のevidence disciplineとして埋め込まれるだけか。
+
+C.
+独立runtime action + common constraintか。
+
+さらに、
+
+確認事実／推論／確定命題の分離。
+意味経路差の保持。
+同一語≠同一意味命題。
+
+等が同一runtime purposeへ保持可能かを監査予定。
+
+
+→ 規範再照合：
+
+0-7全文。
+
+I1。
+
+0-2。
+
+0-4。
+
+0-5。
+
+0-6。
+
+0-8。
+
+0-18。
+
+R3 / R10近接意味分析。
+
+0-13 / R15-C問い形成・管理。
+
+既存checkpointの0-7 boundary使用。
+
+
+→ 発見：
+
+0-7は、
+
+確認事実／推論／仮説／未確認の分離だけでなく、
+
+意味経路／意味命題の分離。
+
+本文・資料自身の問い／分析者形成問いの分離。
+
+まで含む。
+
+三者は、
+
+取得・導出・形成経路を保持し、
+後続で別状態へ遡及変換しない
+
+という同一runtime purposeへ暫定収束。
+
+I1も
+推論経路・意味経路・問い発生根拠を
+別状態として後続へ運搬。
+
+
+→ 採用：
+
+0-7 =
+independent runtime state-separation action
+＋
+common state / provenance constraint。
+
+Coverage target identification positive。
+
+target identity =
+provenance-preserving information-state separation。
+
+internal path A/B/Cを
+現時点では別Coverage targetへ分けない。
+
+0-2 / 0-4 / 0-5 / 0-6 / 0-8 / 0-18 / R3-R10 / 0-13-R15-C purpose separation。
+
+explicit entry absence。
+
+Coverage gap positive。
+
+
+→ 棄却：
+
+0-7を単なる証拠ラベル一覧とする。
+
+0-7をcommon constraintだけとして独立runtime入口不要とする。
+
+推論で確定したPを
+直接確認済み事実へ変換する。
+
+同一語だから同一意味命題とする。
+
+分析者の「経路A/B」命名だけで
+二経路成立済みとする。
+
+別意味経路があるだけで
+同一条件の矛盾とする。
+
+分析者形成問いを
+作品自身が提示した問いへ遡及させる。
+
+0-7が意味経路そのものを生成するoperationとする。
+
+0-7が問い形成・更新・履歴管理を代行する。
+
+既存0-7 boundary使用を
+entry存在／Coverage adequacy証拠へ昇格する。
+
+operation-identity auditをnatural 0-7 positiveへ数える。
+
+
+→ 保留：
+
+0-7 full 6欄entry architecture。
+
+0-7 necessity boundary。
+
+0-7 stop。
+
+0-7 entry validation。
+
+internal A/B/C pathを一entryへ保持できるか。
+
+0-7 natural Project positive。
+
+0-7 natural target。
+
+0-7 formal 0-17 execution。
+
+0-7 protocol-wide Coverage adequacy。
+
+0-8 target正式監査。
+
+
+→ 次手選択：
+
+0-7 repair
+vs
+0-8 scan。
+
+
+→ 採用：
+
+次target =
+0-7 Coverage gap repair。
+
+
+次工程
+
+0-7
+provenance-preserving information-state separation
+Coverage gap repair。
+
+次work unit冒頭でReference Gate。
+
+少なくとも明示表示・再照合する条文：
+
+0-7
+確認・推論・情報状態を分ける。
+
+0-13
+necessity discipline。
+
+0-14
+common stop。
+
+0-17
+registration / routing。
+
+boundary：
+
+0-2
+重要語・命題・判断種別・要求確度。
+
+0-4
+結論強度。
+
+0-6
+参照不能時の射程。
+
+0-8
+参照対象と代理物。
+
+0-18
+参照照合。
+
+必要に応じて：
+
+R3 / R10
+意味経路内容分析。
+
+0-13 / R15-C
+問い形成・更新・管理。
+
+I1
+層間受渡。
+
+
+repair時の検査一点
+
+0-7 entryを、
+
+1.
+具体的な情報状態Sが
+現在の判断・推論・出力・層間受渡へ実際に使用される。
+
+2.
+Sについて、
+
+確認事実。
+外部確認。
+証言。
+推論。
+仮説。
+未確認。
+
+の経路差が現在判断を変えるpath。
+
+3.
+F → I → P
+の推論経路を
+確定命題Pと混同せず保持するpath。
+
+4.
+同一語／別意味経路／P・非Pの条件差を
+stateとして保持するpath。
+
+5.
+本文自身の問い／分析者形成問いを
+形成元で分けるpath。
+
+6.
+既に混同が観察されているdirect correction path。
+
+7.
+由来・導出経路そのものが未識別で、
+限定確認により0-7必要性またはstate差を識別できるpathがあるか。
+
+8.
+その限定確認が0-7 candidate inspectionなのか、
+0-18 / 0-8 / R3-R10 / 0-13等の別operationなのか。
+
+9.
+状態差を既に必要強度で保持している場合のnonfire / no-repeat。
+
+10.
+後続で新しい資料・推論・問い形成が生じた時の再実行条件。
+
+として
+一entry内へ保持できるか圧力試験する。
+
+特にfield 4では、
+
+具体的Sが現在判断へ使われ、
+state / provenance distinctionが現在判断を拘束する場合、
+0-7 core separationを未実行のまま保持できるか、
+
+または
+
+provenance自体を確認するための限定着手が必要なcandidate-inspection pathがあるか、
+
+をReference Gate後に判定する。
+
+外部判定型／候補検査型を
+先にformalizeしない。
+
+新necessity boundary / stopは
+Reference Gate後にのみ作成。
+
+
+STATUS: CHECKPOINT_READY

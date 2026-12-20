@@ -1,0 +1,34 @@
+Trigger_Index_seed_checkpoint_07
+基準状態
+checkpoint_01〜06の既採否を維持する。
+E9 seed v0.3
+E0上の評価起動条件＋現在のE9所管評価命題がobservable Trigger。
+固有Trigger成立後、E9自身には独立した0-13必要性判定段階を置かない。
+E9自身をI/IIへ分類しない。
+E9評価を行わない状態は非発火。
+珍しい構造、探究内新命題、他者の評価語だけでは発火しない。
+E9が必要とする新しい先行資料・伝達経路・不存在確認等は別操作として必要性を判定する。
+B1の「強いQを分析者が追加」はE9境界ではなく0-2/E13 pre-trigger proposition correction fixture。
+E9境界欄に判断変更による検査回避を入れない。
+Seed Cross-Comparison更新
+necessity-stageなし再現：
+0-17
+0-16
+E9
+の三例。
+三例は異なる機能領域にまたがり、E9はE0上位ゲートも持つ。
+ただし三例とも固有Trigger成立後の操作義務が直接結合しているため、
+一般実行構造なのか、直接義務規則に共通する性質なのか
+
+は未分離。
+したがってpost-hoc観察概念としては強化されたが、正式Schema軸にはしない。
+6欄
+変更なし。今回も新列の必要性は発生していない。
+未確定
+necessity-stageなしの自然実行での再現性。
+direct-obligation型と一般構造の分離。
+I/IIの正式属性化。
+necessity-stageのformal axis化。
+Trigger行一般単位。
+全モジュール一般化。
+次工程は、ここでさらに人工fixtureを足すより、自然実行で既に発生した履歴をRegression Fixtureとして再利用し、現在のpost-hoc階層が人工fixture外でも同じ差を拾うか確認するのが識別的。

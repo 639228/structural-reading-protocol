@@ -1,0 +1,20 @@
+{
+  "parent": {
+    "Trigger_Index_candidate_v0.3.txt": "8c6be847d7c6fb200d3f9d881b4400bff4b191811a4837d2a5aee43b691afb81",
+    "Artifact_Retrieval_Index_candidate_v1.11.json": "7995beb4953c6577ce112fdca7eb16fadfec425a7641a48e904d51c195ec0e24",
+    "Coverage_Map_candidate_v0.10.json": "f3eee9c50b990da10e8acb6ce210b60aeffd29000dbf9cf87b59cb889731b4e9",
+    "Materialization_Source_Manifest_v0.10.json": "5cad1c4177c02e4c7a324bed29d63d5f484bf008169e9df1581ae0eeec0f15ae",
+    "構造的読解プロトコル v8.3.21.txt": "743a88d2d0611027ee51b0250d73a6d54607ffe4d3482360447ffcd654f55a44"
+  },
+  "norm": "39e64fd30cd73b71af8a6f2bb203ffcc602377e6ded634b28959e1f281e35444",
+  "gate": "c20e2ba3533f3023ac8560b32534659b82408fdf7ef4728c3d3a1b27904f1399",
+  "script": "17ff9dd69094a0ffa312f98d5ffb7642802c180762175b091e09d40a57ce007d",
+  "trigger": "4f460fb4a58614c1c6eb45627250efadad10abce0328ee4c2891a2a533ef3d63",
+  "ari": "533230ee2a10316cb2de791ea185daeb01b6a1a8cc4b4e4ca38536f0cfce39de",
+  "coverage": "23adba2be813ebc650126377c006189deae9d0acb92d4d2682174d99c3d74ad7",
+  "version": "v8.3.22",
+  "adoption": {
+    "protocol": "OWNER_ADOPTED_RC1",
+    "derivatives": "PENDING"
+  }
+}

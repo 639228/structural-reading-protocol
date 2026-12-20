@@ -1,0 +1,1768 @@
+Trigger_Index_seed_checkpoint_71
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+
+standalone logical checkpoints：
+checkpoint_61〜70。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_70.txt
+
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜70の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉したrouteでは有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_70時点
+
+0章 top-down Coverage scan：
+
+0-18まで到達。
+
+
+0-18 reference checking：
+
+Coverage target positive。
+
+entry v0.1。
+
+dedicated full 6欄entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+dedicated-entry gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+natural independent execution：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+
+checkpoint_70次工程：
+
+第一層
+読解層。
+
+R0
+目的。
+
+operation identity /
+Coverage target identification。
+
+
+checkpoint_70仮説：
+
+A.
+R0は第一層のpurpose / scope disciplineであり、
+standalone runtime targetなし。
+
+
+B.
+R0内部に
+独立runtime operationがある。
+
+
+C.
+common first-layer purpose
+＋
+一部independent operation。
+
+
+今回の対象
+
+R0について：
+
+1.
+R0全文再照合。
+
+2.
+heading / purpose identity。
+
+3.
+standalone Coverage target identification。
+
+4.
+「現在の参照対象が何をしているかを読む」
+のoperation status。
+
+5.
+state-transition reading orientation。
+
+6.
+局所実行差分 owner。
+
+7.
+全文実行差分 owner。
+
+8.
+意味経路 / multi-state orientation。
+
+9.
+全文追跡範囲。
+
+10.
+long-target overreach prohibition。
+
+11.
+all-module uniform launch prohibition。
+
+12.
+first-layer purpose
+vs
+evaluation。
+
+13.
+0-12 boundary。
+
+14.
+E0 boundary。
+
+15.
+0-13全文精読 boundary。
+
+16.
+R1 boundary。
+
+17.
+0-13 inquiry / research-form transition。
+
+18.
+0-17 registration clause status。
+
+19.
+explicit R0 entry existence。
+
+20.
+dedicated Coverage gap。
+
+21.
+distributed Coverage dependency。
+
+22.
+Project / natural evidence strength。
+
+23.
+next target R1。
+
+をtop-down Coverage側から監査する。
+
+
+今回、
+
+新しいnecessity boundary。
+
+新しいstop。
+
+full 6欄entry。
+
+は作成しない。
+
+
+したがってReference Gateは起動しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+
+checkpoint_archive_025_043。
+
+checkpoint_archive_044_060。
+
+Trigger_Index_seed_checkpoint_61〜70。
+
+
+特に：
+
+checkpoint_17 / 20：
+R18 / R17 Reference Gateで
+R0をfirst-layer purpose / registration boundaryとして使用。
+
+
+checkpoint_57：
+0-12 operation identity。
+common layer-separation architecture
+＋
+distributed owner execution。
+
+
+checkpoint_60：
+0-13全文精読 entry v0.1。
+state-transition chain。
+R1 co-occurrence。
+evaluation nonautomatic。
+
+
+checkpoint_70：
+次targetをR0に指定。
+
+
+新人工fixtureなし。
+
+新自然対象実行なし。
+
+
+今回のCoverage / operation-identity audit自体を、
+
+R0 natural standalone positive。
+
+R1 natural positive。
+
+0-13全文精読 natural positive。
+
+0-12 natural positive。
+
+E0 natural positive。
+
+その他natural evidence
+
+へ数えない。
+
+
+Reference Gate status
+
+今回扱うのは：
+
+operation identity。
+
+Coverage target identification。
+
+ownership / distribution。
+
+entry existence。
+
+Coverage gap。
+
+natural evidence state。
+
+next target。
+
+
+新necessity boundary / stopなし。
+
+
+したがって：
+
+Reference Gate
+not used。
+
+
+R0規範再照合
+
+
+見出し：
+
+第一層
+読解層。
+
+
+R0
+目的。
+
+
+R0 purpose：
+
+「第一層の目的は、
+
+現在の参照対象が何をしているかを読むこと
+
+である。」
+
+
+static-container negative：
+
+作品本文を
+
+意味を静的に格納した容器
+
+としてだけ扱わない。
+
+
+必要局所：
+
+前の状態から何を受けたか。
+
+何を新しく成立させたか。
+
+何を変化させたか。
+
+何を未確定のまま後続へ渡したか。
+
+
+を
+
+実行差分
+
+として読む。
+
+
+short / available target：
+
+短編小説その他、
+
+対象全文利用可能
+＋
+全文追跡非過剰
+
+なら、
+
+実行差分追跡範囲を
+原則全文へ広げてよい。
+
+
+full chain：
+
+各文を孤立分析単位へ分解せず、
+
+前状態S1
+→
+当該文の実行
+→
+後状態S2
+
+の連鎖として全文を追う。
+
+
+meaning：
+
+意味を
+語へ固定された一値としてだけ扱わない。
+
+
+語・像・モチーフ・行為が、
+
+どの文脈経路から何を受け、
+
+どの意味作用を成立させ、
+
+既存作用を
+
+消したか。
+
+残したか。
+
+別経路として並行させたか。
+
+を見る。
+
+
+negative：
+
+長大対象へ
+局所精査を一律全文強制しない。
+
+
+short full readingでも
+全moduleを全文へ一律起動しない。
+
+
+layer role：
+
+第一層の目的
+≠
+価値決定。
+
+
+必要なら能動的探究へ。
+
+
+research-specific operation必要
+→
+research form。
+
+
+registration：
+
+registration-required operation actual start
+→
+startと同時に0-17。
+
+
+central observation 1
+heading wording
+
+
+R0 heading自身：
+
+「目的」。
+
+
+本文冒頭：
+
+「第一層の目的は」。
+
+
+これは
+
+R0という個別operationが
+何を識別するか
+
+ではなく、
+
+第一層全体の
+target / orientation / layer role
+を定義。
+
+
+R0固有の：
+
+observable firing condition。
+
+独立identification object。
+
+dedicated necessity boundary。
+
+dedicated stop。
+
+固有監査。
+
+は確認できない。
+
+
+central observation 2
+state-transition reading has concrete owners
+
+
+R0は
+
+必要局所で
+S1 → 文実行 → S2
+
+を読む。
+
+
+しかしR1が明示的に：
+
+局所実行差分
+
+として、
+
+ある一文 / 少数文が
+current judgmentを実質拘束する場合、
+
+必要に応じて、
+
+前状態から何を受けたか。
+
+何を新しく成立させたか。
+
+何を変えたか。
+
+何を未確定で後続へ渡したか。
+
+を確認。
+
+
+必要なら
+
+S1
+→ 文
+→ S2
+
+として見る。
+
+
+したがって：
+
+local state-transition execution
+→
+R1具体owner。
+
+
+R0へ
+duplicate local-difference operation
+を作らない。
+
+
+central observation 3
+full state-transition reading owner
+
+
+R1はさらに、
+
+0-13で短対象の全文精読を選択した場合、
+
+局所実行差分を
+isolated important sentencesだけへ限定せず、
+
+S0
+→ 文1
+→ S1
+→ 文2
+→ S2
+→ ...
+
+として全文追跡可
+
+と明示。
+
+
+0-13全文精読 entry v0.1も、
+
+whole-target transition dependency。
+
+short/available/non-overlong condition。
+
+state-transition chain。
+
+all-module nonidentity。
+
+を保持。
+
+
+既fixture：
+
+全文精読
+＋
+local R1
+
+はco-occur可能。
+
+R1は別start。
+
+
+したがって：
+
+whole-scope passage selection / execution
+→
+0-13全文精読。
+
+
+local differential inspection
+→
+R1。
+
+
+R0へ
+third duplicate operationを作らない。
+
+
+central observation 4
+R0 full-reading permission ≠ full-reading Trigger
+
+
+R0：
+
+short / available / non-overlongなら
+full tracking scopeを広げてよい。
+
+
+しかしcheckpoint_60 repairで：
+
+short。
+
+available。
+
+だけ
+≠
+full-reading necessary。
+
+
+current Jが
+whole-target transitionを要求。
+
+local scopeでは不十分。
+
+full target available。
+
+full passage non-overlong。
+
+の場合に
+0-13全文精読を実行。
+
+
+したがって：
+
+R0の
+「広げてよい」
+を
+
+R0 standalone launch
+
+または
+
+short target
+→ automatic full reading
+
+へ変換しない。
+
+
+central observation 5
+R0 no-all-module principle
+
+
+R0：
+
+short full readingでも
+all modulesを全文へ一律起動しない。
+
+
+checkpoint_60 fixture：
+
+full reading中
+R8/R19/0-5徴候なし。
+
+→
+full passageだけで
+各module used扱いしない。
+
+
+R1 needed local sign
+→
+R1 separate start。
+
+
+question formation needed
+→
+0-13 question formation separate start。
+
+
+したがって：
+
+R0は
+
+whole reading scope
+≠
+module activation set
+
+というcommon discipline。
+
+
+独立R0 operationではない。
+
+
+central observation 6
+meaning-path orientation
+
+
+R0：
+
+same word/image/motif/actionを
+single-value attributeへ固定せず、
+
+context pathごとのmeaning effectを見る。
+
+
+これは第一層全体のmeaning-state orientation。
+
+
+R3：
+
+未確定 / 競合 / 多重 / 矛盾を潰さない。
+
+
+その他R modulesも
+meaning route / speaker / time / relation等を
+specific operationで扱う。
+
+
+したがって、
+
+R0 meaning-path paragraphを
+独立
+「意味経路operation」
+
+へ切り出さない。
+
+
+ただし、
+
+R0 orientationが
+R3その他へ
+protocol-wide十分に配送されているか
+
+は
+各module top-down scanで確認。
+
+
+現在：
+
+distributed adequacy unconfirmed。
+
+
+central observation 7
+first-layer activation
+
+
+R0に
+
+「第一層を起動する条件」
+
+というdedicated gateはない。
+
+
+0-12：
+
+first layer
+=
+reading layer。
+
+
+対象が何をしているかを確認。
+
+
+first layer includes：
+
+needed local close reading。
+
+needed full reading。
+
+needed active inquiry。
+
+needed research integration。
+
+question formation。
+
+research proposition formation。
+
+
+0-12は
+standalone layer-selection target
+not adopted済み。
+
+
+actual first-layer operations
+→
+individual owners。
+
+
+したがって：
+
+R0を
+first-layer activation gate
+として別起動しない。
+
+
+central observation 8
+evaluation boundary
+
+
+R0：
+
+first-layer purpose
+≠
+value decision。
+
+
+0-12：
+
+first layer reading
+≠
+second-layer evaluation。
+
+
+E0：
+
+second layer
+not always on。
+
+
+evaluation starts only when：
+
+user explicitly requests evaluation。
+
+quality comparison requested。
+
+task completion requires evaluation。
+
+
+interesting structure。
+
+multi-meaning state。
+
+research proposition。
+
+だけでは
+evaluation startしない。
+
+
+したがって：
+
+R0 non-evaluation clause
+=
+common first-layer boundary。
+
+
+evaluation activation
+→
+E0 owner。
+
+
+R0を別に起動して
+
+「これは評価か読解か」
+
+を
+second decisionする必要なし。
+
+
+0-12 relation
+
+
+checkpoint_57：
+
+0-12 standalone target
+not adopted。
+
+
+identity：
+
+common layer-separation /
+non-premature-evaluation architecture
+
+＋
+
+distributed layer-specific execution owners。
+
+
+R0：
+
+第一層側purposeの
+local statement。
+
+
+0-12：
+
+two-layer architecture
+＋
+handoff / ordering boundary。
+
+
+したがって：
+
+R0
+=
+first-layer purpose orientation。
+
+
+0-12
+=
+cross-layer separation architecture。
+
+
+近接するが非同一。
+
+
+R0 dedicated row不要。
+
+
+0-12 dedicated row不要。
+
+
+R1 relation
+
+
+R0：
+
+first-layer purpose / orientation。
+
+
+R1：
+
+発見を分類より先に置く。
+
+
+作品本文 / actual wordsを読む。
+
+
+local execution difference。
+
+
+full execution difference under 0-13 full reading。
+
+
+predicate-centered local check。
+
+
+hitch-state handling。
+
+
+R1には
+
+specific actual reading action
+
+が存在。
+
+
+したがって：
+
+R0 purpose
+≠
+R1 operation。
+
+
+次top-down targetとして
+R1を独立監査する必要あり。
+
+
+0-13 inquiry / research relation
+
+
+R0：
+
+必要ならactive inquiryへ。
+
+
+research-specific operation必要
+→
+research form。
+
+
+actual necessity / local question / update /
+next-step selection
+→
+0-13。
+
+
+question-history / research question /
+research proposition management
+→
+R15-C。
+
+
+research-specific modules
+→
+corresponding owners。
+
+
+R0自身が
+
+問いを形成。
+
+next step select。
+
+research proposition build。
+
+を
+代行しない。
+
+
+0-17 relation
+
+
+R0：
+
+「監査ルートへの登録を要求される操作を
+実際に起動する場合、
+その起動と同時に0-17へ登録する。」
+
+
+この条文は：
+
+first-layer registration discipline。
+
+
+意味：
+
+registration-required owner operation O
+actual start
+→
+0-17。
+
+
+not：
+
+R0 actual start
+→
+0-17。
+
+
+R0自身のexplicit registration eventは
+確認できない。
+
+
+過去checkpoint_17 / 20でも、
+
+R18 / R17を
+第一層でactual launchする時の
+registration support clauseとして
+R0を参照。
+
+
+R0をregistered operationとして
+別途記録した証拠ではない。
+
+
+operation identity candidates
+
+
+A.
+first-layer purpose / scope discipline
+only。
+
+
+B.
+independent runtime operation。
+
+
+C.
+common purpose
+＋
+independent state-transition reading operation。
+
+
+判定：
+
+A採用。
+
+
+より精密なworking identity：
+
+R0
+=
+common first-layer purpose /
+state-transition reading orientation /
+scope-and-layer discipline
+
+＋
+
+distributed first-layer execution owners。
+
+
+protocol名称
+「R0 目的」
+を変更しない。
+
+
+standalone Coverage target identification
+
+
+R0 heading-level
+standalone target：
+
+not adopted。
+
+
+理由1：
+
+R0自身が
+purposeと明示。
+
+
+理由2：
+
+specific runtime actionは
+R1 / 0-13 / other R modulesへ
+具体ownerが存在。
+
+
+理由3：
+
+R0をstate-transition operation化すると
+
+local：
+R1。
+
+whole：
+0-13全文精読。
+
+と重複。
+
+
+理由4：
+
+R0をlayer-activation gate化すると
+
+0-12 architecture
+＋
+individual first-layer owners
+
+と重複。
+
+
+理由5：
+
+evaluation activationは
+E0。
+
+
+R0が
+evaluation non-startを
+独立判定しない。
+
+
+理由6：
+
+R0 registration clauseは
+owner-operation conditional registration discipline。
+
+
+R0自身のlaunch / registration
+ではない。
+
+
+entry existence audit
+
+
+canonical Project sourcesで検索：
+
+R0 entry。
+
+R0 entry v0.x。
+
+R0 full 6欄entry。
+
+R0 Trigger。
+
+R0 Coverage。
+
+R0 standalone。
+
+等。
+
+
+確認：
+
+v8.3.18 R0本文。
+
+
+checkpoint_17 / 20：
+
+R18 / R17 Reference Gateで
+R0 first-layer registration clauseを使用。
+
+
+checkpoint_57：
+
+0-12 distributed architecture。
+
+
+checkpoint_60：
+
+0-13 full reading
+＋
+R1 co-occurrence
+＋
+evaluation nonautomatic。
+
+
+確認できない：
+
+R0 dedicated full 6欄entry。
+
+
+R0 entry v0.x。
+
+
+R0 dedicated 0-17 registration。
+
+
+R0 solid audit。
+
+
+しかし：
+
+standalone R0 targetを
+採用していない。
+
+
+したがって：
+
+dedicated entry absence
+≠
+Coverage gap。
+
+
+Coverage state
+
+
+R0 standalone target：
+
+not adopted。
+
+
+operation identity：
+
+common first-layer purpose /
+state-transition reading orientation /
+scope-and-layer discipline
+
+＋
+
+distributed first-layer execution owners。
+
+
+dedicated entry：
+
+not found / unnecessary under current identity。
+
+
+dedicated Coverage gap：
+
+negative。
+
+
+common applicability：
+
+positive。
+
+
+distributed protocol-wide adequacy：
+
+unconfirmed。
+
+
+なぜunconfirmedか：
+
+R1以降全moduleの
+top-down audit未完了。
+
+
+meaning-path orientationが
+各ownerへ十分配送されているか
+全件未確認。
+
+
+local / whole scope分離は
+0-13/R1でlimited supportあるが、
+all first-layer modules未監査。
+
+
+active inquiry / research transitionの
+full distributed coverage未監査。
+
+
+layer return / evaluation interaction
+protocol-wide未閉包。
+
+
+自然 / Project evidence
+
+
+R0 standalone natural execution：
+
+not applicable / not adopted。
+
+
+R0 common-purpose Project-use support：
+
+documented。
+
+
+support examples：
+
+R18 / R17 Reference Gateで
+first-layer registration clause使用。
+
+
+0-13 full-reading fixtureで
+
+S1→S2 chain。
+
+all-module nonidentity。
+
+evaluation nonautomatic。
+
+を確認。
+
+
+ただし：
+
+これらを
+R0 standalone natural positive
+へ数えない。
+
+
+0-13 full-reading natural positive
+へも新加算しない。
+
+
+R1 natural positive
+へも新加算しない。
+
+
+今回R0 audit自体も
+natural target evidenceではない。
+
+
+Schema / formalization
+
+
+現6欄Schema変更なし。
+
+
+layer-purpose列なし。
+
+
+first-layer-active列なし。
+
+
+state-transition-mode列なし。
+
+
+meaning-path列なし。
+
+
+reading-scope列なし。
+
+
+R0 dedicated Trigger rowなし。
+
+
+R0 entryなし。
+
+
+R0 automatic registrationなし。
+
+
+R0 solid auditなし。
+
+
+R0 = all reading operation
+にしない。
+
+
+R0 = 0-13 full reading
+にしない。
+
+
+R0 = R1
+にしない。
+
+
+R0 = 0-12
+にしない。
+
+
+R0 = E0
+にしない。
+
+
+R0 = research gate
+にしない。
+
+
+short target
+→
+automatic full reading
+にしない。
+
+
+full reading
+→
+all modules
+にしない。
+
+
+meaning route
+→
+automatic R3
+にしない。
+
+
+one operation = one row一般化なし。
+
+
+Coverage Map正式Schema化なし。
+
+
+全R module一括分類なし。
+
+
+changelog
+
+
+変更前：
+
+checkpoint_70：
+
+0章 top-down scan
+0-18まで完了。
+
+
+next target：
+
+R0。
+
+
+仮説：
+
+A.
+purpose / scope discipline only。
+
+
+B.
+independent operation。
+
+
+C.
+common purpose
+＋
+some independent operation。
+
+
+→ 再照合：
+
+v8.3.18 R0。
+
+
+R1 local / full execution-difference sections。
+
+
+0-13 full-reading repaired entry / fixtures。
+
+
+0-12 identity / E0 boundary。
+
+
+R17 / R18 prior Reference Gate history。
+
+
+→ 発見1：
+
+R0 headingは
+「目的」。
+
+
+第一層全体のtarget / orientationを定義。
+
+
+→ 発見2：
+
+R0 state-transition readingは
+R1でlocal operationとして具体化。
+
+
+→ 発見3：
+
+full state-transition passageは
+0-13 full reading selection
+＋
+R1 full-difference procedureへ具体化。
+
+
+→ 発見4：
+
+R0 short/full permission
+≠
+full-reading necessity。
+
+
+0-13 full-reading boundaryがowner。
+
+
+→ 発見5：
+
+R0 all-module prohibitionは
+common scope/activation discipline。
+
+
+→ 発見6：
+
+R0 non-evaluationは
+0-12 layer separation
+＋
+E0 evaluation activationへ接続。
+
+
+→ 発見7：
+
+R0 inquiry / research transitionは
+0-13 / R15-C / research ownersへ分散。
+
+
+→ 発見8：
+
+R0 registration clauseは
+registration-required first-layer operation Oへの
+conditional discipline。
+
+
+R0 itself registrationではない。
+
+
+→ 採用：
+
+hypothesis A。
+
+
+R0 standalone target：
+not adopted。
+
+
+working identity：
+
+common first-layer purpose /
+state-transition reading orientation /
+scope-and-layer discipline
+
+＋
+
+distributed first-layer execution owners。
+
+
+dedicated entry absence：
+gap negative。
+
+
+distributed protocol-wide adequacy：
+unconfirmed。
+
+
+→ 棄却：
+
+R0 standalone reading operation。
+
+
+R0 first-layer activation operation。
+
+
+R0 state-transition dedicated operation。
+
+
+R0 local execution-difference owner。
+
+
+R0 whole-reading owner。
+
+
+R0 evaluation gate。
+
+
+R0 research gate。
+
+
+R0 automatic 0-17 registration。
+
+
+R0 solid audit。
+
+
+R0 dedicated entry gap。
+
+
+short text automatic full reading。
+
+
+full reading automatic all modules。
+
+
+R0 audit itself as natural evidence。
+
+
+→ 維持：
+
+R1 concrete local execution-difference owner candidate。
+
+
+0-13 full reading entry v0.1。
+
+
+0-12 standalone target not adopted。
+
+
+E0 evaluation activation owner。
+
+
+0-17 registration semantics。
+
+
+R17 / R18 existing states。
+
+
+current 6欄Schema。
+
+
+Trigger Index / Coverage Map分離。
+
+
+target identification / adequacy分離。
+
+
+entry exists ≠ Coverage adequate。
+
+
+partial-entry principle。
+
+
+row-unit working principle。
+
+
+one operation = one row未採用。
+
+
+→ 保留：
+
+R0 distributed protocol-wide adequacy。
+
+
+R1 exact operation identity。
+
+
+R1 Coverage target identification。
+
+
+R1 one-target / multi-target structure。
+
+
+R1 explicit entry existence。
+
+
+R1 Coverage gap。
+
+
+R1 natural evidence。
+
+
+R3等へのR0 meaning-path distribution。
+
+
+all first-layer layer-purpose compliance。
+
+
+next target
+
+
+規範順序：
+
+R1
+発見を分類より先に置く。
+
+
+次work unit：
+
+R1
+top-down Coverage reconciliation。
+
+
+まず新necessity / stopを書かず、
+
+1.
+R1 heading identity。
+
+2.
+「作品ならまず本文 / 質問なら実際の語」。
+
+
+3.
+observation candidates
+vs
+fixed checklist。
+
+
+4.
+local execution difference。
+
+
+5.
+full execution difference
+vs
+0-13 full reading。
+
+
+6.
+predicate-centered local check。
+
+
+7.
+hitch state。
+
+
+8.
+R1 solid audit。
+
+
+9.
+0-17 registration status。
+
+
+10.
+R0 / 0-1 / 0-13 / R2 / R3 boundary。
+
+
+11.
+one target / multiple target。
+
+
+12.
+explicit entry existence。
+
+
+13.
+Coverage gap。
+
+
+14.
+natural evidence。
+
+
+を監査。
+
+
+新field 4 / field 6が必要になるまで
+Reference Gateなし。
+
+
+STATUS: CHECKPOINT_READY

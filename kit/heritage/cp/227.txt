@@ -1,0 +1,197 @@
+Trigger_Index_seed_checkpoint_227
+
+STATUS: PHYSICAL V1.0 PREDECESSOR RETIREMENT TRANSACTION / PROJECT PERSISTENCE PENDING
+
+Normative source:
+構造的読解プロトコル v8.3.18
+
+Current immutable checkpoint predecessor:
+checkpoint_archive_ultravolume_001_226.txt
+bytes=6885657
+sha256=213a9fb18133dd88141fc8d7b5cf4bab62fc705f0ac5a923cd75aae6d510586f
+
+Current preferred lookup:
+PREFERRED_CURRENT_LOOKUP_V1.1_PROMOTED
+at Project-source retrieval / source-selection strength.
+
+WORK-UNIT START / PERSISTENCE CONFIRMATION
+
+Current attached Project inventory authority:
+25 / 25.
+free slots: 0.
+
+Direct current Project-source membership confirmed for:
+- Project_Source_History_Superarchive_v0.4.txt
+  bytes=442730
+  sha256=3b9a098e419bfb0b06cba21926612f31e284ed0b3459fe47255f3da4dfbf617d
+- Project_Source_Predecessor_Retirement_Audit_v0.10.txt
+  bytes=20679
+  sha256=ee35a5347795534ca592486abcd485e52cd6950278a0aaa86d93997e52d16e4a
+- checkpoint_archive_ultravolume_001_226.txt
+  bytes=6885657
+  sha256=213a9fb18133dd88141fc8d7b5cf4bab62fc705f0ac5a923cd75aae6d510586f
+- current v1.1 owner set
+- all three authorized v1.0 predecessors, still standalone before this transaction.
+
+Therefore the saved persistence condition from checkpoint_226 is satisfied.
+
+RETIREMENT AUTHORIZATION BASIS
+
+Project_Source_Predecessor_Retirement_Audit_v0.10.txt:
+result=20 / 20 PASS.
+classification=PASS_PREDECESSOR_RETIREMENT_AUDIT_V1.0.
+authorization=RETIREMENT_AUTHORIZED_FOR_THREE_V1.0_PREDECESSORS.
+
+AUTHORIZED EXACT RETIREMENT SET
+
+1. Regression_Fixtures_candidate_v1.0.txt
+   bytes=1221916
+   sha256=61da242ffd409e82a254fcbac42e58b767dbc86ebe371064d7f32ed4836797f4
+2. Artifact_Retrieval_Index_candidate_v1.0.txt
+   bytes=251472
+   sha256=e192e0d8aeaf14433fdc32a057f1a5001df039f4128e98a5d8eb77d9930bc763
+3. Cross_Artifact_Consistency_Audit_v0.11.txt
+   bytes=6036
+   sha256=d2b70e81a0f7bdbd8b611c899168496454040dfee12ac6d665e4f1770d5f46ef
+
+CURRENT V1.1 OWNER SET RETAINED
+
+Regression_Fixtures_candidate_v1.1.txt
+bytes=1245376
+sha256=43c2b3747379f48edb2f798fb53b438a7a792f6d501a531223d794fb97efc9fc
+78 blocks / 1,811 unique RF IDs.
+
+Artifact_Retrieval_Index_candidate_v1.1.txt
+bytes=260651
+sha256=22390aa40a66ada5b86028b5d881988d83b1d0df4a8b6d609be907d4e2f91d57
+61 Trigger / 366 fields / 80 Coverage / 78 Regression / 1,811 RF / 61 Manifest.
+
+Cross_Artifact_Consistency_Audit_v0.12.txt
+bytes=5668
+sha256=e422a9754a7de624e7c9ab1babdd371ca2422f29018d6a7d0c6b19e38fd834df
+62 / 62 PASS at saved CDPR11 local artifact-refresh strength.
+
+Post_Materialization_Composition_Delta_Integration_Audit_v0.10.txt
+bytes=8661
+sha256=aa3767cd68f1d9f20d94850845ae8e448b302d5fea5bbf6e3a8832c0a6537bd6
+PASS_LOCAL_CDPR11_COMPOSITION_DELTA_INTEGRATION.
+
+HISTORICAL RECOVERY BASIS
+
+- all 77 v1.0 Regression logical block bodies and all 1,743 v1.0 RF identities survive in v1.1.
+- v1.0 -> v1.1 pre-Regression structural section survives byte-identically at 67,483 bytes,
+  sha256=b573458f33dc3a56d9ac10f74e4e9da8146b62c4fe608883776c868fd3547f80.
+- complete Cross v0.11 body is byte-preserved inside Project_Source_Predecessor_Retirement_Audit_v0.10.txt.
+- predecessor Integration Audit v0.9 and earlier source-management history remain byte-recoverable through Project_Source_History_Superarchive_v0.4.txt.
+
+PHYSICAL RETIREMENT TRANSACTION
+
+REMOVE exactly:
+1. Regression_Fixtures_candidate_v1.0.txt
+2. Artifact_Retrieval_Index_candidate_v1.0.txt
+3. Cross_Artifact_Consistency_Audit_v0.11.txt
+
+DO NOT REMOVE:
+- Regression_Fixtures_candidate_v1.1.txt
+- Artifact_Retrieval_Index_candidate_v1.1.txt
+- Cross_Artifact_Consistency_Audit_v0.12.txt
+- Post_Materialization_Composition_Delta_Integration_Audit_v0.10.txt
+- Project_Source_Refreshed_v1.1_Discovery_Audit_v0.1.txt
+- Project_Source_History_Superarchive_v0.4.txt
+- Project_Source_Predecessor_Retirement_Audit_v0.10.txt
+- Project_Source_Predecessor_Retirement_Audit_v0.9.txt
+- Project_Source_Post_Retirement_Stability_Audit_v0.8.txt
+- Composition_Stress_Source_Superarchive_v0.3.txt
+- Pass7 through Pass11 standalone stress sources
+- normative / Trigger / Coverage / Manifest / Cross v0.1
+- current checkpoint successor.
+
+Checkpoint class:
+replace checkpoint_archive_ultravolume_001_226.txt with checkpoint_archive_ultravolume_001_227.txt.
+checkpoint_227 must not be added standalone.
+Checkpoint-class effect: net0.
+
+Expected Project state after persistence of this exact transaction:
+22 / 25.
+free slots: 3.
+
+PERSISTENCE BOUNDARY
+
+This checkpoint records issuance of the authorized retirement transaction.
+It does NOT claim the three standalone predecessors are absent yet.
+Standalone absence must be established from the subsequent current attached Project inventory.
+Search/history/capsule hits do not count as current membership evidence.
+〔非収録・環境・識別子〕
+
+POST-RETIREMENT STABILITY
+
+Not run in this work unit.
+Do not create Project_Source_Post_Retirement_Stability_Audit_v0.9.txt until subsequent Project inventory confirms:
+- all three authorized v1.0 predecessor standalone files absent;
+- current count 22 / 25, free3;
+- current v1.1 owner set present;
+- retirement audit v0.10 present;
+- History Superarchive v0.4 present;
+- checkpoint archive 001-227 present and logical checkpoint_227 recoverable.
+
+Then run the bounded post-retirement stability audit before any new semantic stress frontier.
+
+REFERENCE GATE / SEMANTIC BOUNDARIES
+
+new field 4: none.
+new field 6: none.
+field 4 / 6 rewrite: none.
+new Trigger row: none.
+new Coverage target: none.
+new runtime operation: none.
+Schema change: none.
+Reference Gate: not used.
+
+Trigger / Coverage / Manifest semantics: unchanged.
+Current concrete runtime Coverage gap: none discovered.
+Pass1-11 evidence strengths: unchanged.
+Full 1,811 semantic dispatcher replay: not run / not claimed.
+Natural literary/research/whole-protocol execution: not established.
+Protocol-wide adequacy: unconfirmed.
+
+CHANGELOG
+
+変更前:
+v1.1 promotion persisted;
+retirement audit v0.10 persisted;
+v1.0 predecessor retirement authorized;
+three authorized predecessors still standalone;
+25 / 25, free0.
+
+→ persistence confirmation:
+History v0.4 / retirement audit v0.10 / archive226 directly current;
+authorized three still current before transaction.
+
+→ 再照合:
+exact retirement set and preservation basis remain valid;
+current v1.1 owners unchanged;
+Integration Audit v0.10 retained;
+historical recovery paths retained.
+
+→ 採用:
+execute exact three-file physical retirement transaction only.
+
+→ 棄却:
+authorization = already-absent;
+retirement execution = post-retirement stability;
+retirement = semantic invalidation;
+retirement = natural/runtime evidence;
+retire Integration Audit v0.10 together with predecessors.
+
+→ 保留:
+post-retirement Project-source stability;
+semantic frontier continuation;
+full 1,811 replay;
+natural execution classes;
+protocol-wide adequacy.
+
+STATUS:
+PREFERRED_CURRENT_LOOKUP_V1.1_PROMOTED
+RETIREMENT_AUTHORIZED_FOR_THREE_V1.0_PREDECESSORS
+PHYSICAL_RETIREMENT_TRANSACTION_ISSUED_PERSISTENCE_PENDING
+POST_RETIREMENT_STABILITY_PENDING

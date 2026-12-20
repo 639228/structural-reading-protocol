@@ -1,0 +1,777 @@
+Trigger_Index_seed_checkpoint_37
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+
+checkpoint_25〜30：
+既存active系列を維持。
+
+checkpoint_31：
+checkpoint_32 / checkpoint_33の共通祖先。
+
+checkpoint_32 / checkpoint_33：
+有効な並列branch。
+
+checkpoint_34：
+31 → {32,33} → 34
+の再統合checkpoint。
+
+checkpoint_35：
+R18 / R17 history-guarantee-loss interaction限定人工監査。
+0-17 clean first-pass restart typing natural positive。
+
+checkpoint_36：
+現6欄Schema tested-set structural stability = limited positive。
+次target = Coverage Map top-down gap audit。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_36.txt
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜36の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離する。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+Coverage Mapは、
+
+まずtarget identificationを行い、
+その後、
+一つまたは複数のentryが
+当該targetへの必要runtime到達差を
+失わず十分に被覆しているかを見る。
+
+entry exists
+≠
+Coverage adequate。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+を開発上のpost-hoc working principleとして維持する。
+
+one operation = one row
+一般則にはしない。
+
+
+今回の対象
+
+checkpoint_36で選定した
+
+Coverage Map top-down gap audit
+
+を開始。
+
+目的：
+
+v8.3.18を上から走査し、
+
+規範上のoperation / execution entrance
+→
+現在のTrigger entry state
+
+を照合。
+
+最初に露出する
+重要な未入口／不十分entryを
+一つ次targetとして選ぶ。
+
+全モジュールTrigger rowを
+一括作成しない。
+
+Coverage Map正式Schemaを
+前提化しない。
+
+gap発見
+=
+その場で新row作成
+とはしない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+checkpoint_01〜36のProject正本履歴。
+
+新人工fixtureなし。
+
+新自然対象実行なし。
+
+今回のCoverage監査自体を
+各module natural positiveへ数えない。
+
+
+Reference Gate status
+
+今回の段階では、
+
+Coverage target identification。
+entry existence確認。
+次gap選択。
+
+のみ行う。
+
+新しいnecessity boundary。
+新しいstop。
+
+を作成・変更しない。
+
+したがってReference Gateなし。
+
+
+top-down scan開始
+
+0章共通実行核から開始。
+
+0章見出し自体を
+一つの巨大Trigger rowにはしない。
+
+0章内で、
+v8.3.18が独立実行到達を保存する
+具体的operation / entranceを順に確認する。
+
+
+0-1
+参照対象を固定する
+
+規範上の中心実行：
+
+後続操作へ進む前に、
+現在実際に判断の根拠となる参照対象を確認する。
+
+参照対象には、
+
+作品本文。
+依頼文。
+質問文。
+批判。
+反論。
+引用。
+証言。
+原典。
+過去本文。
+評価対象。
+その他現在判断を拘束するテクスト。
+
+が含まれる。
+
+複数ある場合、
+何の情報を担うかを分ける。
+
+参照対象を、
+
+一般論。
+典型的質問。
+過去類例。
+答えやすい問い。
+強い命題。
+弱い命題。
+処理しやすい命題。
+
+等へ先に変換しない。
+
+対象が実際に何を述べるかを
+分類・理論化・評価より先に読む。
+
+
+Coverage target判定
+
+positive。
+
+理由：
+
+1.
+0-1は単なる原則説明ではなく、
+「後続操作へ進む前に」
+行う具体的実行を明示する。
+
+2.
+実行対象は
+現在判断を拘束する参照対象の同定／固定。
+
+3.
+後続moduleとは独立したruntime purposeを持つ。
+
+4.
+0-18参照照合とは同一ではない。
+
+0-18参照照合は、
+現在判断・推論・操作を
+拘束参照対象へ戻して照合する監査支援経路。
+
+0-1は、
+後続操作へ進む前に
+何が現在の参照対象であるかを固定する
+入力同定の実行。
+
+両者はco-occurしうるが
+一方を他方のentryとして代用しない。
+
+5.
+0-2とも非同一。
+
+0-1：
+どの参照対象が現在判断を拘束するか。
+
+0-2：
+参照対象／依頼内の
+重要語・命題・判断種別・要求確度を
+その射程のまま保存する。
+
+したがって0-1は
+Coverage targetとして独立に到達可能である必要がある。
+
+
+0-1 entry existence監査
+
+Project正本群について、
+
+0-1。
+参照対象固定。
+参照対象を固定。
+6欄entry。
+observable sign。
+candidate operation。
+stop。
+
+等で再検索。
+
+確認できたもの：
+
+v8.3.18本文上の0-1規範。
+最終実行核での
+「参照対象へ戻る／参照対象を固定する」再要約。
+
+確認できなかったもの：
+
+0-1専用の
+full 6欄Trigger entry。
+
+0-1についての
+entry v0.x。
+
+0-1 entry validation fixture。
+
+0-1 Coverage adequacy audit。
+
+したがって現在：
+
+0-1 Coverage target identification：
+positive。
+
+0-1 entry existence：
+negative / explicit entry not found in canonical Project sources。
+
+0-1 Coverage adequacy：
+negative in minimum sense that
+targetへ到達する明示entryが現在存在しない。
+
+ただし、
+まだrepair architectureは決めない。
+
+新row。
+既entry拡張。
+共通入口扱い。
+
+のどれで修復するかは
+Trigger Index側で別途判断する。
+
+
+0-2
+重要語・命題・判断種別・要求確度を保存する
+
+top-down scan上、
+0-1に続く次の重要operation候補。
+
+v8.3.18は、
+
+現在依頼や判断を実質的に拘束する重要語。
+現在答えるべき命題P。
+判断種別。
+要求確度。
+
+を、
+強いQ／弱いQ／典型的類似命題等へ交換せず
+保存する実行を規定する。
+
+既Project履歴では
+checkpoint_07 E9試験で、
+
+分析者が強いQを追加したfixtureを
+E9自身のnecessity問題として扱わず、
+
+0-2 / E13
+pre-trigger proposition correction
+
+へ戻す境界が成立済み。
+
+したがって0-2は
+runtime実行差が既にProject内で露出している。
+
+ただし今回、
+0-2 full Coverage target identification / entry existenceを
+完全監査する前に、
+
+0-1で明確な完全未入口gapが先に確定した。
+
+したがって0-2は：
+
+Coverage target candidate / strong positive candidate。
+existing cross-seed boundary supportあり。
+full entry existence auditは次回以降へ保留。
+
+0-1を飛ばして
+0-2 repairへ先行しない。
+
+
+0-3
+能力を殺さず、役割を混同しない
+
+0-3には、
+
+記憶。
+既存知識。
+理論。
+台帳。
+他席。
+予測。
+誤読。
+引っかかり。
+外部資料。
+局所説明。
+多重状態。
+問い。
+検査候補。
+研究能力。
+監査能力。
+仕様参照能力。
+
+等の役割分離が並ぶ。
+
+R19。
+R17。
+0-18。
+0-15。
+0-13。
+その他個別moduleと
+多くのcross-boundaryを持つ。
+
+しかし、
+この見出し全体を
+一Coverage targetとして扱うべきか、
+
+複数の独立runtime operation / prohibition
+へ分けるべきかは、
+今回まだ識別していない。
+
+条文見出し
+=
+機械的Coverage target
+とはしない。
+
+したがって0-3は：
+
+top-down pending。
+operation-identity audit needed。
+
+0-1より先にrepair対象へしない。
+
+
+top-down gap audit暫定結果
+
+最初に確定したCoverage gap：
+
+0-1 参照対象を固定する。
+
+target identification：
+positive。
+
+entry existence：
+negative。
+
+Coverage：
+gap positive。
+
+これは、
+
+0-1規則が間違っている
+という意味ではない。
+
+規範操作は存在するが、
+Trigger Index側の明示runtime入口が
+Project正本で確認できない
+
+という仕様状態のgap。
+
+
+次target選択の必要性
+
+0-1 gap。
+0-2 strong target candidate。
+0-3 operation-identity pending。
+
+という複数候補が露出。
+
+checkpoint_36の目的は、
+もっとも重要な未入口／不十分entryを
+一つ選ぶことまで含む。
+
+したがってここで
+0-13次手選択を自然起動。
+
+
+0-17 runtime registration
+
+operation：
+0-13 次手選択。
+
+event：
+再起動。
+
+registration timing：
+0-1 / 0-2 / 0-3の優先比較前。
+
+audit destination：
+0-13 操作本文監査。
+
+purpose：
+top-down gap auditで露出した
+最初のCoverage debt群から
+次に処理する一件を選ぶ。
+
+
+候補比較
+
+A.
+0-1 参照対象を固定する
+
+target positive。
+explicit entry absent。
+規範上「後続操作へ進む前」の
+foundation operation。
+
+参照対象取り違えは、
+以後のTrigger sign。
+命題。
+必要性判断。
+参照照合。
+評価対象。
+
+すべての入力を変えうる。
+
+operation identityも比較的明確。
+
+高識別力。
+
+
+B.
+0-2 重要語・命題・判断種別・要求確度保存
+
+独立operation性は強い。
+
+既にE9試験で
+pre-trigger correctionとして
+実行差が露出。
+
+しかしfull entry existence監査は未完。
+
+0-1より先に進める理由なし。
+
+
+C.
+0-3 能力を殺さず役割を混同しない
+
+重要だが、
+見出し内に複数の役割分離規則があり、
+
+一targetか複数targetか
+operation identityが未解決。
+
+0-1に比べ、
+repair前に追加監査が必要。
+
+
+次手選択結果
+
+次substantive target：
+
+0-1
+参照対象を固定する。
+
+次work unitの目的：
+
+0-1 Coverage gap repairに進めるかを
+Reference Gateから開始し、
+
+必要なら
+0-1 full 6欄entry
+を作成・限定fixtureでvalidationする。
+
+ただし、
+Reference Gate前に
+boundary / stopを書かない。
+
+
+0-13操作本文監査
+
+1.
+複数候補を固定順に消化していない。
+pass。
+
+2.
+top-down scanで最初に確定した
+明示gapを優先。
+pass。
+
+3.
+0-2 / 0-3を
+存在するから同時に作成していない。
+pass。
+
+4.
+operation identity未解決の0-3を
+見出し単位でrow化していない。
+pass。
+
+5.
+0-1のrepair結果を
+次手選択段階で先取りしていない。
+pass。
+
+0-13操作本文監査：
+pass。
+
+
+0-17への含意
+
+今回の0-13次手選択は、
+
+開始時からrestartとして正しく登録。
+operation identity明示。
+audit destination明示。
+substantive selection実行。
+audit pass。
+
+checkpoint_35で既に成立した
+clean first-pass restart typing positive
+への追加replication support。
+
+新しいevent category positive数を
+水増ししない。
+
+0-17 seed v0.2変更なし。
+
+
+Reference Gate
+
+今回のcheckpointでは未起動。
+
+理由：
+
+0-1 target identification。
+entry absence。
+次target選択。
+
+まで。
+
+新しいnecessity boundary。
+stop。
+
+を書いていない。
+
+次work unitで
+0-1 entry作成へ進むなら、
+Reference Gateを通す。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+Coverage Map正式Schema化なし。
+
+Coverage completeness正式段階化なし。
+
+new target-state列なし。
+
+one operation = one row一般化なし。
+
+0章見出し単位row化なし。
+
+全モジュール横展開なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_36：
+
+現6欄Schema
+tested-set structural stability
+limited positive。
+
+次target：
+Coverage Map top-down gap audit。
+
+
+→ top-down scan：
+
+0章共通実行核から開始。
+
+0-1。
+0-2。
+0-3。
+
+を初期区間として照合。
+
+
+→ 再照合：
+
+Coverage target working principle：
+v8.3.18上で独立実行到達を保存されるもの。
+
+0-1は
+後続操作前の参照対象固定という
+独立runtime purposeを持つ。
+
+0-18参照照合。
+0-2命題保存。
+
+とは非同一。
+
+
+→ entry search：
+
+0-1専用full 6欄entryは
+canonical Project sourcesで未発見。
+
+
+→ 採用：
+
+0-1 Coverage target identification：
+positive。
+
+0-1 entry existence：
+negative。
+
+0-1 Coverage gap：
+positive。
+
+次substantive target：
+0-1 gap repair。
+
+
+→ 保留：
+
+0-2：
+strong Coverage target candidate。
+既cross-seed supportあり。
+full target / entry auditは未完。
+
+0-3：
+top-down pending。
+operation identity audit needed。
+
+
+→ 棄却：
+
+見出し番号順に
+全operationを一括row化。
+
+0-1 gap発見から
+即座にboundary / stopを書くこと。
+
+0-2 / 0-3を同時repair。
+
+0-3見出し全体を
+一targetと先取り。
+
+Coverage auditそのものを
+natural module execution positiveへ数えること。
+
+
+→ 維持：
+
+Trigger Index / Coverage Map分離。
+
+target identification / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+row-unit working principle。
+
+現6欄Schema。
+
+Reference Gate規則。
+
+全モジュール横展開なし。
+
+
+次工程
+
+0-1
+参照対象を固定する
+
+のCoverage gap repair。
+
+最初にReference Gateを起動。
+
+少なくとも、
+
+0-1本文。
+0-13必要性境界が0-1へどう適用されるか。
+0-14停止原則。
+0-17登録要否／監査先。
+
+を再照合する。
+
+ただし、
+0-1が直接義務型で
+独立0-13 necessity-stageを持たない可能性も
+仮説として保持するだけに留め、
+
+Reference Gate前に
+boundary modeを確定しない。
+
+実際の条文表示後に
+6欄entryを書くか、
+別のrepair architectureが必要かを判断する。
+
+
+STATUS: CHECKPOINT_READY

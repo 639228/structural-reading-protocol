@@ -1,0 +1,192 @@
+Trigger_Index_seed_checkpoint_09
+
+基準状態
+checkpoint_01〜08の既採否を維持する。
+規範仕様は構造的読解プロトコル v8.3.18。
+現6欄Schemaは変更しない。
+Seed Cross-Comparisonのpost-hoc階層
+Trigger validity
+→ necessity-stage presence
+→ stageがある場合のnecessity-resolution route
+は、Trigger行作成手順・正式Schema列ではなく、事後比較語彙として維持する。
+
+今回の対象
+checkpoint_08後のTrigger行一般単位のseed横断圧力試験と、そのExternalization Return処理。
+
+外在化候補の再照合結果
+
+1. 0-13の分割理由
+Opus候補の
+「全文精読・問い形成・問い更新・次手選択は配送先が違うため別行」
+は棄却する。
+
+checkpoint_04では、これらはそれぞれ独立した実操作入口を必要とするが、
+登録後はいずれも0-13操作本文監査へ配送する。
+したがって分割理由は監査配送先の差ではない。
+
+一行へ圧縮すると、
+どの実操作を起動するのか、
+どの発火徴候からその操作へ入るのか、
+という実行上の操作同一性・入口差を失うことが理由である。
+
+2. R6 / R8 / R19のroute差
+Opus候補の
+「R6・R8は経路差のため別行に分割された」
+は棄却する。
+
+R6はB既観察=I、第二独立例確認=IIという経路差を持つが、
+checkpoint_01以降、この差は同じR6候補操作の必要性境界内部で保持している。
+I/IIを別Trigger行へ分割したという採用履歴はない。
+
+R19も反復型等のexternal judgment相当と、探索範囲自己評価不能のcandidate inspection相当を
+同じR19候補操作の境界内で保持している。
+
+R8はA/BというTrigger方向とN4'のII provisionalを持つが、
+A/Bを正式に別Trigger行へ分割したという確定はない。
+したがってR8を「分割実例」として数えない。
+
+3. seed内の統合positive
+「統合してよかった実例がseed内にない」は棄却する。
+
+少なくとも以下が統合positiveとして存在する。
+
+0-17：
+起動・再起動・派生起動・監査上の再入という異なる観察イベントを、
+同一の0-17登録操作への入口として一行で扱える。
+一イベント=一行にはしていない。
+
+R6：
+B既観察のexternal judgment相当と、
+第二独立例確認のcandidate inspection相当を、
+同じR6候補操作の必要性境界内に保持できる。
+I/II route=一行にはしていない。
+
+R19：
+複数の発火経路とI/II相当の必要性解決差を、
+同じR19候補操作の行内で保持できる。
+
+E9：
+構造的独創性・外部的新規性・先行関係・独立到達・歴史的先取性等、
+複数の評価命題種別を同じE9操作への入口として扱える。
+評価命題種別ごとに行を分割していない。
+
+4. 固定単位候補の現在状態
+module ID = one row：
+棄却。0-13で複数の実操作入口を失う。
+
+observable sign/event = one row：
+棄却。0-17で複数イベントを安全に統合できる。
+
+necessity-resolution route = one row：
+棄却。R6/R19でI/II相当を同一行内部に保持できる。
+
+audit-registration item = one row：
+棄却済みを維持。Trigger Indexを監査登録表へ変える。
+
+one operation = one row：
+未確定。
+現seedではoperationが最も安定した錨だが、
+同一operationに複数rowが必要となる反例をまだ直接圧力試験していない。
+
+5. 行粒度候補の修正
+「配送上の差を失わない最小入口」という表現は、
+監査配送先だけを意味すると誤読されうるため撤回する。
+
+現在のworking candidateは、
+
+「候補操作への到達・起動判断・実行に必要な判別情報を失わない最小入口」
+
+または同義の
+operation-anchored minimal executable entry
+とする。
+
+意味：
+複数の観察徴候・実行イベント・必要性解決routeが同じ候補操作へ至り、
+現6欄の内部でそれぞれの必要な差を、
+過抽象化・循環・操作同一性喪失・境界曖昧化・配送曖昧化・停止曖昧化なしに保持できるなら、
+別行へ分割しない。
+
+逆に、一行へ圧縮すると、
+どの操作を起動するか、
+どの条件で起動／候補検査／非発火となるか、
+どこへ渡すか、
+どこで止まるか、
+その他現在の実行に必要な判別情報を保持できない場合は分ける。
+
+これは行を書くための先行チェックリストではなく、
+行構築後のpost-hoc粒度監査候補である。
+
+6. 現在成立した強さ
+seedには、
+分割positive：0-13 module内部の複数実操作入口
+統合positive：0-17、R6、R19、E9
+の両側が存在する。
+
+したがって「迷ったら分ける」とは異なり、
+統合／分割の両方向に作用するcriterion候補として識別力がある。
+
+ただし、
+同一operationで複数rowが必要になるケース
+はまだ未確認。
+そのためoperation-anchoredという錨は支持されるが、
+one operation = one row
+というcardinality ruleにはしない。
+
+7. Coverage Mapへの含意
+Coverage MapはTrigger Indexと分離したまま維持する。
+
+現時点で、
+row countをそのままCoverage単位にしない。
+module countもCoverage単位に固定しない。
+audit-registration countにも固定しない。
+
+Coverage Mapで確認すべきなのは、
+v8.3.18上の必要操作／実行入口に、少なくとも一つ実行可能なentryが存在するか
+であり、
+同一operationへの複数entryが必要かどうかは今後の反例試験で確認する。
+
+8. changelog
+変更前：
+operation-anchored minimal dispatch entry。
+「候補操作への配送差を失わない最小入口」が最有力候補。
+同一operationの複数row必要例は未確認。
+
+→ 外在化指摘：
+配送差には「どこへ行くか」と「どう行くか」がある。
+統合positiveがseed内に見当たらないとの指摘。
+
+→ 再照合：
+0-13の複数実操作は同じ0-13操作本文監査へ配送されるため、
+分割理由は配送先差ではない。
+R6/R19はI/IIを別行化していない。
+0-17は複数イベントを一行へ統合。
+E9も複数評価命題種別を一行へ統合。
+
+→ 採用：
+「配送差」という狭い表現を撤回。
+行粒度基準を「候補操作への到達・起動判断・実行に必要な判別情報を失わない最小入口」へ修正。
+Coverage Mapの粒度へ影響するという指摘は採用。
+
+→ 棄却：
+0-13の分割理由=配送先差。
+R6/R8がI/II・A/Bごとに別行へ分割済みという認定。
+seedに統合positiveが存在しないという認定。
+
+→ 保留：
+同一operationに複数rowが必要な実例。
+one operation = one row。
+正式なrow-unit schema rule。
+Coverage Mapの最終粒度規則。
+全モジュール一般化。
+
+6欄Schema
+変更なし。
+新列追加なし。
+
+次工程
+最も識別的なのは、
+「同一operationに複数Trigger rowが本当に必要になる反例」
+を、全モジュール横展開ではなく限定的なfalsification targetで圧力試験すること。
+既存seedだけではこの反例が未観察のため、one operation = one rowを確定しない。
+
+STATUS: CHECKPOINT_READY

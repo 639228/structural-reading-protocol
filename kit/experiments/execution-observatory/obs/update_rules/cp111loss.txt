@@ -1,0 +1,23 @@
+history-guarantee loss is not an R18 trigger by itself
+
+履歴保証が失われた。
+長いcontextで過去が欠けたかもしれない。
+old state S1があったはず。
+
+だけではR18を発火させない。
+
+R18 entranceには、
+current Jに必要な範囲でS1が再同定可能で、
+Eと同一更新対象上の具体差が必要。
+
+S1の必要差が失われている / recoverability unknownなら、
+R17 own signが成立するかを別途見る。
+
+R17で回復不能が確定し、
+追加R18検査に識別力がなければ、
+形式的にR18を起動して同じ不能を再確認しない。
+
+一方、部分lossでもcurrent Jに必要なS1差が残れば、
+R18は必要射程で成立可能。
+
+history lossを現在独立成立するS2へ不必要に波及させない。

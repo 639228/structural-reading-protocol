@@ -1,0 +1,83 @@
+TRIGGER INDEX SEED CHECKPOINT 307
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT306 PERSISTENCE CLOSED /
+STAGE2 MATCHED-SYNTHETIC CLOSURE PRESERVED /
+ARTIFICIAL_FIXTURE_CLEANLINESS_CAUSAL_EXPLANATION UNCONFIRMED /
+CLEAN_FIXTURE_vs_NATURALISTIC_SYNTHETIC ROLE-SEPARATION CANDIDATE RETAINED /
+NATURALISTIC SYNTHETIC IMPLEMENTATION NO-START /
+R1 RETAINED AT PRIOR STAGE-1 S0 THREE-REPEAT STRENGTH ONLY /
+MATCHED-SYNTHETIC STRENGTHENING STILL NOT ESTABLISHED /
+EXTERNAL JIT HARNESS CANDIDATE NO-START UNCHANGED /
+NO FURTHER BENCHMARK RUN CURRENTLY NECESSARY /
+NO SEMANTIC REPAIR /
+CHECKPOINT307 PERSISTENCE PENDING
+
+Normative source:
+構造的読解プロトコル v8.3.18
+sha256=ea0f05e0b0a87868e92c35a2f4ce38b456fb9980b304c48cf72331a388b618cd
+
+Runtime Trigger source:
+Trigger_Index_candidate_v0.1.txt
+sha256=78f37f241d092c93490301d73396c102f0c248df3f9c48d88302db1e99147146
+
+Predecessor ledger:
+Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.31.txt
+bytes=424758
+sha256=c9d44deea3b842f72c7ba0aba49c72981e1a262b12c2d34fb57eadc4437005d4
+
+Successor ledger:
+Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.32.txt
+bytes=430408
+sha256=dff8d270c670a2d448b4688bcdbca88c0234fad1986755dcee2895747fe8fdea
+
+Predecessor archive:
+checkpoint_archive_ultravolume_001_306.txt
+bytes=7588257
+sha256=9f6af574b6618792d7b5efc4b6bff2840e9f91afd88662835457d43f7c66c1b8
+
+Persistence closure:
+- v0.31 directly rediscovered Project-backed.
+- archive001-306 directly rediscovered Project-backed.
+- therefore checkpoint306 persistence is closed.
+
+Methodology candidate:
+- clean fixture may partially pre-solve pre-START decomposition.
+- plausible from visible fixture construction.
+- not causally identified by current evidence.
+- clean synthetic retained as semantic/unit-test role.
+- naturalistic synthetic retained as future runtime-dispatch stress role.
+- preferred future observable factor: CLEAN vs NATURALISTIC crossed with A vs C on same latent evidence graph.
+- candidate first pilot: 4 runs, only if a future judgment makes it necessary.
+- current implementation NO-START.
+
+Current benchmark state:
+- S1 C=A.
+- S2 no C>A; C worse D5/D10/D11.
+- S3 C=A.
+- matched-synthetic same-direction C>A replication not observed.
+- R1 stays bounded to Stage-1 S0 A-vs-C three-repeat strength.
+- Stage2 remains closed.
+- no rescoring / no hindsight repair.
+
+External JIT harness:
+candidate retained / implementation NO-START.
+
+Reference Gate:
+NO-FIRE.
+
+No field4/6 change.
+No Trigger/Coverage/Manifest/Retrieval/Regression semantic change.
+No new runtime operation or Trigger Schema.
+No natural evidence promotion.
+No systematic weakness.
+No protocol-wide adequacy/inadequacy.
+No PROMOTED_STABLE.
+
+Persistence condition:
+checkpoint307 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+1. Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.32.txt
+2. checkpoint_archive_ultravolume_001_307.txt
+
+Do not add checkpoint307 standalone.

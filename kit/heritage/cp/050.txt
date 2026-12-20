@@ -1,0 +1,2453 @@
+Trigger_Index_seed_checkpoint_50
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+
+checkpoint_44〜49：
+standalone logical checkpoints。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_49.txt
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜49の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_49時点
+
+0-7
+provenance-preserving information-state separation：
+
+Coverage target identification：
+positive。
+
+explicit entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+operation identity：
+
+independent runtime state-separation action
+＋
+common state / provenance constraint。
+
+internal paths：
+
+A.
+evidence / derivation-state separation。
+
+B.
+meaning-path / meaning-proposition separation。
+
+C.
+question-origin / formation-source separation。
+
+三pathの別Coverage target化：
+not adopted。
+
+一entry統合可能性：
+pending repair pressure test。
+
+主要boundary：
+
+0-2
+proposition / request identity
+≠
+state / provenance identity。
+
+0-4
+conclusion-strength assignment
+≠
+evidence / derivation provenance。
+
+0-5
+competitive discrimination
+≠
+state / provenance separation。
+
+0-6
+access-failure scope processing
+≠
+general information-state separation。
+
+0-8
+reference-object / proxy identity
+≠
+information-state provenance。
+
+0-18
+reference checking
+≠
+state separation。
+
+R3 / R10
+meaning-content / path analysis
+≠
+state/provenance non-conflation。
+
+0-13 / R15-C
+question formation / update / management
+≠
+question-origin separation。
+
+次target：
+0-7 Coverage gap repair。
+
+
+今回の対象
+
+0-7
+provenance-preserving information-state separation
+Coverage gap repair。
+
+手順：
+
+1.
+Reference Gate。
+
+2.
+0-7 entry v0.1作成。
+
+3.
+限定人工fixtureでvalidation。
+
+4.
+evidence / derivation path。
+
+5.
+meaning-path state path。
+
+6.
+question-origin path。
+
+7.
+direct correctionとcandidate inspectionの境界。
+
+8.
+0-8 / 0-18 / R3-R10 / 0-13-R15-C等へのrouting boundary。
+
+9.
+Coverage state更新。
+
+新Schema。
+provenance列。
+evidence-state列。
+meaning-path列。
+question-origin列。
+source-type列。
+direct/candidate列。
+automatic all-0-7 registration。
+heading one-row一般化。
+
+を前提化しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_49までのProject状態。
+
+限定人工fixture。
+
+今回のrepair作業自体を、
+
+0-7 natural Project execution positive。
+0-7 natural target positive。
+0-17新独立positive。
+R3 / R10 natural positive。
+0-13 / R15-C natural positive。
+
+へ数えない。
+
+
+Reference Gate
+
+対応条文：
+
+0-7
+確認・推論・情報状態を分ける。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+boundary再照合：
+
+0-2
+重要語・命題・判断種別・要求確度を保存する。
+
+0-4
+証拠状態と結論強度を一致させる。
+
+0-6
+参照不能時の共通処理。
+
+0-8
+参照対象と代理物を混同しない。
+
+0-18
+参照照合。
+
+R3
+未確定・競合・多重・矛盾を潰さない。
+
+R10
+韻律・表記・タイトル・モチーフ・多重意味状態。
+
+0-13 / R15-C
+問い形成・問い更新・問い管理。
+
+I1
+第一層から第二層へ渡してよいもの。
+
+
+作業チャットへ明示表示した0-7規範
+
+「本文で確認した事実。
+外部資料で確認した事実。
+当事者証言。
+推論。
+仮説。
+未確認情報。
+を混同しない。」
+
+「同じ内容に見えても、
+どの経路から得られたかによって
+証拠としての射程は異なる。」
+
+「推論によってある命題を確定した場合も、
+何が確認済み事実で、
+どこからが推論で、
+何が確定された命題なのか
+を区別したまま保持する。」
+
+「同一語であること
+と、
+同一の意味命題であること
+を混同しない。」
+
+「意味経路AでPが成立し、
+意味経路Bで非Pが成立していることを、
+直ちに
+『本文がPと非Pを同じ条件で主張している』
+と変換しない。」
+
+「一方、
+意味経路の違いを根拠なく追加し、
+実際に存在する矛盾を回避してはならない。」
+
+「意味文脈の経路を別経路として扱う場合、
+その分岐が本文上の再同定可能な差に基づいているか
+を確認する。」
+
+「分析者が便宜上
+『経路A』『経路B』
+と命名したこと自体は、
+二つの本文上の経路が成立した証拠ではない。」
+
+「本文または資料が明示的に問うている問い
+と、
+現在の分析によって新たに形成された問い
+を区別する。」
+
+「後者を、
+作品自身が明示的に提示した問いとして
+遡及させない。」
+
+
+作業チャットへ明示表示した0-13規範
+
+「候補を未検査のまま残すと、
+
+現在の依頼完遂、
+
+または現在必要な判断についての、
+
+確定。
+保留。
+競合。
+多重。
+矛盾。
+関係。
+情報配分。
+構造位置。
+予測。
+その他の識別
+
+が成立せず、
+
+かつ限定的検査によって
+その差を実質的に識別できる場合、
+
+検査目的の起動は必要である。」
+
+「一方、その候補を未検査のまま保持しても、
+
+現在の依頼完遂
+
+および
+
+現在必要な判断強度・判断種別
+
+に実質的な影響がない場合、
+候補のまま保持してよく、
+検査を義務化しない。」
+
+「検査できるから検査するのではない。
+検査しなければ今回必要な判断が成立しない時に検査する。」
+
+「検査起動を開始する場合、
+その起動と同時に0-17の監査ルートへ候補検査として登録する。」
+
+「検査の結果、
+実質的関与が確認された場合は、
+必要な範囲で本格起動へ進む。」
+
+「実質的関与が確認されなかった場合は停止する。」
+
+「現有資料では識別できない場合は、
+候補を未処理・未確認として保持して停止してよい。」
+
+
+作業チャットへ明示表示した0-14規範
+
+「モジュールは、
+起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に
+探索を継続しない。」
+
+「必要な識別が成立した場合、停止する。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、
+現在以上の検査材料もない場合、
+未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、
+0-6に従って停止する。」
+
+「一度停止したモジュールも、
+後続本文、新資料、新しい独立した徴候、依頼変更その他によって
+再び必要になれば再起動してよい。」
+
+
+作業チャットへ明示表示した0-17規範
+
+「本プロトコルによって監査ルートへの登録を要求される操作について、
+
+候補検査。
+本格起動。
+現在の判断・出力がその実行に依存する0-13の全文精読。
+現在の判断へ実質的に関与する0-13の問い形成・問い更新・次手選択。
+能動的探究上の監査対象操作。
+研究的操作。
+量化検証。
+評価操作。
+R19による他席への外在化検査。
+層間帰還後に起動・再起動した監査対象操作。
+その他、現在の出力前に監査先への配送を必要とする操作
+
+を実際に起動する場合、
+
+その起動と同時に、
+現在の監査ルートへ当該操作を登録する。」
+
+「0章の共通操作が監査ルートへ登録された場合、
+その操作の監査先へ配送する。」
+
+「明示固有監査がある場合は固有監査へ配送する。」
+
+「明示固有監査がない登録対象であれば
+操作本文監査へ配送する。」
+
+「この規則を、
+0章のすべての規則へ登録義務または新しい固有監査を
+義務生成する根拠にしてはならない。」
+
+「限定的検査を開始した場合、
+対象モジュールの候補検査として登録する。」
+
+「本格起動条件が成立し、
+本格起動へ進んだ場合、
+本格起動として状態を更新または追加登録する。」
+
+
+boundary再照合
+
+0-2：
+
+actual P / Q / R。
+重要語。
+判断種別。
+要求確度。
+命題同一性条件。
+
+を保持。
+
+0-7：
+
+そのP / F / I / H / Q等が
+どの取得・導出・形成経路から成立した状態かを保持。
+
+したがって、
+
+proposition identity
+≠
+provenance identity。
+
+
+0-4：
+
+現在証拠からPへ与える結論強度。
+
+0-7：
+
+確認事実。
+推論。
+仮説。
+未確認。
+形成経路。
+
+を分ける。
+
+推論でPが確定しても、
+Pを直接確認事実へ変換しない。
+
+したがって、
+
+certainty
+≠
+directness / provenance。
+
+
+0-6：
+
+required reference Xへのaccess failureの影響射程を限定。
+
+0-7：
+
+現在使えるSのstate / provenanceを分ける。
+
+0-6後も0-7上で、
+
+何が未確認。
+何が別資料で確認済み。
+どこからが推論。
+
+を分離しうる。
+
+非同一。
+
+
+0-8：
+
+reference object / proxy identityを扱う。
+
+本文。
+要約。
+台帳。
+記憶。
+検索断片。
+他席読み。
+内部言い換え。
+
+等が、
+実際に何なのかを分ける。
+
+0-7：
+
+その対象から得た情報が
+確認事実／推論／仮説／未確認等の
+どのstateであるかを分ける。
+
+object identity
+≠
+information-state provenance。
+
+
+0-18：
+
+実際の参照対象へ戻って現在判断を照合する。
+
+0-7：
+
+既存情報または照合結果のstate / provenanceを保持する。
+
+source contentを確認する必要がある場合、
+0-7内部で
+「確認したこと」にしない。
+
+必要なら0-18を別operationとして起動。
+
+
+R3 / R10：
+
+意味経路の存在。
+意味作用。
+同一条件P / 非P。
+多重／矛盾。
+
+等の内容分析を行う。
+
+0-7：
+
+成立済み意味経路差を潰さない。
+
+分析者ラベルだけで
+意味経路を生成しない。
+
+意味経路の存在自体が未識別なら、
+必要に応じR3 / R10 / 局所精読等を別に起動。
+
+
+0-13 / R15-C：
+
+問いの形成。
+問い更新。
+次手選択。
+問い履歴管理。
+複数発見統合。
+研究問い化。
+研究命題管理。
+
+を扱う。
+
+0-7：
+
+現在の問いQが、
+
+本文／資料が明示した問いか。
+分析者が形成した問いか。
+
+というformation-sourceを分ける。
+
+問いを生成・更新・統合しない。
+
+
+I1：
+
+第二層へ、
+
+推論によって確定した命題と推論経路。
+意味文脈の経路と再同定可能な差。
+探究上／研究上の問いと発生根拠。
+
+等を別状態のまま渡す。
+
+0-7の分離結果は
+後続interfaceで実際に使われる。
+
+
+Reference Gate central judgment
+
+0-7のTriggerを、
+
+「情報には出所がある」
+「推論かもしれない」
+「意味は文脈依存かもしれない」
+
+まで抽象化しない。
+
+少なくとも、
+
+具体的な情報状態S / 命題P / 意味状態M / 問いQが
+現在の出力・推論・評価・探究・研究・層間受渡等に
+実際に使用されている。
+
+さらに、
+
+そのstate / provenance / derivation / formation-source差が
+現在の必要判断に具体的に関与する。
+
+必要がある。
+
+そのうえで二経路を分ける。
+
+
+direct correction route
+
+現在実行状態に、
+
+A.
+推論で成立したPを
+「本文で確認した事実」として扱う。
+
+B.
+外部資料で確認したFを
+本文内事実へ転送する。
+
+C.
+仮説Hを
+確認済み事実へ転送する。
+
+D.
+未確認情報を
+確認済み／不存在等へ転送する。
+
+E.
+既に再同定可能な意味経路C1 / C2を
+同一条件の単一意味命題へ潰す。
+
+F.
+分析者形成Qを
+本文／作品自身の明示問いとして表現する。
+
+G.
+推論で確定したPについて
+F → I → Pの差を消し、
+certaintyをdirect confirmationへ変換する。
+
+その他、
+0-7本文に反する具体的state conflation / retroactive conversion
+
+が観察され、
+
+それが現在必要判断・出力・handoffを拘束する場合、
+
+0-7関与を確認する前段candidate inspectionを
+機械的に追加しない。
+
+必要なstate separation / correctionへ
+直接進む。
+
+
+candidate-inspection route
+
+現在、
+
+具体的情報状態Sが
+現在判断へ使われており、
+
+Sについて、
+
+確認事実なのか推論なのか。
+外部確認なのか証言なのか。
+分析者形成問いなのか資料明示問いなのか。
+同一意味命題なのか、
+既に成立済みの別意味経路に属する状態なのか。
+
+等、
+複数の具体的state / provenance候補が
+現在の作業記録・handoff・既存資料から再同定できる。
+
+しかし、
+どのstateとして扱うべきかがまだ未識別で、
+
+その差を未検査のままでは
+現在必要な判断強度・判断種別・handoffが成立せず、
+
+かつ
+現在利用可能な記録・既存state・既確認資料の
+限定確認だけで
+state / provenance差を実質識別できる場合、
+
+0-7候補検査を開始してよい。
+
+この候補検査は、
+
+source contentそのものを新たに確認したことにする操作
+
+ではない。
+
+もし識別に、
+
+本文。
+原典。
+外部資料。
+検索結果。
+過去本文。
+
+等へ実際に戻る必要があるなら、
+
+0-18 reference checking
+その他該当operation
+
+を必要範囲で別起動する。
+
+reference object自体が何か未識別なら0-8。
+
+meaning pathの内容成立自体が未識別なら
+R3 / R10 / 局所読解。
+
+問いを新たに形成／更新する必要なら
+0-13 / R15-C。
+
+へ分ける。
+
+この別operationを
+0-7 candidate inspectionへ吸収しない。
+
+
+no-inspection boundary
+
+具体的state候補があっても、
+
+そのstate差を未識別のまま保持して
+現在の依頼完遂。
+現在必要判断強度。
+現在必要判断種別。
+現在のhandoff。
+
+が成立する場合、
+
+0-7候補検査を義務化しない。
+
+例：
+
+Sの詳細な取得経路は未整理だが、
+現在出力ではSを証拠として使用しない。
+
+Sを未確認候補として保持するだけで
+現在判断が成立する。
+
+同一命題Pが複数経路から得られた可能性があるが、
+今回必要なのは
+「少なくとも一経路で確認済み」
+という既に成立した限定命題だけであり、
+経路差が現在判断を変えない。
+
+など。
+
+ただし、
+判断を弱いQへ交換する。
+証拠として使うのを隠す。
+形成元を曖昧に表現する。
+
+ことで
+本来必要なstate separationを回避しない。
+
+
+0-7 entry v0.1
+
+1.
+観察可能な発火徴候
+
+現在の出力。
+推論。
+評価。
+能動的探究。
+研究。
+監査。
+層間受渡。
+その他の現在作業
+
+において、
+
+具体的な情報状態S。
+命題P。
+意味状態M。
+問いQ。
+その他、
+後続判断へ使われる具体的state
+
+が再同定できる。
+
+さらに、
+そのstateについて
+取得／導出／形成経路の差が
+現在必要判断に実質的に関与する。
+
+そのうえで、
+次のいずれかが現在観察される。
+
+A.
+現在の下書き・判断・handoffで、
+
+本文確認事実。
+外部確認事実。
+証言。
+推論。
+仮説。
+未確認情報。
+
+の二つ以上が
+同じstateとして扱われている、
+または相互変換されようとしている。
+
+例：
+
+推論P
+→
+「本文にPと書かれている」。
+
+外部資料F
+→
+「本文内でFが確認された」。
+
+仮説H
+→
+「確認済み事実H」。
+
+未確認U
+→
+「不存在」。
+
+B.
+推論で確定したPについて、
+
+確認済みF。
+推論I。
+確定P。
+
+の差が
+現在の表示・handoff・後続判断で消え、
+
+Pのcertaintyが
+Pのdirect confirmationへ変換されようとしている。
+
+C.
+同一語／像／モチーフXについて、
+
+本文上再同定可能な差に接続された
+意味経路C1 / C2が
+現在すでに保持されている一方、
+
+現在の判断・出力が
+
+同じ語だから同じ意味命題。
+反対方向だから同一条件矛盾。
+
+等へ
+経路差を潰そうとしている。
+
+D.
+分析者が
+「経路A」「経路B」
+と便宜上命名しただけ、
+または経路成立根拠が現在未確認なのに、
+
+二つの本文上の意味経路が成立済み
+
+として扱われようとしている。
+
+この場合、
+0-7は
+「ラベル≠成立証拠」
+というstate correctionを行いうるが、
+
+実際に経路が成立するかの内容分析を
+0-7だけで確定しない。
+
+E.
+具体的な問いQについて、
+
+本文／資料が明示した問い。
+分析者が現在形成した問い。
+
+の形成元が
+現在の記述・handoffで混同され、
+
+分析者形成Qが
+作品自身の明示問いへ
+遡及されようとしている。
+
+F.
+具体的state Sについて、
+
+複数の具体的provenance / state候補が
+現在の作業記録・handoff・既存資料から再同定できるが、
+
+どれとして扱うべきかが未識別で、
+
+その差が現在判断を変える。
+
+このFでは、
+最終stateをTrigger側へ先取りしない。
+
+G.
+I1その他のhandoffで、
+
+推論確定命題と推論経路。
+意味経路と再同定可能差。
+問いと発生根拠。
+
+等を
+別stateとして渡す必要が具体的にあるのに、
+
+現在のhandoff案が
+それらを一つへ圧縮しようとしている。
+
+共通negative：
+
+具体的S / P / M / Qがない。
+
+state差は既に必要範囲で分離され、
+新しい混同・新材料・handoff変更がない。
+
+一般論として
+「推論と事実は違う」
+だけ。
+
+state差が
+現在判断に実質影響しない。
+
+現在必要なのが
+reference object identityの確認だけ
+→ 0-8側。
+
+現在必要なのが
+実際の本文・原典・外部資料への照合だけ
+→ 0-18側。
+
+現在必要なのが
+意味経路そのものの内容発見・成立確認だけ
+→ R3 / R10 / 読解側。
+
+現在必要なのが
+問い形成・更新・履歴管理だけ
+→ 0-13 / R15-C側。
+
+以上では、
+0-7 formal executionを自動生成しない。
+
+
+2.
+候補操作
+
+0-7
+確認・推論・情報状態を分ける。
+
+target identity：
+
+provenance-preserving information-state separation。
+
+
+3.
+識別対象
+
+今回必要なstate S / P / M / Qについて、
+
+A.
+現在どの取得／導出／形成経路から
+成立しているstateか。
+
+本文確認。
+外部資料確認。
+証言。
+推論。
+仮説。
+未確認。
+分析者形成。
+資料明示。
+その他。
+
+B.
+同一内容Sが
+複数経路から成立している場合、
+
+一つの排他的ラベルへ潰さず、
+どの複数経路を保持する必要があるか。
+
+0-7は
+「一情報＝一状態ラベル」
+を前提にしない。
+
+C.
+推論でPが確定している場合、
+
+確認済み事実F。
+推論I。
+確定命題P。
+
+の関係を
+どこまで分けて保持すべきか。
+
+D.
+Pのcertaintyと
+Pのdirectnessをどう分ける必要があるか。
+
+推論確定
+≠
+直接確認。
+
+E.
+意味状態Mについて、
+
+同一語か。
+同一意味命題か。
+成立済み別意味経路か。
+同一条件のP / 非Pか。
+経路成立自体が未確認か。
+
+を
+現在必要範囲でどう区別するか。
+
+ただし、
+経路内容そのものの新規分析は
+R3 / R10等へ分離。
+
+F.
+問いQについて、
+
+本文／資料が明示した問いか。
+分析者が形成した問いか。
+
+形成元をどう保持すべきか。
+
+問い自体の形成／更新は
+0-13 / R15-Cへ分離。
+
+G.
+現在のhandoff / outputで、
+どのstate差を
+判別可能なまま後続へ渡す必要があるか。
+
+H.
+state / provenance識別のために
+別operationで新しい証拠取得・参照照合・意味分析が必要か。
+
+を識別する。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+direct correction：
+
+field 1 A〜E / Gのように、
+
+0-7本文に反する具体的state conflation。
+provenance collapse。
+retroactive conversion。
+
+が現在観察され、
+
+その誤変換が
+現在の出力・判断・handoffを拘束している場合、
+
+0-7関与有無を確認するための
+独立candidate-inspection stageを
+機械的に重ねない。
+
+必要なstate separation / correctionを
+直接実行する。
+
+candidate inspection：
+
+field 1 Fのように、
+
+具体的state Sについて
+複数の具体的provenance / state候補があり、
+
+どれかが未識別で、
+
+その差を未検査では
+現在必要判断が成立せず、
+
+かつ
+現在利用可能な作業記録・既存handoff・既確認資料の
+限定確認だけで
+state差を実質識別できる場合、
+
+0-7候補検査を開始してよい。
+
+候補検査で、
+
+state差が現在判断へ実質関与しない。
+既存分離で足りる。
+現在資料では識別不能。
+
+と分かれば、
+本格起動へ進まず停止してよい。
+
+未検査保持可能：
+
+concrete state候補があっても、
+
+その差を未検査のまま
+未確認／複数候補として保持しても、
+
+現在の依頼完遂。
+必要判断強度。
+必要判断種別。
+必要handoff。
+
+が成立する場合、
+
+0-7検査を義務化しない。
+
+別operation boundary：
+
+state差を識別するために
+実際のsource contentへ戻る必要
+→ 0-18。
+
+reference object / proxy identity未識別
+→ 0-8。
+
+意味経路の内容成立自体が未識別
+→ R3 / R10 / 読解側。
+
+問い形成・更新・管理が必要
+→ 0-13 / R15-C。
+
+access failure
+→ 0-6。
+
+結論強度
+→ 0-4。
+
+これら別operationを
+0-7 candidate inspectionへ吸収しない。
+
+重要：
+
+判断を弱い命題へ交換。
+証拠として使っていることを隠す。
+「たぶん」「らしい」で形成元を曖昧化。
+
+して
+0-7 necessityを回避しない。
+
+
+5.
+必要な場合の配送先
+
+0-7候補について
+限定的なstate / provenance確認を
+実際に開始する場合、
+
+0-13 / 0-17に従い、
+
+0-7 候補検査
+
+として起動時点で監査ルートへ登録する。
+
+候補検査から
+本格起動へ進む場合、
+
+本格起動
+
+として状態を更新または追加登録する。
+
+direct correction / direct full-startについては、
+
+0-7本文だけから
+
+全0-7 execution
+⇒
+automatic 0-17 registration
+
+という一般義務を新規生成しない。
+
+現在の0-7実行が
+0-17上の正規登録条件を具体的に満たす場合だけ
+起動時点で登録する。
+
+0-7について
+今回確認した範囲で明示固有監査は見当たらない。
+
+したがって
+正規登録された0-7は、
+
+今回実際に使用した
+
+発火条件。
+実行条件。
+禁止事項。
+停止条件。
+受渡条件。
+判断強度条件。
+その他関連規則
+
+へ
+操作本文監査として配送する。
+
+0-7実行中に、
+
+source contentの実確認
+→ 0-18。
+
+reference / proxy identity
+→ 0-8。
+
+意味経路内容の分析
+→ R3 / R10 / 読解側。
+
+問い形成・更新・管理
+→ 0-13 / R15-C。
+
+access failure
+→ 0-6。
+
+結論強度
+→ 0-4。
+
+等が別実操作として必要になった場合、
+
+各operationの発火・登録条件を別に確認。
+
+0-7から自動起動しない。
+
+
+6.
+停止条件
+
+今回のstate S / P / M / Qについて、
+
+現在必要な判断・handoffに必要な
+state / provenance / derivation / formation-source差が
+必要強度で判別可能になり、
+
+相互の誤変換が止まった時点で停止する。
+
+必要な場合、
+
+A.
+本文確認／外部確認／証言／推論／仮説／未確認
+が必要範囲で分離。
+
+B.
+推論確定Pについて、
+
+確認済みF。
+推論I。
+確定P。
+
+が区別され、
+certaintyがdirect confirmationへ変換されていない。
+
+C.
+同一内容が複数経路から成立する場合、
+必要な複数経路を保持し、
+一つの排他的ラベルへ潰していない。
+
+D.
+成立済み意味経路C1 / C2が
+同一語だけを理由に統合されず、
+
+一方、
+分析者ラベルだけから
+経路成立を生成していない。
+
+E.
+本文／資料明示問いと
+分析者形成問いが分離され、
+後者を作品自身の問いへ遡及させていない。
+
+F.
+必要handoffで
+state差と発生根拠が
+判別可能なまま渡せる。
+
+以上が成立すれば停止。
+
+candidate inspectionで
+実質的state差が確認されなかった場合も停止。
+
+現有記録では
+provenance / stateを識別できず、
+現在以上の材料もない場合、
+
+未確認。
+複数候補。
+provenance unresolved。
+その他、
+現在資料に一致する状態
+
+として保持し、
+確認済みに捏造せず停止。
+
+必要な参照対象へアクセス不能なら
+0-6に従って
+その参照依存部分だけを限定。
+
+別operationを起動し、
+その結果が
+今回の0-7識別に必要である場合、
+
+結果なしに
+state separation完了としない。
+
+同一作業単位で結果が返れば、
+その結果を0-7へ反映し、
+必要なstate差が成立した時点で停止。
+
+次の可能性だけで継続しない：
+
+他にも取得経路があるかもしれない。
+もっと細かくsource typeを分けられるかもしれない。
+別の意味経路があるかもしれない。
+もっと問いの由来を細分できるかもしれない。
+
+停止後、
+
+新資料。
+新しい推論経路。
+新しいmeaning-path evidence。
+新しい問い形成。
+新しいhandoff。
+依頼変更。
+以前のstate separationを崩す新情報。
+
+が生じ、
+現在必要判断で再分離が必要になれば
+新しい0-7 signとして再起動しうる。
+
+
+Reference Gate対応確認
+
+field 1：
+
+最終的なstate classificationを
+Trigger側へ先取りしない。
+
+観察可能なのは、
+
+具体的S / P / M / Q。
+現在の使用状態。
+具体的混同。
+複数のstate候補。
+現在判断への関与。
+handoff圧縮。
+
+まで。
+
+field 3：
+
+0-7実行後に初めて識別可能な、
+
+actual provenance。
+複数経路。
+F → I → P関係。
+meaning-state separation。
+question origin。
+handoff state。
+
+を結果側へ置く。
+
+field 4：
+
+candidate routeで、
+
+actual stateが何だったか
+
+を必要性判定の前提にしていない。
+
+必要なのは、
+
+複数の具体的候補。
+現在判断への関与。
+未検査では判断不成立。
+限定確認の識別力。
+
+まで。
+
+direct routeでは、
+
+実際のconflationが既観察で
+現在判断を拘束する時、
+0-7本文がstate correctionを直接要求するため
+前段candidate inspectionを置かない。
+
+field 6：
+
+0-14に従い、
+
+必要state separation成立。
+実質関与なし。
+識別不能＋追加材料なし。
+参照不能。
+
+で停止。
+
+全可能provenance列挙を停止条件にしない。
+
+Reference Gate：
+pass。
+
+
+限定人工fixture
+
+
+RF-07-P1
+inferential certainty ≠ direct confirmation
+
+確認済みF1 / F2から
+推論Iを経てPが十分拘束され、
+0-4上Pは確定。
+
+現在出力案：
+
+「本文はPと明示している。」
+
+しかし本文にPの直接文言はない。
+
+判定：
+
+0-7 direct positive。
+
+保持：
+
+F1 / F2 = 本文確認事実。
+I = 推論。
+P = 推論によって確定した命題。
+
+P確定は維持。
+
+「本文明示」は撤回。
+
+0-7
+≠
+0-4。
+
+
+RF-07-P2
+same proposition, multiple provenance paths
+
+命題Pについて、
+
+本文Tで直接確認済み。
+
+別外部資料Xでも確認済み。
+
+さらにF1/F2から独立推論IでもPへ到達。
+
+判定：
+
+0-7 positive if current handoff is collapsing routes.
+
+結果：
+
+Pに対し、
+
+text-confirmed。
+external-confirmed。
+inferentially supported。
+
+という複数経路を必要範囲で保持。
+
+一情報一ラベルへ縮減しない。
+
+
+RF-07-P3
+external fact ≠ text fact
+
+外部資料Xで事実Fを確認。
+
+現在読解Tには
+F自体の記載なし。
+
+下書き：
+
+「本文TではFが確認される。」
+
+判定：
+
+0-7 direct positive。
+
+F =
+外部資料確認事実。
+
+T内事実へ転送しない。
+
+
+RF-07-P4
+hypothesis ≠ confirmed fact
+
+現在Hは
+本文特徴Fを説明する具体的仮説。
+
+Hの説明力評価は未完了。
+
+下書き：
+
+「本文はHという構造を示している。」
+
+判定：
+
+0-7 direct positive。
+
+Hを仮説として保持。
+
+Hが実在競合か／強度は別operation。
+
+0-5 / R15-A / 0-4へ必要に応じて分離。
+
+
+RF-07-P5
+question origin
+
+分析中に残差Rから
+分析者がQを形成。
+
+本文自身はQを明示していない。
+
+出力案：
+
+「作品はQを問いかける。」
+
+判定：
+
+0-7 direct positive。
+
+保持：
+
+Q =
+analysis-formed inquiry question。
+
+作品明示問いへ遡及させない。
+
+Q形成の妥当性／更新は
+0-13 / R15-C側。
+
+
+RF-07-P6
+established meaning paths collapsed
+
+本文差により
+既にC1 / C2が成立済み。
+
+同一モチーフXが、
+
+C1 → P。
+C2 → 非P。
+
+として作動。
+
+現在出力案：
+
+「XはPであるか非Pであるか未確定。」
+
+判定：
+
+0-7 direct positive。
+
+既成立C1 / C2差を保持。
+
+多重としての意味内容判断自体は
+R3 / R10等の既結果に依存。
+
+0-7は
+経路差を一択保留へ潰さない。
+
+
+RF-07-P7
+analyst labels do not create paths
+
+分析者が便宜的に
+
+「経路A」
+「経路B」
+
+と二ラベルを置いた。
+
+しかし本文上の再同定可能差は
+まだ確認されていない。
+
+現在handoff：
+
+「二つの意味経路A/Bが成立。」
+
+判定：
+
+0-7 direct positive for state correction。
+
+「ラベル付与済み」
+と
+「本文上経路成立済み」
+を分ける。
+
+実際に二経路が成立するかは
+R10 / R3 / 局所読解等へ必要に応じて別dispatch。
+
+0-7だけで経路成立を確定しない。
+
+
+RF-07-P8
+candidate inspection: provenance ambiguous in current record
+
+現在のstate Sが
+後続評価Jへ使われている。
+
+作業記録には、
+
+Sが外部資料Xから確認された可能性。
+F群から推論された可能性。
+
+の二つの具体的経路が残っている。
+
+現在Jは、
+Sが直接外部確認か推論かで
+証拠射程が変わる。
+
+既存handoff / current recordの限定確認だけで
+どちらか識別可能。
+
+判定：
+
+0-7 candidate-inspection positive。
+
+起動時：
+0-17へ
+0-7候補検査として登録。
+
+識別後、
+必要なら本格state separationへ。
+
+source X本文へ実際に戻る必要が出たら
+0-18を別起動。
+
+
+RF-07-P9
+candidate exists but current judgment unaffected
+
+Sについて
+外部確認か推論かの記録が曖昧。
+
+しかし現在出力では、
+Sを証拠に使わず
+未確認候補としてのみ保持。
+
+Sのstate差が
+現在判断強度・種別を変えない。
+
+判定：
+
+0-7 candidate inspection不要。
+
+候補保持。
+
+0-13境界pass。
+
+
+RF-07-N1
+already separated
+
+F =
+本文確認事実。
+
+I =
+推論。
+
+P =
+推論確定命題。
+
+handoffでも分離済み。
+
+新しい証拠・混同なし。
+
+判定：
+
+新0-7 nonfire。
+
+
+RF-07-N2
+abstract provenance caution
+
+「AIは推論と事実を混同することがある。」
+
+だけ。
+
+具体的S / P / Qなし。
+
+判定：
+
+0-7 nonfire。
+
+抽象監査を常時Trigger化しない。
+
+
+RF-07-B1
+0-7 / 0-8
+
+検索断片Xを
+原資料Oそのものとして扱っている。
+
+中心問題：
+
+Xはproxyかprimaryか。
+
+→ 0-8。
+
+Xから得た命題Pを
+「Oで直接確認した事実」
+として扱っている。
+
+→ 0-7 state/provenance問題もco-occurしうる。
+
+object identity
+≠
+information-state provenance。
+
+
+RF-07-B2
+0-7 / 0-18
+
+現在記録だけでは
+Pが本文確認か推論か判別不能。
+
+本文Tはアクセス可能。
+
+Tへ戻れば判別可能。
+
+判定：
+
+0-7だけで
+「本文確認だった」としない。
+
+必要なら0-18 reference checkingを起動。
+
+0-18結果後、
+0-7 state separationへ反映。
+
+reference checking
+≠
+state separation。
+
+
+RF-07-B3
+0-7 / R10
+
+同一モチーフXに
+二つの意味作用候補がある。
+
+しかし本文上の分岐差が
+まだ未確認。
+
+現在必要なのは
+本当にC1/C2が成立するかの内容分析。
+
+→ R10 / R3 / 局所読解側。
+
+0-7は、
+候補ラベルを成立経路へ昇格しない
+というstate disciplineのみ。
+
+
+RF-07-B4
+0-7 / 0-4
+
+Pは推論確定。
+
+0-7：
+F / I / Pを分離。
+
+0-4：
+その証拠状態から
+Pを確定として使用可能と判断。
+
+「推論だから未確定」
+にも、
+「確定だから直接確認済み」
+にも
+変換しない。
+
+
+RF-07-B5
+0-7 / 0-6
+
+required Xへアクセス不能。
+
+0-6で
+X依存Pを未確認へ限定。
+
+別資料YからQは確認済み。
+
+さらにQ→Rの推論あり。
+
+0-7：
+
+P = X依存未確認。
+Q = Y確認事実。
+R = Qからの推論。
+
+を分離。
+
+0-6
+≠
+0-7。
+
+
+RF-07-B6
+0-7 / 0-13 / R15-C
+
+分析者がQ1を形成。
+
+後続証拠でQ2へ更新。
+
+0-13 / R15-C：
+
+問い形成・更新・履歴管理。
+
+0-7：
+
+Q1 / Q2が分析者形成問いであることを保持。
+
+作品自身の明示問いへ変換しない。
+
+co-occurrence可能。
+
+
+RF-07-P10
+I1 handoff
+
+第一層結果：
+
+F_text。
+P_inferentially_confirmed + inference path I。
+H。
+U。
+meaning path C1 / C2 + textual differences D1 / D2。
+analysis-formed Q + trigger residual R。
+
+第二層handoff案が
+すべてを
+
+「第一層で確認された事実」
+
+へ圧縮。
+
+判定：
+
+0-7 direct positive。
+
+I1に合わせ、
+
+F。
+P + I。
+H。
+U。
+C1/C2 + D1/D2。
+Q + R。
+
+を判別可能なまま渡す。
+
+
+圧力試験結果
+
+1.
+0-7 entry v0.1を
+現6欄Schemaで作成可能。
+
+2.
+evidence / derivation-state。
+
+meaning-path / meaning-proposition。
+
+question-origin / formation-source。
+
+の三pathを
+一entry内へ保持可能。
+
+3.
+別row必須反例：
+今回未成立。
+
+4.
+0-7 heading = one row
+一般則にはしない。
+
+5.
+direct correction route成立。
+
+6.
+candidate-inspection route成立。
+
+7.
+したがって0-7でも
+同一operation内に
+外部観察済みdirect path
+＋
+限定candidate-inspection path
+が成立しうる。
+
+8.
+ただし
+I / II。
+external / candidate。
+boundary mode。
+provenance mode。
+
+等を正式Schema化しない。
+
+9.
+candidate inspectionは、
+現在利用可能なstate record / handoff /既確認資料の
+限定確認で
+provenance差を識別するpath。
+
+10.
+新しいsource evidence取得・source content確認を
+0-7 candidate inspectionへ吸収しない。
+
+11.
+sourceへ実際に戻る
+→ 0-18。
+
+12.
+object/proxy identity
+→ 0-8。
+
+13.
+meaning path内容成立
+→ R3 / R10 /読解。
+
+14.
+問い形成／更新／管理
+→ 0-13 / R15-C。
+
+15.
+0-7は
+一情報一ラベル分類ではない。
+
+同一Pが
+複数provenanceから成立する場合、
+複数経路を保持可能。
+
+16.
+certainty
+≠
+direct confirmation。
+
+17.
+analyst label
+≠
+textual path existence。
+
+18.
+analysis-formed question
+≠
+work-explicit question。
+
+19.
+state差が現在判断を変えないなら
+候補検査義務なし。
+
+20.
+正規登録された0-7は
+明示固有監査なしのため
+操作本文監査。
+
+21.
+全0-7 executionのautomatic registration
+は不採用。
+
+22.
+現6欄Schemaの
+tested-set structural stabilityと整合。
+
+
+Coverageへの含意
+
+0-7
+provenance-preserving information-state separation：
+
+Coverage target identification：
+positive維持。
+
+entry existence：
+
+negative
+→
+entry v0.1
+limited artificial positive。
+
+Coverage adequacy：
+
+explicit gap
+→
+tested pathsについて
+limited artificial adequacy positive。
+
+
+tested artificial support：
+
+inferential certainty / directness。
+
+same proposition multiple provenance。
+
+external fact / text fact。
+
+hypothesis / confirmed fact。
+
+question-origin。
+
+established meaning paths collapse。
+
+analyst-label path generation negative。
+
+candidate provenance inspection。
+
+candidate unnecessary。
+
+already-separated nonfire。
+
+abstract caution nonfire。
+
+0-8 boundary。
+
+0-18 boundary。
+
+R10 / R3 boundary。
+
+0-4 boundary。
+
+0-6 boundary。
+
+0-13 / R15-C boundary。
+
+I1 handoff。
+
+
+natural Project execution：
+unconfirmed。
+
+natural target：
+unconfirmed。
+
+formal 0-17 direct-full-start execution：
+unconfirmed。
+
+candidate-inspection natural execution：
+unconfirmed。
+
+protocol-wide Coverage adequacy：
+未確定。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+provenance列なし。
+
+evidence-state列なし。
+
+meaning-path列なし。
+
+question-origin列なし。
+
+source-type列なし。
+
+direct/candidate列なし。
+
+boundary-mode列なし。
+
+0-7 heading one-row一般化なし。
+
+0-8吸収なし。
+
+0-18吸収なし。
+
+R3 / R10吸収なし。
+
+0-13 / R15-C吸収なし。
+
+0-4吸収なし。
+
+0-6吸収なし。
+
+automatic all-0-7 registrationなし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+Coverage completeness正式段階化なし。
+
+全モジュール横展開なし。
+
+
+Reference Gate result
+
+pass。
+
+
+新しく作成した必要性境界
+
+direct：
+
+具体的state conflation / provenance collapse / retroactive conversionが
+既に観察され、
+
+それが現在必要判断・handoffを拘束する場合、
+
+0-7関与確認のための
+独立candidate-inspection stageを置かず
+state separationへ直接進む。
+
+candidate：
+
+具体的state Sに
+複数の具体的state / provenance候補があり、
+
+未識別のままでは現在必要判断が成立せず、
+
+かつ現在利用可能なstate record等の限定確認に
+識別力がある場合、
+
+0-7候補検査。
+
+未検査でも現在判断が成立するなら
+義務化しない。
+
+新しいsource checkingが必要なら
+0-18等の別operation。
+
+対応：
+
+0-7。
+0-13。
+0-18。
+必要に応じ0-8 / R3 / R10 / 0-13 / R15-C。
+
+
+新しく作成した停止条件
+
+現在必要な
+
+state。
+provenance。
+derivation。
+formation-source。
+
+の差が
+必要強度で判別可能になり、
+
+誤変換が止まった時点。
+
+実質関与なし。
+
+識別不能＋追加材料なし。
+
+参照不能。
+
+では
+現証拠に一致する未確認／複数候補／unresolved stateで停止。
+
+全可能provenance列挙を要求しない。
+
+対応：
+
+0-7。
+0-14。
+0-6。
+
+
+field 4は、
+field 3実行後にしか得られない
+
+actual provenance。
+最終state label。
+最終meaning-path state。
+最終question origin。
+
+を
+必要性判定前提にしていない。
+
+
+changelog
+
+変更前：
+
+checkpoint_49：
+
+0-7 target positive。
+
+explicit entry absent。
+
+Coverage gap positive。
+
+internal paths：
+
+evidence / derivation。
+meaning-path。
+question-origin。
+
+別target化not adopted。
+
+次target：
+0-7 gap repair。
+
+
+→ Reference Gate：
+
+0-7。
+0-13。
+0-14。
+0-17。
+
+boundaryとして、
+
+0-2。
+0-4。
+0-6。
+0-8。
+0-18。
+R3。
+R10。
+0-13 / R15-C。
+I1。
+
+を再照合。
+
+必要条文を作業チャットへ明示。
+
+
+→ central boundary：
+
+actual state conflation observed
+→ direct correction。
+
+concrete state/provenance ambiguity
+＋
+current judgment dependency
+＋
+limited record-level discrimination
+→ candidate inspection。
+
+source content確認が必要
+→ 0-18等へ別dispatch。
+
+
+→ entry作成：
+
+0-7 entry v0.1。
+
+
+→ 限定人工fixture：
+
+P1 inferential certainty/directness。
+P2 same proposition multiple provenance。
+P3 external fact/text fact。
+P4 hypothesis/confirmed fact。
+P5 question origin。
+P6 established meaning path collapse。
+P7 analyst label ≠ path existence。
+P8 candidate provenance inspection。
+P9 candidate unnecessary。
+N1 already separated。
+N2 abstract caution。
+B1 0-8。
+B2 0-18。
+B3 R10/R3。
+B4 0-4。
+B5 0-6。
+B6 0-13/R15-C。
+P10 I1 handoff。
+
+
+→ 採用：
+
+0-7 entry v0.1。
+
+entry existence
+limited artificial positive。
+
+tested-path Coverage adequacy
+limited artificial positive。
+
+direct correction route。
+
+candidate-inspection route。
+
+multiple provenance preservation。
+
+certainty/directness separation。
+
+meaning-path state preservation。
+
+question-origin preservation。
+
+I1 handoff preservation。
+
+
+→ 棄却：
+
+0-7を一情報一ラベル分類器とする。
+
+確定
+=
+直接確認。
+
+同一語
+=
+同一意味命題。
+
+分析者が経路名を付けた
+=
+本文上二経路成立。
+
+分析者形成問い
+=
+作品自身の明示問い。
+
+source checkingを0-7内部で行ったことにする。
+
+0-8 / 0-18 / R3 / R10 / 0-13 / R15-Cを0-7へ吸収。
+
+state差が現在判断を変えない場合も全件検査。
+
+0-7全実行automatic 0-17 registration。
+
+今回人工fixtureをnatural positiveへ昇格。
+
+
+→ 維持：
+
+現6欄Schema。
+
+Trigger Index / Coverage Map分離。
+
+target identification / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+row-unit working principle。
+
+0-13 necessity discipline。
+
+0-14 stop discipline。
+
+0-17 registration discipline。
+
+one operation = one row未採用。
+
+全モジュール横展開なし。
+
+
+→ 保留：
+
+0-7 natural Project positive。
+
+0-7 natural target。
+
+0-7 formal direct-full-start 0-17 execution。
+
+0-7 candidate-inspection natural execution。
+
+0-7 protocol-wide Coverage adequacy。
+
+direct/candidate formal Schema属性。
+
+0-8 target正式監査。
+
+
+次工程
+
+0-7 Coverage gap repairは
+限定閉包。
+
+Coverage Map top-down scanへ戻る。
+
+次確認対象：
+
+0-8
+参照対象と代理物を混同しない。
+
+最初に行うこと：
+
+0-8 operation identity / Coverage target identification。
+
+検査点：
+
+0-8が、
+
+A.
+reference-object / proxy identityを
+独立runtime targetとして持つか。
+
+B.
+0-1 / 0-6 / 0-7 / 0-18その他に
+共通のnon-substitution constraintとして
+埋め込まれるだけか。
+
+C.
+独立runtime action
+＋
+common constraint
+
+なのか。
+
+さらに、
+
+「これは実際に何なのか。」
+「何として扱われてきたのか。」
+「誤認によって機能していた時間があるなら、その機能も対象の事実として保持する。」
+
+が、
+
+current object identity。
+historical proxy-role / misrecognition preservation。
+
+という一runtime purposeへ収束するか、
+
+0-9 / R17 / R18とのownershipを含めて監査する。
+
+checkpoint_42で
+0-8をCoverage targetとして先取りしていないことを維持。
+
+heading = rowを先取りしない。
+
+新necessity boundary / stopを書く場合は
+Reference Gate。
+
+
+STATUS: CHECKPOINT_READY

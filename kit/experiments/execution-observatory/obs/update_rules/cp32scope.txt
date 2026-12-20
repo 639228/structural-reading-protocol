@@ -1,0 +1,20 @@
+4. 未検査でも現在必要な判断が成立する条件
+v0.1から変更なし。
+
+5. 必要な場合の配送先
+v0.1から変更なし。
+
+6. 停止条件
+v0.1から変更なし。
+
+Reference Gate判定
+
+今回変更したのは
+identification targetのみ。
+
+necessity boundary。
+stop。
+
+は変更していない。
+
+したがって新Reference Gateなし。

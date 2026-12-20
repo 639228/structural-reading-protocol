@@ -1,0 +1,1770 @@
+Trigger_Index_seed_checkpoint_107
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+checkpoint_archive_077_093.txt
+
+standalone logical checkpoints：
+Trigger_Index_seed_checkpoint_94.txt
+Trigger_Index_seed_checkpoint_95.txt
+Trigger_Index_seed_checkpoint_96.txt
+Trigger_Index_seed_checkpoint_97.txt
+Trigger_Index_seed_checkpoint_98.txt
+Trigger_Index_seed_checkpoint_99.txt
+Trigger_Index_seed_checkpoint_100.txt
+Trigger_Index_seed_checkpoint_101.txt
+Trigger_Index_seed_checkpoint_102.txt
+Trigger_Index_seed_checkpoint_103.txt
+Trigger_Index_seed_checkpoint_104.txt
+Trigger_Index_seed_checkpoint_105.txt
+Trigger_Index_seed_checkpoint_106.txt
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_106.txt
+
+第五archiveはphysical container integrationのみ。
+checkpoint_77〜93のlogical checkpoint identity / historical stateはarchive内で維持。
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜106の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+一routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_106時点
+
+R15-B
+残差再統合とカテゴリー横断同一性検査：
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+residual-reintegration /
+cross-category identity-mechanism hypothesis
+formation and discrimination action。
+
+日本語圧縮：
+
+複数の独立箇所・モジュール・資料で局所説明が成立した後にも反復して残る同型残差を、各局所説明と下位意味経路を消さずに抽出し、単なる類似・対応／象徴・機能的類似・同一主体／同一機構を区別しながら、通常別カテゴリーとされる対象間も含めて上位の同一性・機構仮説を形成・比較する操作。
+
+working target count：
+one。
+
+same target substantive routes / supports：
+
+residual extraction / local-preservation route。
+category-crossing identity / mechanism hypothesis route。
+H1/H2/H3 embedded comparison support。
+H3 unification / auxiliary reduction / prediction-generation support。
+lower-path non-erasure support。
+0-13 / R15-C question-handoff support。
+
+R15-B solid audit：
+positive。
+
+registered R15-B
+→ R15-B solid audit。
+
+current dedicated full 6欄entry：
+absent。
+
+entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+working gap：
+
+R15-B residual-reintegration /
+cross-category identity-mechanism hypothesis
+formation and discrimination
+
+dedicated-entry gap。
+
+R5-E boundary：
+entry-level limited artificial positive維持。
+
+R15-A boundary：
+limited artificial positive at tested paths維持。
+
+natural R15-B execution：
+unconfirmed。
+
+R15-B protocol-wide adequacy：
+unconfirmed。
+
+checkpoint_106次工程：
+
+R15-B dedicated-entry
+Coverage gap repair。
+
+candidate next stepはこのrepair一件。
+複数next-step candidatesからの0-13次手選択はno-fire。
+
+
+今回の対象
+
+1.
+repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R15-B full 6欄entry v0.1。
+
+4.
+local explanation / residual noncollapse。
+
+5.
+residual recurrence vs mere similarity。
+
+6.
+existing-category nonveto。
+
+7.
+same-category / cross-category paths。
+
+8.
+H1 / H2 / H3 embedded comparison。
+
+9.
+H3 unification / auxiliary reduction / prediction generation。
+
+10.
+prediction generation / verification noncollapse。
+
+11.
+upper integration / lower-path preservation。
+
+12.
+R15-A / 0-5 / 0-4 / R5-E / R15-C / 0-13 / R10 / R3 / 0-7 / R11 / R14 / R9 / R17 / 0-16 / 0-1 / 0-6 / 0-18 boundaries。
+
+13.
+direct full-start / candidate-inspection / candidate→full / candidate-only stop。
+
+14.
+0-17 registration / R20-B / R15-B solid audit routing。
+
+15.
+限定人工fixture 80件。
+
+16.
+Coverage state更新。
+
+17.
+R0 distributed adequacy update。
+
+18.
+next top-down target state。
+
+を行う。
+
+
+新Schema・自動規則として前提化しないもの
+
+residual列。
+local-explanation列。
+category列。
+identity列。
+mechanism列。
+H1/H2/H3列。
+prediction列。
+route-mode列。
+direct/candidate列。
+owner列。
+
+residual extraction separate mandatory row。
+identity-hypothesis formation separate mandatory row。
+H1/H2/H3 separate mandatory rows。
+lower-path-preservation separate mandatory row。
+same-category / cross-category separate mandatory rows。
+
+similarity → automatic R15-B。
+repeated theme → same mechanism。
+same-type-looking residual → H3。
+cross-category → identity established。
+existing category difference → identity test prohibited。
+local explanation → higher integration always unnecessary。
+higher integration → local explanation invalidated。
+H3 unification → truth。
+auxiliary reduction → confirmation。
+prediction generated → verified。
+R15-B H formed → automatic R15-A。
+H1/H2/H3 listed → automatic 0-5 duplicate。
+R15-B result → automatic 0-4 certainty。
+R5-E result → automatic R15-B completion。
+R15-B residuals → automatic R15-C。
+R10 multiple paths → automatic R15-B。
+R15-B result → automatic R17。
+local observed recurrence → universal mechanism claim。
+formal I/II classification。
+automatic natural positive。
+
+を前提化しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+checkpoint_archive_001_024。
+checkpoint_archive_025_043。
+checkpoint_archive_044_060。
+checkpoint_archive_061_076。
+checkpoint_archive_077_093。
+checkpoint_94〜106。
+限定人工fixture。
+
+特に：
+
+checkpoint_85：
+R5-E / R15-B exact boundary
+entry-level limited artificial positive。
+
+R5-E = quotation-specific cross transformation integration。
+R15-B = local explanation後にも残るsame-type residualのhigher-order identity/mechanism integration。
+automatic co-startなし。
+
+checkpoint_104 / 105：
+R15-A general hypothesis strength
+≠
+R15-B identity/mechanism hypothesis formation-integration。
+
+checkpoint_106：
+R15-B current-standard top-down reconciliation。
+standalone target positive。
+working target count one。
+solid audit positive。
+dedicated entry absent。
+Coverage gap positive。
+
+今回のdevelopment repair自体を、
+R15-B natural Project positive。
+R15-B natural literary positive。
+R15-A natural positive追加。
+0-5 natural positive追加。
+0-4 natural positive追加。
+R5-E natural positive追加。
+R15-C natural positive追加。
+R10 natural positive追加。
+R3 natural positive追加。
+0-7 natural positive追加。
+R11 natural positive追加。
+R14 natural positive追加。
+R9 natural positive追加。
+R17 natural positive追加。
+0-16 natural positive追加。
+0-17 natural positive追加。
+その他natural evidence
+へ数えない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+R15-B standalone Coverage target positive。
+working target count one。
+explicit solid audit positive。
+current dedicated full 6欄entry absent。
+Coverage gap positive。
+
+entry absentのままでは少なくとも：
+
+multiple similar features
+→ automatic R15-B。
+
+same theme / same word / same mood
+→ higher-order identity candidate established。
+
+local explanations exist
+→ higher integration is always unnecessary。
+
+higher integration selected
+→ local explanations are superseded / erased。
+
+same-type residual repeated
+→ same subject / same mechanism established。
+
+cross-category relation
+→ identity established。
+
+existing categories differ
+→ identity test prohibited。
+
+H3 unifies anomalies
+→ H3 true。
+
+H3 reduces auxiliary hypotheses
+→ H3 confirmed。
+
+prediction generated
+→ prediction verified。
+
+H1/H2/H3 appear
+→ all three mandatory scan / automatic 0-5 duplicate。
+
+R5-E cross pattern
+→ R15-B completed。
+
+R10 multiple paths
+→ R15-B completed。
+
+R15-B H formation
+→ R15-A automatically required。
+
+multiple residuals
+→ R15-C automatically required。
+
+upper integration
+→ lower multiple paths compressed to one meaning。
+
+observed recurrence
+→ all / always / same mechanism universalized。
+
+等のoverdispatch / identity leap / local-state erasure / category bias / prediction inflation / owner conflation / overquantification riskが残る。
+
+current Coverage closureには、
+observable runtime stateからR15-B own necessity、candidate/full lifecycle、local-preservation、residual-vs-similarity、same/cross-category route、embedded comparison、owner boundaries、audit、stopをself-containedに再取得できるdedicated entryが必要。
+
+candidate next stepはcheckpoint_106でこのrepair一件へ確定済み。
+追加0-13次手選択はno-fire。
+
+判定：
+R15-B Coverage gap repair
+necessary。
+
+
+Reference Gate
+
+新field 4 necessity boundary。
+新field 6 stop。
+を作るため起動。
+
+対応条文：
+
+R15-B
+残差再統合とカテゴリー横断同一性検査。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+R20-B
+監査ルート・ルーティング監査。
+
+boundary：
+R15-A。
+0-5。
+0-4。
+R5-E。
+R15-C。
+0-13。
+R10。
+R3。
+0-7。
+R11。
+R14。
+R9。
+R17。
+0-16。
+0-1。
+0-6。
+0-18。
+
+
+作業チャットへ明示表示したR15-B relevant clauses
+
+「複数の独立箇所・モジュール・資料で、局所的には説明可能であるにもかかわらず、同型の差、非一致、外在性、非融合、越境、情報超過、変形、他者保持／他者消去、境界操作、多重意味構造、その他が繰り返し残る場合、起動候補とする。」
+
+「各局所説明で何が説明済みかを保持したうえで、説明されず残る同型残差を抽出する。」
+
+「通常別カテゴリーとして扱われるものについても、必要なら同一性仮説を検査する。」
+
+「必要なら、対応・象徴仮説H1、機能的類似仮説H2、同一主体・同一機構仮説H3を比較する。」
+
+「H3によって複数異常が一つになり、補助仮説が減り、新しい予測が生まれるかを見る。」
+
+「上位統合によって下位の複数意味経路を一つの意味へ消してはならない。」
+
+「複数残差から『なぜ同型なのか』という問いが必要になった場合、その場の局所検査だけで処理できるなら0-13で処理してよい。」
+
+「複数発見の統合・問い履歴・研究命題形成が必要ならR15-Cを起動する。」
+
+R15-B固有監査：
+
+「局所説明で何が成立していたかを消していないか。」
+
+「単なる類似から同一性へ飛躍していないか。」
+
+「既存カテゴリーを前提化して同一性仮説の検査を拒んでいないか。」
+
+「象徴・機能的類似・同一主体の説明力を必要に応じて比較したか。」
+
+「上位統合によって多重な下位経路を消していないか。」
+
+
+作業チャットへ明示表示した0-13 relevant clauses
+
+候補を未検査のまま残すと、現在の依頼完遂または現在必要な判断についての識別が成立せず、かつ限定的検査によってその差を実質的に識別できる場合、検査目的の起動は必要。
+
+一方、その候補を未検査のまま保持しても、現在の依頼完遂および現在必要な判断強度・判断種別に実質的な影響がない場合、候補のまま保持してよく、検査を義務化しない。
+
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+
+candidate inspection actual start
+→ 0-17 candidate registration。
+
+material involvement confirmed
+→ 必要範囲でfull start。
+
+nonmaterial
+→ stop。
+
+current material insufficient
+→ candidate unresolved / unconfirmed stop可。
+
+
+作業チャットへ明示表示した0-14 relevant clauses
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+
+必要識別成立
+→ stop。
+
+実質的関与なし
+→ stop。
+
+現有資料で識別不能＋additional materialなし
+→ unconfirmed / unprocessed stop。
+
+required reference inaccessible
+→ 0-6に従いstop。
+
+後続本文・新資料・新しい独立徴候・依頼変更等で再び必要
+→ restart可。
+
+
+作業チャットへ明示表示した0-17 / R20-B relevant clauses
+
+監査対象操作を実際に起動する場合、起動と同時に現在の監査ルートへ当該操作を登録する。
+
+candidate inspection
+→ candidate registration。
+
+candidate→full
+→ full state update / add。
+
+direct full
+→ start時点でfull registration。
+
+R20-B：
+registered operationを対応監査先へ配送。
+明示固有監査あり → 固有監査。
+candidate-only → candidate-used scopeだけaudit。
+
+R15-Bにはexplicit solid auditあり。
+
+したがって：
+registered R15-B
+→ R20-B
+→ R15-B solid audit。
+
+
+Reference Gate主要boundary再確認
+
+R15-A：
+形成済みinterpretation hypothesis Hのgeneral explanatory strength owner。
+R15-Bのresidual identity/mechanism formation completionとは非同一。
+R15-B start → automatic R15-Aなし。
+
+0-5：
+specific competing hypothesesをcurrent conclusion strengthへ使用するgeneric競合識別owner。
+R15-B固有H1/H2/H3 embedded comparisonを機械的にduplicateしない。
+
+0-4：
+final conclusion strength owner。
+R15-B result ≠ final certainty。
+
+R5-E：
+quotation/original difference-specific cross transformation integration owner。
+R5-E result may become one R15-B input。
+R5-E completion ≠ R15-B completion。
+
+R15-C：
+inquiry history / multiple findings into a question / research proposition management owner。
+multiple residuals exist ≠ automatic R15-C。
+
+0-13：
+local residual questionが局所処理で足りる場合のowner。
+
+R10：
+actual meaning-path existence/content owner。
+R15-B upper identityはlower meaningsを一値化しない。
+
+0-16：
+all / always / no counterexample / universal mechanism等のquantified scope owner。
+observed recurrence ≠ universal claim。
+
+0-18：
+separable binding-reference returnがcurrent Jに必要ならcandidate。
+R15-Bがavailable local resultsを比較するだけならautomatic duplicateなし。
+
+
+Reference Gate対応確認
+
+以下のR15-B entry v0.1 field 4 / field 6は上記表示条文から作成する。
+R15-B固有procedureをTrigger Indexへ全文複製しない。
+
+Reference Gate：
+PASS / used。
+
+
+Reference Gate central interpretation
+
+I.
+residual recurrence sign
+≠
+identity result。
+
+field 1へ
+「同一機構である」
+「H3が最良である」
+「カテゴリーを跨ぐ同一性が成立した」
+を先取りしない。
+
+observable sideでは、
+multiple independent units、
+各local explanation、
+各local explanation後に残るconcrete residual candidate、
+residual間のre-identifiable same-type-looking relation、
+current Jのhigher-order relation dependency
+を使う。
+
+II.
+local explanation preservation is part of the entry identity。
+
+R15-Bはlocal explanationを否定してhigher hypothesisへ置換するentryではない。
+field 1 / 3 / 6すべてで、
+what local explanation already explains
+と
+what remains residual
+を非同一に保持する。
+
+III.
+direct full start。
+
+着手前に少なくとも：
+
+A.
+specific current judgment / request J。
+
+B.
+multiple independent units U1...Un。
+
+C.
+各Uでlocal explanation L1...Lnが具体化され、何が説明済みか再同定できる。
+
+D.
+L後にも残るresidual candidates R1...Rnが具体化され、少なくとも複数unit間でsame-type-looking relationが再同定可能。
+
+E.
+current Jが、R群をmere similarity / correspondence-symbolism / functional similarity / same subject-mechanism / no justified higher identityのどれとして扱うべきかというR15-B own distinctionへmaterialに依存する。
+
+F.
+必要materialがavailableで、blocking prerequisite / owner ambiguityがない。
+
+G.
+R15-B未実行ではJが必要強度で成立しない。
+
+が成立する場合、candidate phaseを機械的に挟まずdirect full start可。
+
+IV.
+candidate inspection。
+
+J、multiple units、local explanation、residual candidatesは具体的だが、
+
+same-type recurrence materiality。
+local explanation後に本当にresidualが残るか。
+R15-BとR5-E/R10/R15-C等owner差。
+bounded H-type comparisonの識別力。
+
+のいずれかが未識別で、
+その未識別がcurrent Jをblockし、
+限定的R15-B着手でmaterial / nonmaterial / other-owner / unresolvedを識別できる場合にcandidate inspection。
+
+V.
+H1/H2/H3 are module-specific comparison forms, not mandatory checklist。
+
+必要なrelation-type差が一つまたは二つの比較で十分に識別できるなら、残るH typeを列挙・検査する義務なし。
+
+VI.
+prediction generation ≠ prediction verification。
+
+H3からnew predictionが生じたことはR15-B identification resultになりうるが、prediction truthは別途確認が必要。
+
+VII.
+completion。
+
+current Jが必要とするscopeで、
+local explained contentを保持し、
+residual recurrenceのstatus、
+higher relationの必要識別、
+lower-path non-erasure、
+relevant uncertainty / scope limit
+が成立すれば停止可能。
+
+すべてのcategory、すべてのresidual、すべてのH1/H2/H3、すべてのpredictionを走査する必要はない。
+
+
+R15-B full 6欄entry v0.1
+
+1. 観察可能な発火徴候
+
+Common：
+
+- specific current judgment / request Jがある。
+- 互いに独立に再同定できる複数の箇所・module result・material U1...Unがある。
+- 各Uiについて、current local explanation Liが何を説明済みかを再同定できる。
+- Liで説明済みの内容とは別に、なお残っているconcrete difference / mismatch / externality / nonfusion / crossing / information excess / transformation / otherness retention-erasure / boundary operation / multiple-meaning-structure等のresidual candidate Riを少なくとも複数unitで再同定できる。
+- Ri...Rjについて、同じ表面語・同じテーマというだけではなく、「同じ種類の未説明関係かもしれない」と第三者が追跡できる具体的な対応点がある。
+- current Jが、これらの残差をlocal-onlyで保持してよいか、mere similarityなのか、correspondence / symbolic relationなのか、functional similarityなのか、same subject / same mechanism等のhigher-order identityを検査すべきか、という区別にmaterialに依存する可能性がある。
+
+Observable route examples：
+
+A.
+複数の独立箇所で局所説明はそれぞれ成立しているが、各説明後にも同型の「非融合」「越境」「情報超過」等が具体的に残り、依頼が「なぜ別々の箇所で同じ型が残るのか」を問う。
+
+B.
+異なるmoduleが別々の現象を説明した後、各module結果に共通する未説明差だけが残り、その共通差が一つのmechanismで統合できるかがcurrent Jを変える。
+
+C.
+通常別categoryとして扱われる二対象で、local説明後のresidual構造が具体的に対応し、category separationを保ったままshared mechanismの可能性を検査する必要がある。
+
+D.
+same broad category内の複数独立unitでも、local説明後に同型residualが残り、higher-order relationがcurrent Jへmaterialならcandidateになりうる。
+
+E.
+R5-E等の別operationから複数のconfirmed local resultが得られ、それらのうちquotation-specific説明を超えて残るsame-type residualだけがR15-B input候補になる。
+
+F.
+R10でlower multiple meaning pathsが確定している複数unitに、意味値自体ではなく「pathを保持しつつ同じ境界operationが反復する」というresidual candidateがある。
+
+Non-trigger / non-result-preemption：
+
+- 同じ語・色・主題・雰囲気が複数あるだけ。
+- 「同じ機構に違いない」という分析者の結論だけがあり、local explained/residual splitを再同定できない。
+- 一箇所だけに未説明事項がある。
+- local explanation自体が未成立で、まずlocal ownerの確認が必要。
+- current Jがlocal explanationsだけで必要強度まで成立し、higher-order identityの有無で変わらない。
+- cross-categoryであるという事実だけ。
+- H1/H2/H3を思いつけるという事実だけ。
+- H3が説明力を持つ、補助仮説を減らす、predictionを生む、というexecution後resultをTrigger徴候へ先取りしない。
+
+
+2. 候補操作
+
+R15-B
+residual-reintegration /
+cross-category identity-mechanism hypothesis
+formation and discrimination action。
+
+複数の独立unitでlocal説明済み内容を保持したまま、なお反復して残るsame-type residualを抽出し、mere similarity / correspondence-symbolism / functional similarity / same subject-mechanism等のhigher-order relationを必要範囲で形成・比較する。
+
+
+3. 識別対象
+
+R15-B実行後に初めて識別可能になる内容として、必要範囲で：
+
+A.
+各Uiについて、Liが説明済みのcontentと、Li後にも残るRiの境界。
+
+B.
+R1...Rnが本当に同型residualとして扱えるか、それとも表面類似・analyst grouping・別種残差なのか。
+
+C.
+R群のhigher-order relationが、
+- justified higher identityなし。
+- correspondence / symbolic relation H1。
+- functional similarity H2。
+- same subject / same mechanism H3。
+- 現有資料では識別不能。
+のどこまで成立するか。
+
+D.
+既存category distinctionが有用なlocal distinctionとして残るのか、それを保持しつつcategoryを跨ぐhigher relationも成立するのか。
+
+E.
+H3等を置く場合、複数異常のunification、auxiliary hypothesis burdenの増減、new discriminative predictionの生成があるか。
+
+F.
+predictionが生成された事実と、そのpredictionが実際に確認済みかどうかの非同一。
+
+G.
+higher integration後にも保持すべきlower local explanations / multiple meaning paths / local differences。
+
+H.
+current Jに必要なR15-B conclusionのscope：
+observed unitsに限るのか、追加unitへ拡張可能性があるのか、0-16の量化検査が別途必要か。
+
+I.
+R15-B内で解消できるresidual questionと、0-13 / R15-C / R15-A / 0-5 / その他ownerへ別途渡す必要がある差。
+
+
+4. 未検査でも現在必要な判断が成立する条件
+
+No-start / candidate hold：
+
+A.
+R群を未検査のままでもcurrent request / current Jが必要強度・必要種別で成立し、higher-order identity / mechanismの有無がその判断を実質的に変えない。
+
+B.
+観察されているのがmere similarity、共通主題、同語反復、同雰囲気、category crossingだけで、local explanation後に残るconcrete residual recurrenceを再同定できない。
+
+C.
+独立unitが一つしかなく、cross-unit residual reintegrationがcurrent Jに不要。
+
+D.
+local explanation / local evidenceがまだ成立しておらず、まずR1 / R10 / R5-E / その他local ownerで何が説明済みかを確定しないとR15-B own distinctionが成立しない。
+
+E.
+current Jがquotation-specific cross transformationだけを問うR5-E、meaning-path contentだけを問うR10、question-history / research propositionだけを問うR15-C、final certaintyだけを問う0-4等の別ownerで完了し、独立したR15-B needがない。
+
+F.
+R15-B結果が既に必要scopeで得られており、新しい独立残差・新unit・依頼変更・scope変更がない。
+
+Candidate inspection necessary：
+
+G.
+multiple units、local explanation、concrete residual candidatesはあるが、
+- residual recurrenceがR15-B materialか、
+- same-typeとして扱えるか、
+- higher-order comparisonがcurrent Jに識別力を持つか、
+- R15-Bと近接ownerのどちらが必要か、
+のいずれかが未識別で、その未識別を残すとcurrent Jが成立せず、限定的R15-B inspectionでmaterial / nonmaterial / other-owner / unresolvedを実質的に識別できる。
+
+Direct full start sufficient：
+
+H.
+着手前にJ、multiple independent units、各local explained content、複数のconcrete residuals、re-identifiable same-type recurrence、current Jのhigher-order identity dependency、必要material availabilityが具体化し、blocking prerequisite / owner ambiguityがなく、R15-B未実行ではJが必要強度で成立しない。
+
+I.
+direct full条件が成立している場合、形式的にcandidate phaseを必ず挟まない。
+
+J.
+H1/H2/H3をすべて生成・比較できることは起動理由ではない。current Jに必要なrelation-type差だけを扱う。
+
+K.
+R15-A / 0-5 / R15-C / R17等が利用可能であることだけでは併起動しない。それぞれの必要性境界を別に満たした時だけ配送する。
+
+
+5. 必要な場合の配送先
+
+actual R15-B candidate/full start
+→ 0-17 registration。
+
+registered R15-B
+→ R20-B
+→ R15-B explicit solid audit。
+
+必要な場合のみ：
+
+- formed Hのgeneral explanatory strengthがcurrent Jへ別途material
+→ R15-A。
+
+- specific H1/H2等をcurrent conclusion strengthの競合理由としてgenericに扱う必要
+→ 0-5。
+R15-B embedded H-type comparisonをautomatic duplicateしない。
+
+- final certainty / hold strength
+→ 0-4。
+
+- quotation/original-difference specific cross transformation integration
+→ R5-E。
+
+- residualからlocal question形成・更新で足りる
+→ 0-13。
+
+- 問い履歴、複数発見を一つの問いへ統合、研究命題形成・更新
+→ R15-C。
+
+- actual lower meaning-path existence / content
+→ R10。
+
+- hold / competition / multiplicity / contradiction state-axis relation
+→ R3。
+
+- confirmed / inferred / external / generated-hypothesis provenance separation
+→ 0-7。
+
+- theory application / adoption discrimination
+→ R11。
+
+- first-layer textual element/relation counterfactual
+→ R14。
+
+- generated predictionのactual textual future / content ownerが別途必要
+→ R9その他の該当owner。
+
+- result persistence / retrievalが後続判断に必要
+→ R17。
+
+- all / always / no counterexample / universal mechanism / frequency等のscope claim
+→ 0-16。
+
+- comparison object / material scope fixationが曖昧でcurrent Jをblock
+→ 0-1。
+
+- required material / reference inaccessible
+→ 0-6。
+
+- binding referenceへのseparable return / verificationがcurrent Jに必要
+→ 0-18 candidate。
+
+No automatic fanout：
+R15-B → R15-A / 0-5 / R15-C / R17 / 0-16 / 0-18 を自動化しない。
+
+
+6. 停止条件
+
+Candidate path：
+
+A.
+candidate inspectionでR15-Bがcurrent Jにnonmaterialと識別できた
+→ candidate-only stop。
+
+B.
+candidate inspectionでmaterial involvementが確認され、full R15-Bが必要
+→ 0-17 state update / add後、必要範囲でfullへ進む。
+
+C.
+local prerequisite不足または別ownerが先に必要と識別でき、R15-B own inspectionを続けてもcurrent Jを前進させない
+→ owner handoff + R15-B current scope stop / unresolved hold。
+
+D.
+現有資料ではsame-type residual / higher relationを識別不能で、追加materialも現在ない
+→ unconfirmed / unresolvedとしてstop。
+
+Full path：
+
+E.
+current Jが必要とするscopeで、
+- local explained contentを保持し、
+- residual recurrenceがmere similarityかhigher-order relationを支持するかを必要強度で識別し、
+- 必要ならH1/H2/H3のうちmaterialなrelation差を比較し、
+- lower multiple pathsを消さず、
+- current uncertainty / scope limitを明示できた
+時点でstop。
+
+F.
+「higher identityなし」「現有資料ではmere similarityまで」「H2まで支持、H3は未支持」等も正当な停止結果。
+R15-BはH3採用を成功条件にしない。
+
+G.
+すべてのcategory、すべてのindependent unit、すべてのresidual、すべてのH1/H2/H3、すべてのpossible mechanismを走査しない。
+
+H.
+H3からpredictionが生成された時点で、そのprediction verificationがcurrent Jに不要ならR15-Bはstop可能。
+verificationが必要なら該当ownerへhandoffし、R15-B own目的が達成済みなら開いたままにしない。
+
+I.
+R15-A / 0-5 / R15-C等へhandoffしたことだけを理由にR15-Bを継続しない。
+R15-B own identificationが完了していればstop。
+
+J.
+required reference inaccessibleでR15-B dependent scopeが成立しない
+→ 0-6に従いstop。
+
+K.
+observed recurrenceだけからuniversal mechanismへ進まない。
+全称・頻度・不存在等がcurrent Jに必要なら0-16へ別途配送し、R15-B current observed-set resultは必要scopeで閉じる。
+
+Restart：
+
+L.
+後続本文、新資料、新しい独立unit、新しいsame-type residual、依頼変更、scope変更、以前未利用だったmaterialが具体的にcurrent Jを変える場合、R15-Bを再起動してよい。
+
+M.
+「別の類似もあるかもしれない」「別カテゴリーにも同じmechanismがあるかもしれない」という抽象可能性だけではrestartしない。
+
+N.
+一度必要検査でnonidentity / nonmaterialと閉じたrelationを、慎重さだけで抽象的に再開しない。
+
+O.
+前回から停止せず同じR15-B operationを新しい監査単位でも継続して使う場合はrestartではなく0-17監査上の再入として扱う。
+
+
+entry v0.1 architecture note
+
+one-entry内部で：
+
+- local-preservation / residual extraction。
+- same-category / cross-category identity route。
+- H1/H2/H3 embedded comparison。
+- prediction-generation support。
+- lower-path non-erasure。
+- candidate/full lifecycle。
+- owner handoff。
+
+を保持する。
+
+一route startは他routeのmandatory scanを意味しない。
+
+one operation = one row
+一般則にはしない。
+
+新Schema列なし。
+formal I/IIなし。
+
+限定人工fixture validation
+
+fixture design：
+P20 / N20 / B20 / A20 = total 80。
+人工fixtureはentry-level discrimination testでありnatural executionへ数えない。
+
+Positive fixtures P01-P20
+
+P01
+fixture：三つの独立sceneで各局所動機は説明済みだが、各sceneに『言葉が主体からずれる』同型残差が残り、依頼が共通機構の有無を問う。
+expected：direct full R15-B。local説明保持＋residual identity discrimination。
+result：PASS
+
+P02
+fixture：二つのmoduleが別現象を説明した後、双方に同じboundary-crossing residualが残り、higher relationで結論が変わる。
+expected：direct full R15-B。
+result：PASS
+
+P03
+fixture：人物行為と語り技法という別categoryで、局所説明後の同型情報超過が残る。
+expected：cross-category R15-B positive。category differenceはvetoでない。
+result：PASS
+
+P04
+fixture：同一category内の三場面でも、局所説明後に同型nonfusionが残り、shared mechanismがcurrent Jへmaterial。
+expected：same-category R15-B positive。cross-categoryはexclusive prerequisiteでない。
+result：PASS
+
+P05
+fixture：R5-Eで三引用のlocal変形差は確定済み。その説明後にも媒体を超えて同じotherness-erasure residualが残る。
+expected：R5-E resultをinputにR15-B positive。automatic completionではない。
+result：PASS
+
+P06
+fixture：R10で複数meaning pathsは各箇所で確定。その意味値は異なるが、path分岐を維持する境界操作が反復して残る。
+expected：R15-B positive。lower paths保持。
+result：PASS
+
+P07
+fixture：local説明は成立しているがsame-typeか確信できず、bounded comparisonでmaterialityを判別できる。
+expected：candidate R15-B。
+result：PASS
+
+P08
+fixture：candidate inspectionで二residualが表面類似ではなく同じfunctional relationを持つと判明。
+expected：candidate→full。H2 support。
+result：PASS
+
+P09
+fixture：H1 symbolic correspondenceでは残差一部、H2 functional similarityで全部を説明し、H3は不要。
+expected：R15-B full。H2でstop可。H3 mandatoryでない。
+result：PASS
+
+P10
+fixture：H3を置くと三異常が一関係になり補助仮説が二つ減る。prediction Qも生成。
+expected：R15-B H3 support。Q generationのみ。
+result：PASS
+
+P11
+fixture：H3を置くとunificationは改善するがlower meaningsは異なるまま。
+expected：shared mechanism + lower meaning nonidentityを同時保持。
+result：PASS
+
+P12
+fixture：既存category上は形式／内容に分かれるが、同型residualがcurrent Jをblock。
+expected：category nonveto route positive。
+result：PASS
+
+P13
+fixture：異なる資料でlocal解釈は別々に妥当。残差のみがsame transformation boundaryを示す。
+expected：local validity保持＋higher relation positive。
+result：PASS
+
+P14
+fixture：三unitのうち二unitだけsame-type residual。第三は別種。
+expected：必要scopeで二unit統合、第三を無理に含めずstop。
+result：PASS
+
+P15
+fixture：H3候補はあるがH2でも同程度。current Jはrelation typeの保留を許さないため限定比較が必要。
+expected：R15-B candidate/full comparison。必要なら後続0-5は別判定。
+result：PASS
+
+P16
+fixture：H1/H2比較だけでH3不成立が明確になりcurrent J完成。
+expected：partial comparison completion positive。
+result：PASS
+
+P17
+fixture：generated predictionを確認する必要は今回なく、identity-typeだけが依頼。
+expected：R15-Bはprediction generationを記録してstop。
+result：PASS
+
+P18
+fixture：R15-BでH3 formation後、依頼が『このH3は一般にどれほど強いか』へ進む。
+expected：R15-B stop後、R15-A separate candidate。
+result：PASS
+
+P19
+fixture：残差から『なぜ同型か』という局所問いが生じ、その場の再確認で処理可能。
+expected：R15-Bから0-13 handoff。R15-C no-fire。
+result：PASS
+
+P20
+fixture：残差統合が複数発見の問い履歴と研究命題形成を必要とする。
+expected：R15-B own result後R15-C separately needed。
+result：PASS
+
+Negative fixtures N01-N20
+
+N01
+fixture：三場面に同じ青色が出るが、各local explanation後の未説明残差を示せない。
+expected：no R15-B。mere similarity。
+result：PASS
+
+N02
+fixture：同じ単語が二回出るだけ。
+expected：no R15-B。
+result：PASS
+
+N03
+fixture：一箇所だけに未説明residualがある。
+expected：no R15-B cross-unit reintegration。local owner。
+result：PASS
+
+N04
+fixture：二箇所が似ているがlocal explanation自体が未実施。
+expected：R15-B hold。local prerequisite first。
+result：PASS
+
+N05
+fixture：local explanationsだけでcurrent Jが完了し、higher identityの有無で出力が変わらない。
+expected：no-start。
+result：PASS
+
+N06
+fixture：contentとformという別categoryである、という事実だけ。
+expected：no R15-B。cross-categoryだけはsign不足。
+result：PASS
+
+N07
+fixture：analystが『同一機構だ』と宣言したが残差入力を再同定できない。
+expected：result-preemption rejected。
+result：PASS
+
+N08
+fixture：H1/H2/H3を思いつけるので全部比較したい。
+expected：no-start。can inspect ≠ need inspect。
+result：PASS
+
+N09
+fixture：H3が有名な理論なので採用する。
+expected：no R15-B strength proxy。R11/R15-A別問題の可能性。
+result：PASS
+
+N10
+fixture：H3なら面白いpredictionが出るのでidentity確定。
+expected：rejected。prediction generation ≠ truth。
+result：PASS
+
+N11
+fixture：H3で補助仮説が減るだけでidentity確定。
+expected：rejected。auxiliary reduction ≠ confirmation。
+result：PASS
+
+N12
+fixture：R5-E cross-patternが成立したのでR15-Bも完了扱い。
+expected：rejected。owner conflation。
+result：PASS
+
+N13
+fixture：R10でmultiple pathsが成立したのでautomatic R15-B。
+expected：rejected。
+result：PASS
+
+N14
+fixture：R15-Bでhigher relationを置くためlower local explanationsを削除。
+expected：rejected。local-state erasure。
+result：PASS
+
+N15
+fixture：shared mechanismが見えたのでlower pathsを同じ意味へ圧縮。
+expected：rejected。semantic compression。
+result：PASS
+
+N16
+fixture：既存categoryが異なるためidentity testを禁止。
+expected：rejected。category prejudice。
+result：PASS
+
+N17
+fixture：同じcategoryだからR15-Bは使えない。
+expected：rejected。cross-categoryはexclusive prerequisiteでない。
+result：PASS
+
+N18
+fixture：観察した三例から『作品中すべて同一機構』を断定。
+expected：rejected。0-16なしのoverquantification。
+result：PASS
+
+N19
+fixture：一度nonidentityと閉じたが慎重さのため毎回再開。
+expected：rejected。abstract restart。
+result：PASS
+
+N20
+fixture：R15-B H形成後、automatic R15-A / 0-5 / R15-C / R17を全部起動。
+expected：rejected。automatic fanout。
+result：PASS
+
+Boundary fixtures B01-B20
+
+B01
+fixture：三quotationの変形方向そのものを比較する。
+expected：owner R5-E。higher residual identityが別途materialならR15-B。
+result：PASS
+
+B02
+fixture：R5-Eでlocal cross-pattern確定後、そのpatternを超えてsame mechanism residualが残る。
+expected：R5-E→input、R15-B separate positive。
+result：PASS
+
+B03
+fixture：形成済みH3のgeneral explanatory strengthを独立事実・no-H baseline等で評価する。
+expected：owner R15-A。R15-B formationとは非同一。
+result：PASS
+
+B04
+fixture：R15-B内部でH1/H2/H3のrelation typeを選ぶだけ。
+expected：R15-B embedded comparison。0-5 automatic no。
+result：PASS
+
+B05
+fixture：H1とH2を最終結論の確度を下げる競合として使う。
+expected：0-5 separately needed。
+result：PASS
+
+B06
+fixture：R15-B resultを踏まえfinal certaintyを確定／保留する。
+expected：owner 0-4。
+result：PASS
+
+B07
+fixture：residualからlocal questionを一つ形成して局所確認する。
+expected：0-13。R15-C no-fire。
+result：PASS
+
+B08
+fixture：複数残差と複数確認結果を一つの研究問いへ統合し履歴管理する。
+expected：R15-C。
+result：PASS
+
+B09
+fixture：lower meaning pathが実際に二経路あるかを確認する。
+expected：owner R10。R15-Bは既存pathを保持。
+result：PASS
+
+B10
+fixture：H1/H2の競合・保留というstate-axis relationを明示する。
+expected：R3 separately if material。
+result：PASS
+
+B11
+fixture：H3がconfirmed factかinferenceかexternal researchかを分離する。
+expected：0-7。
+result：PASS
+
+B12
+fixture：外部理論Tを本文へ適用すべきか比較する。
+expected：R11。R15-B same mechanismとは非同一。
+result：PASS
+
+B13
+fixture：要素Xを除去してresidual relationが消えるか反事実検査。
+expected：R14。R15-B own comparisonとは非同一。
+result：PASS
+
+B14
+fixture：R15-Bが生成したfuture predictionの本文上のanticipation dynamicsを読む。
+expected：必要ならR9。generationだけではR9 automatic no。
+result：PASS
+
+B15
+fixture：R15-B resultを次回比較に必要な形で保存する。
+expected：current needがあればR17。automatic no。
+result：PASS
+
+B16
+fixture：『全章で同じmechanism』『例外なし』を検証する。
+expected：0-16。observed-set R15-Bだけで完了しない。
+result：PASS
+
+B17
+fixture：どの三資料を同じcurrent comparison setにするか曖昧。
+expected：0-1 fixation prerequisiteになりうる。
+result：PASS
+
+B18
+fixture：必要なlocal sourceの一つへaccess不能でidentity discriminationが成立しない。
+expected：0-6。R15-B dependent scope stop。
+result：PASS
+
+B19
+fixture：binding textへ戻ればH3 predictionを識別できるが未確認。
+expected：current Jに必要なら0-18 candidate。
+result：PASS
+
+B20
+fixture：same condition反対命題が出てR15-B関係以前にstate relationの識別が必要。
+expected：R3 / local owner first as needed。R15-B automatic continuationなし。
+result：PASS
+
+Architecture fixtures A01-A20
+
+A01
+fixture：direct full条件が着手前にすべて具体化。
+expected：candidate phaseなしでfull PASS。
+result：PASS
+
+A02
+fixture：materialityだけ不明、bounded testで判別可能。
+expected：candidate PASS。
+result：PASS
+
+A03
+fixture：candidateでnonmaterial判明。
+expected：candidate-only stop PASS。
+result：PASS
+
+A04
+fixture：candidateでmaterial判明。
+expected：candidate→full update PASS。
+result：PASS
+
+A05
+fixture：candidateで資料不足判明、追加なし。
+expected：unresolved stop PASS。
+result：PASS
+
+A06
+fixture：same-category routeとcross-category routeを同一entryで捕捉。
+expected：one-entry preservation PASS。
+result：PASS
+
+A07
+fixture：residual extractionとidentity formationを別mandatory rowにしない。
+expected：one-entry PASS。
+result：PASS
+
+A08
+fixture：H1/H2比較だけでcurrent J完成。
+expected：partial-route completion PASS。
+result：PASS
+
+A09
+fixture：H3まで必要なcaseだけH3へ進む。
+expected：no mandatory all-H scan PASS。
+result：PASS
+
+A10
+fixture：prediction生成後、verification不要。
+expected：bounded stop PASS。
+result：PASS
+
+A11
+fixture：prediction verification必要、別ownerへhandoff。
+expected：handoff + R15-B stop PASS。
+result：PASS
+
+A12
+fixture：higher integration成立後もlocal explanationsを保存。
+expected：local-preservation PASS。
+result：PASS
+
+A13
+fixture：higher shared mechanism成立後もlower meaningsを別々に保存。
+expected：lower-path non-erasure PASS。
+result：PASS
+
+A14
+fixture：existing categoryをvetoにもevidenceにも自動変換しない。
+expected：category neutrality PASS。
+result：PASS
+
+A15
+fixture：R15-A / 0-5 / R15-C / R17 automatic fanoutなし。
+expected：dispatch containment PASS。
+result：PASS
+
+A16
+fixture：observed recurrenceをuniversal claimへしない。
+expected：0-16 boundary PASS。
+result：PASS
+
+A17
+fixture：candidate/full actual startだけ0-17登録、sign observationだけは登録しない。
+expected：registration lifecycle PASS。
+result：PASS
+
+A18
+fixture：registered R15-BをR20-Bからexplicit solid auditへ配送。
+expected：audit routing PASS。
+result：PASS
+
+A19
+fixture：candidate-onlyならcandidate-used範囲だけsolid audit。
+expected：candidate audit scope PASS。
+result：PASS
+
+A20
+fixture：new independent residualが後日追加された場合のみrestartし、abstract possibilityではrestartしない。
+expected：stop/restart PASS。
+result：PASS
+
+
+fixture result
+
+Positive：20 / 20 PASS。
+Negative：20 / 20 PASS。
+Boundary：20 / 20 PASS。
+Architecture：20 / 20 PASS。
+
+total：
+80 / 80 PASS。
+
+
+fixture interpretation
+
+成立：
+
+1.
+R15-B entry v0.1は、
+local explanationを消さずにresidualを分離し、higher-order identity / mechanismを検査するruntime差を保持できた。
+
+2.
+residual recurrence
+≠
+mere similarity
+≠
+identity result
+をentry-level artificial testで保持。
+
+3.
+same-category route / cross-category routeを一entry内で保持可能。
+cross-categoryは重要routeだがexclusive prerequisiteではない。
+
+4.
+H1/H2/H3 embedded comparisonを、mandatory three-way checklistにもautomatic 0-5 duplicateにもせず保持可能。
+
+5.
+H3 unification / auxiliary reduction / prediction generationをevidence-bearing discriminationとして保持しつつ、truth / confirmation / prediction verificationへ自動昇格しない。
+
+6.
+upper integration
+≠
+lower local explanation erasure。
+upper shared mechanism
+≠
+lower same meaning。
+
+7.
+direct full / candidate / candidate→full / candidate-only / unresolved pathをsame entryで保持。
+formal I/II schema不要。
+
+8.
+R5-E / R15-A / 0-5 / 0-4 / R15-C / 0-13 / R10 / R3 / 0-7 / R11 / R14 / R9 / R17 / 0-16 / 0-1 / 0-6 / 0-18 boundaryをtested pathsで保持。
+
+9.
+必要識別が得られた時点でpartial completion可能。
+all categories / all residuals / all hypotheses / all predictions scan不要。
+
+10.
+registered R15-B → R15-B solid audit。
+candidate-onlyはcandidate-used scopeのみ監査。
+
+
+成立していないもの
+
+- R15-B natural Project execution。
+- natural literary / textual execution。
+- natural candidate inspection。
+- natural direct full start。
+- natural candidate→full transition。
+- natural 0-17 registration。
+- natural R15-B solid audit execution。
+- protocol-wide Coverage adequacy。
+- unseen route guarantee。
+- one operation = one row一般則。
+- formal external-judgment / candidate-inspection二型の仕様化。
+- new schema columns。
+
+
+Coverage state update
+
+R15-B：
+
+entry：
+v0.1。
+
+standalone Coverage target：
+positive維持。
+
+working identity：
+
+residual-reintegration /
+cross-category identity-mechanism hypothesis
+formation and discrimination action。
+
+working target count：
+one維持。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+dedicated-entry gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+mixed-path necessity：
+limited artificial positive。
+
+local explanation / residual noncollapse：
+limited artificial positive。
+
+residual recurrence / mere similarity / identity noncollapse：
+limited artificial positive。
+
+same-category / cross-category route preservation：
+limited artificial positive。
+
+H1/H2/H3 embedded comparison containment：
+limited artificial positive。
+
+prediction generation / verification noncollapse：
+limited artificial positive。
+
+upper integration / lower-path non-erasure：
+limited artificial positive。
+
+R5-E boundary：
+entry-level limited artificial positive維持。
+
+R15-A boundary：
+limited artificial positive at tested paths維持・追加support。
+
+0-5 boundary：
+limited artificial positive at tested paths。
+
+R15-C boundary：
+limited artificial positive at tested paths。
+
+0-16 quantified-scope boundary：
+limited artificial positive at tested paths。
+
+R15-B solid audit：
+positive。
+
+registered R15-B
+→ R15-B solid audit。
+
+natural R15-B execution：
+unconfirmed。
+
+R15-B protocol-wide adequacy：
+unconfirmed。
+
+
+R0 distributed adequacy update
+
+R0 top-down / distributed Coverage状態は、
+R15-B dedicated-entry gapについてcurrent tested paths上limited closureへ更新。
+
+ただし：
+
+- R15-B natural execution unconfirmed。
+- R15-C以降のcurrent-standard top-down reconciliation継続中。
+- R16 onward current-standard top-down scan未完了。
+- protocol-wide adequacyは未確定。
+
+したがって：
+R0 protocol-wide adequacy
+=
+unconfirmed維持。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+residual列なし。
+local-explanation列なし。
+category列なし。
+identity列なし。
+mechanism列なし。
+H1/H2/H3列なし。
+prediction列なし。
+route-mode列なし。
+owner列なし。
+
+residual extraction separate mandatory rowなし。
+identity-hypothesis separate mandatory rowなし。
+H1/H2/H3 separate mandatory rowsなし。
+lower-path preservation separate mandatory rowなし。
+
+similarity → identityなし。
+repetition → same mechanismなし。
+cross-category → automatic identityなし。
+existing category → vetoなし。
+H3 unification → truthなし。
+auxiliary reduction → confirmationなし。
+prediction generated → verifiedなし。
+R15-B → automatic R15-Aなし。
+R15-B → automatic 0-5なし。
+R15-B → automatic R15-Cなし。
+R15-B → automatic R17なし。
+R5-E → automatic R15-Bなし。
+R10 → automatic R15-Bなし。
+local R15-B → universal claimなし。
+
+formal I/II分類なし。
+one operation = one row一般化なし。
+Coverage Map正式Schema化なし。
+automatic natural positiveなし。
+
+
+changelog
+
+変更前：
+
+checkpoint_106：
+R15-B top-down Coverage reconciliation complete。
+standalone target positive。
+working target count one。
+solid audit positive。
+dedicated full entry absent。
+Coverage gap positive。
+next = R15-B dedicated-entry repair。
+
+→ 指摘・テスト：
+
+R15-B full normative text。
+0-13 necessity lifecycle。
+0-14 stop / restart。
+0-17 registration。
+R20-B routing。
+R5-E / R15-B boundary。
+R15-A / R15-B boundary。
+0-5 / 0-4 / R15-C / R10 / R3 / 0-7 / R11 / R14 / R9 / R17 / 0-16 / 0-1 / 0-6 / 0-18 boundary。
+80 artificial fixtures。
+
+→ 再照合：
+
+R15-Bはlocal explanationを消さず、local explanation後に残るsame-type residualをhigher-orderに再統合するowner。
+residual recurrenceはcandidate signであってidentity resultではない。
+mere similarityからidentityへ飛躍しない。
+existing categoryはidentity-test vetoではない。
+same-categoryにもcross-categoryにも適用可能。
+H1/H2/H3 comparisonはmodule-specific embedded discriminationでありmandatory checklist / automatic 0-5 duplicateではない。
+H3 unification / auxiliary reduction / prediction generationはtruth / verificationではない。
+upper integrationはlower local results / multiple meaning pathsをeraseしない。
+direct / candidate mixed pathをone entryで保持可能。
+
+→ 採用：
+
+R15-B entry v0.1。
+Reference Gate PASS / used。
+80 / 80 fixtures PASS。
+entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+dedicated-entry gap tested-path repair limited closure。
+one-entry architecture limited artificial positive。
+mixed-path necessity limited artificial positive。
+local/residual noncollapse limited artificial positive。
+residual/similarity/identity noncollapse limited artificial positive。
+prediction generation/verification noncollapse limited artificial positive。
+lower-path non-erasure limited artificial positive。
+
+→ 棄却：
+
+similarity automatic trigger。
+identity result preemption。
+local explanation erasure。
+category veto / category automatic identity。
+H1/H2/H3 mandatory rows。
+automatic 0-5 duplicate。
+H3 unification = truth。
+auxiliary reduction = confirmation。
+prediction generated = verified。
+automatic R15-A / R15-C / R17 / 0-16 fanout。
+formal I/II。
+new schema columns。
+natural positive化。
+protocol-wide adequacy確定。
+
+→ 保留：
+
+natural R15-B execution。
+natural literary execution。
+natural candidate/direct paths。
+natural registration / solid audit chain。
+protocol-wide adequacy。
+unseen routes guarantee。
+
+→ 更新後：
+
+R15-B dedicated-entry repair sequence current tested-path scopeでlimited closure。
+
+
+next target state
+
+規範順の次target：
+R15-C
+能動的探究――問いの履歴・統合と研究命題。
+
+R15-Cには既存full 6欄entry v0.1および複数のlimited artificial validationが存在するが、current-standard top-down sequence上、checkpoint_36以降のCoverage target / target count / existing entry adequacy / current boundary状態を上から再統合するreconciliationはまだ未実施。
+
+次work unit：
+R15-C current-standard top-down Coverage reconciliation。
+
+このreconciliationでは新field4 / field6を作らないためReference Gateはprecommitしない。
+既存entryを書き換える必要性が露出した場合のみ、そのrepair工程でReference Gateを起動する。
+
+candidate next stepはこのreconciliation一件。
+複数候補からの0-13次手選択はno-fire。
+
+
+validation requirements
+
+header：
+Trigger_Index_seed_checkpoint_107。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_106.txt。
+
+Reference Gate：
+PASS / used。
+
+R15-B entry v0.1：
+present。
+
+fixture total：
+80。
+
+fixture result：
+80 / 80 PASS。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+dedicated gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+local/residual noncollapse：
+limited artificial positive。
+
+residual/similarity/identity noncollapse：
+limited artificial positive。
+
+prediction generation/verification noncollapse：
+limited artificial positive。
+
+lower-path preservation：
+limited artificial positive。
+
+natural R15-B：
+unconfirmed。
+
+next：
+R15-C current-standard top-down Coverage reconciliation。
+
+STATUS: CHECKPOINT_READY

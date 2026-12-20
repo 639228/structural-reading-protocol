@@ -1,0 +1,344 @@
+Trigger_Index_seed_checkpoint_15
+
+基準状態
+checkpoint_01〜14の既採否を維持する。
+規範仕様は構造的読解プロトコル v8.3.18。
+現6欄Schemaは変更しない。
+Trigger IndexとCoverage Mapは分離する。
+
+0-13 問い更新：
+entry v0.2を維持する。
+v8.3.18で明示確認した局所的問い変化patternに対してlimited artificial adequacy positive。
+自然Project実行・自然対象実行での再現はcheckpoint_14時点で未確認。
+
+今回の対象
+checkpoint_14の次工程として、
+このProject開発履歴に
+Q1 → 実際の新証拠・新残差E → Q2
+として再同定できる
+0-13 問い更新の自然Project実行positive
+が存在するかをRegression監査する。
+
+証拠規律
+checkpoint_08のRegression Fixture provenanceを維持する。
+
+区別する：
+人工fixture。
+Project開発上の自然実行。
+対象本文・評価対象その他の自然実行。
+説明記述・事後再構成。
+
+結論更新。
+設計語彙の言い換え。
+次工程選択。
+別問い形成。
+R15-C所管の問い履歴・統合。
+を、
+0-13 問い更新natural positiveへ自動変換しない。
+
+Reference Gate
+今回、0-13 問い更新entryの必要性境界・停止条件は変更しない。
+checkpoint_13でReference Gateを通過した境界を維持する。
+したがって新規Reference Gateは起動しない。
+
+自然Regression候補監査
+
+RF-NAT-QUPD-C1
+checkpoint_09→10 operation identity
+
+保存履歴：
+
+checkpoint_10のchangelogは変更前を、
+「operation identityの認定方法が未確定」
+として保存している。
+
+その後、
+
+限定falsification：
+R5-A / R11 / R15-Cで複数経路の一行統合に成功。
+同一operation複数row必須反例は未発見。
+
+外在化候補：
+working principle昇格支持。
+identity事前確定不要という候補。
+条文見出しを初期集合にしているとの指摘。
+
+自席再照合：
+0-13は同一見出し内部に複数独立実操作を持つ。
+R5はA〜Eを別発火条件・別操作として保存する。
+R8 / R13は非同一視される。
+
+を経て、
+
+checkpoint_10は現在の未確定を、
+「operation identityをゼロから定義すること」
+より弱い
+「明示規範境界だけでは決まらない曖昧ケースで、どの粒度まで同一実行対象とみなせるか」
+へ狭めた。
+
+Q1/E/Q2様式としては再同定可能：
+
+Q1：
+operation identityの認定方法をどう扱うか。
+完全なoperation identity定義がrow-unit作業に必要か。
+
+E：
+限定falsification結果
+＋外在化候補
+＋v8.3.18再照合による明示規範境界。
+
+Q2：
+完全定義一般ではなく、
+明示規範境界だけでは決まらない曖昧ケースで、
+どの粒度まで同一実行対象とみなせるか。
+
+問い構造上は、
+前提・射程の更新として
+0-13 問い更新 v0.2と整合する。
+
+しかし0-13 natural positiveとしては採用しない。
+
+理由：
+このoperation identity未解決はcheckpointをまたいで明示的に後続管理され、
+複数の確認済み発見・差分
+（R5-A / R11 / R15-C falsification、
+0-13、
+R5、
+R8 / R13）
+を一つの問いへ統合している。
+
+v8.3.18のR15-Cは、
+問い自体を後続へ履歴として管理する必要、
+複数の確認済み発見・差分・残差を一つの問いへ統合する必要
+がある場合を自身の発火条件としている。
+
+したがって、
+この履歴は
+「0-13局所問い更新の自然positive」
+として純粋ではない。
+
+判定：
+Q1→E→Q2 history = positive。
+0-13問い更新natural Project positive = inadmissible / R15-C confounded。
+R15-Cが実際に正規起動・登録されたことまで証明したとはしない。
+
+RF-NAT-QUPD-C2
+checkpoint_01 R6
+
+保存履歴：
+
+変更前：
+R6全体をIと判定。
+
+外在化指摘・再検査：
+「独立した複数箇所」をすでに観察している場合と、
+第二例をこれから本文横断で確認する場合を分離。
+
+更新後：
+B既観察＝I。
+第二独立例の必要な横断確認＝II。
+R6＝経路別I / II。
+モジュール単位一括Iを撤回。
+
+これは明確な判断・分類更新である。
+
+しかし保存checkpoint上、
+当時実際に使用中だった問いQ1と、
+更新後に使用された問いQ2
+が独立した問い状態として保存されていない。
+
+「R6はIか」
+→
+「R6の各経路はI/IIのどちらか」
+と事後的に再構成することは可能だが、
+それは説明的再構成である。
+
+checkpoint_08の証拠規律に従い、
+結論更新から実行された問い更新を遡及生成しない。
+
+判定：
+natural Project judgment update = positive。
+0-13問い更新natural positive = unconfirmed。
+
+RF-NAT-QUPD-C3
+checkpoint_10→11 Coverage Map
+
+checkpoint_10は次工程として、
+Coverage Map側で
+「規範上必要な操作／入口→実行可能entry」の被覆単位が、
+既存seedだけでどこまで明示できるか
+を限定監査するとした。
+
+checkpoint_11では、
+Coverage target working principleを採用し、
+さらに
+target identification
+と
+coverage adequacy
+を分離した。
+
+これは探究の進展である。
+
+しかし、
+「被覆単位は何か」
+という問いがQ2へ更新されたのか、
+その問いが一旦回答され、
+別の下流問題として
+「adequacyはどう判定するか」
+が形成されたのか
+を、
+現在checkpointだけから一意に識別できない。
+
+さらにcheckpoint_11は、
+0-13四操作、
+0-13汎用必要性境界、
+R6/R19 I/II等、
+複数確認済み差を統合しているため、
+R15-C interactionも除外できない。
+
+判定：
+0-13問い更新natural positiveとしては不採用。
+問い更新／別問い形成／R15-C統合の区別が現在資料だけでは十分でない。
+
+自然Regression結果
+
+現在のcanonical checkpoint_01〜14を監査した範囲では、
+0-13 問い更新 v0.2について
+admissibleな自然Project positiveは確認できなかった。
+
+これは
+「Project内で0-13問い更新が一度も起きていない」
+という不存在命題ではない。
+
+現在保存資料から、
+0-13局所問い更新として
+Q1 → E → Q2
+を、
+R15-C統合・結論更新・別問い形成・事後再構成から分離して
+十分に再同定できるpositiveがない、
+という証拠状態である。
+
+自然negativeとして成立したこと
+
+1.
+Q1→E→Q2の形が見えることだけでは、
+0-13 natural positiveにならない。
+
+2.
+問いがcheckpointをまたいで後続管理され、
+複数確認済み発見を一つの問いへ統合している場合、
+R15-C境界を再確認する必要がある。
+
+3.
+判断・結論が更新されたことだけから、
+その背後で問い更新操作が実行されたことを遡及構成しない。
+
+4.
+広い問いが回答されて別の下流問いが生じた可能性と、
+同じ問い自体が更新された場合を区別する。
+現在資料で識別不能ならnatural positiveへ数えない。
+
+5.
+自然positive不在は、
+checkpoint_14のlimited artificial adequacy positiveへの反証ではない。
+人工fixtureと自然実行の証拠由来を分離したまま維持する。
+
+0-13 / R15-C境界への追加Regression
+今回のoperation identity候補は、
+checkpoint_13で人工的に置いた
+「Q1→E→Q2を後続へ継続的に履歴管理し、
+複数の確認済み発見を一つの問いへ統合するならR15-C」
+という境界が、
+Project自然履歴上でも実際にnatural positive候補を除外する識別力を持つことを示した。
+
+したがって、
+0-13 / R15-C境界について
+natural Project boundary regression 1件
+を追加できる。
+
+ただし、
+R15-Cの正規起動・0-17登録実行まで証明しない。
+確認できるのは、
+0-13 natural positiveとして数えるにはR15-C confoundが実在することまで。
+
+Coverage adequacyへの含意
+0-13 問い更新targetの状態：
+
+entry existence：
+人工fixtureでpositive。
+
+limited artificial adequacy：
+v8.3.18明示patternについてpositive。
+
+natural Project positive：
+未確認。
+
+natural boundary regression：
+0-13 / R15-C区別についてpositive 1件。
+
+この状態を、
+一つのformal Coverage completeness段階へまだ圧縮しない。
+Coverage Map正式列も追加しない。
+
+Schema / formalization
+6欄Schema変更なし。
+0-13 問い更新 entry v0.2変更なし。
+新列追加なし。
+I/II formalizationなし。
+Coverage Map正式列化なし。
+全モジュール一般化なし。
+
+changelog
+
+変更前：
+0-13 問い更新 entry v0.2。
+明示patternに対するlimited artificial adequacy positive。
+自然Project / 自然対象Regression未確認。
+次工程はProject履歴から自然Q1→E→Q2を探す。
+
+→ 自然履歴監査：
+operation identity更新、
+R6分類更新、
+Coverage Map被覆単位進展
+を候補として再検査。
+
+→ 再照合：
+operation identity候補はQ1→E→Q2として再同定できるが、
+checkpoint間の問い履歴管理＋複数確認済み発見の統合があり、
+R15-C confoundを持つ。
+R6は結論更新は明示されるがQ1/Q2実行状態が保存されていない。
+Coverage Mapは問い更新か別問い形成かを一意に識別できず、複数発見統合も含む。
+
+→ 採用：
+0-13 / R15-C boundaryのnatural Project regression 1件。
+自然Regressionのfailure distinction：
+Q-history visible ≠ 0-13 local question-update positive。
+judgment update ≠ question update。
+downstream new question ≠ updated same question。
+
+→ 棄却：
+operation identity履歴を0-13自然positiveへ数えること。
+R6結論更新からQ1/Q2を事後生成すること。
+Coverage Map進展を曖昧なまま0-13問い更新へ数えること。
+
+→ 保留：
+0-13 問い更新のadmissible自然Project positive。
+自然対象positive。
+R18 interaction。
+protocol-wide完全Coverage保証。
+Coverage Map正式Schema。
+全モジュール横展開。
+
+次工程
+0-13問い更新の自然positiveを得るために、
+人工的に問い更新を発生させるfixtureを追加しない。
+
+既存資料だけで次に識別的なのは、
+checkpoint_14から残るR18 interactionを限定監査し、
+0-13問い更新／R15-C問い履歴管理／R18状態更新が
+同じQ1→E→Q2表面形を共有しても、
+どの実行対象へDispatchすべきかを区別できるか確認すること。
+
+必要性境界・停止条件を新規作成／変更する場合はReference Gateを通す。
+
+STATUS: CHECKPOINT_READY

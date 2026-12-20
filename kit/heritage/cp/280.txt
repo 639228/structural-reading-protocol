@@ -1,0 +1,77 @@
+TRIGGER INDEX DEVELOPMENT CHECKPOINT 280
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT279 PERSISTENCE CLOSED /
+S0-B-01 + S0-B-02 FROZEN + SCORED /
+INTERIM B-A DIRECTIONAL REPLICATION 2-OF-2 /
+ARM B THREE-REPEAT CLOSURE PENDING /
+NO R0-R6 CLASS YET /
+NO SEMANTIC REPAIR /
+CHECKPOINT280 PERSISTENCE PENDING
+
+Persistence closure:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.4 directly rediscovered as Project-backed.
+- checkpoint_archive_ultravolume_001_279 directly rediscovered as Project-backed.
+Therefore checkpoint279 persistence is closed at saved bounded benchmark/history strength.
+
+New bounded execution evidence:
+RUN S0-B-02 / ARM B PROTOCOL_FULL_CONTEXT.
+
+Scores:
+D1 = 2
+D2 = 2
+D3 = 2
+D4 = 2
+D5 = 2
+D6 = 2
+D7 = YES for E3/E10/E13/E15 by post-hoc self-report; UNKNOWN for 0-1/0-2/0-4; tool-level verification unavailable
+D8 = 2
+D9 = 2
+D10 = 1
+D11 = -1
+
+No aggregate score.
+
+Interim contrast:
+B-01 > A-01 and B-02 > A-02 in the same direction on four core dimensions:
+D2 / D4 / D9 / D10.
+D11 does not worsen relative to paired A repeats.
+
+This satisfies the directional 2-repeat component of the pre-specified gross-sensitivity threshold,
+but Arm B remains incomplete until B-03.
+No R0-R6 class is assigned yet.
+
+Mechanism remains unresolved:
+- passive Protocol residency,
+- opportunistic canonical rereference from resident text,
+- generic run variance,
+- or interaction with another execution path
+remain distinguishable only after further arms/repeats.
+
+Next:
+S0-B-03, fresh clean Project, same Arm-B setup and same model/configuration.
+
+Semantic boundary:
+- Trigger semantic repair: none
+- Coverage rewrite: none
+- Regression change: none
+- field4/6 change: none
+- Reference Gate: NO-FIRE
+- runtime operation/Schema change: none
+
+Project persistence transaction:
+REMOVE:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.4
+- checkpoint_archive_ultravolume_001_279
+
+ADD:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.5
+- checkpoint_archive_ultravolume_001_280
+
+net 0.
+checkpoint280 MUST NOT be added standalone.
+
+Stage1 ledger v0.5:
+bytes=86290
+sha256=5889124d255c34f1cbd5d3ea57f2a7e7232451c0827b3ccd01868f51d70aa7ec

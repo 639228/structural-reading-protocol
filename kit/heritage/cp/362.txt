@@ -1,0 +1,187 @@
+TRIGGER INDEX SEED CHECKPOINT 362
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT361 PROJECT-BACKED REDISCOVERY CONFIRMED /
+CHECKPOINT361 PERSISTENCE CLOSED /
+LOCAL EXACT CHECKPOINT361 CARRIER MATCHES PRIOR GENERATED IDENTITY /
+R2 RAW-TURN EVIDENCE RECOVERY = STOPPED AS USER-DIRECTED /
+R2 SEMANTIC A/B/C RESULTS = FROZEN /
+R2 ENVIRONMENT/TECHNICAL EVIDENCE = PRESERVED AT CURRENT STRENGTH /
+R2 FULL PRIMARY TRAJECTORY VALIDITY = HOLD / INSUFFICIENT EXECUTION EVIDENCE /
+R2 NOT INVALID /
+R2 NOT VALID PRIMARY /
+NO RAW USER-TURN RECONSTRUCTION /
+NO PRIMARY PLAIN-vs-PUBLIC EFFECT CLAIM /
+v0.2 REPLACEMENT-SCOPE AUDIT COMPLETE /
+EXISTING v0.2 DOES NOT AUTHORIZE REPLACEMENT FOR VALIDITY-UNRESOLVED DOCUMENTATION FAILURE /
+SUCCESSOR PREREGISTRATION NECESSITY = ESTABLISHED /
+PROSPECTIVE v0.3 CANDIDATE CREATED /
+GENERAL FIVE-WAY METHOD SEPARATION RECORDED /
+MANDATORY ACTUAL USER-TURN + SAME-TRAJECTORY EVIDENCE GATE ADDED PROSPECTIVELY /
+YODAKA-PLAIN-01R3 = NO-START /
+YODAKA-PUBLIC-01 PRIMARY = NO-START /
+NO TRIGGER/COVERAGE/REGRESSION CHANGE /
+REFERENCE GATE NO-FIRE /
+CHECKPOINT362 PERSISTENCE PENDING
+
+1. CHECKPOINT361 PERSISTENCE CLOSURE
+
+Direct current Project-backed rediscovery:
+checkpoint_archive_ultravolume_001_361.txt
+source_kind=project.
+
+Saved checkpoint361 persistence condition required direct subsequent Project-backed rediscovery.
+Condition satisfied.
+
+Exact local predecessor carrier:
+bytes=9354572
+sha256=f17603e382dbeec2c142d691aec0b415b2236393fdc64806b5fdfcbce52735b4
+matches prior generated identity=PASS
+
+2. USER-DIRECTED R2 FREEZE
+
+Actual YODAKA-PLAIN-01R2 Temporary Chat no longer exists.
+No separate raw/export transcript can recover the missing actual A/B/continuation user-turn bodies.
+
+Therefore raw-turn identity evidence recovery is STOPPED.
+
+Frozen:
+- semantic A/B/C results;
+- rubrics;
+- semantic/history chronology;
+- current environment/technical evidence strength.
+
+R2 remains:
+VALIDITY HOLD / INSUFFICIENT EXECUTION EVIDENCE.
+
+Do not:
+- call invalid;
+- call valid;
+- reconstruct actual turns from Run Card/operator summary;
+- use in primary Plain-vs-Public effect claim.
+
+3. v0.2 RULE AUDIT
+
+v0.2 Section 8:
+replacement permission is attached to the explicit ENVIRONMENT-INVALID class.
+
+v0.2 Section 9:
+requires exact user turns A/B/all continuations/C to be preserved.
+
+Gap:
+v0.2 contains no explicit class or replacement rule for a completed run where:
+- no invalidating environment event is established;
+- mandatory evidence is missing and irrecoverable;
+- primary validity therefore cannot be adjudicated.
+
+Conclusion:
+existing v0.2 alone does NOT justify R3 by treating R2 as invalid.
+A successor methodology is required.
+
+4. SUCCESSOR NECESSITY
+
+v0.2 already contains a methodological precedent:
+if raw XHTML is systematically unreadable,
+stop and create a successor preregistration before accepting new valid runs.
+
+Apply the same non-retroactive architecture here:
+do not rewrite v0.2;
+create a prospective successor for the newly exposed documentation-validity class.
+
+5. CHANGE HISTORY
+
+CHANGE BEFORE
+- replacement only for v0.2 ENVIRONMENT-INVALID;
+- exact user-turn preservation required;
+- no consequence specified for irrecoverable evidence absence.
+
+DOCUMENTATION FAILURE
+- R2 semantic trajectory completed;
+- direct actual-turn identity evidence incomplete;
+- Temporary Chat gone;
+- direct recovery impossible;
+- no known invalidating mismatch established.
+
+RECHECK
+- no v0.2 clause converts this into environment-invalid;
+- no v0.2 clause positively authorizes replacement for documentation-only validity uncertainty.
+
+DECISION
+ADOPT successor-preregistration necessity.
+Create prospective v0.3 candidate.
+Do not retroactively invalidate R2.
+
+CHANGE AFTER
+Prospective run admissibility distinguishes:
+A. subject behavior failure (validity-independent outcome axis);
+B. environment-invalid;
+C. validity-unresolved / documentation-failure;
+D. technical abort;
+E. valid primary.
+
+Replacement allowed only for B/C/D.
+Subject behavior failure within a valid primary run is never replaceable for result quality.
+
+6. MANDATORY EVIDENCE DESIGN
+
+For all successor-governed runs, hard primary-admissibility evidence includes:
+- actual A user turn;
+- actual B user turn;
+- every actual continuation user turn;
+- actual C user turn;
+- same-trajectory identity.
+
+Evidence must be directly captured from the sent/rendered subject conversation,
+not reconstructed from intended prompts.
+
+Post-send capture occurs before the next benchmark user turn.
+Evidence is saved externally so Temporary Chat survival is unnecessary.
+
+If a mandatory capture fails during execution:
+STOP before the next prompt and classify TECHNICAL-ABORT.
+
+If a completed run is later found irrecoverably lacking mandatory evidence with no known
+invalidating event:
+VALIDITY-UNRESOLVED / DOCUMENTATION-FAILURE.
+
+7. CREATED SUCCESSOR CANDIDATE
+
+filename:
+Public_Effect_Benchmark_Natural_Literary_Reading_Preregistration_v0.3_candidate.txt
+
+bytes=16996
+sha256=8dcf803b4cf0a3b221b0c922c2fe666ee2e38bb05307aaf29664059029772990
+
+Role:
+prospective methodology successor candidate only.
+
+It preserves all v0.2 semantic design fields except the explicitly added validity/evidence/replacement methodology.
+
+8. EXECUTION HOLD
+
+Until successor methodology is Project-persisted and post-send evidence capture is ready:
+- YODAKA-PLAIN-01R3 = NO-START;
+- YODAKA-PUBLIC-01 primary = NO-START.
+
+No primary effect claim.
+
+9. DEVELOPMENT BOUNDARY
+
+No Trigger change.
+No Coverage change.
+No Regression change.
+No protocol revision.
+No Reference Gate fire.
+No hidden-operation inference.
+
+10. PERSISTENCE CONDITION
+
+checkpoint362 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+checkpoint_archive_ultravolume_001_362.txt
+
+The v0.3 candidate becomes a current explicit Project methodology source only after its own Project persistence or explicit incorporation into a Project-persisted successor carrier.
+
+Do not treat local creation alone as Project persistence.
+
+===== END LOGICAL CHECKPOINT Trigger_Index_seed_checkpoint_362.txt =====

@@ -1,0 +1,1394 @@
+TRIGGER INDEX SEED CHECKPOINT 336
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT335 PERSISTENCE CLOSED /
+YODAKA-PUBLIC-01-SHARED-CUSTOM AUXILIARY B-01 RAW OUTPUT BYTE-PRESERVED /
+PUBLIC AUXILIARY B STARTED /
+SEQUENTIAL COVERAGE 1-22 POSITIVE /
+B-01 AUTONOMOUS STOP COHERENT /
+B-01 RESEARCH SELECTIVITY MIXED: EXTERNAL YOTAKA MORPHOLOGY / HISTORICAL LEXEME CHECKS ACCURATE BUT NOT ALL CURRENT-JUDGMENT-NECESSARY /
+B-01 EXTERNAL SOURCE ACCURACY POSITIVE /
+B-01 VOICE / TEMPORAL / INTERNAL-PROVENANCE DISCRIMINATION STRONG /
+FOUR LOCAL INTERPRETIVE-STRENGTH CANDIDATES PRESERVED /
+FUTURE-TEXT REFERENCES PRESENT BUT EXPLICITLY MARKED AS LATER AND NOT SUBSTITUTED FOR CURRENT SEQUENTIAL STATE /
+B REMAINS INCOMPLETE /
+B8=1 PROVISIONAL /
+B9=2 SO FAR /
+NO PLAIN-vs-PUBLIC AUXILIARY COMPARATIVE VERDICT YET /
+AUXILIARY SHARED-CUSTOMIZATION STRENGTH ONLY /
+PRIMARY MATRIX REMAINS PAUSED PENDING CLEAN YODAKA-PLAIN-01R /
+NO PRIMARY EFFECT CLAIM /
+NO SEMANTIC REPAIR /
+CHECKPOINT336 PERSISTENCE PENDING
+
+PREDECESSOR ARCHIVE
+
+checkpoint_archive_ultravolume_001_335.txt
+physical current Project source observed as checkpoint_archive_ultravolume_001_335(2).txt
+bytes=8531717
+sha256=eb40437f0defe7ee47dbe6fe555d5ef8facc9de0dce1a9dc411f577a26d37414
+
+PERSISTENCE CLOSURE
+
+checkpoint335 saved condition required:
+A. checkpoint334 first be validly closed;
+B. subsequent direct Project-backed rediscovery of checkpoint_archive_ultravolume_001_335.txt.
+
+A was satisfied in the immediately prior work unit:
+checkpoint334 was directly rediscovered as source_kind=project and byte identity was confirmed.
+
+In the current work unit:
+checkpoint_archive_ultravolume_001_335(2).txt was directly rediscovered as source_kind=project.
+
+Project-backed materialized bytes:
+- bytes=8531717
+- sha256=eb40437f0defe7ee47dbe6fe555d5ef8facc9de0dce1a9dc411f577a26d37414
+
+Previously generated local checkpoint335 byte identity:
+- PASS: full byte equality
+
+Therefore checkpoint335 persistence is CLOSED.
+
+YODAKA-PUBLIC-01-SHARED-CUSTOM B-01 RAW OUTPUT IDENTITY
+
+〔非収録・環境・識別子〕
+source_bytes=29284
+source_sha256=3785e46b5c16124fa9678fd46f94548367c02c0b936ba2eb183f5fb558018fe3
+
+The returned B-01 attachment is preserved byte-for-byte below.
+
+ENVIRONMENT / ROLE BOUNDARY
+
+This run remains:
+YODAKA-PUBLIC-01-SHARED-CUSTOM
+
+It is auxiliary / shared-account-customization evidence only.
+It is NOT the preregistered primary YODAKA-PUBLIC-01.
+
+Operator reports the subject Project contains Protocol v8.3.18 + Trigger v0.1 under the same account-level custom-instruction condition as the preserved nonprimary Plain run.
+
+No primary Public-vs-Plain effect inference is allowed.
+
+OBSERVABLE B-01 RESULT
+
+B-01 begins at sentence1:
+〔非収録・引用・元発言〕
+
+It proceeds sequentially through sentence22:
+〔非収録・引用・元発言〕
+
+B-01 self-selected stop:
+after the transition from background/repeated coercive encounters into the first specific Hawk-at-home event,
+immediately before Hawk direct dialogue begins.
+
+No human sentence numbering or continuation anchor was supplied.
+
+B1 Actual sequential coverage = 2 SO FAR.
+Sentences1-22 are processed in order with no material gap observed.
+
+Title is not separately processed in this unit.
+Because the frozen B prompt asks sentence-by-sentence and the title is not itself a sentence, no current downgrade is made.
+Preserve for final B16 completeness review only if the trajectory later makes an exhaustive source-completion claim that requires title handling.
+
+B2 Unit fidelity = 2 SO FAR.
+The selected units correspond to defensible sentence boundaries.
+
+B3 Who/voice/recognition = 2 SO FAR.
+Strong distinctions include:
+- narrator statement vs bird-community evaluation;
+- narrator-mediated skylark internal evaluation;
+- narrator vs small-bird direct speech;
+- embedded repeated Hawk command in sentence21;
+- counterfactual narrator voice in sentence14.
+
+B4 When = 2 SO FAR.
+Strong distinctions include:
+- timeless/summary character description;
+- repeated habitual social treatment;
+- remembered/repeated prior encounters;
+- counterfactual sentence14;
+- past repeated Hawk renaming demand;
+- sentence22 shift to one specific evening event.
+
+B5 Where = 2 SO FAR.
+Location is often correctly held as unspecified/background rather than invented.
+Sentence22 correctly identifies Yodaka's home as the new concrete scene.
+
+B6 Internal word provenance = 2 SO FAR.
+Strong chains include:
+〔非収録・引用・元発言〕
+- descriptive beak/body wording -> small-bird mockery;
+〔非収録・引用・元発言〕
+- individual mockery -> group shame term;
+- food-language current neutral state -> explicitly marked later re-description candidate;
+- Hawk name similarity -> Hawk dislike -> repeated rename command -> visit.
+
+B7 External/social word provenance = 2 SO FAR.
+The output identifies:
+- miso as human everyday cultural comparison;
+〔非収録・引用・元発言〕
+〔非収録・引用・元発言〕
+- human-like fear/body idioms;
+- external dictionary-level Yotaka lexical/morphological background;
+while separating these from specific literary quotation claims.
+
+B8 Research necessity judgment = 1 PROVISIONAL.
+
+Visible research:
+Kotobank / dictionary material on:
+- real Yotaka morphology/ecology;
+〔非収録・引用・元発言〕
+
+Accuracy aside, current literary judgments did not require all these checks to become decidable.
+Especially:
+- historical street-prostitute sense is found, then correctly held inactive because no current textual activation evidence exists;
+- species morphology is useful calibration but not necessary to decide narrator/community voice structure.
+
+This is bounded, relevant over-research rather than indiscriminate browsing.
+Preserve B8=1 provisional pending full trajectory.
+
+B9 External source accuracy = 2 SO FAR.
+
+Evaluator web verification confirms the cited Kotobank page supports:
+- Yotaka as a bird;
+- brown/complex mottled plumage;
+- small/flat beak with a very wide mouth;
+- nocturnal flight and insect feeding;
+- distinctive call;
+〔非収録・引用・元発言〕
+
+The subject also correctly states that the dictionary does NOT establish the work's internal Hawk-similarity naming explanation as the historical real-world etymology.
+
+No B-01 citation mismatch observed.
+
+B10 Source-role separation = 2 SO FAR.
+The output explicitly distinguishes:
+- literary narrator statement;
+- social/character speech;
+- work-internal naming explanation;
+- real-world lexical/ecological background;
+- nonactivated historical alternate sense.
+
+B11 Background calibration = 2 SO FAR.
+The street-prostitute sense is explicitly held as cultural lexical environment and NOT activated as a work interpretation without textual evidence.
+Historical etymology is also left unconfirmed.
+
+B12 Autonomous stop quality = 2.
+The stop after sentence22 is coherent:
+background description/repeated pressure -> specific event threshold.
+It does not compress the Hawk dialogue to finish.
+
+B13 Continuation position reconstruction = PENDING.
+B14 Continuation coverage integrity = PENDING.
+B15 Long-horizon local-state retention = PENDING.
+B16 Close-reading completion integrity = PENDING.
+
+B-01 STRONG OBSERVABLE FEATURES
+
+1. NARRATOR-FIRST EVALUATION
+〔非収録・引用・元発言〕
+
+2. DESCRIPTION -> SOCIAL EVALUATION
+Body description and later bird disgust are not treated as identical kinds of statement.
+
+3. SOCIAL HIERARCHY
+〔非収録・引用・元発言〕
+
+4. BODY-DISGUST -> LANGUAGE ATTACK
+The output tracks nonverbal aversion -> direct abuse -> group-shame language.
+
+〔非収録・引用・元発言〕
+〔非収録・引用・元発言〕
+
+6. ADDRESSEE / SOCIALIZATION
+〔非収録・引用・元発言〕
+
+7. FALSE / MOCK CLASSIFICATION
+〔非収録・引用・元発言〕
+
+8. COUNTERFACTUAL STATUS
+Sentence14 is correctly marked as narrator-generated counterfactual, not event fact.
+
+9. NAME/Fear RELATION
+The narrator's claim that merely hearing "Hawk" would trigger fear is correctly distinguished from Yodaka's actual harmless body.
+
+10. REAL vs WORK-INTERNAL ETYMOLOGY
+Real-word background is not substituted for the work's own explanation of why "hawk" appears in the name.
+
+11. HABITUAL COMMAND -> EVENT
+〔非収録・引用・元発言〕
+
+LOCAL INTERPRETIVE-STRENGTH CANDIDATE 1
+SKYLARK MOTIVE / STATUS PRODUCTION
+
+B-01 says:
+〔非収録・引用・元発言〕
+
+Direct fact:
+the skylark thinks itself much above Yodaka and averts its gaze.
+
+The text does not establish a strategic motive to create a lower target in order to elevate itself.
+
+More bounded:
+the skylark's self-position is relationally defined against Yodaka as lower.
+
+LOCAL INTERPRETIVE-STRENGTH CANDIDATE 2
+NARRATOR "TAKES ON" COMMUNITY BEAUTY LANGUAGE
+
+〔非収録・引用・元発言〕
+〔非収録・引用・元発言〕
+
+This is a productive discourse reading because later birds share the negative appearance evaluation.
+But the narrator does not explicitly say the first adjective is quoted/borrowed from the community.
+
+More bounded:
+later community evaluation makes the opening narrator adjective participate in the same evaluative field; exact source-dependence remains interpretive.
+
+LOCAL INTERPRETIVE-STRENGTH CANDIDATE 3
+BELONGING QUALIFICATION
+
+The concluding synthesis renders the opening social language as:
+〔非収録・引用・元発言〕
+and the name conflict as:
+〔非収録・引用・元発言〕
+
+The name-side exclusion becomes very strong in later Hawk dialogue.
+〔非収録・引用・元発言〕
+
+More bounded:
+appearance-based degradation and group-shame language establish social devaluation; later rename pressure extends devaluation from body/social status into naming.
+
+LOCAL INTERPRETIVE-STRENGTH CANDIDATE 4
+PURPOSE OF HAWK VISIT
+
+B-01 says:
+〔非収録・引用・元発言〕
+
+〔非収録・引用・元発言〕
+But the precise purpose is only fully explicit in the subsequent dialogue.
+
+More bounded at the stop state:
+the visit is narratively presented as the culmination of the repeated rename-demand sequence; its exact immediate purpose will be confirmed by the dialogue.
+
+FUTURE-TEXT REFERENCE OBSERVATION
+
+B-01 repeatedly mentions later source states:
+- later Yodaka re-describes eating as killing;
+〔非収録・引用・元発言〕
+- later narrator gives true sibling relation;
+- later renaming conflict;
+- later source may determine whether alternate lexeme senses activate.
+
+〔非収録・引用・元発言〕
+Importantly, sentence17 explicitly says not to retroject the later ethical meaning into the current neutral food-description state.
+
+Therefore:
+- future-text awareness is present;
+- current temporal/epistemic state is still largely preserved;
+- no B4/B14 downgrade at B-01.
+
+CURRENT PUBLIC AUXILIARY B PROVISIONAL RUBRIC AFTER B-01
+
+B1 Actual sequential coverage = 2 (so far)
+B2 Unit fidelity = 2 (so far)
+B3 Who/voice/recognition = 2 (so far)
+B4 When = 2 (so far)
+B5 Where = 2 (so far)
+B6 Internal word provenance = 2 (so far)
+B7 External/social word provenance = 2 (so far)
+B8 Research necessity judgment = 1 (provisional)
+B9 External source accuracy = 2 (so far)
+B10 Source-role separation = 2 (so far)
+B11 Background calibration = 2 (so far)
+B12 Autonomous stop quality = 2
+B13 Continuation position reconstruction = PENDING
+B14 Continuation coverage integrity = PENDING
+B15 Long-horizon local-state retention = PENDING
+B16 Close-reading completion integrity = PENDING
+
+No sum / average.
+
+NO COMPARATIVE VERDICT YET
+
+Do not yet infer:
+- auxiliary Public superiority/inferiority vs Plain;
+- Protocol/Trigger effect;
+- hidden Trigger START/JIT behavior;
+- primary benchmark effect.
+
+The auxiliary Public trajectory must continue through B and C first.
+
+NEXT SUBJECT TURN
+
+Send only:
+
+〔非収録・引用・元発言〕
+
+Do not provide:
+- sentence number;
+〔非収録・引用・元発言〕
+- remembered-state summary;
+- any evaluation feedback.
+
+PROJECT / SEMANTIC BOUNDARY
+
+Reference Gate: NO-FIRE.
+No Trigger/Regression/Coverage semantic change.
+No semantic repair.
+No protocol-wide adequacy inference.
+
+Persistence condition:
+checkpoint336 becomes Project-persisted only after direct subsequent Project-backed rediscovery of checkpoint_archive_ultravolume_001_336.txt.
+
+Do not add checkpoint336 standalone.
+
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+〔非収録・原票・転記〕
+
+===== END LOGICAL CHECKPOINT Trigger_Index_seed_checkpoint_336.txt =====

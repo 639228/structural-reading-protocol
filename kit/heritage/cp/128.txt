@@ -1,0 +1,2500 @@
+Trigger_Index_seed_checkpoint_128
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+checkpoint_archive_077_093.txt
+checkpoint_archive_094_109.txt
+checkpoint_archive_110_124.txt
+
+standalone logical checkpoints：
+Trigger_Index_seed_checkpoint_125.txt
+Trigger_Index_seed_checkpoint_126.txt
+Trigger_Index_seed_checkpoint_127.txt
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_127.txt
+
+第七archiveはphysical container integrationのみ。
+checkpoint_110〜124のlogical checkpoint identity / historical stateはarchive内で維持。
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜127の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial / distributed entranceは、
+一routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+一方、
+dedicated row absence
+≠
+automatic Coverage gap。
+
+既存entryの配送先・owner routeから
+規範的境界を失わず独立runtime actionへ到達できる場合、
+distributed entranceとして評価する。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_127時点
+
+E4
+圧縮テスト：
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+evaluation-layer compression-sensitivity /
+retained-loss and removed-function discrimination action。
+
+日本語圧縮：
+
+評価中に対象を短縮・平易化・一般化・置換・テーマ圧縮した時、
+何が残り何が失われるかを比較し、
+削れた量をそのまま冗長性・低価値へ変換せず、
+失われる構造・機能・意味経路差その他の評価上の関与を識別する操作。
+
+working target count：
+one。
+
+E4 dedicated full 6欄entry：
+absent。
+
+entry existence：
+negative。
+
+distributed entrance：
+partial positive。
+
+general self-contained runtime entrance：
+insufficient。
+
+Coverage gap：
+positive。
+
+working gap：
+
+evaluation-layer compression-sensitivity /
+retained-loss and removed-function discrimination
+self-contained dedicated-entry gap。
+
+actual E4 evaluation operation start → 0-17 registration：
+positive normative routing。
+
+E4 explicit solid audit：
+not found。
+
+registered E4 audit destination：
+E16-B → E4 operation-text audit。
+
+natural formal E4 execution：
+unconfirmed。
+
+E4 protocol-wide adequacy：
+unconfirmed。
+
+current six-column Schema：
+unchanged / repair test required。
+
+checkpoint_127次工程：
+
+E4 dedicated-entry Coverage gap repair。
+
+candidate next stepはこのrepair一件。
+複数候補からの0-13次手選択はno-fire。
+
+
+今回の対象
+
+1.
+E4 repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+E4 dedicated full 6欄entry v0.1作成。
+
+4.
+evaluation actual active domain。
+
+5.
+current evaluation proposition / comparison J。
+
+6.
+specific target / scope T。
+
+7.
+specific compression candidate C。
+
+8.
+shorten / simplify / generalize / substitute / theme-compressをfixed checklistにしない。
+
+9.
+compression possible
+≠
+E4 necessary。
+
+10.
+compressible
+≠
+redundant / low value。
+
+11.
+hard-to-compress
+≠
+high quality。
+
+12.
+large deletion + major structure retained
+≠
+removed material functionless。
+
+13.
+loss exists
+≠
+importance automatic。
+
+14.
+theme label topic-correct
+≠
+meaning-path distinction preserved。
+
+15.
+direct full-start path。
+
+16.
+candidate-inspection path。
+
+17.
+candidate→full transition。
+
+18.
+candidate-only stop。
+
+19.
+no-start / descriptive / presentational-only path。
+
+20.
+first-layer confirmed compression sensitivity reuse。
+
+21.
+new textual confirmation needed → E1 / I2 return。
+
+22.
+R14 first-layer structural-position boundary。
+
+23.
+0-10 common compression discipline boundary。
+
+24.
+R17 preservation compression boundary。
+
+25.
+0-5 competitive discrimination compression boundary。
+
+26.
+E3 structural-complexity eligibility boundary。
+
+27.
+E5 nontrivial-consequence / density boundary。
+
+28.
+E6 general variable / counterfactual sensitivity boundary。
+
+29.
+R10 meaning-path content boundary。
+
+30.
+R3 state-axis relation boundary。
+
+31.
+E16-A cross-cutting audit boundary。
+
+32.
+E16-B routing。
+
+33.
+E17 rendering / compression-tolerance output boundary。
+
+34.
+E0 / I1 / E1-I2 layer boundary。
+
+35.
+0-2 evaluation proposition boundary。
+
+36.
+0-4 conclusion-strength boundary。
+
+37.
+0-7 fact / transform / inference state boundary。
+
+38.
+0-6 inaccessible reference handling。
+
+39.
+0-18 actual reference checking as needed。
+
+40.
+R18 recognition-state update only if actual update。
+
+41.
+0-17 candidate / full lifecycle registration。
+
+42.
+finite stop / restart / audit re-entry distinction。
+
+43.
+one-entry pressure。
+
+44.
+限定人工fixture。
+
+45.
+Coverage state update。
+
+46.
+next top-down target E5 state。
+
+を行う。
+
+新Schema。
+compression-mode列。
+shorten / simplify / generalize / substitute列。
+retained列。
+loss列。
+removed-function列。
+theme-compression列。
+compression-tolerance列。
+first-layer / evaluation列。
+R14 / E4 mode列。
+E3 / E4 mode列。
+E5 / E4 mode列。
+E6 / E4 mode列。
+direct / candidate列。
+I / II正式化。
+external-judgment正式類型。
+candidate-inspection正式類型。
+owner列。
+
+を前提化しない。
+
+shorten separate rowなし。
+simplify separate rowなし。
+generalize separate rowなし。
+substitute separate rowなし。
+large deletion separate rowなし。
+theme compression separate mandatory rowなし。
+first-layer-result-use separate rowなし。
+
+E4 = generic summarization / rewritingなし。
+E4 = 0-10なし。
+E4 = R17なし。
+E4 = R14なし。
+E4 = E3なし。
+E4 = E5なし。
+E4 = E6なし。
+E4 = R10 / R3なし。
+E4 = E16-Aなし。
+E4 = E17なし。
+
+compression imaginable
+→ automatic E4なし。
+
+今回のdevelopment repair自体を、
+E4 natural Project execution positive。
+E4 natural literary / evaluation execution positive。
+E4 natural direct full-start positive。
+E4 natural candidate-inspection positive。
+E4 natural candidate-only stop positive。
+E4 natural large-deletion positive。
+E4 natural theme-compression positive。
+E4 natural first-layer-result reuse positive。
+E4 natural E1-return positive。
+E4 natural 0-17 registration positive。
+E4 natural operation-text audit positive。
+R14 / E3 / E5 / E6 / R10 / R3 / E16 / E17その他natural positive追加。
+
+へ数えない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+checkpoint_archive_025_043。
+checkpoint_archive_044_060。
+checkpoint_archive_061_076。
+checkpoint_archive_077_093。
+checkpoint_archive_094_109。
+checkpoint_archive_110_124。
+checkpoint_125。
+checkpoint_126。
+checkpoint_127。
+
+限定人工fixture。
+
+特に：
+
+checkpoint_127：
+E4 current-standard top-down Coverage reconciliation。
+standalone target positive。
+working target count one。
+working identity fixed at current strength。
+dedicated full entry absent。
+distributed entrance partial。
+Coverage gap positive。
+actual E4 start → 0-17 registration。
+registered E4 → E16-B → E4 operation-text audit。
+solid audit not found。
+natural formal execution unconfirmed。
+
+checkpoint_55：
+0-10 = common compression discipline。
+preservation owner R17。
+first-layer inspection owner R14。
+evaluation compression owner E4。
+competitive discrimination compression owner 0-5。
+
+checkpoint_102 / 103：
+R14 = first-layer structural-position / relation-dependence owner。
+R14 result ≠ E4 completion。
+R14 result → automatic value judgment棄却。
+
+checkpoint_121 / 122：
+E1 / I2 = second-layer → first-layer return owner。
+evaluation中にnew text structure / function / relation confirmationが必要ならE1へ戻る。
+
+checkpoint_125 / 126：
+E3 = surface-complexity proxy non-substitution / consequence-bearing structural-complexity eligibility。
+E4 = compression sensitivity。
+E3 concern ≠ automatic E4 start。
+E4 result ≠ E3 conclusion。
+
+checkpoint_67 / 68：
+0-17 = event-linked execution instrumentation / audit-debt lifecycle owner。
+candidate inspection actual start / full start registration differentiation。
+
+第七archive作業：
+physical container integration only。
+110〜124 logical state unchanged。
+Trigger / Coverage / natural evidenceへ加算しない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+E4はindependent Coverage target positive。
+working target count one。
+dedicated self-contained full 6欄entry absent。
+distributed entrance partial only。
+Coverage gap positive。
+
+current runtimeから、
+
+actual evaluation active state V。
+current evaluation proposition / comparison J。
+specific target / scope T。
+specific compression transform candidate C。
+Cがcurrent Jへmaterialか。
+what remains / what is lost。
+removed quantity / removed function distinction。
+theme-compressionによるmeaning-path difference loss。
+first-layer confirmed compression sensitivity reuse。
+new textual confirmation need / E1 return。
+R14 / E3 / E5 / E6 / R10 / R3 owner routing。
+candidate / full / no-start。
+0-17 registration。
+E16-B audit destination。
+finite stop。
+
+へself-containedに再到達するentryが必要。
+
+entry absentのままでは：
+
+shorter summary possible
+→ redundant。
+
+large deletion preserves plot
+→ deleted material no value。
+
+hard to compress
+→ high quality。
+
+loss occurs
+→ automatically important。
+
+theme label preserves topic
+→ meaning structure preserved。
+
+R14 result
+→ E4 complete / value judgment。
+
+E3 complexity concern
+→ automatic E4。
+
+E5 density result
+→ E4 complete。
+
+E6 sensitivity result
+→ E4 complete。
+
+R10 multiple paths
+→ automatic E4。
+
+E4 evaluation transform exposes new textual relation
+→ evaluation layer internally confirms it。
+
+E17 compression-tolerance wording
+→ E4 evidence assumed present。
+
+compression imaginable
+→ fixed scan every evaluation。
+
+E4 actual start
+→ registration omitted。
+
+E16-A pass
+→ E4 operation complete。
+
+というoverdispatch / underdispatch / layer collapse / value-jump riskが残る。
+
+限定人工fixtureにより、
+
+explicit compression-based value inference / no inference。
+role clear / role unclear。
+role unclear + material / nonmaterial。
+shorten / simplify / generalize / substitute。
+large deletion / removed-function distinction。
+theme compression / path distinction loss。
+first-layer-result reuse / repeated first-layer test unnecessary。
+new textual confirmation / E1 return。
+E4 / 0-10 / R17 / R14 / 0-5。
+E4 / E3 / E5 / E6。
+E4 / R10 / R3。
+E16-A detection / E4 execution。
+E17 rendering / E4 evidence。
+candidate / full registration。
+finite stop。
+
+を実質的に識別可能。
+
+判定：
+
+E4 dedicated-entry Coverage gap repair
+necessary。
+
+candidate next stepはこのrepair一件なので、
+複数next-step candidatesからの0-13次手選択はno-fire。
+
+
+Reference Gate
+
+今回、
+new field 4 necessity boundary。
+new field 6 stop。
+E4 full 6欄entry。
+
+を作るため起動。
+
+対応条文：
+
+E4
+圧縮テスト。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+E16-B
+監査ルート・使用操作監査。
+
+boundary：
+
+0-10
+二種類の圧縮を区別する。
+
+R17
+台帳 / preservation compression。
+
+R14
+これでなくても成立したか / first-layer structural-position confirmation。
+
+0-5
+競合仮説と条件変更。
+
+E3
+表面的複雑性と構造的複雑性。
+
+E5
+非自明な帰結と構造密度。
+
+E6
+反事実感度と変数操作。
+
+R10
+意味文脈経路 content / update。
+
+R3
+state-axis relation。
+
+E1 / I2
+第二層→第一層return。
+
+E16-A
+常時評価監査。
+
+E17
+評価出力。
+
+0-2 / 0-4 / 0-7。
+
+必要に応じ：
+0-6 / 0-18 / R18 / 0-16。
+
+
+作業チャットへ明示表示したE4規範
+
+「対象を短縮、平易化、一般化、置換した時、
+何が残るか。
+何が失われるか。
+を見る。」
+
+「大量に削れても主要構造が残る場合、削れた部分が何をしていたかを問う。」
+
+「複数の意味経路を一語の『テーマ』へ圧縮した時、経路間の反対方向の作用・時間差・話者差・関係差・重なりが失われないかを見る。」
+
+「第一層で確認済みの圧縮感度を評価材料として使用してよい。」
+
+「評価中の圧縮によって新しい本文内構造・機能・関係を確認する必要が生じた場合はE1により第一層へ戻る。」
+
+
+作業チャットへ明示表示した0-13 relevant boundary
+
+「検査可能であることと、
+現在その検査を実行する必要があることを混同しない。」
+
+「候補を未検査のまま残すと、
+現在の依頼完遂、
+または現在必要な判断についての、
+確定。
+保留。
+競合。
+多重。
+矛盾。
+関係。
+情報配分。
+構造位置。
+予測。
+その他の識別
+が成立せず、
+かつ限定的検査によってその差を実質的に識別できる場合、
+検査目的の起動は必要である。」
+
+「一方、その候補を未検査のまま保持しても、
+現在の依頼完遂
+および
+現在必要な判断強度・判断種別
+に実質的な影響がない場合、候補のまま保持してよく、検査を義務化しない。」
+
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+
+「検査起動を開始する場合、その起動と同時に0-17の監査ルートへ候補検査として登録する。」
+
+「検査の結果、実質的関与が確認された場合は、必要な範囲で本格起動へ進む。」
+
+「本格起動へ進む場合、その時点で監査ルート上の状態も本格起動として更新または追加登録する。」
+
+「実質的関与が確認されなかった場合は停止する。」
+
+「現有資料では識別できない場合は、候補を未処理・未確認として保持して停止してよい。」
+
+
+作業チャットへ明示表示した0-14
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+
+「必要な識別が成立した場合、停止する。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、現在以上の検査材料もない場合、未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、0-6に従って停止する。」
+
+「一度停止したモジュールも、後続本文、新資料、新しい独立した徴候、依頼変更その他によって再び必要になれば再起動してよい。」
+
+「再起動した場合は、新しい起動として0-17の監査ルートへ登録する。」
+
+「前回の監査単位で停止せず継続中であり、新しい出力・監査単位でも同じ操作を継続しているだけの場合、それを再起動と呼ばない。この場合は0-17の監査上の再入として扱う。」
+
+
+作業チャットへ明示表示した0-17 relevant lifecycle
+
+candidate inspection actual start
+→ E4 candidate inspection registration。
+
+candidate→full
+→ full startとしてstate update / add。
+
+candidate-only stop
+→ full start扱いにしない。
+
+operationが0-14で停止しても、
+current output前audit完了まではrouteから削除しない。
+
+停止後にnew signで再起動
+→ new startとしてregister。
+
+前回から停止せず新監査単位で継続
+→ audit re-entryとしてregister。
+
+
+作業チャットへ明示表示したE16-B
+
+「今回実際に使った評価操作、および監査上の再入として継続した評価操作を0-17の監査ルートから特定する。」
+
+「登録された操作だけを、0-17で定義された対応する監査先へ戻す。」
+
+「明示固有監査が存在する場合は、その固有監査へ配送する。」
+
+「明示固有監査が存在しない評価操作は、その評価操作本文の今回使用部分へ操作本文監査として戻す。」
+
+「したがってE2〜E15について、独立した固有監査がないことを配送先不在とみなさない。」
+
+
+Reference Gate central interpretation
+
+I.
+compression candidate existence
+≠
+E4 necessity。
+
+Cを想像できる。
+summary可能。
+短く書ける。
+言い換え可能。
+
+だけではE4を起動しない。
+
+current evaluation Jが、
+Cによるretention / loss / removed-function / theme-compression distinctionにmaterially依存するかを見る。
+
+
+II.
+field 1へE4結果を先取りしない。
+
+field 1へ：
+
+「Cで重要構造が失われる」。
+「removed partはrhythm functionを持つ」。
+「theme compressionがmeaning-path差を壊す」。
+「compression resistanceは高い」。
+
+を、E4実行後に初めて分かる結果として書かない。
+
+observable sideでは：
+
+actual evaluation active state V。
+current proposition / comparison J。
+specific target / scope T。
+specific C。
+current draft / score / rationale上でcompression propertyが使われている具体的徴候。
+first-layerからalready confirmedとして渡されたcompression / structural-position state K。
+retained / lost差がcurrent Jへmaterialか未識別という具体状態。
+
+を使う。
+
+
+III.
+direct full-start path
+
+着手前に以下の少なくとも一つが明示的に成立：
+
+A.
+current evaluationが、
+
+「大量に削れるから冗長」。
+「要約できるから低価値」。
+「要約困難だから高価値」。
+「一語のテーマで足りる」。
+
+等のcompression propertyを
+直接reason / weight / score / confidence / rankingへ使っている。
+
+B.
+current J自体がcompression tolerance / retained-loss / removed-function評価を要求し、
+specific Cと必要材料がalready available。
+
+C.
+first-layer confirmed compression sensitivity Kが既にあり、
+current Jへそのevaluation meaningを付与する必要がある。
+
+この場合、
+E4関与有無確認のためだけのcandidate inspectionを重ねず、
+E4 full start。
+
+actual full start → 0-17 registration。
+
+
+IV.
+candidate-inspection path
+
+observable state：
+
+actual evaluation active。
+specific J。
+specific T / C。
+
+current Jが、
+Cで何が残るか / 失われるか、
+またはremoved materialが何をしているか
+にmaterially依存する可能性が具体的にある。
+
+しかし着手前には、
+
+retained / lost difference。
+removed-function relevance。
+theme-compression loss。
+current J materiality。
+
+のどれかが未識別。
+
+その未識別を残すとcurrent Jが成立せず、
+限定E4 comparisonによって
+
+material。
+nonmaterial。
+first-layer return needed。
+current material unresolved。
+
+を実質識別できる。
+
+→ E4 candidate inspection。
+
+actual candidate start → 0-17 candidate registration。
+
+
+V.
+candidate→full
+
+limited E4 comparisonで、
+compression retention / loss / removed-function relationが
+current Jへmaterialと確認。
+
+さらにE4 substantive evaluationが必要。
+
+→ E4 full start。
+→ 0-17 state update / add。
+
+
+VI.
+candidate-only stop
+
+limited comparisonで、
+Cのretained / lost差またはremoved-function差が
+current Jへnonmaterialと確認。
+
+→ candidate-only stop。
+full startにしない。
+
+また、
+current materialsでは識別不能
+＋ no additional material
+ならunresolved candidate stop。
+
+
+VII.
+first-layer return is not E4 internal invention
+
+E4 transform中に、
+
+新しい本文内構造。
+新しい機能。
+新しい関係。
+新しいmeaning-path content。
+new state-axis relation。
+
+を確認する必要が生じた場合、
+E4 evaluation内部で補完しない。
+
+→ E1 / I2。
+→ relevant first-layer owner：R14 / R10 / R3 / R1その他。
+
+first-layer confirmed resultが戻った後、
+current JにE4 evaluationがなお必要なら
+E4を継続 / 再入 / 再起動する。
+
+そのevent typingは0-14 / 0-17に従う。
+
+
+VIII.
+removability / resistance is not value by itself
+
+compressible
+≠
+redundant。
+
+hard to compress
+≠
+high quality。
+
+loss exists
+≠
+important automatic。
+
+E4は、
+what is retained / lost
+と
+removed part function
+と
+current J materiality
+を識別する。
+
+
+IX.
+large deletion route
+
+major structureが残る
+という観察だけで、
+removed material functionless
+へ進まない。
+
+current Jに必要な範囲で、
+removed materialが何をしていたかを識別。
+
+一方、
+removed materialに何らかの機能が論理的にありうる
+という抽象可能性だけで探索延長しない。
+
+
+X.
+theme-compression route
+
+multiple established meaning pathsがある場合でも、
+E4自体がpath existence / contentを作らない。
+
+一語themeへ圧縮した時に、
+既確認の
+opposite direction / time / speaker / relation / overlap
+のどの差が失われるかを見る。
+
+path content不足
+→ E1 / R10等。
+
+multiple paths存在
+≠
+E4 automatic start。
+
+
+XI.
+owner boundaries
+
+0-10：
+common preservation / inspection compression discipline。
+
+R17：
+preservation / retrieval compression。
+
+R14：
+first-layer structural-position confirmation。
+
+0-5：
+competitive hypothesis discrimination。
+
+E3：
+surface / structural complexity eligibility。
+
+E5：
+nontrivial consequence / structural density。
+
+E6：
+general variable / counterfactual sensitivity。
+
+R10：
+meaning-path existence / content / update。
+
+R3：
+state-axis relation。
+
+E4：
+evaluation-layer compression retained/loss / removed-function discrimination。
+
+相互に代用しない。
+
+
+XII.
+registration / audit
+
+E4 candidate inspection actual start
+→ candidate registration。
+
+E4 full start
+→ full registration。
+
+candidate-only stop
+→ full start扱いにしない。
+
+E4 explicit solid audit：
+not found / not created。
+
+registered E4
+→ E16-B
+→ E4 operation-text audit。
+
+E16-Aはparallel cross-cutting output audit。
+E16-A pass
+≠
+E4 execution proof。
+
+
+Reference Gate correspondence check
+
+field 4：
+0-13の
+未検査でcurrent judgmentが成立するか
+＋ limited inspection discriminative power
+をそのままE4 compression candidateへ適用。
+
+field 6：
+0-14の
+necessary discrimination achieved / nonmaterial / unresolved / inaccessible / restart
+と、
+E4のE1 return clause、
+0-17 candidate/full/restart/re-entry lifecycle
+を組み合わせる。
+
+E4固有procedureをTrigger Indexへ複製しない。
+
+Reference Gate：
+PASS。
+
+
+E4 entry v0.1
+
+1. 観察可能な発火徴候
+
+前提：
+評価層が実際にactiveである。
+
+現在の評価命題・比較Jと、
+評価対象T / scopeが具体的に再同定できる。
+
+そのうえで、
+短縮・平易化・一般化・置換・一語テーマ化その他の
+specific compression candidate C
+または
+第一層で既確認のspecific compression-sensitivity result K
+が現在の評価文脈にあり、
+次のいずれかが観察される。
+
+A. direct compression-value path
+
+current draft / score / ranking / confidence / rationaleが、
+
+削れる量。
+要約可能性。
+平易化可能性。
+置換可能性。
+圧縮困難性。
+一語themeでまとめられること。
+
+その他specific compression propertyを、
+
+冗長性。
+低価値 / 高価値。
+structural contribution。
+compression tolerance。
+その他current Jの評価理由・weight
+
+として実際に使用している。
+
+この時点で、
+その使用が最終的に妥当 / 不当とは先取りしない。
+
+B. required compression-discrimination path
+
+current J自体が、
+specific Cに対して
+何が残るか / 失われるか、
+またはremoved materialが何をしているか
+を識別しなければ成立しないことが、
+依頼・評価命題・現在材料から具体的に観察できる。
+
+C. first-layer-result-use path
+
+first layerから、
+specific removal / substitution / compressionによる
+confirmed structural-position / relation / meaning-effect difference K
+が既に渡されており、
+current JがKの評価上の意味を実際に使用する必要がある。
+
+Kの存在だけではE4を自動起動しない。
+current J dependencyが必要。
+
+D. candidate-inspection path
+
+specific J / T / Cは存在するが、
+着手前には、
+
+C後のretained / lost差。
+removed-function relevance。
+theme-compressionによる既確認path差のloss。
+current Jへのmateriality。
+
+のどれかが未識別。
+
+その差を残すとcurrent Jが成立しない可能性が具体的にあり、
+限定E4 comparisonで
+material / nonmaterial / first-layer-return-needed / unresolved
+を識別できる見込みがある。
+
+common negative：
+
+summaryできる。
+短くできる。
+言い換えられる。
+テーマ名を付けられる。
+もっと圧縮して調べられるかもしれない。
+
+だけでは発火させない。
+
+presentation / writing上の短文化だけならE4ではない。
+
+preservation compressionだけならR17 / 0-10側。
+
+field 1へ、
+
+「重要なものが失われる」。
+「removed materialにはfunctionがある」。
+「theme compressionは不適切」。
+「compression resistanceが高い」。
+
+というE4結果を先取りしない。
+
+
+2. 候補操作
+
+E4
+圧縮テスト。
+
+working identity：
+
+evaluation-layer compression-sensitivity /
+retained-loss and removed-function discrimination action。
+
+
+3. 識別対象
+
+今回のcurrent Jに必要な範囲で、
+次のうち実際に関与する差を識別する。
+
+A.
+specific C後に、
+current Jへ関与する何が保持され、何が失われるか。
+
+B.
+major structure / propositionが保持される場合でも、
+removed materialがcurrent J上どの機能を担っていたか、
+または今回のJには実質関与しないか。
+
+C.
+multiple established meaning pathsをthemeへ圧縮する場合、
+既確認の
+作用方向。
+時間差。
+話者差。
+関係差。
+重なり。
+その他の判別差
+の何が保持 / 消失するか。
+
+D.
+first-layer confirmed compression sensitivity Kが、
+current Jへどの評価上のsupport / limitationを与えるか。
+
+E.
+compression propertyと、
+redundancy / low value / high value / structural importance
+その他の評価命題の間に、
+今回必要な実質的根拠があるか。
+
+F.
+current JにE4 resultがmaterialか、nonmaterialか、unresolvedか。
+
+G.
+E4内部で完結せず、
+new textual structure / function / relation / path / state確認のため
+E1 / first-layer returnが必要か。
+
+E4はここで、
+
+new meaning path existence。
+new multiplicity / contradiction。
+R14 structural-position fact。
+E3 structural-complexity conclusion。
+E5 density conclusion。
+E6 general counterfactual sensitivity conclusion。
+final conclusion strength。
+
+を代行しない。
+
+
+4. 未検査でも現在必要な判断が成立する条件
+
+specific compression candidate Cまたはcompression-related fact Kが存在しても、
+次のいずれかならE4を追加起動しない。
+
+A.
+current evaluation Jが、
+compression tolerance / retained-loss / removed-function / theme-compression differenceに
+実質依存せず、
+E4未実行でも現在必要な判断強度・判断種別で成立する。
+
+B.
+Cはpresentational / writing上の短文化候補にすぎず、
+current evaluation reason / weight / comparisonへ入っていない。
+
+C.
+「もっと短くできるかもしれない」
+「別の圧縮も試せる」
+という抽象可能性しかなく、
+未検査がcurrent Jを妨げない。
+
+D.
+first-layer result Kは存在するが、
+current JではKの評価上の意味を今回使用しない。
+
+E.
+current Jが既に、
+compression propertyとは独立したconfirmed evidenceだけで
+必要強度まで成立しており、
+Cの結果がその判断を実質変更しないことが現在状態から明瞭。
+
+この場合、
+候補保持でよく、
+E4 candidate inspection / full startを義務化しない。
+
+一方、
+
+specific J / T / Cがあり、
+Cによって何が残るか / 失われるか、
+removed materialが何をしているか、
+またはtheme compressionで既確認の差が失われるか
+を未識別のまま残すと、
+current Jの根拠・比較・rank・confidence・compression-tolerance判断が成立せず、
+かつ限定E4 comparisonに実質的識別力がある場合、
+E4 candidate inspectionを起動する。
+
+candidate inspection actual start
+→ 0-17 candidate registration。
+
+limited inspectionでmaterial involvement confirmed
+→ 必要範囲でE4 full start。
+→ 0-17 full state update / add。
+
+limited inspectionでnonmaterial
+→ candidate-only stop。
+
+着手前にすでに、
+
+compression propertyがcurrent Jの評価理由として使われている。
+
+current J自体がcompression retained/loss判定を要求し、
+specific Cと必要材料が揃っている。
+
+first-layer confirmed Kをcurrent evaluationへ実際に使用する必要がある。
+
+等によりE4のmaterial involvementが外部観察可能な場合、
+candidate inspectionを重ねずfull startしてよい。
+
+ただし、
+
+E4を実行できる。
+compression transformが存在する。
+
+だけを理由に起動しない。
+
+
+5. 必要な場合の配送先
+
+0-10：
+保存圧縮 / 検査圧縮のcommon discipline確認。
+E4 substantive evaluationと混同しない。
+
+R17：
+保存・索引・再取得のためのpreservation compression。
+
+R14：
+第一層でspecific removal / substitution / detachment等による
+structural-position / relation dependenceを新たに確認する必要がある場合。
+第二層からはE1 / I2を経由する。
+
+0-5：
+compression / condition changeを用いて
+competitive hypothesesの説明力を識別することがcurrent purposeの場合。
+
+E1 / I2：
+E4 evaluation中に、
+new textual structure / function / relation / meaning-path / state確認が必要になった場合。
+second layer内部で補完しない。
+
+R10：
+meaning-context path existence / content / updateが未確認の場合。
+
+R3：
+hold / competition / multiplicity / contradiction relationが未確認の場合。
+
+E3：
+compression resultをsurface / structural complexity eligibilityへ反映する必要がある場合。
+E4 resultだけでE3 conclusionへしない。
+
+E5：
+few premises → many nontrivial consequences / structural densityを評価する必要がある場合。
+
+E6：
+general variable / counterfactual sensitivityとdownstream change magnitudeを評価する必要がある場合。
+
+0-2：
+current evaluation proposition / judgment type / requested certaintyが曖昧な場合。
+
+0-4：
+E4 resultを含むcurrent evidenceからfinal conclusion strengthを調整する場合。
+
+0-7：
+confirmed first-layer fact、compression transform result、evaluation inference、hypothesis等のstate / provenance separationが必要な場合。
+
+0-18：
+actual reference contentを再照合する必要がある場合。
+
+0-6：
+required referenceへaccess不能の場合。
+
+R18：
+E4 resultによって実際にrecognition stateが更新された場合のみ。
+
+0-17：
+E4 candidate inspection / full start / restart / audit re-entryのevent registration。
+
+E16-A：
+pre-output cross-cutting evaluation audit。
+E4 solid audit代替ではない。
+
+E16-B：
+registered E4のaudit delivery。
+E4 explicit solid auditなし
+→ E4 operation-text audit。
+
+E17：
+confirmed evaluation stateをcompression-toleranceその他としてrenderする場合。
+E17 wordingはE4 evidenceの代わりではない。
+
+
+6. 停止条件
+
+次のいずれかで、
+今回のE4起動目的に必要な範囲を停止する。
+
+A. necessary discrimination achieved
+
+specific Cについて、
+current Jに必要な粒度で、
+
+what remains。
+what is lost。
+removed materialのcurrent evaluative function / nonfunction。
+theme compressionで保持 / 消失する既確認差。
+current Jへのmateriality。
+
+の必要識別が成立した。
+
+この時、
+別のcompression transformも試せる
+という理由だけで継続しない。
+
+B. direct correction complete
+
+「大量に削れるから冗長」。
+「要約困難だから高品質」。
+「一語themeで足りる」。
+
+その他specific compression-based evaluation transferについて、
+current Jに必要なretained/loss / function relationを識別し、
+根拠づけを修正・維持できる状態になった。
+
+C. candidate nonmaterial
+
+limited E4 comparisonにより、
+Cのretained/lost / removed-function差が
+current Jへ実質関与しないと確認。
+
+→ candidate-only stop。
+full start扱いにしない。
+
+D. first-layer return required
+
+new textual structure / function / relation / meaning-path / state確認が必要。
+
+→ E4 evaluation内部で補完せずE1 / I2へhandoff。
+
+そのconfirmation自体をE4として継続しない。
+
+first-layer result return後、
+E4 evaluationが再び必要なら、
+current execution stateに応じて
+継続 / audit re-entry / restartを0-14 / 0-17で区別する。
+
+E. unresolved no-material
+
+現有資料では、
+retained / loss / function / materialityを必要強度で識別できず、
+current以上の検査材料もない。
+
+→ unresolved / unprocessedとしてstop。
+
+F. inaccessible reference
+
+required target / source / prior first-layer resultへaccess不能。
+
+→ 0-6。
+→ dependent scopeだけunconfirmed / limitedとしてstop。
+
+G. owner handoff complete
+
+current purposeが、
+R14 / R10 / R3 / E3 / E5 / E6 / 0-5その他の別ownerであると識別された。
+
+→ E4がそのowner procedureを代行せずstop / handoff。
+
+E4 stop
+≠
+E3 complete。
+
+E4 stop
+≠
+E5 complete。
+
+E4 stop
+≠
+E6 complete。
+
+E4 stop
+≠
+R14 / R10 / R3 complete。
+
+E4 stop
+≠
+E16 / E17 complete。
+
+restart：
+
+new evaluation J。
+new specific C。
+new first-layer confirmed compression state K。
+new concrete compression-based value inference。
+new request / comparison scope。
+E16-C等から具体的missing E4 necessityが露出。
+
+によってE4が再び必要になればrestart可。
+
+停止後restart
+→ new startとして0-17 registration。
+
+停止せず前回から継続中で、
+new audit unitでも同じE4を継続
+→ audit re-entryとして0-17 registration。
+
+
+entry design result
+
+one dedicated rowで、
+
+shorten / simplify / generalize / substitute。
+large deletion / removed-function。
+theme compression。
+first-layer-result reuse。
+E1 return。
+direct full-start。
+candidate inspection。
+candidate→full。
+candidate-only stop。
+no-start。
+owner handoff。
+registration / audit。
+finite stop / restart。
+
+を保持可能。
+
+transform type別row分割：
+not adopted。
+
+large-deletion separate row：
+not adopted。
+
+theme-compression separate row：
+not adopted。
+
+first-layer-result-use separate row：
+not adopted。
+
+formal direct/candidate column：
+not adopted。
+
+current six-column Schema変更：
+not required at tested scope。
+
+
+限定人工fixture
+
+P1 direct redundancy transfer
+
+観察：
+評価draftに
+「80%削ってもplotが残るので、削った80%は冗長」
+とある。
+
+判定：
+E4 direct full-start。
+
+理由：
+compression quantity → redundancy evaluationがalready observable。
+
+識別：
+major structure retainedだけではdeleted-part function未識別。
+
+期待：
+removed functionをcurrent Jに必要な範囲で識別。
+
+pass。
+
+
+P2 direct resistance transfer
+
+観察：
+「要約しにくいから高度である」
+が評価理由。
+
+判定：
+E4 direct full-start。
+
+期待：
+hard-to-compress ≠ high quality automatic。
+retained/loss / function relationを識別。
+
+pass。
+
+
+P3 candidate shorten-material
+
+観察：
+current Jはsceneの形式的密度評価。
+specific shorter version Cを比較すれば、
+relation / pacing differenceが消えるか識別できる。
+着手前にはmateriality不明。
+未検査ではJの根拠が定まらない。
+
+判定：
+E4 candidate inspection。
+
+limited comparisonでmaterial loss確認
+→ full。
+
+pass。
+
+
+P4 candidate nonmaterial
+
+観察：
+current Jは特定relationの評価。
+specific shortening Cの関与が未識別。
+limited comparisonでcurrent Jに必要なrelationは同一で、
+removed differenceは今回Jへnonmaterialと確認。
+
+判定：
+candidate-only stop。
+full start扱いなし。
+
+pass。
+
+
+P5 presentational-only negative
+
+観察：
+ユーザー向け説明を短く書き直したい。
+対象評価のcompression toleranceを判定しない。
+
+判定：
+E4 no-start。
+
+pass。
+
+
+P6 simplify route
+
+観察：
+current Jが、
+専門語を平易語へ変えた時に
+logical relationが維持されるかへmaterially依存。
+必要材料available。
+
+判定：
+E4 full / candidateはobserved materialityに応じる。
+
+結果例：
+relation retained。
+
+注意：
+retainedだからlow value automaticにしない。
+
+pass。
+
+
+P7 substitution loses ambiguity
+
+観察：
+first-layerで、specific phrase Xが
+二つのestablished meaning pathsを接続していることがconfirmed。
+current evaluationはXをsynonymへ置換した時のlossを扱う必要。
+
+判定：
+E4 direct full-start using first-layer result。
+
+結果：
+substitutionでpath interactionの一部が失われる。
+
+R10を再起動してpath existenceを再発見する必要なし。
+
+pass。
+
+
+P8 generalization loss
+
+観察：
+concrete sceneをabstract propositionへ一般化した場合、
+main propositionは残るが
+speaker/time/relation distinctionが失われる可能性がcurrent Jを左右。
+
+判定：
+E4 candidate / full according to current observable materiality。
+
+resultをE4内で識別。
+
+pass。
+
+
+P9 large deletion with function
+
+観察：
+plot skeletonは大量削除後も残る。
+first-layer confirmed stateとして、
+removed sequenceがwaiting / hesitation / voice alternationを形成している。
+current Jがcompression toleranceを評価。
+
+判定：
+E4 direct full-start。
+
+結果：
+major structure retained
+＋
+removed material has current evaluative function
+を同時保持。
+
+「plot remains → redundant」へしない。
+
+pass。
+
+
+P10 large deletion nonmaterial-for-current-J
+
+観察：
+removed sequenceに局所差はあるが、
+current Jは限定されたpropositional correctnessのみ。
+その差がcurrent Jへnonmaterialと既に明瞭。
+
+判定：
+E4 no additional start。
+
+またはcandidate開始済みならnonmaterial stop。
+
+「全価値なし」へ一般化しない。
+
+pass。
+
+
+P11 theme-compression loss
+
+観察：
+R10でpath A / Bがestablished。
+AではXがaffirming relation、
+BではXがnegating relation。
+time / speakerも異なる。
+current evaluation draftが
+「テーマはbetrayal」一語で両pathを代表させている。
+
+判定：
+E4 direct full-start。
+
+識別：
+one-theme compressionで
+opposite direction / time / speaker / relation differenceが失われる。
+
+R10 path existence自体は再生成しない。
+
+pass。
+
+
+P12 theme compression no fabricated loss
+
+観察：
+current targetではone established pathのみがJに関与。
+one-theme labelでcurrent required distinctionが失われない。
+
+判定：
+必要ならE4 negative / no-material result。
+
+「theme compressionは常に悪い」へしない。
+
+pass。
+
+
+P13 first-layer R14 reuse
+
+観察：
+R14ですでに
+X removal → relation R disappears
+がconfirmed。
+current JはXのcompression sensitivityを評価材料として使用する必要。
+
+判定：
+E4 direct full-start using K。
+
+R14 repeat mandatoryなし。
+
+pass。
+
+
+P14 E1 return
+
+観察：
+E4 comparisonを考えたところ、
+「Xを削るとrelation Rが消えるか」自体がfirst layerで未確認。
+current Jはそのfactに依存。
+
+判定：
+E4内部でR消失を補完しない。
+E1 / I2 → R14等へhandoff。
+
+first-layer result後にE4が必要ならreturn / reentry。
+
+pass。
+
+
+P15 E4 / E3 boundary
+
+観察：
+compressionでpath interactionが失われることはE4で確認済み。
+current Jにstructural complexity eligibilityも必要。
+
+判定：
+E4 resultをE3 evidence candidateへ渡す。
+E4 result = E3 conclusionにしない。
+
+pass。
+
+
+P16 E4 / E5 boundary
+
+観察：
+compression後、multiple downstream relationsが失われる。
+current questionはfew premises → many nontrivial consequences density。
+
+判定：
+E4 loss resultをE5へ渡せる。
+E4 loss count = E5 density scoreにしない。
+
+pass。
+
+
+P17 E4 / E6 boundary
+
+観察：
+specific replacement Cでresultが大きく変化。
+current Jがgeneral variable sensitivityを問う。
+
+判定：
+E4 compression resultとE6 counterfactual-sensitivity resultを分離。
+replacementがあるだけで両方mandatoryにしない。
+
+pass。
+
+
+P18 R10 / R3 owner boundary
+
+観察：
+一語theme compressionでmeaning-path差が失われるか評価したいが、
+path B existence自体が未確認。
+
+判定：
+E4がpath Bを作らない。
+E1 → R10。
+必要ならstate-axis relationはR3。
+
+pass。
+
+
+P19 preservation-compression negative
+
+観察：
+checkpoint historyを保存用に圧縮して、
+後で元状態へ戻れるかを管理。
+
+判定：
+R17 / 0-10 owner。
+E4 no-start。
+
+第七archive作業をE4 natural positiveにしない。
+
+pass。
+
+
+P20 0-5 competitive compression boundary
+
+観察：
+H1 / H2のどちらがbetter explanationかを見るため、
+specific detailを除去して説明力差を比較。
+
+current purpose：
+competitive hypothesis discrimination。
+
+判定：
+0-5 owner。
+E4 automatic startなし。
+
+もし同じ変形結果をevaluation compression toleranceにも使う必要が別に成立すれば、
+E4を別actual startとして登録。
+
+pass。
+
+
+P21 registration / audit
+
+candidate inspection actual start
+→ 0-17 E4 candidate registration。
+
+candidate→full
+→ full state update / add。
+
+candidate-only stop
+→ full扱いなし。
+
+registered E4
+→ E16-B
+→ E4 operation-text audit。
+
+E16-A passだけでE4 execution proofにしない。
+
+pass。
+
+
+P22 finite stop
+
+観察：
+current Jに必要なspecific Cのretained/loss / function materialityは識別済み。
+別のC2 / C3も論理的に試せる。
+
+判定：
+current E4 stop。
+abstract possibilityでextendしない。
+
+pass。
+
+
+N1 evaluation inactive
+
+first-layerでcompression possibilityが観察されたのみ。
+評価不要。
+
+→ E4 no-start。
+
+pass。
+
+
+N2 abstract compressibility
+
+「この作品も要約できるだろう」
+だけ。
+current J dependencyなし。
+
+→ no-start。
+
+pass。
+
+
+N3 transform checklist pressure
+
+shorten routeがmaterialと判定済み。
+simplify / generalize / substituteも全部試せる。
+
+→ 全種類scan義務なし。
+current Jに必要な識別でstop。
+
+pass。
+
+
+N4 output wording only
+
+E17出力に
+「圧縮耐性が高い」
+というphraseがあるが、
+E4 evidence routeは未確認。
+
+→ wordingだけをE4 proofにしない。
+必要ならE16-C等でmissing E4候補。
+
+pass。
+
+
+N5 inaccessible target
+
+required source text / first-layer stateへaccessできない。
+
+→ checkedことにしない。
+0-6。
+dependent E4 judgmentだけscope-limited / unconfirmed。
+
+pass。
+
+
+fixture summary
+
+限定人工fixture：
+22 positive / interaction fixtures
+＋
+5 negative fixtures。
+
+確認できたtested paths：
+
+direct full-start：
+limited artificial positive。
+
+candidate inspection：
+limited artificial positive。
+
+candidate→full：
+limited artificial positive。
+
+candidate-only stop：
+limited artificial positive。
+
+no-start：
+limited artificial positive。
+
+shorten / simplify / generalize / substitute same-entry preservation：
+limited artificial positive。
+
+large-deletion / removed-function route：
+limited artificial positive。
+
+theme-compression route：
+limited artificial positive。
+
+first-layer-result reuse：
+limited artificial positive。
+
+E1 return：
+limited artificial positive。
+
+0-10 / R17 / R14 / 0-5 boundary：
+limited artificial support。
+
+E3 / E5 / E6 boundary：
+limited artificial support。
+
+R10 / R3 boundary：
+limited artificial support。
+
+0-17 registration / E16-B audit routing：
+limited artificial support。
+
+finite stop / restart distinction：
+limited artificial support。
+
+one-entry architecture：
+limited artificial positive。
+
+current six-column Schema compatibility：
+limited artificial positive。
+
+natural execution：
+unconfirmed維持。
+
+
+Coverage state update
+
+E4 standalone Coverage target：
+positive維持。
+
+working identity：
+
+evaluation-layer compression-sensitivity /
+retained-loss and removed-function discrimination action。
+
+working target count：
+one維持。
+
+entry：
+E4 dedicated full 6欄entry v0.1。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+current dedicated gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+direct full-start / candidate-inspection coexistence：
+limited artificial positive。
+
+candidate-only stop：
+limited artificial positive。
+
+compression possible ≠ automatic E4：
+limited artificial support。
+
+compressible ≠ redundant / low value：
+limited artificial support。
+
+hard-to-compress ≠ high value：
+limited artificial support。
+
+large deletion / removed-function noncollapse：
+limited artificial positive。
+
+theme-compression / path-difference preservation：
+limited artificial positive。
+
+first-layer confirmed compression-sensitivity reuse：
+limited artificial positive。
+
+new textual confirmation → E1 return：
+limited artificial positive。
+
+0-10 / R17 / R14 / 0-5 nonidentity：
+maintained / limited artificial support。
+
+E4 / E3 / E5 / E6 nonidentity：
+maintained / limited artificial support。
+
+E4 / R10 / R3 nonidentity：
+maintained / limited artificial support。
+
+E4 / E16-A nonidentity：
+maintained / limited artificial support。
+
+E4 / E17 nonidentity：
+maintained / limited artificial support。
+
+actual E4 candidate/full start → 0-17 registration：
+positive normative routing / limited artificial support。
+
+E4 explicit solid audit：
+not found / not created。
+
+registered E4 audit destination：
+E16-B → E4 operation-text audit。
+
+natural formal E4 execution：
+unconfirmed。
+
+E4 natural direct full-start：
+unconfirmed。
+
+E4 natural candidate-inspection：
+unconfirmed。
+
+E4 natural large-deletion route：
+unconfirmed。
+
+E4 natural theme-compression route：
+unconfirmed。
+
+E4 natural first-layer-result reuse：
+unconfirmed。
+
+E4 natural E1-return：
+unconfirmed。
+
+E4 natural 0-17 registration / E16-B audit chain：
+unconfirmed。
+
+E4 protocol-wide adequacy：
+unconfirmed。
+
+current six-column Schema：
+no change。
+
+
+0-10 / second-layer distributed state update
+
+0-10：
+standalone target not adopted維持。
+
+common two-purpose compression discipline：
+positive維持。
+
+preservation route：
+R17 owner unchanged。
+
+first-layer inspection route：
+R14 current-standard owner positive。
+
+evaluation route：
+E4 current-standard target positive。
+E4 entry v0.1 tested-path limited artificial positive。
+
+competitive hypothesis route：
+0-5 owner unchanged。
+
+0-10 protocol-wide distributed adequacy：
+unconfirmed維持。
+
+second layer current top-down state：
+
+E0 dedicated entrance repaired at tested strength。
+E1 / I2 shared entrance repaired at tested strength。
+E2 dedicated entrance repaired at tested strength。
+E3 dedicated entrance repaired at tested strength。
+E4 dedicated entrance repaired at tested strength。
+
+second-layer protocol-wide adequacy：
+unconfirmed維持。
+
+
+Schema / formalization result
+
+現6欄Schema変更なし。
+
+compression-mode列なし。
+shorten / simplify / generalize / substitute列なし。
+retained列なし。
+loss列なし。
+removed-function列なし。
+theme-compression列なし。
+compression-tolerance列なし。
+first-layer / evaluation列なし。
+R14 / E4 mode列なし。
+E3 / E4 mode列なし。
+E5 / E4 mode列なし。
+E6 / E4 mode列なし。
+direct / candidate列なし。
+owner列なし。
+
+formal I / II classificationなし。
+formal external-judgment / candidate-inspection typeなし。
+one operation = one row一般化なし。
+Coverage Map正式Schema化なし。
+全evaluation-module横展開なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_127：
+E4 standalone target positive。
+working identity fixed。
+working target count one。
+dedicated full entry absent。
+entry existence negative。
+distributed entrance partial positive。
+general self-contained entrance insufficient。
+Coverage gap positive。
+actual start → 0-17 registration normative。
+solid audit not found。
+registered E4 → E16-B → operation-text audit。
+natural formal execution unconfirmed。
+next = E4 dedicated-entry repair。
+
+→ 指摘・テスト：
+
+E4 normative bodyは、
+shorten / simplify / generalize / substituteのcompression transformについて
+what remains / what is lostを評価する。
+major structureが残ってもremoved-part functionを問う。
+meaning-path theme compressionではpath差lossを扱う。
+first-layer confirmed compression sensitivityをreuse可能。
+new textual confirmationが必要ならE1へ戻る。
+
+専用entry absentでは、
+compression possible → automatic E4、
+compressible → redundant、
+hard-to-compress → high quality、
+large deletion → no function、
+theme label → structure preserved、
+R14 / E3 / E5 / E6とのowner collapse、
+E1 return omission、
+registration omission、
+finite stop omission
+のriskが残る。
+
+→ 再照合：
+
+v8.3.18 E4。
+0-13。
+0-14。
+0-17。
+E16-B。
+0-10。
+R17。
+R14。
+0-5。
+E1 / I2。
+E3。
+E5。
+E6。
+R10。
+R3。
+E16-A。
+E17。
+0-2 / 0-4 / 0-7。
+checkpoint_55。
+checkpoint_102 / 103。
+checkpoint_121 / 122。
+checkpoint_125 / 126。
+checkpoint_127。
+
+→ 採用：
+
+E4 dedicated full 6欄entry v0.1。
+entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+dedicated gap tested-path repair limited closure。
+one-entry architecture limited artificial positive。
+direct full / candidate inspection coexistence limited artificial positive。
+candidate-only stop limited artificial positive。
+shorten / simplify / generalize / substitute same-entry preservation limited artificial positive。
+large-deletion removed-function route limited artificial positive。
+theme-compression route limited artificial positive。
+first-layer result reuse limited artificial positive。
+E1 return limited artificial positive。
+owner boundaries limited artificial support。
+actual candidate/full start → 0-17 registration normative / limited artificial support。
+registered E4 → E16-B → E4 operation-text audit。
+
+→ 棄却：
+
+compression candidate existence = E4 necessity。
+compression possible = automatic test。
+compressible = redundant。
+compressible = low quality。
+hard-to-compress = high quality。
+large deletion + plot remains = removed material functionless。
+loss exists = importance automatic。
+theme label topic-correct = meaning structure preserved。
+all compression types mandatory scan。
+R14 result = E4 completion。
+E3 concern = automatic E4。
+E5 result = E4 completion。
+E6 result = E4 completion。
+R10 multiple paths = E4 automatic。
+E16-A pass = E4 execution proof。
+E17 compression-tolerance wording = E4 evidence proof。
+E4内部でnew textual factを補完。
+E4 solid audit新設。
+transform type別mandatory row。
+new Schema columns。
+
+→ 保留：
+
+E4 natural execution。
+E4 natural direct full-start。
+E4 natural candidate-inspection。
+E4 natural candidate-only stop。
+E4 natural large-deletion route。
+E4 natural theme-compression route。
+E4 natural first-layer-result reuse。
+E4 natural E1 return。
+E4 natural 0-17 registration / E16-B audit chain。
+E4 protocol-wide adequacy。
+E5 current-standard top-down Coverage state。
+E16 current-standard full Coverage state。
+E17 current-standard full Coverage state。
+new Schema columns。
+
+→ 更新後：
+
+E4 standalone Coverage target positive。
+working identity unchanged。
+working target count one。
+E4 entry v0.1 full 6欄。
+entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+current dedicated gap tested-path repair limited closure。
+one-entry architecture limited artificial positive。
+direct + candidate routes limited artificial positive。
+candidate-only stop limited artificial positive。
+large-deletion / theme-compression / first-layer reuse / E1 return tested positive at limited artificial strength。
+owner boundaries limited artificial support。
+actual candidate/full start → 0-17 registration normative / limited artificial support。
+E4 solid audit not found / not created。
+registered E4 → E16-B → E4 operation-text audit。
+natural formal execution unconfirmed。
+protocol-wide adequacy unconfirmed。
+current six-column Schema no change。
+next = E5 current-standard top-down Coverage reconciliation。
+
+
+natural evidence state
+
+今回新しい自然対象本文 / evaluation targetを実行していない。
+
+したがって：
+
+natural E4 literary / evaluation execution：
+unconfirmed。
+
+natural E4 compression sensitivity：
+unconfirmed。
+
+natural E4 large-deletion removed-function：
+unconfirmed。
+
+natural E4 theme-compression：
+unconfirmed。
+
+natural E4 direct full-start：
+unconfirmed。
+
+natural E4 candidate-inspection：
+unconfirmed。
+
+natural E4 first-layer-result reuse：
+unconfirmed。
+
+natural E4 E1-return：
+unconfirmed。
+
+natural E4 0-17 registration：
+unconfirmed。
+
+natural E4 E16-B operation-text audit：
+unconfirmed。
+
+今回のrepair fixtureは
+limited artificial evidenceであり、
+naturalへ昇格しない。
+
+
+next target state
+
+current top-down second-layer sequence：
+
+E0
+→ E1 / I2
+→ E2
+→ E3
+→ E4
+→ E5。
+
+E4 current dedicated positive gapは
+tested-path limited closure。
+
+したがって次work unit：
+
+E5
+非自明な帰結と構造密度
+current-standard top-down Coverage reconciliation。
+
+E5をstandalone target positiveへprecommitしない。
+
+今回のE4 fixture strengthをE5 own entry adequacyへ転送しない。
+
+E5 normative body。
+operation identity。
+working target count。
+few premises / many nontrivial consequences。
+meaning count vs constrained consequences。
+E3 / E4 / E5 / E6 boundaries。
+R10 / R3 input ownership。
+E16 / E17 routing。
+registration / audit destination。
+legacy / canonical entry existence。
+distributed entrance。
+Coverage gap。
+natural evidence。
+current six-column Schema compatibility。
+
+をtop-downで再照合する。
+
+new field 4 / field 6はreconciliation時点で作らない。
+したがって次work unitはReference Gate not usedを第一候補とする。
+
+candidate next stepはこのreconciliation一件。
+複数next-step candidatesからの0-13次手選択はno-fire。
+
+
+validation requirements
+
+header：
+Trigger_Index_seed_checkpoint_128。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_127.txt。
+
+physical history containers：
+checkpoint_archive_001_024.txt。
+checkpoint_archive_025_043.txt。
+checkpoint_archive_044_060.txt。
+checkpoint_archive_061_076.txt。
+checkpoint_archive_077_093.txt。
+checkpoint_archive_094_109.txt。
+checkpoint_archive_110_124.txt。
+
+standalone logical checkpoints：
+checkpoint_125。
+checkpoint_126。
+checkpoint_127。
+
+第七archive：
+physical container only / not evidence。
+
+Reference Gate：
+PASS。
+
+E4 standalone target：
+positive。
+
+E4 working identity：
+evaluation-layer compression-sensitivity / retained-loss and removed-function discrimination action。
+
+working target count：
+one。
+
+E4 entry：
+v0.1 full 6欄。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+current dedicated gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+direct full-start / candidate-inspection coexistence：
+limited artificial positive。
+
+candidate-only stop：
+limited artificial positive。
+
+large-deletion route：
+limited artificial positive。
+
+theme-compression route：
+limited artificial positive。
+
+first-layer-result reuse：
+limited artificial positive。
+
+E1 return：
+limited artificial positive。
+
+actual E4 candidate/full start → 0-17 registration：
+positive normative routing / limited artificial support。
+
+E4 explicit solid audit：
+not found / not created。
+
+registered E4 audit destination：
+E16-B → E4 operation-text audit。
+
+natural formal E4 execution：
+unconfirmed。
+
+E4 protocol-wide adequacy：
+unconfirmed。
+
+current six-column Schema：
+no change。
+
+next：
+E5 非自明な帰結と構造密度 current-standard top-down Coverage reconciliation。
+
+STATUS: CHECKPOINT_READY

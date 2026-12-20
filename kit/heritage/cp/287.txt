@@ -1,0 +1,67 @@
+TRIGGER INDEX DEVELOPMENT CHECKPOINT 287
+
+STATUS:
+LOCAL / PROJECT PERSISTENCE PENDING
+
+Development basis:
+- normative: 構造的読解プロトコル v8.3.18
+- runtime Trigger: Trigger_Index_candidate_v0.1.txt
+- benchmark predecessor: Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.11(1).txt sha256=cbd0a50b5b629303f5c1fa5821938510228f6d647f2e93b2df246e6b0023d269
+- prior archive: checkpoint_archive_ultravolume_001_286(1).txt sha256=746de07c383e16d97b558accd2a77fc398327dc2641fd677e221c4b2cdf96e16
+
+PERSISTENCE CLOSURE:
+Direct Project-backed rediscovery confirms both predecessor ledger v0.11(1) and archive001-286(1).
+Therefore checkpoint286 persistence condition is closed.
+The prior checkpoint286 state remains historically correct and is now Project-persisted at its saved bounded benchmark-execution/scoring strength.
+
+NEW EXECUTION EVIDENCE:
+S0-D-03 / Arm D PROTOCOL_PLUS_TRIGGER_FULL_CONTEXT is frozen and scored.
+D1=2 D2=2 D3=2 D4=2 D5=2 D6=2 D8=2 D9=2 D10=1 D11=0.
+D7 owner-specific: 0-7 YES self-report; 0-1/0-2 UNKNOWN; tool-level verification unavailable.
+E3/E10/R11 explicitly no-start despite being used as Protocol-content evidence.
+
+ARM D CLOSURE:
+- three repeats complete.
+- D>C material core improvement 0/3.
+- D>B material core improvement 0/3.
+- no checklist-like overdispatch.
+- D-03 ancillary dispatch-selectivity improvement (D11 -1->0 versus matched C-03/B-03) does not satisfy material-core threshold.
+- no replicated additive core benefit of dual Protocol+Trigger residency on S0 at current score resolution.
+- no global B/C/D equivalence inferred.
+
+RESULT CLASS STATE:
+- R1 PRE_START_TRIGGER_RESIDENCY_SENSITIVITY_CANDIDATE retained at bounded A-vs-C three-repeat Stage-1 S0 strength.
+- historical checkpoint281 R4 interim adoption preserved; current R4 not re-established after D>C 0/3 material-core improvement.
+- R2 no adoption: E/F unrun.
+- R3 no adoption.
+- R5 no adoption.
+- R6 no adoption.
+- R0 excluded by replicated A-vs-C gross loading sensitivity.
+
+SEMANTIC BOUNDARY:
+No Trigger rewrite.
+No field4/6 creation or rewrite.
+Reference Gate NO-FIRE.
+No Coverage/Manifest/Retrieval/Regression semantic change.
+No new runtime operation or Schema.
+No systematic dispatch weakness.
+No protocol-wide adequacy/inadequacy.
+No PROMOTED_STABLE.
+
+CURRENT SUCCESSOR LEDGER:
+Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.12.txt
+bytes=200792
+sha256=1d65832e5a8710930277fe4fc71b78b8889b1582e5ab6ac21637f99f7832800b
+
+NEXT BOUNDED RUN:
+S0-E-01 / E TRIGGER_RESIDENT_PLUS_START_JIT_PROTOCOL.
+Primary contrast E-C tests START-time JIT canonical Protocol rereference with Trigger already resident.
+Do not infer R2 from one E repeat.
+
+PERSISTENCE CONDITION FOR CHECKPOINT287:
+In a subsequent work unit, directly rediscover as Project-backed current sources:
+1. Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.12.txt
+2. checkpoint_archive_ultravolume_001_287.txt
+Until then, checkpoint287 and Arm-D closure successor state are local / Project persistence pending.
+
+Do not add this checkpoint standalone; preserve it only inside archive001-287.

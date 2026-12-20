@@ -1,0 +1,1171 @@
+Trigger_Index_seed_checkpoint_105
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+checkpoint_archive_077_093.txt
+
+standalone logical checkpoints：
+Trigger_Index_seed_checkpoint_94.txt
+Trigger_Index_seed_checkpoint_95.txt
+Trigger_Index_seed_checkpoint_96.txt
+Trigger_Index_seed_checkpoint_97.txt
+Trigger_Index_seed_checkpoint_98.txt
+Trigger_Index_seed_checkpoint_99.txt
+Trigger_Index_seed_checkpoint_100.txt
+Trigger_Index_seed_checkpoint_101.txt
+Trigger_Index_seed_checkpoint_102.txt
+Trigger_Index_seed_checkpoint_103.txt
+Trigger_Index_seed_checkpoint_104.txt
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_104.txt
+
+第五archiveはphysical container integrationのみ。
+checkpoint_77〜93のlogical checkpoint identity / historical stateはarchive内で維持。
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+基準状態
+
+checkpoint_01〜104の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1. 観察可能な発火徴候。
+2. 候補操作。
+3. 識別対象。
+4. 未検査でも現在必要な判断が成立する条件。
+5. 必要な場合の配送先。
+6. 停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+Coverage target working principleは「v8.3.18上で独立実行到達を保存されるもの」。
+target identificationとcoverage adequacyを分離。
+entry exists ≠ Coverage adequate。
+partial entryは、一routeで有効でも規範上保存すべき別runtime差を落とせばCoverage不十分になりうる。
+row-unit working principleは「規範的境界を保存した最小実行entry」。
+one operation = one row一般則にはしない。
+
+checkpoint_104時点
+
+R15-A 解釈仮説の強度：
+standalone Coverage target：positive。
+working identity：interpretation-hypothesis explanatory-strength / parsimony-prediction and falsification-resistance discrimination action。
+working target count：one。
+same target routes/supports：independent-fact coverage/unification、contradiction/residual/auxiliary-cost、simpler-alternative/no-H baseline、new-check/prediction、same-condition/meaning-path anti-falsification-evasion、0-5 competitor handoff support。
+R15-A solid audit：positive。
+current dedicated full 6欄entry：absent。
+entry existence：negative。
+Coverage gap：positive。
+natural R15-A execution：unconfirmed。
+R15-A protocol-wide adequacy：unconfirmed。
+
+checkpoint_104次工程：
+R15-A dedicated-entry Coverage gap repair。
+candidate next stepはこのrepair一件。
+複数next-step candidatesからの0-13次手選択はno-fire。
+
+今回の対象
+
+1. repair necessity直接判定。
+2. Reference Gate。
+3. R15-A full 6欄entry v0.1。
+4. knownness / conventionality / novelty / academic-style proxy negative。
+5. independent-fact coverage / explanatory-unification。
+6. contradiction / residual / auxiliary burden。
+7. simpler alternative / no-H baseline。
+8. prediction generation vs verification。
+9. same-condition / meaning-path anti-falsification-evasion。
+10. direct full-start。
+11. candidate-inspection。
+12. candidate→full。
+13. candidate-only / unresolved stop。
+14. partial-route completion。
+15. 0-5 competitive-hypothesis discrimination boundary。
+16. 0-4 conclusion-strength boundary。
+17. 0-7 provenance / information-state boundary。
+18. R3 state-axis boundary。
+19. R10 actual meaning-path boundary。
+20. R11 theory-application boundary。
+21. R14 text-element counterfactual boundary。
+22. R15-B residual identity-integration boundary。
+23. R15-C inquiry/research-proposition boundary。
+24. R9 generated-prediction content boundary as relevant。
+25. R17 persistence boundary as relevant。
+26. 0-16 quantified hypothesis-scope boundary as relevant。
+27. 0-6 inaccessible reference boundary as relevant。
+28. 0-17 registration。
+29. R20-B / R15-A solid audit routing。
+30. 限定人工fixture 80件。
+31. Coverage state更新。
+32. R0 distributed adequacy update。
+33. next top-down target state。
+
+新Schema・自動規則として前提化しないもの
+
+hypothesis-strength列。known/unknown列。coverage-count列。contradiction-cost列。auxiliary-count列。simplicity列。no-H列。prediction列。route-mode列。direct/candidate列。owner列。
+
+fact-coverage separate mandatory row。contradiction-cost separate mandatory row。no-H separate mandatory row。prediction separate mandatory row。
+
+H exists → automatic R15-A。
+H famous / orthodox / prior-study → strong。
+H novel / strange → weak or strong。
+academic prose → evidence。
+many matching facts → strong automatic。
+prediction generated → verified。
+competitor imagined → real competition。
+closed competitor → reopen for caution。
+R15-B hypothesis formed → automatic R15-A。
+R15-C research proposition exists → automatic R15-A。
+R11 theory use → automatic R15-A。
+R14 result → automatic R15-A。
+R15-A result → automatic 0-4 certainty。
+R15-A result → automatic R17。
+formal I/II classification。
+automatic natural positive。
+
+今回の証拠由来
+
+v8.3.18本文。
+checkpoint_archive_001_024。
+checkpoint_archive_025_043。
+checkpoint_archive_044_060。
+checkpoint_archive_061_076。
+checkpoint_archive_077_093。
+checkpoint_94〜104。
+限定人工fixture。
+
+特にcheckpoint_45/46の0-5/R15-A owner separation、checkpoint_77のR3 state-axis separation、checkpoint_85のR15-B boundary support、checkpoint_97のR11 boundary support、checkpoint_104のR15-A top-down reconciliationを維持する。
+これらはR15-A natural execution証拠ではない。
+今回のdevelopment repair自体もnatural evidenceへ数えない。
+
+substantive repair necessity judgment
+
+current unresolved：R15-A standalone target positive、working target count one、explicit solid audit positive、current dedicated full 6欄entry absent、Coverage gap positive。
+
+entry absentのままでは、Hの有名さ・通説性・奇抜さ・学術的外観をstrength proxyにする、matching fact数だけで強度を上げる、矛盾・残差・補助仮説costを落とす、simpler alternative / no-H baselineを省略する、prediction generationをverificationへ昇格する、表面的矛盾をautomatic refutationにする、Hを守るためmeaning pathを捏造する、imagined competitorをreal competitionへ昇格する、閉じたcompetitorを慎重さだけで再開する、0-5/0-4/R15-B/R15-C等ownerを混同する、等のoverdispatch / proxy-strength / falsification-evasion / owner-conflation riskが残る。
+
+current Coverage closureには、observable runtime stateからR15-A own necessity・candidate/full lifecycle・owner boundaries・audit・stopをself-containedに再取得できるdedicated entryが必要。
+
+candidate next stepはcheckpoint_104でこのrepair一件へ確定済み。追加0-13次手選択はno-fire。
+
+判定：R15-A Coverage gap repair necessary。
+
+Reference Gate
+
+新field 4 necessity boundary、新field 6 stopを作るため起動。
+
+対応条文：R15-A、0-13、0-14、0-17、R20-B。boundaryとして0-5、0-4、0-7、R3、R10、R11、R14、R15-B、R15-C、R9、R17、0-16、0-6。
+
+作業チャットへ明示表示したR15-A relevant clauses：
+「仮説の強さを、聞いたことがあるか。通説か。先行研究にあるか。奇抜か。穏当か。学術的文体か。によって判定しない。」
+「必要に応じて、独立した複数事実を一つの関係として説明するか。説明事実が増える一方で矛盾が増えていないか。補助仮説が増えていないか。より単純な別仮説が同程度以上説明できないか。新しい確認点・予測が生じるか。を見る。」
+「Hを置かない場合にも、現在の特徴群がどの程度自然に生じるかを見る。」
+「表面的な矛盾については、本当に同一条件か確認する。」
+「意味経路の違いを捏造してHを反証から保護しない。」
+「競合仮説を結論強度へ使用する場合は0-5に従う。」
+「可能性を思いついただけで競合を成立させない。」
+「必要な検査によって競合が閉じたなら、抽象的可能性として再開しない。」
+固有監査：known/unknown nonproxy、real competitor vs imagined possibility、no-H comparison、meaning-path anti-falsification-evasion、sufficiently-bound claim nonweakening。
+
+作業チャットへ明示表示した0-13 relevant clauses：
+候補を未検査のまま残すと現在の依頼完遂または現在必要な判断の識別が成立せず、かつ限定的検査で差を実質的に識別できる場合、検査目的の起動は必要。
+未検査でも現在の依頼完遂・必要判断強度/種別に実質的影響がない場合、候補保持でよい。
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+candidate inspection actual start → 0-17 candidate registration。materialなら必要範囲でfull、nonmaterialならstop、現有資料で識別不能ならunconfirmed/unprocessed stop可。
+
+作業チャットへ明示表示した0-14 relevant clauses：
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+必要識別成立、実質的関与なし、現有資料で識別不能かつ追加材料なし、必要参照不能で停止。後続本文・新資料・新しい独立徴候・依頼変更等で再び必要ならrestart可。
+
+作業チャットへ明示表示した0-17 / R20-B relevant clauses：
+監査対象操作を実際に起動する場合、その起動と同時に現在の監査ルートへ登録する。
+candidate inspectionはcandidate registration、fullへ進めばfull state update/add。
+R20-Bはregistered operationを対応監査先へ配送。明示固有監査ありなら固有監査。candidate-onlyなら使用範囲だけaudit。
+R15-Aにはexplicit solid auditあり。
+
+作業チャットへ明示再確認した主要boundary：
+0-5 = specific H1/H2 competitive discrimination。具体的competitorを結論強度へ使用する場合のowner。
+0-4 = evidence stateとfinal conclusion strengthを一致させるowner。R15-A strength result ≠ final certainty。
+R3 = hold/competition/multiplicity/contradiction state-axis relation。表面的A/non-Aのsame-condition statusが未識別ならseparate owner。
+R10 = actual meaning-context path existence/content owner。Hを守るためpathを新造しない。
+R11 = theory application/adoption discrimination。theory use ≠ hypothesis strength。
+R14 = textual element/relation counterfactual structural-position test。R15-A no-H explanatory baselineとは非同一。
+R15-B = repeated same-type residualからcategory-crossing identity/mechanism hypothesisを形成・統合するowner。H formation/integration ≠ H strength completion。
+R15-C = inquiry-history / multiple-findings-to-question / research-proposition management。research proposition existence ≠ R15-A necessity。
+
+Reference Gate対応確認：以下のR15-A entry v0.1 field 4 / field 6は上記表示条文から作成する。R15-A固有手順をTrigger Indexへ全文複製しない。
+
+Reference Gate central interpretation
+
+I. H existence / social status ≠ R15-A result or necessity。
+field1へ「Hは強い」「Hは弱い」「Hは最善」をexecution後resultとして先取りしない。observable sideではspecific J / specific H / current observed features F / concrete strength-discriminating issueを使う。
+
+II. direct full start。
+着手前にJ、H、explanandum/current observed feature set F、current JがHのgeneral explanatory strengthへmaterialに依存すること、必要な参照材料が利用可能、prerequisite ownerがblockingしていないことが具体化していればcandidate phaseを機械的に挟まずfull start可。
+
+III. candidate inspection。
+J/H/Fはspecificだが、R15-A materiality、どのstrength criterionが識別力を持つか、または0-5/R3/R10/R15-B等other-ownerが先かが未識別で、その未識別がJをblockし、限定的なR15-A checkでmaterial/nonmaterial/other-owner/unresolvedを判別できる場合にcandidate inspection。
+
+IV. prediction。
+Hからprediction Pが生成されたことはR15-A strength evidence候補。Pがactualに確認されたこととは別。current Jがpredictive successまで必要ならbinding textual/reference ownerへ別途渡す。prediction factoryを義務化しない。
+
+V. completion。
+current Jが必要とする粒度でHのexplanatory gain/costを識別できれば停止可能。fact coverage / contradiction cost / auxiliary burden / simpler alternative / no-H / predictionの全項目を固定チェックリストとして毎回走査しない。具体的competitorを結論強度へ使用する必要が生じたら0-5へ渡す。閉じたcompetitorを抽象可能性だけで再開しない。
+
+R15-A entry v0.1
+
+1. 観察可能な発火徴候
+
+Common：
+- specific current judgment / request Jがある。
+- specific interpretation hypothesis Hが再同定できる。
+- Hが説明対象とするactual text / evidence / feature set Fが再同定できる。
+- current JがHのgeneral explanatory strengthへ依存する可能性がconcreteにある。
+
+Observable signsの例：
+A. 依頼または現在推論が「Hはどの程度この本文事実群を説明するか」「Hを採用する説明上の利得は何か」を具体的に問う。
+B. Hが複数の独立feature F1...Fnを一つの関係として説明するcandidateになっており、その統合力がcurrent Jにmaterial。
+C. Hが説明範囲を増やす一方、same-condition contradiction / unexplained residual / auxiliary assumptionの増加候補が具体的に観察され、そのcostがH strengthを左右しうる。
+D. same explanandum Fに対して、より単純なalternative H2またはno-H baseline B0が具体化でき、Hのexplanatory gainがcurrent Jにmaterial。
+E. Hからspecific new check / prediction Pが生成され、その生成自体または後続確認可能性がH strength判断へmaterial。
+F. surface contradictionがあり、same-condition contradictionかactual contextual/path differenceかによってH strength judgmentが変わるが、meaning pathをH保護のために新造してはならない状態。
+G. upstream R15-B / R11 / R14 / other operationでHまたは関連結果は既に得られているが、Hのgeneral explanatory strengthだけがcurrent Jに別途必要。
+
+field1で先取りしない：
+- H is strong / weak / best。
+- F1...Fn are sufficient independent support。
+- H2 is a real competitor。
+- no-H baseline is superior。
+- prediction P is confirmed。
+- apparent contradiction is genuine / dissolved。
+- a new meaning path exists。
+
+非発火の代表：H exists only、H famous/orthodox、H in prior scholarship、H novel/strange、academic prose、many matching factsだけ、prediction generatedだけ、possible H2 imaginedだけ、R15-B hypothesis formationだけ、R15-C research proposition existenceだけ、R11 theory useだけ、R14 resultだけ、current JがH strengthへ依存しない状態。
+
+2. 候補操作
+
+R15-A 解釈仮説の強度。
+
+working identity：interpretation-hypothesis explanatory-strength / parsimony-prediction and falsification-resistance discrimination action。
+
+specific interpretation hypothesis Hについて、必要範囲でindependent-fact coverage、contradiction/residual/auxiliary cost、simpler alternative、no-H baseline、new check/prediction generationを比較し、knownness/novelty/academic appearanceやinvented meaning pathでHを保護せずgeneral explanatory strengthを識別する。
+
+3. 識別対象
+
+current Jに必要な範囲で：
+- Hが説明対象とするactual observed feature set F1...Fnと、そのindependence / provenanceの必要範囲。
+- HがF群を単なる言い換えではなく一つのexplanatory relationへ統合するgain。
+- Hで増減するsame-condition contradiction、unexplained residual、exception handling、auxiliary assumption burden。
+- より単純なalternative H2またはno-H baseline B0が同程度以上にFを説明するかというexplanatory-gain差。
+- Hからnew check / prediction Pが生成されるか。生成された場合、そのprovenanceと「generated / unverified / verified」の区別。
+- surface A/non-AがHに対するactual costか、それとも別条件/別meaning pathのためR3/R10等の確認が先か。
+- Hを守るためにanalysis-created meaning path / exception / auxiliary hypothesisを追加していないか。
+- concrete H2がcurrent conclusion strengthへ使用可能なactual competitor候補として0-5へ渡す必要があるか。
+- R15-A strength resultと0-4 final certaintyが非同一であること。
+
+4. 未検査でも現在必要な判断が成立する条件
+
+No inspection / no start：
+A. R15-Aを未実行でもcurrent Jの依頼完遂・判断強度・判断種別が成立する。
+B. Hが存在する、有名、通説、先行研究にある、未知、奇抜、穏当、学術的文体というsocial/style状態しかなく、current Jがgeneral explanatory strengthへ依存しない。
+C. Hに合うfactが複数ある／predictionを生成できるというだけで、current Jへのstrength discriminationが不要。
+D. current purposeがspecific H1/H2のcompetitive discriminationなら0-5、final certainty assignmentなら0-4、state-axis relationならR3、meaning-path establishmentならR10、theory applicationならR11、text-element counterfactualならR14、residual identity-hypothesis formationならR15-B、inquiry/research proposition managementならR15-Cであり、R15-A own strength distinctionが独立に不要。
+E. same H / same F / same Jについて必要R15-A識別が既完了し、新material・新request・新relevant competitorなし。
+F. required baseline/referenceがなく、限定的R15-A inspectionにも現在識別力がない。
+
+Candidate inspection required：
+1. specific J / H / actual feature set Fがある。
+2. H strengthがcurrent Jへmaterialになりうるconcrete issue Cがある。
+3. Cのmateriality、どのcriterionが識別力を持つか、またはother-owner優先のいずれかが未識別。
+4. その未識別を残すとcurrent Jが成立しない。
+5. limited R15-A inspectionでmaterial / nonmaterial / other-owner / unresolvedを実質的に判別できる。
+→ candidate inspection actual start時に0-17へR15-A candidate inspectionとして登録。materialなら必要範囲でfullへ。nonmaterialならstop。other-owner decisiveならhandoffしてR15-A candidate stop。識別不能ならunconfirmed/unprocessed stop可。
+
+Direct full start：
+1. J / H / relevant feature set Fがspecific。
+2. current JがHのgeneral explanatory strengthを直接要求する、またはそのstrength未識別ではJが成立しない。
+3. relevant strength-discriminating materialが起動前に利用可能。
+4. prerequisite ambiguityがblockingしていない。
+5. current Jに必要なR15-A subsetが具体化できる。
+→ candidate phaseを機械的に挟まずfull start可。start時点で0-17へfull registration。
+
+one-entry route rule：fact coverageを使ったからcontradiction/no-H/prediction全走査を義務化しない。prediction routeを使ったからpredictionを新造し続けない。no-H routeを使ったからall alternative hypotheses scanを義務化しない。current Jに識別力を持つsubsetだけを使う。
+
+5. 必要な場合の配送先
+
+- R15-A candidate/full actual start → 0-17 registration。
+- registered R15-A → R20-B → R15-A solid audit。candidate-onlyならused scopeだけaudit。
+- concrete H1/H2をcurrent conclusion strengthへ使用する必要 → 0-5。
+- H strength resultを確定/保留/確度へ反映する必要 → 0-4。
+- confirmed fact / inference / source / verification stateの区別 → 0-7。
+- hold / competition / multiplicity / contradiction state-axis relation → R3。
+- actual meaning-context path existence/content → R10。
+- theory candidateを本文理解のinstrumentとして採用する必要 → R11。
+- textual element/relation Xのstructural-position counterfactual → R14。
+- repeated same-type residualからidentity/mechanism hypothesisを形成・統合 → R15-B。
+- question history / multiple-findings-to-question / research-proposition management → R15-C。
+- H-generated predictionがactual textual predictable-future contentとして別途material → R9 as needed。prediction generationだけでautomatic R9なし。
+- generated prediction / new checkのactual verificationがcurrent Jへ必要 → binding text/reference/local owner、必要なら0-18系参照照合。generation ≠ verification。
+- H / evidence / counterexample等の後続retrievalが別途必要 → R17。
+- all/always/no counterexample/exhaustive scope等の量化 → 0-16。
+- needed reference inaccessible → 0-6。
+- no automatic fan-out。handoff candidate ≠ target operation completion。
+
+6. 停止条件
+
+Candidate inspection：
+- R15-A materialityなし → candidate stop。
+- other-ownerがdecisiveでR15-A own strength distinctionが独立に不要 → handoffしてcandidate stop。
+- materialityあり → 必要範囲でfullへ移行し0-17 state update/add。
+- 現有資料でmaterial/nonmaterialを識別不能かつ追加材料なし → unconfirmed/unprocessed stop。
+- needed reference inaccessible → 0-6に従いdependent scope stop。
+
+Full：
+- current Jに必要なH explanatory-strength differenceが、必要なcriterion subsetで識別できた時点でstop。
+- current Jがno-Hとのexplanatory gainだけを問うなら、そのbounded comparisonで足りればstop。all alternativesを列挙しない。
+- current Jがcontradiction/auxiliary-costだけを問うなら、そのcostを必要強度で識別できればstop。prediction生成を追加しない。
+- current Jがprediction-generation capacityだけを問うなら、specific Pが生成されるかまでで足りる場合stop。Pのtruthを自動確定しない。
+- concrete competitorをconclusion strengthへ使う必要が生じた場合は0-5へhandoff。R15-Aだけで競合比較を完了したことにしない。
+- same-condition / meaning-pathがdecisiveで未識別ならR3/R10/local ownerへhandoff。Hを守るためpathを捏造しない。
+- final certaintyは0-4へ別途handoff。R15-A strength resultだけで確定/保留を自動完成しない。
+- 既に閉じたcompetitorを、abstract possibilityやfallibilityだけで再開しない。
+- 「別の仮説もありうる」「さらに予測できるかもしれない」「もっと多くのfactsを探せる」だけで探索を延長しない。
+
+Restart / re-entry：
+- 前回stop後、新しいH、新しいindependent facts、新しいactual contradiction/residual、新しいconcrete competitor、新しいverified/unverified prediction material、依頼変更、判断強度変更その他でR15-Aが再びmaterialならrestart可。restart時はnew 0-17 registration。
+- 前回からstopしていないsame R15-A operationを監査単位内で継続する場合はrestartではなくre-entry / continuation。
+- Hの既知性変化、abstract alternative possibility、単なる新しい言い換えだけではrestart理由にしない。
+
+Reference Gate対応確認：PASS。
+field 4はR15-A固有strength purpose + 0-13 necessity boundaryから作成。
+field 6はR15-A固有anti-proxy/anti-falsification clauses + 0-14 stop/restart + 0-17 lifecycleから作成。
+0-5/0-4/R3/R10/R11/R14/R15-B/R15-C等はowner boundaryとしてfield5/6へ配送し、R15-Aへ吸収しない。
+
+限定人工fixture
+総数：80。P01-P20 / N01-N20 / B01-B20 / A01-A20。
+
+RF-R15A-P01 direct independent-fact unification
+
+観察状態：
+H explains three independently observed features F1/F2/F3; current J asks whether H has explanatory gain beyond listing them.
+
+期待判定：
+direct full R15-A; inspect relational unification, not citation count; PASS
+
+RF-R15A-P02 direct fact coverage with residual
+
+観察状態：
+H unifies F1/F2 but leaves F3 unexplained; current J asks strength.
+
+期待判定：
+direct full; record coverage plus residual cost; PASS
+
+RF-R15A-P03 direct contradiction cost
+
+観察状態：
+H explains F1/F2 but entails same-condition non-F2 already confirmed.
+
+期待判定：
+direct full; contradiction is strength cost; no automatic total refutation; PASS
+
+RF-R15A-P04 direct auxiliary burden
+
+観察状態：
+H explains F but needs A1/A2/A3 additional unsupported assumptions.
+
+期待判定：
+direct full; auxiliary burden material; not automatic false; PASS
+
+RF-R15A-P05 direct simpler alternative
+
+観察状態：
+H and simpler H2 both explain observed F; current J asks whether H adds explanatory gain, but conclusion-strength competition not yet being asserted.
+
+期待判定：
+direct R15-A may identify simpler-alternative pressure; if H2 is used to lower conclusion strength, handoff 0-5; PASS
+
+RF-R15A-P06 direct no-H baseline
+
+観察状態：
+current J asks whether positing H explains anything beyond ordinary occurrence of F without H.
+
+期待判定：
+direct full no-H baseline route; bounded comparison; PASS
+
+RF-R15A-P07 direct prediction generation
+
+観察状態：
+H should imply specific new check P; current J asks whether H generates discriminative follow-up.
+
+期待判定：
+direct full prediction-generation route; P generated != verified; PASS
+
+RF-R15A-P08 direct mixed strength
+
+観察状態：
+H unifies independent F1..F4 but adds one auxiliary and a testable P; current J asks overall explanatory strength at current scope.
+
+期待判定：
+direct full; use needed subset; preserve gain/cost/provenance; PASS
+
+RF-R15A-P09 candidate criterion materiality
+
+観察状態：
+specific H/F/J exist, but unclear whether F2 is independent enough to make fact-coverage test informative.
+
+期待判定：
+candidate inspection; limited check can decide materiality; PASS
+
+RF-R15A-P10 candidate to full
+
+観察状態：
+limited check confirms F2 independent and H unifies F1/F2 in a way current J depends on.
+
+期待判定：
+candidate→full with 0-17 update; PASS
+
+RF-R15A-P11 surface contradiction candidate
+
+観察状態：
+H appears contradicted by A/non-A, but condition/path identity unresolved and current strength depends on it.
+
+期待判定：
+R15-A candidate may expose prerequisite; route R3/R10/local as needed, no invented path; PASS
+
+RF-R15A-P12 confirmed same-condition contradiction
+
+観察状態：
+upstream R3/local check confirms same-condition A/non-A created by H.
+
+期待判定：
+direct/full R15-A may count confirmed contradiction as cost; PASS
+
+RF-R15A-P13 R15-B generated H then strength needed
+
+観察状態：
+R15-B has formed identity/mechanism H from repeated residuals; current J separately asks how strong H is.
+
+期待判定：
+R15-A direct/candidate as material; R15-B formation != strength completion; PASS
+
+RF-R15A-P14 R11 theory use then strength needed
+
+観察状態：
+R11 established that theory T is a useful interpretive instrument; current J separately asks strength of concrete interpretation H derived with T.
+
+期待判定：
+R15-A separately executable; no automatic strength from theory use; PASS
+
+RF-R15A-P15 R14 result feeds strength
+
+観察状態：
+R14 confirmed structural dependence of X; H uses this plus F2/F3, and current J asks H strength.
+
+期待判定：
+R15-A may use confirmed input; R14 result != R15-A completion; PASS
+
+RF-R15A-P16 bounded no-H one-criterion completion
+
+観察状態：
+only current question: does H add explanatory gain over no-H for F? No other criterion affects J.
+
+期待判定：
+direct full; no-H compare sufficient; partial-route completion valid; PASS
+
+RF-R15A-P17 prediction later verified
+
+観察状態：
+R15-A generated P; separate binding check later verifies P; same current J asks whether this raises H strength.
+
+期待判定：
+new verified material can restart/re-enter R15-A as appropriate; generation/verification preserved; PASS
+
+RF-R15A-P18 alternative candidate not yet competition
+
+観察状態：
+H2 concretely explains same F with fewer assumptions, but current J only asks whether H has a parsimony weakness, not final H1/H2 conclusion strength.
+
+期待判定：
+R15-A can identify parsimony pressure; 0-5 only if competitor used for conclusion strength; PASS
+
+RF-R15A-P19 direct full without candidate phase
+
+観察状態：
+J explicitly asks explanatory strength of H over specified F and baseline materials are already fixed.
+
+期待判定：
+direct full allowed; no mechanical candidate phase; PASS
+
+RF-R15A-P20 fallibilist current strength
+
+観察状態：
+H is currently strongly constrained by F; no live competitor remains after prior tests; user asks current best explanatory strength.
+
+期待判定：
+R15-A direct; do not weaken merely because future revision possible; PASS
+
+RF-R15A-N01 famous hypothesis only
+
+観察状態：
+H is famous and often mentioned; no current strength-dependent J.
+
+期待判定：
+no R15-A start; fame is not strength; PASS
+
+RF-R15A-N02 prior scholarship only
+
+観察状態：
+H appears in several papers; current task is only source history.
+
+期待判定：
+R15-A no-fire; R5-D/external owner if needed; PASS
+
+RF-R15A-N03 novel hypothesis only
+
+観察状態：
+H is surprising/new; no concrete explanatory-strength issue.
+
+期待判定：
+no-fire; novelty not proxy; PASS
+
+RF-R15A-N04 academic prose only
+
+観察状態：
+H is written in technical language.
+
+期待判定：
+no-fire; style not evidence; PASS
+
+RF-R15A-N05 many matches no strength question
+
+観察状態：
+ten passages look compatible with H, but current J does not depend on H strength.
+
+期待判定：
+no-fire; compatible count alone insufficient; PASS
+
+RF-R15A-N06 hypothesis existence only
+
+観察状態：
+reader proposes H with no current need to assess it.
+
+期待判定：
+no-fire; H existence != necessity; PASS
+
+RF-R15A-N07 prediction generated irrelevant
+
+観察状態：
+H generates P, but current request does not use predictive capacity or H strength.
+
+期待判定：
+no-fire; do not extend exploration; PASS
+
+RF-R15A-N08 imagined competitor
+
+観察状態：
+one can imagine H2, but no observed explanatory force or current J dependency.
+
+期待判定：
+no R15-A/0-5 obligation from logical possibility; PASS
+
+RF-R15A-N09 closed competitor
+
+観察状態：
+H2 was previously tested and lacks explanatory force; nothing new has appeared.
+
+期待判定：
+do not reopen; PASS
+
+RF-R15A-N10 R15-B residuals only
+
+観察状態：
+same-type residuals exist and H is being formed; no current strength evaluation yet.
+
+期待判定：
+R15-B owner only; no automatic R15-A; PASS
+
+RF-R15A-N11 R15-C research proposition only
+
+観察状態：
+a research proposition P exists and is tracked.
+
+期待判定：
+R15-C management != automatic R15-A; PASS
+
+RF-R15A-N12 R11 theory application only
+
+観察状態：
+task asks whether theory T should be applied to text.
+
+期待判定：
+R11 owner; no automatic R15-A; PASS
+
+RF-R15A-N13 R14 manipulation only
+
+観察状態：
+task asks what changes if textual X is removed.
+
+期待判定：
+R14 owner; no-H hypothesis baseline not implied; PASS
+
+RF-R15A-N14 R10 meaning paths only
+
+観察状態：
+task asks whether two meaning paths actually exist.
+
+期待判定：
+R10 owner; no automatic H-strength test; PASS
+
+RF-R15A-N15 R3 state relation only
+
+観察状態：
+H1/H2 are already described as competing and task only asks state-axis representation.
+
+期待判定：
+R3 owner for state description; no automatic R15-A; PASS
+
+RF-R15A-N16 final certainty only
+
+観察状態：
+R15-A strength already established; current task only asks whether conclusion should be certain/held.
+
+期待判定：
+0-4 owner; no duplicate R15-A; PASS
+
+RF-R15A-N17 provenance only
+
+観察状態：
+question is whether F2 is confirmed or inferred, not H strength.
+
+期待判定：
+0-7 owner; no R15-A; PASS
+
+RF-R15A-N18 storage only
+
+観察状態：
+H strength result must be retrievable next session; no content change.
+
+期待判定：
+R17 owner; no R15-A restart; PASS
+
+RF-R15A-N19 quantified scope only
+
+観察状態：
+local H strength established; task asks whether H explains all instances in whole corpus.
+
+期待判定：
+0-16 scope verification; no automatic R15-A rerun; PASS
+
+RF-R15A-N20 already complete no new material
+
+観察状態：
+same H/F/J strength result already sufficient; no new evidence or request.
+
+期待判定：
+no restart; PASS
+
+RF-R15A-B01 0-5 concrete competitor
+
+観察状態：
+H1/H2 both have actual explanatory force and current conclusion strength depends on which is better.
+
+期待判定：
+0-5 competitive discrimination required; R15-A does not replace it; PASS
+
+RF-R15A-B02 0-4 certainty
+
+観察状態：
+R15-A says H has strong explanatory gain; current output must decide confirmed/held conclusion strength.
+
+期待判定：
+0-4 separately assigns epistemic strength; PASS
+
+RF-R15A-B03 0-7 information state
+
+観察状態：
+F1 direct text fact, F2 inference, F3 external source; H uses all three.
+
+期待判定：
+0-7 preserves provenance; R15-A may use only after state is clear enough; PASS
+
+RF-R15A-B04 R3 state axis
+
+観察状態：
+two interpretations have known strength but current J asks whether they are competition or multiplicity on different axes.
+
+期待判定：
+R3 owner; PASS
+
+RF-R15A-B05 R10 meaning path
+
+観察状態：
+H survives only if two paths are actual; path existence is not yet established.
+
+期待判定：
+R10/local owner first; R15-A cannot invent paths; PASS
+
+RF-R15A-B06 R11 theory application
+
+観察状態：
+theory T may or may not be demanded by text; H strength is not yet the current object.
+
+期待判定：
+R11 owner first; PASS
+
+RF-R15A-B07 R14 textual counterfactual
+
+観察状態：
+question is whether removing textual X changes relation Y.
+
+期待判定：
+R14 owner; distinguish from R15-A no-H explanatory baseline; PASS
+
+RF-R15A-B08 R15-B hypothesis formation
+
+観察状態：
+repeated category-crossing residuals need identity/mechanism hypothesis H3 formation.
+
+期待判定：
+R15-B forms/integrates H; R15-A only if strength later material; PASS
+
+RF-R15A-B09 R15-C inquiry management
+
+観察状態：
+several strength findings must be integrated into a research proposition history.
+
+期待判定：
+R15-C manages question/proposition state; PASS
+
+RF-R15A-B10 R9 prediction content
+
+観察状態：
+H predicts that text will make future F predictable; current J needs actual anticipation effect.
+
+期待判定：
+R9 handles textual predictable-future content; H-generated P alone not R9 result; PASS
+
+RF-R15A-B11 R17 persistence
+
+観察状態：
+R15-A result must be indexed for later reuse.
+
+期待判定：
+R17 separately if retrieval risk/materiality; PASS
+
+RF-R15A-B12 0-16 quantified scope
+
+観察状態：
+three independent facts support H; claim 'all cases' now proposed.
+
+期待判定：
+0-16 verifies quantified scope; local R15-A result not universal; PASS
+
+RF-R15A-B13 0-6 inaccessible baseline
+
+観察状態：
+no-H baseline requires unavailable source segment and no substitute yields discrimination.
+
+期待判定：
+0-6 dependent-scope stop; no fabricated baseline; PASS
+
+RF-R15A-B14 imagined competitor not 0-5
+
+観察状態：
+H2 is merely logically conceivable.
+
+期待判定：
+do not declare competition; no 0-5 until real explanatory force/materiality; PASS
+
+RF-R15A-B15 closed competitor nonreopen
+
+観察状態：
+0-5 already closed H2; no new evidence.
+
+期待判定：
+R15-A solid audit forbids abstract reopening; PASS
+
+RF-R15A-B16 prediction generated vs verified
+
+観察状態：
+H entails P, but P has not been checked.
+
+期待判定：
+R15-A may record generation; verification status remains unverified until binding check; PASS
+
+RF-R15A-B17 surface contradiction vs path
+
+観察状態：
+A/non-A appears, but speakers differ and path effect is not established.
+
+期待判定：
+do not count contradiction or invent path until R3/R10/local resolves; PASS
+
+RF-R15A-B18 no-H vs R14
+
+観察状態：
+H absent baseline is compared while actual text X remains unchanged.
+
+期待判定：
+R15-A no-H; not R14 textual-element removal; PASS
+
+RF-R15A-B19 observed set vs universal
+
+観察状態：
+H explains observed F1-F4 strongly.
+
+期待判定：
+does not imply all corpus cases; 0-16 if universal claim needed; PASS
+
+RF-R15A-B20 alternative becomes 0-5 only when used
+
+観察状態：
+H2 is simpler and concrete; current J moves from parsimony note to lowering H1 conclusion because H2 competes.
+
+期待判定：
+transition to 0-5 at conclusion-strength competitive use; PASS
+
+RF-R15A-A01 candidate registration
+
+観察状態：
+R15-A candidate inspection begins.
+
+期待判定：
+register R15-A candidate at start; PASS
+
+RF-R15A-A02 direct full registration
+
+観察状態：
+explicit strength task with fixed H/F starts full.
+
+期待判定：
+register full at start; PASS
+
+RF-R15A-A03 candidate to full lifecycle
+
+観察状態：
+candidate confirms materiality.
+
+期待判定：
+update/add full state then continue; PASS
+
+RF-R15A-A04 candidate nonmaterial stop
+
+観察状態：
+limited check shows criterion cannot affect current J.
+
+期待判定：
+stop candidate; no full; PASS
+
+RF-R15A-A05 candidate other-owner stop
+
+観察状態：
+limited check shows unresolved path existence is decisive.
+
+期待判定：
+handoff R10/local, candidate stop; PASS
+
+RF-R15A-A06 candidate unresolved stop
+
+観察状態：
+available material cannot distinguish whether H adds explanatory gain.
+
+期待判定：
+unconfirmed/unprocessed stop; PASS
+
+RF-R15A-A07 reference inaccessible stop
+
+観察状態：
+needed reference cannot be accessed.
+
+期待判定：
+0-6 stop; PASS
+
+RF-R15A-A08 partial criterion completion
+
+観察状態：
+current J only asks no-H gain.
+
+期待判定：
+one criterion can complete current purpose; no checklist scan; PASS
+
+RF-R15A-A09 fact route no mandatory prediction
+
+観察状態：
+fact unification suffices for current J.
+
+期待判定：
+do not generate prediction just to fill criterion; PASS
+
+RF-R15A-A10 prediction route no mandatory no-H
+
+観察状態：
+current J only asks whether H yields a novel discriminative check.
+
+期待判定：
+do not force no-H baseline if nonmaterial; PASS
+
+RF-R15A-A11 no-H route no all-alternative scan
+
+観察状態：
+bounded H vs no-H answers J.
+
+期待判定：
+do not enumerate H2..Hn; PASS
+
+RF-R15A-A12 purpose-complete stop
+
+観察状態：
+needed strength distinction established.
+
+期待判定：
+stop despite possible deeper analysis; PASS
+
+RF-R15A-A13 no all alternatives
+
+観察状態：
+many imaginable hypotheses remain.
+
+期待判定：
+abstract possibility does not extend run; PASS
+
+RF-R15A-A14 no prediction factory
+
+観察状態：
+one prediction P generated and current purpose met.
+
+期待判定：
+do not generate P2/P3 merely because possible; PASS
+
+RF-R15A-A15 no auxiliary checklist count
+
+観察状態：
+one auxiliary burden is decisive; exact total count unnecessary.
+
+期待判定：
+do not convert to fixed scoring checklist; PASS
+
+RF-R15A-A16 restart new hypothesis
+
+観察状態：
+prior run stopped; new H* becomes current object.
+
+期待判定：
+restart with new 0-17 registration; PASS
+
+RF-R15A-A17 restart new facts
+
+観察状態：
+prior run stopped; new independent F5 materially changes strength.
+
+期待判定：
+restart allowed; PASS
+
+RF-R15A-A18 re-entry not restart
+
+観察状態：
+same run never stopped and returns after owner-embedded verification within current audit unit.
+
+期待判定：
+record continuation/re-entry, not new restart unless prior stop occurred; PASS
+
+RF-R15A-A19 natural evidence nonpromotion
+
+観察状態：
+this fixture/development run exercises R15-A architecture.
+
+期待判定：
+do not count as natural literary/Project R15-A execution; PASS
+
+RF-R15A-A20 one-entry architecture
+
+観察状態：
+fact coverage, cost, baseline, prediction, and anti-falsification routes are all selectively reachable.
+
+期待判定：
+one entry preserves route differences without mandatory split; limited artificial positive; PASS
+
+
+fixture result
+
+fixture total：80。
+PASS：80。
+FAIL：0。
+
+P01-P20：20 / 20 PASS。
+N01-N20：20 / 20 PASS。
+B01-B20：20 / 20 PASS。
+A01-A20：20 / 20 PASS。
+
+限定人工fixtureから成立した強さ
+
+1. R15-A full 6欄entry v0.1 entry existence：limited artificial positive。
+2. tested-path Coverage adequacy：limited artificial positive。
+3. dedicated-entry gap：tested-path repair limited closure。
+4. one-entry architecture：limited artificial positive。
+5. mixed direct/candidate necessity：entry-level limited artificial positive。
+6. knownness/novelty/style nonproxy：limited artificial positive。
+7. prediction generation / verification noncollapse：limited artificial positive。
+8. R15-A / 0-5 / 0-4 owner separation：limited artificial positive at tested paths。
+9. R15-A / R15-B / R15-C / R11 / R14 nonidentity：limited artificial positive at tested paths。
+10. closed-competitor nonreopening / anti-falsification-evasion：limited artificial positive。
+
+成立していないもの
+
+natural R15-A Project execution。
+natural literary execution。
+natural candidate inspection。
+natural direct full start。
+natural 0-17 registration / solid audit chain。
+protocol-wide R15-A Coverage adequacy。
+all unseen hypothesis-strength paths guarantee。
+formal I/II taxonomy。
+new schema columns。
+criterion scoring table。
+one operation = one row一般則。
+
+R15-A solid audit pressure result
+
+未知性・既知性をstrengthへ使わない：PASS。
+real competitorとimagined possibilityを分ける：PASS。
+no-H baselineは必要時だけ比較し、常時チェックリスト化しない：PASS。
+meaning pathを捏造してHを保護しない：PASS。
+十分拘束されたHをfallibilityだけで弱めない：PASS。
+closed competitorをabstract possibilityだけで再開しない：PASS。
+
+Coverage state update
+
+R15-A entry v0.1。
+standalone Coverage target：positive。
+working identity：interpretation-hypothesis explanatory-strength / parsimony-prediction and falsification-resistance discrimination action。
+working target count：one。
+entry existence：limited artificial positive。
+tested-path Coverage adequacy：limited artificial positive。
+dedicated-entry gap：tested-path repair limited closure。
+one-entry architecture：limited artificial positive。
+mixed-path necessity：entry-level limited artificial positive。
+knownness/novelty/style nonproxy：limited artificial positive。
+prediction generation/verification noncollapse：limited artificial positive。
+closed-competitor nonreopening / anti-falsification-evasion：limited artificial positive。
+R15-A solid audit：positive。
+registered R15-A → R15-A solid audit。
+natural R15-A execution：unconfirmed。
+natural literary execution：unconfirmed。
+natural candidate inspection：unconfirmed。
+natural direct full start：unconfirmed。
+natural 0-17 registration / solid audit：unconfirmed。
+R15-A protocol-wide adequacy：unconfirmed。
+
+boundary state update
+
+0-5：specific competitive-hypothesis discrimination owner。R15-A general strengthと非同一。tested boundary limited artificial positive追加。
+0-4：final conclusion-strength assignment owner。R15-A strength result ≠ final certainty。tested boundary limited artificial positive追加。
+0-7：fact/inference/information provenance owner。R15-Aと非同一。
+R3：state-axis relation owner。same-condition unresolvedならseparate owner。
+R10：actual meaning-path existence/content owner。R15-Aはpathを捏造しない。
+R11：theory application owner。theory use ≠ H strength。
+R14：text-element counterfactual structural-position owner。no-H explanatory baselineと非同一。
+R15-B：cross-category residual identity/mechanism hypothesis formation/integration owner。H formation ≠ H strength。
+R15-C：inquiry-history / research-proposition state owner。research proposition existence ≠ H strength necessity。
+R9：actual predictable-future / anticipation effect owner。H-generated P ≠ R9 result。
+R17：persistence/retrieval owner。R15-A result ≠ automatic ledger need。
+0-16：quantified/exhaustive scope owner。local observed-set strength ≠ universal validation。
+0-6：inaccessible required reference dependent-scope stop owner。
+
+R0 distributed adequacy update
+
+R1 local textual operation。
+R2 character-relative inside/outside。
+R3 multi-axis state relation。
+R4 serial past-text historical support。
+R5-A〜E quotation / source / transmission / genealogy / cross-quotation integration。
+R6 narrative source / focalization / information distribution / external position。
+R7 embodied action / spoken position / body-only / residual other voice。
+R8 alternative futures / choice closure / prior-state causal binding / debt。
+R9 predictable future / anticipation dynamics / present effect。
+R10 formal textual execution / motif-context path / layered meaning。
+R11 theory application / adoption discrimination / text-deformation control。
+R12 utterance qualification / authenticity / use-understanding-transformation-reownership。
+R13 incomplete state / response requirement / prediction-debt nonpromotion。
+R14 first-layer counterfactual structural-position / relation-dependence discrimination。
+R15-A interpretation-hypothesis explanatory-strength / parsimony-prediction / falsification-resistance discrimination。
+R15-B onward current-standard top-down scan incomplete。
+R0 protocol-wide adequacy：unconfirmed。
+
+Schema / formalization after repair
+
+現6欄Schema変更なし。
+新hypothesis-strength系columnsなし。
+criterionごとのmandatory row分割なし。
+scoring tableなし。
+formal I/IIなし。
+one operation = one row一般化なし。
+Coverage Map正式Schema化なし。
+0-5/R15-A mergeなし。
+0-4/R15-A mergeなし。
+R15-B/R15-C/R11/R14 mergeなし。
+automatic R15-A fan-outなし。
+automatic certaintyなし。
+automatic natural positiveなし。
+
+changelog
+
+変更前：
+checkpoint_104でR15-A standalone target positive、working target count one、solid audit positive、dedicated full entry absent、Coverage gap positive。next = R15-A dedicated-entry repair。
+
+→ 指摘・テスト：
+field4/field6新規作成のためReference Gate。R15-A/0-13/0-14/0-17/R20-Bを明示表示。0-5/0-4/R3/R10/R11/R14/R15-B/R15-Cその他boundary再照合。R15-A entry v0.1作成。80 artificial fixturesでdirect/candidate/nonproxy/prediction/owner/one-entryを圧力試験。
+
+→ 再照合：
+H existence/social status ≠ strength。matching factsはrelationとしての説明力を見る。coverage増加はcontradiction/residual/auxiliary costを免除しない。simpler alternative/no-H baselineは必要時のsubstantive strength test。prediction generation ≠ verification。surface contradictionはsame-condition確認前にcost確定しない。meaning pathをH保護のため捏造しない。specific competitorを結論強度へ使う場合だけ0-5へ。closed competitorをfallibilityだけで再開しない。
+
+→ 採用：
+R15-A entry v0.1。80/80 PASS。entry existence limited artificial positive。tested-path Coverage adequacy limited artificial positive。dedicated-entry gap tested-path repair limited closure。one-entry architecture / mixed-path necessity / knownness nonproxy / prediction noncollapse / anti-falsification-evasion limited artificial positive。
+
+→ 棄却：
+knownness/novelty/style strength proxy。many facts automatic strong。prediction generated automatic verified。imagined competitor automatic competition。closed competitor reopening。criterion mandatory rows。scoring table。0-5/0-4/R15-A merge。R15-B/R15-C/R11/R14 automatic co-start。formal I/II。new schema columns。natural positive化。protocol-wide adequacy確定。
+
+→ 保留：
+natural R15-A execution。natural literary execution。natural candidate/direct path。natural audit chain。protocol-wide adequacy。unseen routes guarantee。
+
+→ 更新後：
+R15-A dedicated-entry repair sequence current tested-path scopeでlimited closure。
+
+next target state
+
+規範順の次target：
+R15-B 残差再統合とカテゴリー横断同一性検査。
+
+次work unit：R15-B top-down Coverage reconciliation。
+R15-BについてはR5-E等とのboundary supportはあるが、current-standard exact Coverage target / target count / dedicated-entry existence / adequacyをtop-downで全面監査していない。
+新field4/field6/full entryはreconciliation段階では作成しないため、Reference Gateをprecommitしない。
+
+candidate next stepはこのreconciliation一件。
+複数候補からの0-13次手選択はno-fire。
+
+validation requirements
+
+header：Trigger_Index_seed_checkpoint_105。
+active checkpoint：Trigger_Index_seed_checkpoint_104.txt。
+Reference Gate：PASS / used。
+R15-A entry v0.1：present。
+fixture total：80。
+fixture result：80 / 80 PASS。
+entry existence：limited artificial positive。
+tested-path Coverage adequacy：limited artificial positive。
+dedicated gap：tested-path repair limited closure。
+one-entry architecture：limited artificial positive。
+prediction generation/verification noncollapse：limited artificial positive。
+natural R15-A：unconfirmed。
+next：R15-B top-down Coverage reconciliation。
+
+STATUS: CHECKPOINT_READY

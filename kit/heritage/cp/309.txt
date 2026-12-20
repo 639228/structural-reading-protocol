@@ -1,0 +1,88 @@
+TRIGGER INDEX SEED CHECKPOINT 309
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT308 PERSISTENCE CLOSED /
+NEW PUBLIC EFFECT BENCHMARK NATURAL LITERARY READING WORK UNIT AUTHORIZED /
+PREREGISTRATION v0.1 CREATED BEFORE ANY SUBJECT RUN /
+PRIOR STAGE2 MATCHED-SYNTHETIC CLOSURE PRESERVED /
+PROJECT CAPACITY REPAIR v0.29 PREPARED PHYSICAL-ONLY /
+RAW LITERARY XHTML SHA256 GATE PENDING /
+SUBJECT RUN EXECUTION NO-START /
+REFERENCE GATE NO-FIRE /
+NO SEMANTIC REPAIR /
+CHECKPOINT309 PERSISTENCE PENDING
+
+Normative source:
+構造的読解プロトコル v8.3.18.txt
+bytes=234377
+sha256=ea0f05e0b0a87868e92c35a2f4ce38b456fb9980b304c48cf72331a388b618cd
+
+Current Trigger:
+Trigger_Index_candidate_v0.1.txt
+bytes=801615
+sha256=78f37f241d092c93490301d73396c102f0c248df3f9c48d88302db1e99147146
+
+Closed predecessor ledger before physical consolidation:
+Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.33.txt
+bytes=434742
+sha256=07dd0ff34923a421924a7018fe3072765286f441ebe4c475cfd0284484b90dc3
+
+Predecessor archive:
+checkpoint_archive_ultravolume_001_308.txt
+bytes=7598454
+sha256=cef12888f2237d1ec16873c5a260aac3b33a9971f3674fced87905654b08a0be
+
+New physical history carrier:
+Project_Source_History_Superarchive_v0.29.txt
+bytes=1440863
+sha256=cce3607da367ab692b1f59d83b7d7bfc44162ea8b839694ef0d57315cd750838
+
+New benchmark package:
+Public_Effect_Benchmark_Natural_Literary_Reading_Prereregistration_v0.1.txt
+bytes=26606
+sha256=becaddb171c1af86eda6a763c88a6790523535a8aaa9972512fd9a270686894b
+
+Current judgment:
+- checkpoint308 persistence is closed by direct Project-backed rediscovery of v0.33 + archive001-308.
+- prior matched-synthetic Stage2 remains boundedly closed and is not rescored.
+- a new concrete goal now exists: externally publishable observable Plain-vs-Public effect on natural literary objects.
+- this creates a distinct development work unit; it is not hindsight repair of Stage2.
+- methodological motivation (fixture pre-decomposition / natural-object exposure) is retained as hypothesis only.
+- test order fixed: よだかの星 first, 冬の蠅 second.
+- 12-trajectory matrix and exact A/B/C/continuation prompts frozen.
+- Public condition freezes minimal package = exact Protocol v8.3.18 + Trigger v0.1, Project instructions none.
+- literary XHTML delivery is conversation attachment in both conditions.
+- evaluation rubric, validity/exclusion rules, blind-label mapping, raw capture schema, and public artifact plan are frozen before results.
+- exact uploaded source objects + sizes + bibliographical identity are fixed.
+- raw SHA256 values for the two uploaded XHTML objects remain uncomputed because the attachment raw-byte object is not currently exposed to the hashable local runtime.
+- per user requirement, no subject run may start until those exact raw SHA256 values are filled from the already-fixed upload objects.
+- current Project-backed inventory is 25/25; carrier v0.29 physically preserves v0.28 + closed v0.33 and recovers exactly one slot for the preregistration package.
+
+Source objects:
+〔非収録・環境・識別子〕
+〔非収録・環境・識別子〕
+
+Reference Gate:
+NO-FIRE.
+No field4/6 change.
+No Trigger/Coverage/Manifest/Retrieval/Regression semantic change.
+No new runtime operation or Trigger Schema.
+No natural literary benchmark result yet.
+No systematic weakness.
+No protocol-wide adequacy/inadequacy.
+
+Next bounded work:
+1. persist physical carrier v0.29 + preregistration + archive309 under the replacement plan;
+2. directly rediscover those Project-backed sources in a subsequent work unit;
+3. complete the two raw SHA256 identities from the frozen upload objects;
+4. persist a source-identity-complete successor preregistration/checkpoint before YODAKA-PLAIN-01.
+Do not alter the frozen design based on any subject output.
+
+Persistence condition:
+checkpoint309 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+1. Project_Source_History_Superarchive_v0.29.txt
+2. Public_Effect_Benchmark_Natural_Literary_Reading_Prereregistration_v0.1.txt
+3. checkpoint_archive_ultravolume_001_309.txt
+
+Do not add checkpoint309 standalone.

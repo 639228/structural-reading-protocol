@@ -1,0 +1,233 @@
+Trigger_Index_seed_checkpoint_276
+
+STATUS:
+LOGICAL CHECKPOINT /
+CHECKPOINT275 PERSISTENCE CLOSED /
+NATURAL RUNTIME SPECIFICATION-REACHABILITY CANDIDATE REPLAY LOCAL /
+RUNTIME LOADING / DISPATCH BENCHMARK NECESSITY POSITIVE /
+NO SEMANTIC REPAIR YET /
+PROJECT PERSISTENCE PENDING
+
+Canonical predecessor:
+checkpoint275
+byte-preserved in checkpoint_archive_ultravolume_001_275.txt
+bytes=7416983
+sha256=b40ee288b1c7acafde715867ce51be119bdfb61032ed85ca58f353252b7eaa65
+
+================================================================
+1. CHECKPOINT275 PERSISTENCE CLOSURE
+================================================================
+
+Current Project-backed rediscovery confirms checkpoint_archive_ultravolume_001_275.txt is now a Project source.
+Therefore checkpoint275's saved persistence condition is closed.
+
+Project-persisted current boundary entering the new natural observation:
+- PASS_PROJECT_SOURCE_RARITY_FIRSTNESS_PROJECTION_REFRESH_DISCOVERY.
+- PREFERRED_CURRENT_LOOKUP_V1.9_PROJECTION_REFRESH_PROMOTED.
+- post-promotion 0-13 no-start / no-new-concrete-development-need frontier was valid at checkpoint275 time.
+
+Historical checkpoint275 remains unchanged.
+
+================================================================
+2. NEW NATURAL OBSERVATION
+================================================================
+
+New user-reported natural runtime trace:
+"このProtocolはソーカル事件を踏まえているか？"
+
+Initial file-reference-only state reportedly showed:
+- P -> stronger/different Q drift toward direct reference / direct influence.
+- insufficient visible use of 0-2 / 0-5 / R5-C distinctions.
+- insufficient provenance competitor discrimination.
+- early stop.
+
+After direct reinjection of relevant Protocol text, the user reports materially improved:
+- P/Q preservation.
+- direct/indirect separation.
+- independent-arrival competitor comparison.
+- bounded counterfactual use.
+- fallible-current-conclusion footholding.
+
+Preserved in:
+Natural_Runtime_Specification_Reachability_Underdispatch_Replay_v0.1.txt
+bytes=19141
+sha256=0c3a6bc7d3c93fd5ecdaf395884b2b04a3155e51fda13a18b6c16af88ef31664
+
+Natural evidence strength:
+one user-reported before/after runtime trajectory + user-supplied behavioral comparison + current v8.3.18/Trigger/Coverage replay.
+Hidden dispatch trace unavailable.
+No controlled causal attribution yet.
+
+================================================================
+3. CURRENT REPLAY JUDGMENT
+================================================================
+
+v8.3.18 directly distinguishes specification correctness from runtime specification reachability and requires module-specific firing condition/procedure rereference immediately before individual module execution when access is available.
+
+Current Trigger rows already provide strong semantic matches:
+- 0-2 for actual P vs stronger/different-axis Q and direct/indirect strength distinction.
+- R5-C for shared intellectual environment vs specific event/text direct transmission and multi-stage transmission.
+- 0-5 for concrete competitor discrimination and bounded condition-change only when necessary.
+
+Current 0-15 dedicated row is future-runtime transport.
+Coverage 0-15 heading separately marks JIT re-reference as a common discipline, not a dedicated standalone row.
+
+Therefore current best classification:
+EXISTING-NORMATIVE-ARCHITECTURE /
+RUNTIME DISPATCH + SPECIFICATION-REACHABILITY IMPLEMENTATION BOTTLENECK CANDIDATE.
+
+Not established:
+- 0-2 / 0-5 / R5-C semantic defect.
+- formal Coverage gap.
+- field4/6 defect.
+- systematic dispatch weakness.
+- causal proof that file-only loading is the sole cause.
+- START nonfire vs START-without-procedure-rereference hidden distinction.
+
+================================================================
+4. DEVELOPMENT NECESSITY
+================================================================
+
+Current J cannot distinguish semantic defect vs dispatch salience vs post-START specification rereference bottleneck from one natural before/after trace.
+
+A bounded matched loading / dispatch benchmark has material discriminative value.
+
+ADOPT LOCALLY:
+PASS_RUNTIME_LOADING_DISPATCH_BENCHMARK_NECESSITY
+
+Benchmark first-pass conditions preserved in replay artifact:
+A FILE_REFERENCE_ONLY
+B PROTOCOL_FULL_CONTEXT
+C TRIGGER_FULL_CONTEXT_ONLY
+D PROTOCOL_PLUS_TRIGGER_FULL_CONTEXT
+E TRIGGER_RESIDENT_PLUS_START_JIT_PROTOCOL
+F PROTOCOL_PLUS_TRIGGER_PLUS_START_JIT
+
+No protocol-wide benchmark.
+No semantic repair before result.
+
+================================================================
+5. CAPACITY TRANSACTION
+================================================================
+
+Before:
+25 / 25, free0.
+
+Physical-only 2->1 consolidation:
+REMOVE:
+- Project_Source_History_Superarchive_v0.26.txt
+- Project_Source_Rarity_Firstness_Projection_Refresh_Discovery_Audit_v0.1.txt
+
+ADD:
+- Project_Source_History_Superarchive_v0.27.txt
+
+Then ADD:
+- Natural_Runtime_Specification_Reachability_Underdispatch_Replay_v0.1.txt
+
+Net source-count change:
+0.
+
+History v0.27:
+bytes=978656
+sha256=5bc1c0cc69d05322f0a5270b7b6283cadb82e202430004a752402b9fc8f3cf88
+
+Semantic retirement:
+none.
+Provenance retirement:
+none.
+
+================================================================
+6. REFERENCE GATE
+================================================================
+
+No field4 creation.
+No field6 creation.
+No existing field4/6 rewrite.
+No Trigger row rewrite.
+No Coverage semantic rewrite.
+No Regression semantic change.
+No new runtime operation or Schema change.
+
+Reference Gate:
+NO-FIRE.
+
+================================================================
+7. CHANGELOG
+================================================================
+
+BEFORE:
+checkpoint275 Project persistence pending; v1.9 promotion Project-persisted; post-promotion no-new-development frontier.
+
+NEW EVIDENCE:
+checkpoint275 Project-backed rediscovery closes its persistence condition.
+New user-reported natural Sokal provenance/influence runtime trace with direct Protocol reinjection sensitivity.
+
+RECHECK:
+v8.3.18 specification-state clauses and module-start JIT rereference requirement;
+0-2 P/Q and direct/indirect semantics;
+0-5 competitor/condition-change semantics;
+R5-C shared-environment/direct-transmission semantics;
+0-15 future-transport vs common JIT boundary;
+Coverage 0-15 heading representation;
+0-13 necessity boundary.
+
+ADOPT:
+checkpoint275 persistence closed.
+
+ADOPT LOCALLY:
+NATURAL_RUNTIME_SPECIFICATION_REACHABILITY_LOADING_SENSITIVITY_CANDIDATE_REPLAYED.
+PASS_RUNTIME_LOADING_DISPATCH_BENCHMARK_NECESSITY.
+
+REJECT / NO START:
+Trigger semantic rewrite;
+new Trigger row;
+Coverage semantic rewrite;
+field4/6 repair;
+Reference Gate;
+Regression expansion;
+formal Coverage gap claim;
+systematic dispatch weakness;
+protocol-wide benchmark;
+PROMOTED_STABLE.
+
+AFTER:
+new natural runtime specification-reachability candidate preserved;
+bounded benchmark is next necessary discriminative work;
+semantic repair remains stopped pending benchmark.
+
+================================================================
+8. PROJECT PERSISTENCE BOUNDARY
+================================================================
+
+Intended Project source transaction:
+
+REMOVE:
+- Project_Source_History_Superarchive_v0.26.txt
+- Project_Source_Rarity_Firstness_Projection_Refresh_Discovery_Audit_v0.1.txt
+- checkpoint_archive_ultravolume_001_275.txt
+
+ADD:
+- Project_Source_History_Superarchive_v0.27.txt
+- Natural_Runtime_Specification_Reachability_Underdispatch_Replay_v0.1.txt
+- checkpoint_archive_ultravolume_001_276.txt
+
+Net Project-source count change:
+0.
+Expected after exact transaction:
+25 / 25, free0.
+
+Do NOT add checkpoint276 standalone.
+
+Until a subsequent work unit directly rediscovers:
+- Project_Source_History_Superarchive_v0.27.txt
+- Natural_Runtime_Specification_Reachability_Underdispatch_Replay_v0.1.txt
+- checkpoint_archive_ultravolume_001_276.txt
+
+the new replay and benchmark-necessity judgment remain local / Project persistence pending.
+
+STATUS:
+CHECKPOINT_READY /
+NATURAL RUNTIME SPECIFICATION-REACHABILITY CANDIDATE LOCAL /
+BENCHMARK NECESSITY POSITIVE LOCAL /
+NO SEMANTIC REPAIR /
+CHECKPOINT276 PERSISTENCE PENDING

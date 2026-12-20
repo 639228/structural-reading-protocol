@@ -1,0 +1,374 @@
+Trigger_Index_seed_checkpoint_168
+
+保存構造基準
+
+current normative source:
+構造的読解プロトコル v8.3.18。
+
+current immutable physical history:
+checkpoint_archive_volume_001_060.txt
+checkpoint_archive_volume_061_093.txt
+checkpoint_archive_volume_094_124.txt
+checkpoint_archive_volume_125_151.txt
+checkpoint_archive_152_161.txt
+checkpoint_archive_162_165.txt
+
+unchanged semantic artifacts:
+Materialization_Source_Manifest_v0.1.txt
+Trigger_Index_candidate_v0.1.txt
+Coverage_Map_candidate_v0.1.txt
+
+current promoted artifacts:
+Regression_Fixtures_candidate_v0.2.txt
+Artifact_Retrieval_Index_candidate_v0.2.txt
+Cross_Artifact_Consistency_Audit_v0.3.txt
+Post_Materialization_Composition_Delta_Integration_Audit_v0.1.txt
+
+retained historical/current dependencies:
+Cross_Artifact_Consistency_Audit_v0.1.txt
+Long_Context_Route_Composition_Stress_Pass_1_v0.1.txt
+Long_Context_Route_Composition_Stress_Pass_2_v0.1.txt
+Project_Source_Refreshed_v0.2_Discovery_Audit_v0.1.txt
+
+今回追加:
+Project_Source_Predecessor_Retirement_Audit_v0.1.txt
+
+retirement candidates audited:
+Regression_Fixtures_candidate_v0.1.txt
+Artifact_Retrieval_Index_candidate_v0.1.txt
+Cross_Artifact_Consistency_Audit_v0.2.txt
+
+active checkpoint:
+Trigger_Index_seed_checkpoint_167.txt。
+
+checkpoint logical historyを後知恵で上書きしない。
+source retirementはhistorical invalidationではない。
+checkpoint/archive historyはcurrent dispatch / fixture / provenanceのprimary lookupへ戻さない。
+archive/source cleanupをruntime / natural evidenceへ数えない。
+
+基準状態
+
+checkpoint_01〜167の既採否を維持する。
+
+Trigger Index six-column Schema:
+unchanged。
+
+1. 観察可能な発火徴候。
+2. 候補操作。
+3. 識別対象。
+4. 未検査でも現在必要な判断が成立する条件。
+5. 必要な場合の配送先。
+6. 停止条件。
+
+Retrieval Index ≠ Trigger Index。
+Coverage Map ≠ runtime checklist。
+Regression Fixtures ≠ natural evidence ledger。
+artifact retirement ≠ semantic replay。
+artifact retirement ≠ evidence promotion。
+
+checkpoint_167時点
+
+Project-source refreshed-v0.2 discovery:
+8 / 8 PASS。
+
+preferred current lookup:
+PREFERRED_CURRENT_LOOKUP_V0.2_PROMOTED at Project-source retrieval / source-selection strength。
+
+current Regression semantic owner:
+Regression_Fixtures_candidate_v0.2.txt。
+69 blocks。
+1,306 / 1,306 unique RF IDs。
+67 / 67 predecessor blocks byte-identical。
+1,226 / 1,226 predecessor RF IDs preserved。
+
+current structural retrieval sidecar:
+Artifact_Retrieval_Index_candidate_v0.2.txt。
+61 Trigger rows。
+366 fields。
+80 Coverage blocks。
+69 Regression blocks。
+1,306 RF pointers。
+61 Manifest pointers。
+
+current refresh consistency audit:
+Cross_Artifact_Consistency_Audit_v0.3.txt。
+33 / 33 PASS at saved refresh strength。
+
+current concrete runtime Coverage gap:
+none discovered。
+
+current six-column Schema:
+unchanged。
+
+natural whole-protocol execution:
+unconfirmed。
+
+protocol-wide adequacy:
+unconfirmed。
+
+full 1,306 semantic dispatcher replay:
+unconfirmed / held。
+
+checkpoint_167 saved next development work unit:
+research-heavy long-context / prior-art composition stress pass 3。
+
+今回の作業
+
+Project情報源整理 — v0.2 promotion後 predecessor artifact retirement audit。
+
+Trigger Index development / pass 3は実行しない。
+
+retirement audit artifact:
+Project_Source_Predecessor_Retirement_Audit_v0.1.txt。
+
+bytes:
+14569。
+
+SHA-256:
+d610a029b5af74d1243a84ae2b9c9e59484898406eda9613ea6c515bdc12ea03。
+
+Reference Gate status
+
+new field 4: none。
+new field 6: none。
+existing field 4 / field 6 rewrite: none。
+new Trigger row: none。
+new Coverage target: none。
+new runtime operation: none。
+new Schema: none。
+
+Reference Gate:
+not used。
+
+Candidate 1 — Regression_Fixtures_candidate_v0.1.txt
+
+source bytes:
+1033374。
+
+source SHA-256:
+56433d7db0b1e8bec0cae802293503509e5a15b77293957b291a998e6bddad05。
+
+checks:
+67 / 67 predecessor block bodies verbatim in Regression v0.2 PASS。
+1,226 / 1,226 predecessor RF identities preserved PASS。
+RF-01-P1 recoverable from v0.2 PASS。
+RF-WP-N18 recoverable from v0.2 PASS。
+v0.2 header predecessor filename / SHA preservation PASS。
+Retrieval v0.2 predecessor SHA preservation PASS。
+current semantic fixture owner = v0.2。
+current structural fixture lookup = Retrieval v0.2。
+current-required physical dereference to Regression v0.1 = none found。
+unique current discriminative information only in v0.1 = none found。
+
+classification:
+SAFE_TO_REMOVE_FROM_CURRENT_PROJECT_SOURCE_SET。
+final label:
+SAFE_TO_REMOVE。
+
+Candidate 2 — Artifact_Retrieval_Index_candidate_v0.1.txt
+
+source bytes:
+172663。
+
+source SHA-256:
+f7d5ff70515cdc6fcfb2967ecb97ed1e291f1cab9f31188db5ccfefd675b0e1a。
+
+checks:
+current v0.2 Trigger rows 61 / 61 PASS。
+fields 366 / 366 PASS。
+Coverage blocks 80 / 80 PASS。
+Regression blocks 69 / 69 PASS。
+RF pointers 1,306 / 1,306 PASS。
+Manifest pointers 61 / 61 PASS。
+pre-Regression structural section v0.1→v0.2 byte-identical PASS。
+section bytes 67483。
+section SHA-256 b573458f33dc3a56d9ac10f74e4e9da8146b62c4fe608883776c868fd3547f80。
+historical heading deviation mapping 9 / 9 preserved。
+current pointer dereference PASS。
+current-required pointer / identity / mapping only in v0.1 = none found。
+obsolete v0.1 Regression/RF coordinates are historical coordinates into predecessor artifact and are not current lookup requirements。
+checkpoint_162/163 archive history preserves v0.1 adoption / repair / promotion state at required strength。
+
+classification:
+SAFE_TO_REMOVE_FROM_CURRENT_PROJECT_SOURCE_SET。
+final label:
+SAFE_TO_REMOVE。
+
+Candidate 3 — Cross_Artifact_Consistency_Audit_v0.2.txt
+
+source bytes:
+2636。
+
+source SHA-256:
+4fe17cb66cd9d85d7477aeb344085b3fa90dd7872d630a63254b9edcc7cc8d51。
+
+historical result:
+25 / 25 PASS at materialization / retrieval-structure strength。
+
+checks:
+Cross v0.3 explicitly preserves Cross v0.2 as historical predecessor at 25 / 25 tested strength PASS。
+current refresh consistency owner = Cross v0.3。
+Retrieval v0.2 SOURCE ARTIFACT HASHES directly retains Cross v0.1 but not Cross v0.2 PASS。
+current direct physical dependency on Cross v0.2 = none found。
+checkpoint_162 / archive preserves adoption context / principal v0.2 structural checks / 25/25 state PASS。
+retirement audit embeds complete Cross v0.2 body as byte-identical historical capsule PASS。
+capsule identity against source Cross v0.2: PASS。
+
+classification:
+SAFE_TO_REMOVE_FROM_CURRENT_PROJECT_SOURCE_SET。
+final label:
+SAFE_TO_REMOVE。
+
+Cross v0.1 judgment
+
+Cross_Artifact_Consistency_Audit_v0.1.txt:
+RETAIN。
+
+reason:
+Artifact_Retrieval_Index_candidate_v0.2.txt SOURCE ARTIFACT HASHES directly references Cross v0.1 and current retirement scope explicitly excludes it。
+
+retained current artifact judgment
+
+retain:
+構造的読解プロトコル v8.3.18。
+Trigger_Index_candidate_v0.1.txt。
+Coverage_Map_candidate_v0.1.txt。
+Materialization_Source_Manifest_v0.1.txt。
+Regression_Fixtures_candidate_v0.2.txt。
+Artifact_Retrieval_Index_candidate_v0.2.txt。
+Cross_Artifact_Consistency_Audit_v0.1.txt。
+Cross_Artifact_Consistency_Audit_v0.3.txt。
+Post_Materialization_Composition_Delta_Integration_Audit_v0.1.txt。
+Long_Context_Route_Composition_Stress_Pass_1_v0.1.txt。
+Long_Context_Route_Composition_Stress_Pass_2_v0.1.txt。
+Project_Source_Refreshed_v0.2_Discovery_Audit_v0.1.txt。
+Project_Source_Predecessor_Retirement_Audit_v0.1.txt once Project-indexed。
+immutable archive / volume群。
+latest standalone checkpoint。
+
+safe-removal list after audit + checkpoint retention
+
+Regression_Fixtures_candidate_v0.1.txt。
+Artifact_Retrieval_Index_candidate_v0.1.txt。
+Cross_Artifact_Consistency_Audit_v0.2.txt。
+
+Important:
+このcheckpoint作成時点ではcandidate filesをProject source setから実際には外していない。
+retirement audit + checkpoint_168がProject情報源へ追加・indexされた後に上記3件をcurrent Project source setから外してよい。
+removal後もhistorical filename / hash mentionはarchive / stress / integration / checkpoint text内に残りうるが、それをcurrent physical dependency / current ownerと解釈しない。
+
+Evidence / Coverage / Schema discipline
+
+source cleanupをTrigger evidenceへ数えない。
+source cleanupをCoverage evidenceへ数えない。
+source cleanupをfixture executionへ数えない。
+source cleanupをnatural evidenceへ数えない。
+source cleanupをprotocol-wide adequacyへ数えない。
+
+current concrete runtime Coverage gap:
+none discovered。
+
+current six-column Schema:
+unchanged。
+
+Reference Gate:
+not used。
+
+preferred current lookup:
+PREFERRED_CURRENT_LOOKUP_V0.2_PROMOTED維持。
+
+natural whole-protocol execution:
+unconfirmed。
+
+protocol-wide adequacy:
+unconfirmed。
+
+full 1,306 semantic dispatcher replay:
+unconfirmed / held。
+
+changelog
+
+変更前:
+v0.2 promotion後もRegression v0.1 / Retrieval v0.1 / Cross v0.2をpredecessor artifactsとしてcurrent Project source setに保持。
+physical retirement未判定。
+
+→ audit:
+Regression predecessor body / RF identity preservation。
+Retrieval structural section byte identity / deviation mapping preservation。
+current information-role dependency scan。
+Cross v0.2 historical 25/25 recovery。
+Cross v0.2 full-body byte-preserved retirement capsule。
+current source-role continuation check。
+
+→ 採用:
+Regression v0.1 SAFE_TO_REMOVE。
+Retrieval v0.1 SAFE_TO_REMOVE。
+Cross v0.2 SAFE_TO_REMOVE。
+Cross v0.1 RETAIN。
+
+→ 棄却:
+newer version exists = automatic retirement。
+SHA recorded somewhere = sufficient by itself。
+historical predecessor = permanent retention。
+source cleanup = development evidence。
+retirement = history invalidation。
+
+→ 保留:
+none among the three scoped retirement candidates after retirement-audit retention。
+physical Project-source removal itself remains external source-management action。
+
+→ 更新後:
+3 / 3 scoped predecessor candidates safe for current Project source retirement after audit/checkpoint retention。
+preferred current lookup remains v0.2 promoted。
+current runtime Coverage gap none discovered。
+current six-column Schema unchanged。
+
+next development work unit
+
+research-heavy long-context / prior-art composition stress pass 3。
+
+This remains the saved next development frontier from checkpoint_167.
+Do not execute it as part of this source-cleanup unit。
+
+validation requirements
+
+header:
+Trigger_Index_seed_checkpoint_168。
+
+active checkpoint:
+Trigger_Index_seed_checkpoint_167.txt。
+
+retirement audit:
+Project_Source_Predecessor_Retirement_Audit_v0.1.txt。
+
+retirement candidates:
+3。
+
+SAFE_TO_REMOVE:
+3。
+
+RETAIN among scoped candidates:
+0。
+
+HOLD among scoped candidates:
+0。
+
+Cross v0.1:
+RETAIN outside scoped candidates。
+
+Reference Gate:
+not used。
+
+runtime Coverage gap:
+none discovered。
+
+preferred current lookup:
+PREFERRED_CURRENT_LOOKUP_V0.2_PROMOTED。
+
+current six-column Schema:
+unchanged。
+
+next:
+research-heavy long-context / prior-art composition stress pass 3。
+
+STATUS: CHECKPOINT_READY

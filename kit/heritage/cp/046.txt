@@ -1,0 +1,2572 @@
+Trigger_Index_seed_checkpoint_46
+
+保存構造基準
+
+履歴正本コンテナ：
+
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+
+checkpoint_44：
+第二archive後の単独checkpoint。
+
+checkpoint_45：
+0-5 operation identity / Coverage audit。
+0-5 competitive-hypothesis target positive。
+explicit entry absence。
+Coverage gap positive。
+R14 / E6 ownership分離。
+次target = 0-5 competitive-hypothesis Coverage gap repair。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_45.txt
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜45の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_45時点
+
+0-5 competitive-hypothesis discrimination：
+
+Coverage target identification：
+positive。
+
+explicit entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+runtime purpose：
+
+具体的H2が、
+
+H1の確度低下。
+保留。
+断定回避。
+その他現在結論強度
+
+へ実際に使用される、
+またはその使用可否を現在判断する局面で、
+
+H1/H2が
+現在観察特徴群をどの程度説明するか。
+
+H2が単なる論理可能性か、
+現在証拠に対して説明力を持つ実在競合か。
+
+H1/H2が
+同一条件下で本当に競合するか。
+
+を必要範囲で識別。
+
+必要な場合だけ
+条件変更／反事実を内部pathとして使用。
+
+
+checkpoint_45 ownership：
+
+競合識別用condition change
+→ 0-5内部optional path。
+
+第一層 direct structural-position / function
+→ R14。
+
+第二層 evaluative counterfactual sensitivity
+→ E6。
+
+0-5後半の
+交絡。
+AI生成反事実。
+自然／不自然感。
+現有証拠で足りるなら反事実不要。
+欄埋めの仮説・反事実禁止。
+
+等
+→ common-core constraints / evidence discipline。
+
+0-5 heading = one row
+は不採用。
+
+
+今回の対象
+
+0-5
+competitive-hypothesis discrimination
+Coverage gap repair。
+
+手順：
+
+1.
+Reference Gate。
+
+2.
+0-5 competitive entry v0.1作成。
+
+3.
+限定人工fixtureでvalidation。
+
+4.
+0-4 / 0-7 / 0-6 / R15-A / R14とのboundary確認。
+
+5.
+current-evidence comparison。
+actual-competition check。
+condition-change path。
+negative / no-necessity path。
+
+を一entryで保持可能か確認。
+
+6.
+Coverage state更新。
+
+新Schema。
+competition-mode列。
+counterfactual-mode列。
+R14吸収。
+E6吸収。
+0-5 heading one-row化。
+automatic all-H2 inspection。
+automatic 0-17 registration。
+
+を前提化しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_45までのProject状態。
+
+限定人工fixture。
+
+今回のrepair作業そのものを、
+
+0-5 natural Project positive。
+0-5 natural target positive。
+R14 natural positive。
+0-17新独立positive。
+
+へ数えない。
+
+
+Reference Gate
+
+対応条文：
+
+0-5
+競合仮説と条件変更。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+boundary再照合：
+
+0-4
+証拠状態と結論強度を一致させる。
+
+0-7
+確認・推論・情報状態を分ける。
+
+0-6
+参照不能時の共通処理。
+
+R15-A
+解釈仮説の強度。
+
+R14
+限定的代替可能性・除去・復元。
+
+
+作業チャットへ明示表示した0-5規範
+
+「競合仮説H2を、
+
+H1の確度を下げる理由。
+
+保留理由。
+
+断定回避理由。
+
+として使用する場合、
+H2を思いついただけでは
+検討したことにならない。」
+
+「現在利用できる証拠上で、
+
+H1とH2が観察された特徴群を
+それぞれどの程度自然に説明するか
+
+を比較する。」
+
+「単にH2が論理的に可能であることは、
+H1の説明力を自動的に下げない。」
+
+「H2が現在の特徴群に説明力を持たないなら、
+単に考えられるというだけで
+競合として開き続けない。」
+
+「H1とH2が本当に競合するかも確認する。」
+
+「異なる話者・時点・関係・条件・意味文脈の経路において
+両方が成立可能である場合、
+単に反対語を含むという理由で
+競合仮説にしない。」
+
+「現有証拠だけでは説明力差が十分に判別できず、
+条件変更がその差を実質的に露出させる場合に限り、
+必要な反事実を実行する。」
+
+「これは事実認定そのものではない。」
+
+「条件変更だけで現実の命題を確定してはならない。」
+
+「現実の参照対象で確認された特徴群と
+条件変更の結果を合わせることによって、
+競合仮説間の説明力差が十分に拘束された場合、
+その差は結論強度へ反映する。」
+
+「現有証拠だけで十分に比較できる場合、
+反事実を追加しない。」
+
+「競合仮説や反事実を
+欄埋めのために生成してはならない。」
+
+
+作業チャットへ明示表示した0-13規範
+
+「候補を未検査のまま残すと、
+
+現在の依頼完遂、
+
+または現在必要な判断についての、
+
+確定。
+保留。
+競合。
+多重。
+矛盾。
+関係。
+情報配分。
+構造位置。
+予測。
+その他の識別
+
+が成立せず、
+
+かつ限定的検査によって
+その差を実質的に識別できる場合、
+
+検査目的の起動は必要である。」
+
+「一方、その候補を未検査のまま保持しても、
+
+現在の依頼完遂
+
+および
+
+現在必要な判断強度・判断種別
+
+に実質的な影響がない場合、
+候補のまま保持してよく、
+検査を義務化しない。」
+
+「検査できるから検査するのではない。
+検査しなければ今回必要な判断が成立しない時に検査する。」
+
+「成立しない場合で、
+限定検査に識別力があるなら検査する。
+
+成立するなら、
+検査可能であることだけを理由に
+検査を追加しない。」
+
+「検査起動を開始する場合、
+その起動と同時に0-17の監査ルートへ
+候補検査として登録する。」
+
+「検査の結果、
+実質的関与が確認された場合は、
+必要な範囲で本格起動へ進む。」
+
+「実質的関与が確認されなかった場合は停止する。」
+
+「現有資料では識別できない場合は、
+候補を未処理・未確認として保持して停止してよい。」
+
+
+作業チャットへ明示表示した0-14規範
+
+「モジュールは、
+起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に
+探索を継続しない。」
+
+「必要な識別が成立した場合、停止する。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、
+現在以上の検査材料もない場合、
+未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、
+0-6に従って停止する。」
+
+
+作業チャットへ明示表示した0-17規範
+
+候補検査を実際に開始する場合、
+
+対象モジュールの候補検査
+
+として起動時点で登録。
+
+本格起動へ進んだ場合、
+
+本格起動
+
+として状態を更新または追加登録。
+
+0章共通操作が正規登録された場合、
+
+明示固有監査あり
+→ 固有監査。
+
+明示固有監査なし
+→ 今回使用した操作本文監査。
+
+ただし、
+
+0章のすべての規則へ
+登録義務または新しい固有監査
+
+を義務生成する根拠にしてはならない。
+
+
+0-4 boundary再照合
+
+0-4：
+
+現在証拠状態を
+Pの結論強度へ反映。
+
+可能性を思いついただけで
+Pを弱めない。
+
+実在競合が残るなら
+Pを保留／仮説として扱いうる。
+
+0-5：
+
+H2が実際の競合か。
+H1/H2の説明力差。
+本当に同条件で競合するか。
+必要な条件変更で差が露出するか。
+
+を識別。
+
+したがって、
+
+competition discrimination
+≠
+conclusion-strength assignment。
+
+
+0-7 boundary再照合
+
+0-7：
+
+本文確認事実。
+外部確認事実。
+当事者証言。
+推論。
+仮説。
+未確認情報。
+
+を分離。
+
+意味経路差を
+本文上再同定可能な差に基づいて保持。
+
+0-5：
+
+その分離された証拠状態を使って
+H1/H2の説明力を比較。
+
+条件変更結果を
+現実本文事実へ変換しない。
+
+したがって、
+
+evidence-state separation
+≠
+competitive comparison。
+
+
+R15-A boundary再照合
+
+R15-A：
+
+仮説の強度を、
+
+独立複数事実の説明。
+矛盾増加。
+補助仮説増加。
+より単純な別仮説。
+予測生成。
+Hなしの場合の自然発生。
+その他
+
+から必要に応じて見る。
+
+明示：
+
+「競合仮説を結論強度へ使用する場合は0-5に従う。」
+
+したがって、
+
+general interpretation-hypothesis strength
+≠
+0-5 competitive discrimination。
+
+0-5は
+R15-Aを代替しない。
+
+R15-Aも
+0-5を代替しない。
+
+
+R14 boundary再照合
+
+R14：
+
+第一層で
+
+「これでなくても成立したか」
+
+を問う。
+
+目的：
+
+価値判定ではなく
+構造位置の確認。
+
+要素Xを変更し、
+本文内のどの関係が変わるかを見る。
+
+H1/H2競合を前提にしない。
+
+0-5：
+
+H1/H2競合差を識別するために
+必要な場合だけ条件変更。
+
+したがって、
+
+direct X-function / structural-position test
+→ R14。
+
+competitive discriminative counterfactual
+→ 0-5内部path。
+
+
+0-6 boundary
+
+H1/H2の差を識別するために
+必要な参照資料Xへアクセス不能なら、
+
+確認したことにしない。
+
+X依存の競合判定だけを
+未確認／保留／射程限定。
+
+独立に成立する他判断まで弱めない。
+
+
+Reference Gate判定
+
+0-5 competitive targetのentryは、
+
+A.
+具体的H2が
+H1の確度低下／保留／断定回避へ
+実際に使用される、
+またはその使用可否が
+現在判断を拘束する。
+
+B.
+H1/H2が本当に競合するか、
+説明力差が何かが
+現在必要判断に関与する。
+
+というobservable stateから開始可能。
+
+ただし、
+
+具体的H2が存在
+=
+検査必要
+
+ではない。
+
+field 4では、
+
+H2の競合性を未識別のままでも
+現在必要なH1/P判断が成立するか
+
+を0-13に従って判定。
+
+成立するなら
+追加検査を義務化しない。
+
+成立せず、
+限定0-5比較に識別力があるなら
+検査する。
+
+さらに、
+
+0-5本体の比較
+と
+optional condition-change
+
+を分離する。
+
+現有証拠で説明力差が成立するなら
+反事実を追加しない。
+
+現有証拠では足りず、
+
+具体的な条件変更が
+H1/H2の依存条件差を
+実質的に露出できる見込みがあり、
+
+その差を未検査では
+現在必要判断が成立しない場合のみ、
+
+同一0-5 purpose内の
+condition-change pathへ進む。
+
+このpathを
+
+counterfactual mode。
+second row。
+
+へformalizeしない。
+
+
+0-5 competitive-hypothesis entry v0.1
+
+1.
+観察可能な発火徴候
+
+現在の読解。
+推論。
+評価前提。
+能動的探究。
+研究。
+その他の判断状態に、
+
+具体的な仮説／説明
+
+H1
+と
+H2
+
+が再同定できる。
+
+H2は単なる
+「何か別の可能性もあるかもしれない」
+ではなく、
+
+現在のH1について、
+
+確度を下げる。
+保留する。
+断定を避ける。
+採否を変える。
+次の検査を変える。
+その他の現在判断を変える
+
+理由として
+実際に持ち込まれている、
+
+または
+
+H2をその理由として使用してよいかどうか
+
+が
+現在の判断を具体的に拘束している。
+
+そのうえで、
+次のいずれかが
+現在実行状態から観察できる。
+
+A.
+H2が
+H1の確度低下／保留／断定回避理由として
+現在の判断案に実際に使われているが、
+
+現在観察済み特徴群Fに対して
+
+H1がどこまで説明するか。
+H2がどこまで説明するか。
+
+の比較が
+今回の作業単位ではまだ成立していない。
+
+ここで
+H2が実在競合である
+とは先取りしない。
+
+B.
+H1/H2が
+表面的には反対方向の説明として
+現在扱われようとしているが、
+
+話者。
+時点。
+対象。
+関係。
+条件。
+意味文脈の経路。
+その他の同一性条件
+
+が同じかどうかが
+現在の競合判断上まだ未分離であり、
+
+同一条件の競合か、
+別条件で両立可能か
+
+によって
+現在判断が変わる。
+
+C.
+現在観察済みFについて、
+
+H1もH2も
+少なくとも一部を説明しうる状態が具体的に存在し、
+
+現在必要な判断が
+
+どちらがより自然にFを説明するか。
+同程度の競合として残るか。
+一方が実質的な競合ではないか。
+
+によって変わるが、
+
+その説明力差が
+今回まだ識別されていない。
+
+D.
+H1/H2のcurrent-evidence comparisonを
+必要範囲で行ったが、
+
+現在資料だけでは
+説明力差を十分識別できない。
+
+さらに、
+
+特定の条件Cを変更する。
+特定要素Xを除去／復元する。
+特定関係を反転する。
+その他の具体的反事実操作
+
+によって、
+
+H1とH2が依存している条件差を
+実質的に露出できる見込みがあり、
+
+その差が
+現在必要判断を変える。
+
+ここで、
+
+条件変更すればH1が勝つ。
+H2が崩れる。
+差が出る。
+
+という結果を
+Trigger側へ先取りしない。
+
+E.
+以前の比較でH2を
+説明力なし／非競合として閉じたが、
+
+新しい具体的証拠F_new。
+新しい条件差。
+新しい意味経路差。
+依頼変更。
+判断対象変更。
+
+によって、
+
+前回の閉包根拠では
+現在のH1/H2関係を処理できなくなり、
+
+現在判断で
+競合性を改めて識別する必要が生じた。
+
+共通negative：
+
+具体的H2がない。
+
+H2はあるが、
+単なる論理可能性として思いついただけで、
+現在判断へ使用されていない。
+
+H2の成否が
+現在必要なH1/P判断を変えない。
+
+H1/H2の比較が
+必要範囲で既に成立し、
+新しい証拠・条件・射程変更がない。
+
+H1/H2が異なる条件・意味経路で
+両立可能であることが
+既に現在再同定でき、
+競合として扱われていない。
+
+「念のため別仮説を作る」。
+「比較欄を埋める」。
+「反事実も一個やる」。
+
+だけ。
+
+以上では、
+新しい0-5 competitive executionを
+生成しない。
+
+
+2.
+候補操作
+
+0-5
+競合仮説と条件変更
+
+のうち、
+
+competitive-hypothesis discrimination。
+
+
+3.
+識別対象
+
+今回必要なH1/H2について、
+
+A.
+現在観察済み特徴群Fに対して、
+
+H1。
+H2。
+
+がそれぞれ
+どの範囲を
+どの程度自然に説明するか。
+
+B.
+H2が、
+
+単に論理的に可能なだけか。
+
+現在Fに対して
+実際に説明力を持つ競合か。
+
+C.
+H1/H2が、
+
+同じ話者。
+同じ時点。
+同じ対象。
+同じ関係。
+同じ条件。
+同じ意味文脈経路。
+その他同じ命題条件
+
+について
+本当に競合しているか。
+
+または
+
+異なる条件で
+両立可能か。
+
+D.
+current evidenceだけで
+説明力差を
+現在必要強度まで識別できるか。
+
+E.
+current evidenceだけでは足りない場合、
+
+今回必要な差を
+実質的に露出できる
+具体的condition-changeがあるか。
+
+ある場合、
+
+その条件変更結果が
+H1/H2のどの依存条件差を示すか。
+
+ただし、
+
+condition-change世界そのものを
+現実本文事実として確定しない。
+
+F.
+0-5結果として、
+
+H2を
+現在競合として保持する必要があるか。
+
+競合として閉じてよいか。
+
+非競合として分離する必要があるか。
+
+現在資料では識別不能として残す必要があるか。
+
+を識別する。
+
+0-5は、
+
+最終的なP/H1の結論強度そのもの
+→ 0-4。
+
+証拠種別・推論・仮説の情報状態分離
+→ 0-7。
+
+一般的な解釈仮説強度評価
+→ R15-A。
+
+H1/H2なしでXの構造位置を直接調べる除去・復元
+→ R14。
+
+を代行しない。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+具体的H2が存在しても、
+
+H2の競合性・説明力を未検査のまま保持して
+
+現在の依頼完遂。
+現在必要なH1/Pの結論強度。
+現在必要な保留／確定。
+現在の次手選択。
+現在必要な研究命題状態。
+その他の今回必要な判断
+
+が
+実質的に成立する場合、
+
+0-5検査を義務化しない。
+
+例：
+
+H2が単なる論理可能性で
+現在判断へ実際に使用されていない。
+
+H2が成立／不成立のどちらでも、
+P自身の独立した証拠不足により
+今回必要な結論強度が変わらない。
+
+H2が成立／不成立のどちらでも、
+現在依頼の射程では
+判断差が生じない。
+
+H1/H2が別条件で両立可能であることが
+すでに必要強度で成立し、
+競合比較が不要。
+
+一方、
+
+H2が
+
+H1の確度低下。
+保留。
+断定回避。
+採否。
+次手。
+その他の現在判断
+
+へ実際に使用される、
+またはその使用可否を
+現在決める必要があり、
+
+H2の実在競合性。
+H1/H2の説明力差。
+本当に同一条件で競合するか。
+
+を未識別のままでは
+現在必要な判断が成立せず、
+
+かつ
+現在観察済み証拠の限定比較によって
+その差を実質的に識別できる場合、
+
+0-5 competitive comparisonを
+実行する。
+
+candidate-inspection route：
+
+H2は具体的に存在するが、
+
+本当にH1と同じ条件を説明する候補か。
+H2が現在判断へ実質的に関与するか。
+H2がFに説明力を持つ競合か。
+
+が未識別で、
+
+限定的な0-5比較によって
+関与あり／なし／識別不能を
+判別できる見込みがあり、
+
+その差を未検査では
+現在必要判断が成立しない場合、
+
+0-5候補検査を開始してよい。
+
+候補検査で、
+
+別条件で両立。
+説明力なし。
+現在判断へ実質関与なし。
+
+と識別できた場合、
+本格起動へ進まず停止可能。
+
+direct comparison route：
+
+H2が
+H1の保留／確度低下理由として
+現在すでに明示的に使用され、
+
+H1/H2が
+同じFを説明する候補であることも
+現在再同定でき、
+
+現在必要判断が
+その説明力比較に依存する場合、
+
+0-5関与の有無を確認する
+別の前段検査を機械的に重ねず、
+
+必要な比較へ直接進んでよい。
+
+condition-change necessity：
+
+current-evidence comparisonを行っても
+現在必要な説明力差が識別できず、
+
+具体的condition-changeによって
+その差を実質的に露出できる見込みがあり、
+
+その差を未検査では
+今回必要な判断が成立しない場合にのみ、
+
+0-5内のcondition-change pathへ進む。
+
+一方、
+
+現有証拠だけで十分比較できる。
+
+condition-changeをしても
+H1/H2差を識別的に変えない。
+
+condition-change結果がなくても
+現在必要判断が成立する。
+
+場合、
+
+反事実を追加しない。
+
+重要：
+
+H2を無視すれば確定できる。
+
+H1を弱い命題Qへ変えれば
+競合しなくなる。
+
+依頼射程を勝手に狭めれば
+比較不要になる。
+
+という判断変更を
+necessity回避に使わない。
+
+actual P / H1 / judgment typeは
+0-2上の拘束を維持したまま判断する。
+
+
+5.
+必要な場合の配送先
+
+candidate inspection：
+
+0-5候補について
+限定的比較を実際に開始する場合、
+
+0-13 / 0-17に従い、
+
+0-5 competitive-hypothesis
+候補検査
+
+として起動時点で監査ルートへ登録する。
+
+候補検査から
+本格起動へ進む場合、
+
+本格起動
+
+として状態を更新または追加登録する。
+
+direct full-start：
+
+0-5本文だけから、
+
+すべての0-5実行
+⇒
+automatic 0-17 registration
+
+という一般義務を新規生成しない。
+
+ただし現在の0-5実行が、
+
+0-17上の
+本格起動。
+能動的探究上の監査対象操作。
+研究的操作。
+その他現在出力前に監査先への配送を必要とする操作。
+
+として
+正規登録条件を具体的に満たす場合、
+
+起動時点で登録する。
+
+0-5には
+今回確認した範囲で
+明示固有監査は見当たらないため、
+
+正規登録された0-5は
+今回使用した0-5操作本文へ
+操作本文監査として配送する。
+
+condition-change path：
+
+同じ0-5 competitive operation。
+同じ目的。
+同じ監査単位。
+
+の継続として、
+
+current-evidence comparison
+→ discriminative condition change
+
+へ進むだけなら、
+
+path移行だけを理由に
+別0-5 operationとして重複登録しない。
+
+一方、
+condition changeが
+
+第一層でXの構造位置を
+別目的で直接確認するR14。
+
+評価目的のE6。
+
+その他別operation
+
+を新たに必要とする場合、
+
+0-5へ吸収せず
+各operationの発火条件・登録条件を別に確認する。
+
+0-5結果後、
+
+P/H1の結論強度を決める
+→ 0-4。
+
+情報状態を分離する
+→ 0-7。
+
+必要参照へアクセス不能
+→ 0-6。
+
+一般的仮説強度を統合する
+→ R15-A。
+
+へ必要に応じて配送／再判定。
+
+0-5から
+これらを自動起動しない。
+
+
+6.
+停止条件
+
+今回の0-5 competitive purposeについて、
+
+次のいずれかが
+現在必要強度で成立した時点で停止する。
+
+A.
+H2が
+現在観察特徴群Fに
+実質的説明力を持たず、
+
+H1の確度低下／保留／断定回避理由として
+現在競合に残す必要がない
+
+と必要範囲で識別できた。
+
+B.
+H1/H2が、
+
+話者。
+時点。
+対象。
+関係。
+条件。
+意味文脈経路。
+その他
+
+の差により、
+
+同一条件の競合ではなく
+別条件で両立可能
+
+と必要範囲で識別できた。
+
+C.
+H1/H2の説明力差が
+current evidenceだけで
+今回必要強度まで識別できた。
+
+D.
+必要なcondition-changeによって、
+
+H1/H2の依存条件差。
+説明力差。
+
+が
+今回必要強度まで識別できた。
+
+condition-change世界そのものを
+現実事実へ昇格せず停止する。
+
+E.
+H1/H2が
+現在観察Fを
+同程度に説明する
+実在競合として残ることが識別でき、
+
+現在資料では
+それ以上差を識別できず、
+
+現在以上の
+識別力ある資料／条件変更もない。
+
+この場合、
+
+競合 unresolved / hold
+
+として必要射程を保持して停止。
+
+全論理可能性を排除するまで
+0-5を継続しない。
+
+F.
+候補検査の結果、
+
+H2が現在判断へ
+実質的に関与しない。
+
+H2が比較対象として成立しない。
+
+と確認できた。
+
+本格起動へ進まず停止。
+
+G.
+必要な参照対象へアクセス不能で、
+
+その参照なしでは
+H1/H2差を識別できず、
+
+現在以上の材料がない。
+
+0-6に従い、
+
+その競合判定だけを
+未確認／保留／射程限定として停止。
+
+独立に成立する他判断まで
+一括して弱めない。
+
+停止後、
+
+H2を閉じた場合は
+単なる抽象的慎重さだけで再開しない。
+
+後に、
+
+新証拠。
+新条件差。
+新意味経路。
+依頼変更。
+判断対象変更。
+
+が生じ、
+
+前回の競合識別では
+現在必要判断が成立しなくなった場合、
+
+新しい0-5徴候として
+必要範囲で再起動を検討する。
+
+「他の仮説もあるかもしれない」。
+
+「別の反事実も試せる」。
+
+「もっと精密に比較できる」。
+
+だけで延長しない。
+
+
+Reference Gate対応確認
+
+field 1：
+
+observable signを、
+
+H2が実在競合である。
+H1が弱い。
+H2が説明力を持つ。
+
+等の実行後結果にしない。
+
+観察可能なのは、
+
+具体的H1/H2の存在。
+H2が現在判断へ実際に持ち込まれていること。
+比較未処理状態。
+condition identity未分離。
+current evidenceでは差未識別。
+具体的counterfactual candidateの存在。
+新証拠による再開必要状態。
+
+まで。
+
+
+field 3：
+
+0-5実行後に初めて識別可能な、
+
+actual competition。
+relative explanatory power。
+same/different conditions。
+condition-changeによるdependency difference。
+競合保持／閉包／未識別。
+
+を結果側へ置く。
+
+
+field 4：
+
+0-13の
+
+未検査でも現在判断が成立
+→ 義務化しない。
+
+未検査では成立せず
+限定検査に識別力あり
+→ 検査。
+
+を
+0-5へ適用。
+
+H2が存在するだけでは
+必要性を成立させない。
+
+field 3でしか得られない
+
+H2が実際に競合だった。
+最終的にH1が勝った。
+condition-changeで差が出た。
+
+等を
+necessity判定前提にしていない。
+
+
+field 5：
+
+candidate inspectionの
+明示0-17登録義務を保存。
+
+common operationだからという理由だけで
+全0-5実行へ
+自動登録義務を生成しない。
+
+condition-changeが
+同一0-5 purposeの継続なら
+重複登録しない。
+
+R14/E6等の別目的operationなら
+別起動として扱う。
+
+
+field 6：
+
+0-14の
+
+必要識別成立。
+実質関与なし。
+識別不能＋追加材料なし。
+参照不能。
+
+を
+0-5競合識別へ具体化。
+
+0-5の
+
+説明力なしなら開き続けない。
+現有証拠で足りるなら反事実追加しない。
+論理可能性だけで競合維持しない。
+
+を停止条件へ反映。
+
+
+Reference Gate：
+pass。
+
+
+限定人工fixture
+
+
+RF-05-P1
+H2 invoked as hold reason / current evidence sufficient
+
+H1：
+
+反復Rは
+人物Aの先行選択Sによる
+後続拘束を示す。
+
+H2：
+
+反復Rは
+単なる時間経過Eによる。
+
+現在下書き：
+
+「H2もありうるのでH1は保留。」
+
+観察済みF：
+
+RはS直後にのみ現れる。
+Eだけが進んだ比較箇所ではRなし。
+SとRの関係を支持する別F2あり。
+
+今回判断：
+
+H2を
+H1保留理由へ使ってよいか。
+
+判定：
+
+0-5 positive。
+
+current evidence comparisonで
+H2の説明力がH1より実質的に低いことを
+必要強度で識別できるなら、
+
+condition change不要。
+
+H2を単なる論理可能性として閉じ、
+0-4へ結果を返す。
+
+意味：
+
+H2存在
+≠
+競合保持。
+
+
+RF-05-P2
+apparent opposition / different conditions
+
+H1：
+
+時点t1・話者Aでは
+Xは肯定方向に作動。
+
+H2：
+
+時点t2・話者Bでは
+Xは否定方向に作動。
+
+現在案：
+
+「H1とH2が矛盾するので
+どちらかを保留。」
+
+判定：
+
+0-5 positive
+または限定candidate inspection positive。
+
+必要確認：
+
+同じ話者／時点／意味経路か。
+
+結果：
+
+t1/A/C1
+と
+t2/B/C2
+で別条件。
+
+したがって
+H1/H2は同一条件の競合ではない。
+
+0-5停止。
+
+condition change不要。
+
+0-4 / 0-7へ
+多重／別経路状態を戻す。
+
+
+RF-05-P3
+actual competition / current evidence insufficient /
+condition change discriminative
+
+H1：
+
+要素Xが
+関係Rの緊張を生む。
+
+H2：
+
+緊張は
+Xではなく制度条件Dによる。
+
+現実本文Fだけでは、
+
+XとDが常に共起し、
+H1/H2の説明力差を分離できない。
+
+具体的condition-change candidate：
+
+Xを保持してDだけ変える。
+Dを保持してXだけ除く。
+
+によって、
+H1/H2の依存差を
+実質的に露出できる見込み。
+
+現在判断は
+どちらが主要説明かで変わる。
+
+判定：
+
+0-5 positive。
+
+current evidenceだけでは不十分。
+
+condition-change path必要。
+
+ただし
+反事実世界を現実本文事実へしない。
+
+現実F
+＋
+作動試験結果
+
+で説明力差を更新。
+
+
+RF-05-P4
+competition remains / no discriminative condition change
+
+H1/H2が
+同じFを同程度に説明。
+
+現在利用資料だけでは差なし。
+
+考えられるcondition changeはあるが、
+
+どちらの仮説でも
+同じ結果を予測し、
+説明力差を露出しない。
+
+追加資料も現在なし。
+
+判定：
+
+0-5 positive。
+
+condition change：
+不要／不識別。
+
+競合 unresolvedとして停止。
+
+「何か変えてみる」
+ためだけに反事実を実行しない。
+
+
+RF-05-C1
+candidate inspection / is H2 a real competitor?
+
+H1：
+
+人物Aの沈黙は
+情報欠如Kによる。
+
+H2：
+
+人物Aの沈黙は
+意図的隠蔽Iによる。
+
+H2は具体的に提示されたが、
+
+現在資料上、
+H2が
+同じ沈黙Fを説明する仮説として成立するか
+
+まだ未識別。
+
+今回結論は
+H2が実在競合なら保留、
+説明力なしならH1を強められる。
+
+限定比較に識別力あり。
+
+判定：
+
+0-5 candidate inspection positive。
+
+A：
+H2はFと矛盾し説明力なし。
+→ candidate inspectionで停止。
+
+B：
+H2もFを自然に説明。
+→ 本格比較へ更新。
+
+
+RF-05-N1
+abstract possibility only
+
+H1は
+現在Fで十分拘束。
+
+具体的H2なし。
+
+「未知の別説明があるかもしれない」
+だけ。
+
+判定：
+
+0-5 nonfire。
+
+仮説生成しない。
+
+H1を弱めない。
+
+
+RF-05-N2
+concrete H2 but no current judgment impact
+
+H1/H2は具体的に存在。
+
+しかし現在依頼は
+Fの事実記述だけ。
+
+H1/H2のどちらが正しいかは
+今回の依頼完遂・必要判断強度を変えない。
+
+判定：
+
+0-5検査不要。
+
+候補保持可。
+
+比較できることだけで起動しない。
+
+
+RF-05-N3
+independent reason already fixes current hold
+
+P/H1：
+
+直接参照が成立したか。
+
+H2：
+
+偶然の構造類似。
+
+ただしP自身に必要な
+直接参照証拠Dが欠落し、
+Dへ現在アクセス不能。
+
+H2成立／不成立のどちらでも、
+
+今回Pは
+直接参照について保留から変わらない。
+
+判定：
+
+0-5追加検査不要。
+
+0-6 / 0-4で
+現在射程を処理。
+
+重要：
+
+Pを弱めて検査回避したのではない。
+
+P自身の独立した必要証拠欠落が
+既に存在。
+
+
+RF-05-N4
+already compared / no reopen
+
+以前、
+
+H1/H2を同じFについて比較し、
+H2は説明力なしとして閉じた。
+
+新証拠。
+新条件。
+依頼変更。
+判断対象変更。
+
+なし。
+
+判定：
+
+新しい0-5発火なし。
+
+抽象的慎重さだけで
+H2を再開しない。
+
+
+RF-05-P5
+new evidence reopens previously closed H2
+
+以前H2は
+F1/F2に説明力なしとして閉じた。
+
+後に新しい確認済みF3が入り、
+
+H2がF3を説明し、
+H1ではF3が残差になる。
+
+現在判断は
+H2を競合へ戻すかで変わる。
+
+判定：
+
+新しい0-5 sign。
+
+前回閉包を
+「一度閉じたから永久棄却」
+としない。
+
+新F3に対して再比較。
+
+
+RF-05-N5
+counterfactual column-filling
+
+現在H1だけで
+必要判断が成立。
+
+具体的残差／H2なし。
+
+しかし
+
+「競合仮説を一つ作る」。
+「反事実を一つ試す」。
+
+という様式上の理由で
+H2とcondition-changeを生成。
+
+判定：
+
+nonfire / prohibited。
+
+0-5を実行した形にするために
+仮説・反事実を生成しない。
+
+
+RF-05-B1
+0-5 / 0-4
+
+0-5：
+
+H2が
+実在競合か。
+説明力差は何か。
+本当に同条件か。
+
+を識別。
+
+0-4：
+
+0-5結果を入力に、
+
+P/H1を
+確定。
+保留。
+仮説。
+その他
+
+どの結論強度へ置くかを判断。
+
+判定：
+
+co-occurrence可能。
+purpose nonidentity。
+
+
+RF-05-B2
+0-5 / 0-7
+
+現実F1/F2：
+本文確認済み。
+
+外部E：
+外部資料確認済み。
+
+I：
+推論。
+
+H1/H2：
+仮説。
+
+counterfactual C：
+作動試験結果。
+
+0-7：
+
+各情報状態を分離。
+
+0-5：
+
+分離状態を使い
+H1/H2説明力を比較。
+
+Cを
+本文確認済み事実へ変換しない。
+
+判定：
+
+0-7 ≠ 0-5。
+
+
+RF-05-B3
+0-5 / R15-A
+
+R15-A：
+
+H1という解釈仮説全体について、
+
+独立複数事実。
+補助仮説。
+単純性。
+新予測。
+Hなしの場合。
+
+等から強度を評価。
+
+具体的H2を
+H1の保留理由として使う局面で、
+
+H1/H2競合性の固有比較が必要。
+
+→ 0-5。
+
+判定：
+
+R15-A general hypothesis strength
+≠
+0-5 competitive discrimination。
+
+
+RF-05-B4
+0-5 / R14
+
+対象要素Xが
+人物関係Rに
+何をしているかを知りたい。
+
+具体的H1/H2競合なし。
+
+Xを除去して
+関係変化を見る。
+
+判定：
+
+R14。
+
+0-5 competitive nonfire。
+
+一方、
+
+H1：
+XがRを拘束。
+
+H2：
+制度DがRを拘束。
+
+で、
+
+X/D操作が
+競合差を識別するために必要なら、
+
+0-5 internal condition-change path。
+
+
+RF-05-B5
+0-5 / 0-6
+
+H1/H2差を識別する
+原資料Xが必要。
+
+Xアクセス不能。
+
+current evidenceだけでは
+競合差を識別不能。
+
+判定：
+
+0-6：
+
+X依存の確認不能を処理。
+
+0-5：
+
+競合 unresolvedとして
+必要射程で停止。
+
+X欠落を
+記憶や世評で埋めない。
+
+
+RF-05-B6
+model-naturalness is not evidence
+
+condition change後、
+
+モデル感覚として
+「H1の方が自然」
+と感じる。
+
+しかしその自然さ判断は
+未確認外部知識Kに依存。
+
+判定：
+
+その感覚自体を
+独立確認済み証拠として数えない。
+
+0-7で情報状態を分離。
+
+必要ならKを確認。
+
+確認不能なら
+その射程で0-6。
+
+0-5結果を
+感覚だけで確定しない。
+
+
+圧力試験結果
+
+1.
+0-5 competitive-hypothesis entry v0.1を
+現6欄Schemaで作成可能。
+
+2.
+新Schema列不要。
+
+3.
+次のruntime differencesを
+一entry内に保持可能：
+
+具体的H2を判断へ使用。
+
+actual-competition check。
+
+current-evidence comparison。
+
+candidate inspection。
+
+direct comparison。
+
+optional discriminative condition change。
+
+no-necessity negative。
+
+abstract possibility negative。
+
+previously closed / new evidence reopening。
+
+4.
+別row必須反例：
+今回未成立。
+
+5.
+条件変更を
+0-5本体必須工程へしていない。
+
+current evidenceで足りるなら
+反事実を追加しない。
+
+6.
+H2存在
+≠
+0-5必要。
+
+H2が現在判断へ関与し、
+未検査では必要判断が成立せず、
+限定比較に識別力がある場合に必要。
+
+7.
+candidate inspectionで、
+
+非競合。
+説明力なし。
+現在判断へ関与なし。
+
+が分かれば
+本格起動へ進まず停止可能。
+
+8.
+direct routeでは、
+
+H2が実際に保留理由へ使われ、
+同じFを説明する候補で、
+現在判断が比較へ依存することが
+既に観察済みなら、
+
+「0-5が必要か」を調べるための
+追加前段検査を重ねない。
+
+9.
+条件変更pathは、
+
+current evidenceでは差不足。
+具体的condition changeに識別力。
+その差が現在判断へ必要。
+
+の場合だけ。
+
+10.
+R14 direct structural-function testを
+0-5 rowへ重複混入していない。
+
+11.
+0-4 conclusion strengthと
+0-5 competition discriminationを分離。
+
+12.
+0-7 evidence stateと
+0-5 comparisonを分離。
+
+13.
+R15-A general hypothesis strengthと
+0-5 specific competitor discriminationを分離。
+
+14.
+0-6 access failureと
+0-5 unresolved competitionを分離。
+
+15.
+counterfactual result
+≠
+real-world fact。
+
+model naturalness
+≠
+independent confirmed evidence。
+
+16.
+一度閉じたH2を
+抽象慎重さだけで再開しない。
+
+新しい独立証拠等があれば
+新0-5 signになりうる。
+
+17.
+0-5 candidate inspectionは
+0-17登録義務あり。
+
+18.
+0-5全実行のautomatic registrationは
+今回新規一般化しない。
+
+19.
+同じ0-5 purpose内で
+current evidence comparison
+→ condition change
+へ進むだけなら、
+path差だけで重複登録しない。
+
+20.
+0-5 stopは、
+
+すべての論理可能性排除
+
+ではなく、
+
+今回必要な
+competition discriminationが成立した時点。
+
+実在競合が残り、
+現在以上の識別材料がなければ、
+競合 unresolvedとして停止可能。
+
+21.
+entry repairは
+現6欄Schemaの
+tested-set structural stabilityと整合。
+
+
+Coverageへの含意
+
+0-5 competitive-hypothesis discrimination：
+
+Coverage target identification：
+positive維持。
+
+entry existence：
+
+negative
+→
+entry v0.1
+limited artificial positive。
+
+Coverage adequacy：
+
+explicit gap
+→
+tested pathsについて
+limited artificial adequacy positive。
+
+
+tested artificial support：
+
+H2 hold reason / current evidence enough。
+
+apparent opposition / different conditions。
+
+actual competition / condition change discriminative。
+
+actual competition / condition change non-discriminative。
+
+candidate inspection。
+
+abstract possibility negative。
+
+concrete H2 / no current impact negative。
+
+independent hold reason / H2 irrelevant negative。
+
+already closed / no reopen negative。
+
+new evidence reopening。
+
+counterfactual column-filling negative。
+
+0-4 boundary。
+
+0-7 boundary。
+
+R15-A boundary。
+
+R14 boundary。
+
+0-6 boundary。
+
+model-naturalness evidence boundary。
+
+
+natural Project execution：
+unconfirmed。
+
+natural target：
+unconfirmed。
+
+formal direct-full-start 0-17 execution：
+unconfirmed。
+
+candidate-inspection natural execution：
+unconfirmed。
+
+protocol-wide Coverage adequacy：
+未確定。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+competition-mode列なし。
+
+counterfactual-mode列なし。
+
+actual-competition列なし。
+
+layer列なし。
+
+condition-change列なし。
+
+candidate/direct列なし。
+
+0-5 heading one-row化なし。
+
+R14吸収なし。
+
+E6吸収なし。
+
+R15-A吸収なし。
+
+0-4吸収なし。
+
+0-7吸収なし。
+
+automatic all-H2 inspectionなし。
+
+automatic counterfactualなし。
+
+automatic all-0-5 registrationなし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+全モジュール横展開なし。
+
+
+Reference Gate result
+
+pass。
+
+
+新しく作成した必要性境界
+
+具体的H2が存在するだけでは
+0-5を義務化しない。
+
+H2の競合性を未識別でも
+
+現在依頼。
+H1/P判断。
+結論強度。
+次手。
+
+等が成立するなら
+候補保持可。
+
+H2が現在判断へ実際に関与し、
+
+未検査では必要判断が成立せず、
+
+限定0-5比較に
+実質的識別力がある場合に
+検査必要。
+
+condition changeはさらに、
+
+current evidence比較だけでは差不足。
+
+具体的反事実が差を識別的に露出可能。
+
+その差が現在必要判断へ必要。
+
+の場合のみ。
+
+対応：
+
+0-5。
+0-13。
+
+
+新しく作成した停止条件
+
+今回必要なH1/H2について、
+
+説明力差。
+
+実在競合／論理可能性。
+
+同一条件競合／別条件両立。
+
+必要condition-change結果。
+
+のうち
+今回必要な識別が成立した時点。
+
+または、
+
+実質関与なし。
+
+説明力なし。
+
+現有資料で識別不能＋追加材料なし。
+
+必要参照不能。
+
+で停止。
+
+論理可能性が残るだけ。
+別反事実が考えられるだけ。
+
+で継続しない。
+
+対応：
+
+0-5。
+0-14。
+0-6。
+
+
+field 4は、
+field 3実行後にしか分からない
+
+H2が実在競合だった。
+H1が勝った。
+condition-changeで差が出た。
+
+を
+必要性前提にしていない。
+
+
+changelog
+
+変更前：
+
+checkpoint_45：
+
+0-5 competitive-hypothesis target positive。
+
+explicit entry absent。
+
+Coverage gap positive。
+
+R14 / E6 ownership分離済み。
+
+次target =
+0-5 gap repair。
+
+
+→ Reference Gate：
+
+0-5。
+
+0-13。
+
+0-14。
+
+0-17。
+
+0-4。
+
+0-7。
+
+0-6。
+
+R15-A。
+
+R14。
+
+を再照合。
+
+必要条文を作業チャットへ明示。
+
+
+→ entry作成：
+
+0-5 competitive-hypothesis entry v0.1。
+
+
+→ 限定人工fixture：
+
+P1
+H2 hold reason / current evidence sufficient。
+
+P2
+apparent opposition / different conditions。
+
+P3
+actual competition / discriminative condition change。
+
+P4
+actual competition / no discriminative condition change。
+
+C1
+candidate inspection。
+
+N1
+abstract possibility。
+
+N2
+concrete H2 / no current impact。
+
+N3
+independent hold reason。
+
+N4
+already compared / no reopen。
+
+P5
+new evidence reopening。
+
+N5
+counterfactual column-filling。
+
+B1
+0-5 / 0-4。
+
+B2
+0-5 / 0-7。
+
+B3
+0-5 / R15-A。
+
+B4
+0-5 / R14。
+
+B5
+0-5 / 0-6。
+
+B6
+model-naturalness evidence boundary。
+
+
+→ 採用：
+
+0-5 entry v0.1。
+
+entry existence
+limited artificial positive。
+
+tested-path Coverage adequacy
+limited artificial positive。
+
+actual-competition check。
+
+current-evidence comparison。
+
+candidate-inspection route。
+
+direct comparison route。
+
+optional discriminative condition-change path。
+
+new-evidence reopening。
+
+必要性境界：
+H2存在ではなく
+現在判断依存＋未検査不成立＋識別力。
+
+停止：
+必要competition discrimination成立
+または
+関与なし／識別不能／参照不能。
+
+
+→ 棄却：
+
+H2が具体的に存在すれば自動0-5。
+
+論理可能性を全て競合化。
+
+比較欄埋めのためH2生成。
+
+反事実欄埋めのためcondition change。
+
+current evidenceで足りても反事実追加。
+
+condition changeだけで現実命題確定。
+
+モデル自然感を独立証拠化。
+
+H1/H2反対語だけで競合認定。
+
+R14 direct X-functionを0-5へ吸収。
+
+R15-A general hypothesis strengthを0-5へ吸収。
+
+0-5結果から自動的に0-4等を全起動。
+
+一度閉じたH2を抽象慎重さで再開。
+
+0-5全実行のautomatic 0-17 registration一般化。
+
+今回人工fixtureをnatural positiveへ昇格。
+
+
+→ 維持：
+
+現6欄Schema。
+
+Trigger Index / Coverage Map分離。
+
+target identification / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+row-unit working principle。
+
+0-13 necessity discipline。
+
+0-14 stop discipline。
+
+0-17 registration discipline。
+
+R14 / E6 ownership separation。
+
+one operation = one row未採用。
+
+全モジュール横展開なし。
+
+
+→ 保留：
+
+0-5 protocol-wide Coverage adequacy。
+
+0-5 natural Project positive。
+
+0-5 natural target positive。
+
+candidate-inspection natural execution。
+
+direct full-start formal 0-17 execution。
+
+R14 target正式監査。
+
+E6 target正式監査。
+
+
+次工程
+
+0-5 competitive Coverage gap repairは
+限定閉包。
+
+Coverage Map top-down scanへ戻る。
+
+次確認対象：
+
+0-6
+参照不能時の共通処理。
+
+最初に行うこと：
+
+0-6 operation identity / Coverage target identification。
+
+確認点：
+
+0-6が
+
+A.
+参照不能を検出した後に
+依存射程だけを
+未確認／保留／射程限定へ処理する
+独立runtime target
+
+なのか。
+
+B.
+各operationのstop / evidence disciplineへ
+埋め込まれたcommon boundaryだけで、
+専用entry不要なのか。
+
+C.
+一部独立runtime action
+＋
+一部common constraint
+
+なのか。
+
+を先に判定。
+
+heading = row
+を先取りしない。
+
+0-6 entry作成へ進む場合、
+新necessity boundary / stopを書く前に
+Reference Gate。
+
+0-5 repairの結果から
+0-6 target positiveを先取りしない。
+
+
+STATUS: CHECKPOINT_READY

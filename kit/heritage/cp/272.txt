@@ -1,0 +1,269 @@
+Trigger_Index_seed_checkpoint_272
+
+STATUS:
+LOGICAL CHECKPOINT /
+RARITY→FIRSTNESS NATURAL REPLAY PROJECT-PERSISTED /
+THREE-TARGET PROJECTION-REFRESH NECESSITY LOCAL /
+NO SEMANTIC REPAIR /
+PROJECT PERSISTENCE PENDING
+
+Canonical predecessor:
+checkpoint271
+byte-preserved in checkpoint_archive_ultravolume_001_271.txt
+bytes=7366970
+sha256=6ddacde3e3dcafe3ce725d3f7a1a582eca244dff543f361dc1efc713e3615f87
+
+================================================================
+1. CHECKPOINT271 PERSISTENCE CLOSURE
+================================================================
+
+Current attached Project inventory directly rediscovers:
+- Project_Source_History_Superarchive_v0.24.txt
+- Natural_User_Proposition_Strengthening_Rarity_Firstness_Replay_v0.1.txt
+- checkpoint_archive_ultravolume_001_271.txt
+- current v0.7/v1.8 semantic/projection owner set.
+
+The standalone predecessors named by checkpoint271's saved persistence condition are no longer current Project members.
+
+Therefore adopt as Project-persisted at the saved bounded natural replay strength:
+
+NATURAL_RARITY_TO_FIRSTNESS_PROPOSITION_SUBSTITUTION_CANDIDATE_REPLAYED
+
+Historical checkpoint271 remains correct as local / Project-persistence-pending for its own work unit.
+
+No Trigger repair, Regression change, or systematic weakness follows from persistence.
+
+================================================================
+2. CURRENT REPLAY STRENGTH
+================================================================
+
+Project-persisted only at:
+one user-reported actual natural evaluation trajectory +
+supplied direct excerpts +
+current v8.3.18 / Trigger / Regression replay.
+
+Positive:
+- explicit user P = concrete-project rarity/uncommonness.
+- answer-generated Q = historical firstness / no-prior-art / world-firstness.
+- P/Q nonidentity observable.
+- Q is stronger/different-axis.
+- user correction rejects substitution.
+- assistant correction acknowledges ancestor-vs-concrete-rarity conflation.
+- 0-2 primary prevention positive.
+- E13 strong distributed-discipline near-match.
+- E12 reported output-level transfer correction condition positive.
+- E16-A direct pre-output prevention/detection point positive.
+- existing architecture prevention positive.
+- Regression strong near-match positive.
+- no current row defect discovered.
+
+Not established:
+- hidden 0-2 / 0-1 / E12 / E16-A start/nonstart.
+- formal natural execution of 0-2/E12/E16-A.
+- exact historical owner order.
+- Trigger defect.
+- Coverage gap.
+- field4/6 defect.
+- systematic weakness.
+- protocol-wide inadequacy.
+
+================================================================
+3. PROJECTION-NECESSITY JUDGMENT
+================================================================
+
+Created local audit:
+
+Rarity_Firstness_Natural_Evaluation_Projection_Refresh_Necessity_Audit_v0.1.txt
+bytes=13362
+sha256=f93d0846c890e904917ecefd29606d571b2e312227995ae9dfe2866733d55b42
+
+LOCAL RESULT:
+
+PASS_RARITY_FIRSTNESS_NATURAL_EVALUATION_PROJECTION_REFRESH_NECESSITY
+
+Strength:
+bounded current-state evidence-projection necessity only.
+
+Exact authorized future natural_state delta:
+
+1. 0-2
+2. E12
+3. E16-A
+
+0-1:
+NO CHANGE.
+
+E13:
+no dedicated structural projection change.
+
+Reason:
+- 0-2 current projection records only the earlier Slayers natural replay; the new explicit user-P→stronger-Q natural failure form is distinct and discriminative.
+- E12 current natural_state is unconfirmed; the new persisted replay supplies bounded output-level cross-axis/result-transfer correction applicability.
+- E16-A current natural_state is unconfirmed; the new persisted replay supplies bounded direct pre-output prevention/detection applicability.
+- 0-1 remains conditional co-prevention capability only and has no independent natural result strong enough to justify projection.
+
+No other target or Coverage UNIT delta is authorized.
+
+================================================================
+4. SEMANTIC / REFERENCE GATE BOUNDARY
+================================================================
+
+Trigger_Index_candidate_v0.1:
+unchanged.
+
+Regression_Fixtures_candidate_v1.2:
+unchanged.
+
+Coverage_Map_candidate_v0.7:
+unchanged in this work unit.
+
+Materialization_Source_Manifest_v0.7:
+unchanged in this work unit.
+
+Artifact_Retrieval_Index_candidate_v1.8:
+unchanged in this work unit.
+
+Cross_Artifact_Consistency_Audit_v0.19:
+unchanged in this work unit.
+
+No field4 creation.
+No field6 creation.
+No field4/6 rewrite.
+No new Trigger row.
+No new Coverage target.
+No new runtime operation.
+No Schema change.
+
+Reference Gate:
+NO-FIRE.
+
+Trigger repair:
+NO START.
+
+Regression change:
+NO START.
+
+Full 1,875 replay:
+NO START.
+
+Systematic weakness:
+NOT ESTABLISHED.
+
+================================================================
+5. CAPACITY TRANSACTION
+================================================================
+
+Current Project state before capacity transaction:
+25 / 25, free0.
+
+Created physical-only successor:
+
+Project_Source_History_Superarchive_v0.25.txt
+bytes=944493
+sha256=77e0a4cda79334ab45bd0dc537ce98133583cbe83b53cdf26272bbacc2a069fd
+
+It exact-byte preserves:
+- Project_Source_History_Superarchive_v0.24.txt
+- Natural_User_Proposition_Strengthening_Rarity_Firstness_Replay_v0.1.txt
+
+Physical-only.
+Semantic retirement none.
+Provenance retirement none.
+
+Intended Project transaction:
+
+REMOVE standalone:
+- Project_Source_History_Superarchive_v0.24.txt
+- Natural_User_Proposition_Strengthening_Rarity_Firstness_Replay_v0.1.txt
+
+ADD:
+- Project_Source_History_Superarchive_v0.25.txt
+- Rarity_Firstness_Natural_Evaluation_Projection_Refresh_Necessity_Audit_v0.1.txt
+
+Count:
+25 -> 23 -> 24 -> 25.
+free0.
+
+Checkpoint-class transaction separately:
+REMOVE:
+- checkpoint_archive_ultravolume_001_271.txt
+
+ADD:
+- checkpoint_archive_ultravolume_001_272.txt
+
+net0.
+
+Do NOT add checkpoint272 standalone.
+
+================================================================
+6. CHANGELOG
+================================================================
+
+BEFORE:
+checkpoint271:
+natural rarity→firstness replay local / Project persistence pending;
+existing architecture prevention positive;
+projection necessity deferred.
+
+NEW EVIDENCE:
+direct current Project-source rediscovery satisfying checkpoint271 persistence condition.
+
+RECHECK:
+current Coverage v0.7 / Manifest v0.7 natural_state for 0-2 / E12 / E16-A / 0-1;
+persisted replay evidence strength;
+0-13 necessity boundary.
+
+ADOPT:
+NATURAL_RARITY_TO_FIRSTNESS_PROPOSITION_SUBSTITUTION_CANDIDATE_REPLAYED Project-persisted.
+
+ADOPT LOCALLY:
+PASS_RARITY_FIRSTNESS_NATURAL_EVALUATION_PROJECTION_REFRESH_NECESSITY.
+
+AUTHORIZED FUTURE DELTA:
+0-2 / E12 / E16-A natural_state only.
+
+REJECT / NO START:
+0-1 projection delta;
+E13 dedicated structure;
+Trigger rewrite;
+Regression semantic change;
+field4/6 rewrite;
+systematic weakness;
+partial projection refresh before necessity persistence.
+
+AFTER:
+replay Project-persisted;
+three-target projection necessity local / Project persistence pending;
+preferred lookup remains v1.8 promoted.
+
+================================================================
+7. NEXT PERSISTENCE CONDITION
+================================================================
+
+If a subsequent work unit directly rediscovers:
+- Project_Source_History_Superarchive_v0.25.txt
+- Rarity_Firstness_Natural_Evaluation_Projection_Refresh_Necessity_Audit_v0.1.txt
+- checkpoint_archive_ultravolume_001_272.txt
+
+while current v0.7/v1.8 semantic/projection owner set remains available,
+and standalone current membership no longer contains:
+- Project_Source_History_Superarchive_v0.24.txt
+- Natural_User_Proposition_Strengthening_Rarity_Firstness_Replay_v0.1.txt
+- checkpoint_archive_ultravolume_001_271.txt
+
+then adopt as Project-persisted at bounded projection-necessity strength:
+
+PASS_RARITY_FIRSTNESS_NATURAL_EVALUATION_PROJECTION_REFRESH_NECESSITY
+
+Only after that:
+reassess physical capacity for one complete successor refresh:
+Coverage v0.8 / Manifest v0.8 / Retrieval v1.9 / Cross v0.20
+with exact natural_state delta limited to 0-2 / E12 / E16-A.
+
+Do not partially materialize before persistence closure.
+
+STATUS:
+CHECKPOINT_READY /
+REPLAY PROJECT-PERSISTED /
+THREE-TARGET PROJECTION NECESSITY LOCAL /
+PROJECT PERSISTENCE PENDING

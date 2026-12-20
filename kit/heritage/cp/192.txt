@@ -1,0 +1,295 @@
+Trigger_Index_seed_checkpoint_192
+
+保存構造基準
+
+current normative source:
+構造的読解プロトコル v8.3.18。
+
+current immutable physical checkpoint history:
+checkpoint_archive_ultravolume_001_191.txt。
+
+current Project-source promotion evidence:
+Project_Source_Refreshed_v0.6_Discovery_Audit_v0.1.txt。
+
+current preferred lookup:
+PREFERRED_CURRENT_LOOKUP_V0.6_PROMOTED。
+
+checkpoint logical historyを後知恵で上書きしない。
+source retirementをhistorical invalidationとして扱わない。
+predecessor hash mentionをstandalone dependencyへ昇格しない。
+retirement authorizationをpost-retirement stabilityへ昇格しない。
+physical source cleanupをsemantic / natural / replay evidenceへ数えない。
+
+WORK-UNIT START
+
+checkpoint_archive_ultravolume_001_191.txt:
+direct Project-source rediscovery PASS。
+
+Project_Source_Refreshed_v0.6_Discovery_Audit_v0.1.txt:
+direct Project-source rediscovery PASS。
+
+current v0.6 owner set:
+direct Project-source rediscovery PASS。
+
+current v0.5 predecessor candidate set:
+direct Project-source rediscovery PASS。
+
+actual Project source count:
+23 / 25。
+
+free slots:
+2。
+
+CURRENT WORK
+
+created:
+Project_Source_Predecessor_Retirement_Audit_v0.5.txt
+
+bytes:
+19215。
+
+SHA-256:
+6c146bffcc76d22a0a073ce8ed97a4269ac7e96aac146370800ee96ae73533d5。
+
+result:
+18 / 18 PASS。
+
+classification:
+PASS_PREDECESSOR_RETIREMENT_AUDIT_V0.5。
+
+retirement authorization:
+RETIREMENT_AUTHORIZED_FOR_THREE_V0.5_PREDECESSORS。
+
+CANDIDATE 1
+
+Regression_Fixtures_candidate_v0.5.txt
+bytes=1121363
+sha256=0377cc04fa78095481b6f66993c94846a220108a745907397be72419fd7a42a6
+
+judgment:
+SAFE_TO_REMOVE。
+
+basis:
+- 72 / 72 predecessor block bodies byte-identical in Regression v0.6。
+- 1,453 / 1,453 predecessor RF identities preserved。
+- v0.6 current total 1,507 IDs。
+- exact v0.5 predecessor hash retained in v0.6 metadata。
+- Integration Audit v0.5 records v0.5 identity/preservation。
+- no current semantic lookup requires v0.5 physical payload。
+
+CANDIDATE 2
+
+Artifact_Retrieval_Index_candidate_v0.5.txt
+bytes=205743
+sha256=c0a8c9ff9881429f5d3a5991218c2071742c688eb10191bf3ddbb2eb6c632401
+
+judgment:
+SAFE_TO_REMOVE。
+
+basis:
+- pre-Regression structural section byte-identical in v0.6。
+- bytes 67483。
+- sha256 b573458f33dc3a56d9ac10f74e4e9da8146b62c4fe608883776c868fd3547f80。
+- 61 / 366 / 80 / 61 structural mapping continuity。
+- all 1,453 predecessor RF identities remain in v0.6 pointer set。
+- current Regression/RF coordinates are v0.6 coordinates。
+- obsolete v0.5 coordinates are not current-discriminative inputs。
+- no current lookup requires v0.5 physical sidecar。
+
+CANDIDATE 3
+
+Cross_Artifact_Consistency_Audit_v0.6.txt
+bytes=4544
+sha256=b300c4b59e630c7865b05ef367682d23c24881be1cd148183240d87748fe6392
+
+judgment:
+SAFE_TO_REMOVE。
+
+basis:
+- Cross v0.7 records v0.6 as historical 48 / 48 PASS predecessor。
+- current consistency owner = Cross v0.7。
+- Retrieval v0.6 directly depends on Cross v0.1, not Cross v0.6。
+- Regression v0.6 has no direct Cross v0.6 dependency。
+- Integration Audit v0.5 selects Cross v0.7。
+- complete Cross v0.6 body preserved byte-identically inside retirement audit。
+
+Cross v0.6 capsule:
+bytes 4544。
+sha256 b300c4b59e630c7865b05ef367682d23c24881be1cd148183240d87748fe6392。
+byte/hash equality PASS。
+
+EXPLICIT RETAIN
+
+Post_Materialization_Composition_Delta_Integration_Audit_v0.4.txt:
+RETAIN in this transaction。
+
+Cross_Artifact_Consistency_Audit_v0.1.txt:
+RETAIN; current Retrieval v0.6 direct source dependency。
+
+Project_Source_Refreshed_v0.6_Discovery_Audit_v0.1.txt:
+RETAIN; current v0.6 promotion evidence。
+
+Project_Source_Audit_Superarchive_v0.3.txt:
+RETAIN; prior source-management history。
+
+Project_Source_Integration_Provenance_Archive_v0.1.txt:
+RETAIN; historical integration provenance。
+
+current v0.6 owner set:
+RETAIN。
+
+REFERENCE GATE
+
+new field 4:
+none。
+
+new field 6:
+none。
+
+field 4 / 6 rewrite:
+none。
+
+new Trigger row:
+none。
+
+new Coverage target:
+none。
+
+new runtime operation:
+none。
+
+new Schema:
+none。
+
+Reference Gate:
+not used。
+
+CURRENT JUDGMENT
+
+preferred current lookup:
+PREFERRED_CURRENT_LOOKUP_V0.6_PROMOTED。
+
+current concrete runtime Coverage gap:
+none discovered。
+
+Trigger six-column Schema:
+unchanged。
+
+Trigger / Coverage / Manifest semantics:
+unchanged。
+
+v0.5 predecessor retirement authorization:
+positive for exactly three files。
+
+post-retirement stability:
+not yet tested。
+
+EVIDENCE BOUNDARY
+
+Pass 6:
+limited artificial evidence-revision/state-update composition positive at 54 tested states only。
+
+natural evidence-revision execution:
+unconfirmed。
+
+natural literary execution:
+unconfirmed。
+
+natural serial-literary execution:
+unconfirmed。
+
+natural whole-protocol execution:
+unconfirmed。
+
+protocol-wide adequacy:
+unconfirmed。
+
+full 1,507 semantic dispatcher replay:
+unconfirmed / not claimed。
+
+retirement audit:
+source-management evidence only。
+
+PROJECT PERSISTENCE BOUNDARY
+
+current count before additions:
+23 / 25。
+
+Add exactly:
+1. Project_Source_Predecessor_Retirement_Audit_v0.5.txt
+2. Trigger_Index_seed_checkpoint_192.txt
+
+expected count after additions:
+25 / 25。
+
+Then remove exactly:
+1. Regression_Fixtures_candidate_v0.5.txt
+2. Artifact_Retrieval_Index_candidate_v0.5.txt
+3. Cross_Artifact_Consistency_Audit_v0.6.txt
+
+expected count after removal:
+22 / 25。
+
+expected free slots:
+3。
+
+Do not remove any other source in this transaction。
+
+CHANGELOG
+
+変更前:
+PREFERRED_CURRENT_LOOKUP_V0.6_PROMOTED。
+v0.5 predecessor 3件 retained pending separate retirement judgment。
+Integration Audit v0.4 separately retained。
+
+→ test:
+current-owner direct dependency。
+Regression 72 block / 1,453 RF preservation。
+Retrieval structural / RF continuity。
+Cross predecessor dependency。
+historical recovery。
+current promotion recovery。
+unique-information discrimination。
+Cross v0.6 full raw capsule。
+
+→ result:
+18 / 18 PASS。
+
+→ 採用:
+three v0.5 predecessors SAFE_TO_REMOVE。
+Cross v0.6 complete historical capsule preservation。
+RETIREMENT_AUTHORIZED_FOR_THREE_V0.5_PREDECESSORS。
+
+→ 棄却:
+v0.6 current = automatic predecessor retirement。
+predecessor filename/hash = standalone dependency。
+obsolete pointer coordinates = current lookup requirement。
+retirement authorization = post-retirement stability。
+Integration Audit v0.4 automatic retirement。
+
+→ 保留:
+post-retirement Project-source stability。
+Integration Audit v0.4 later provenance/physical handling。
+full 1,507 replay。
+natural evidence-revision / literary / serial-literary / whole-protocol execution。
+protocol-wide adequacy。
+other unseen compositions。
+
+NEXT REQUIRED WORK UNIT
+
+First:
+materialize:
+Project_Source_Predecessor_Retirement_Audit_v0.5.txt
+Trigger_Index_seed_checkpoint_192.txt
+
+Then remove exactly the authorized three predecessors。
+
+Subsequent cycle:
+directly rediscover current v0.6 owner set + retirement audit + checkpoint_192/history。
+verify actual count expected 22 / 25。
+run post-retirement Project-source stability audit。
+
+Do not begin a new semantic stress frontier before retirement/stability closure。
+
+STATUS:
+CHECKPOINT_READY_PENDING_PROJECT_INDEX_AND_AUTHORIZED_RETIREMENT

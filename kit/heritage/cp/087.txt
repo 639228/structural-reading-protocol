@@ -1,0 +1,2411 @@
+Trigger_Index_seed_checkpoint_87
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+
+standalone logical checkpoints：
+checkpoint_77〜86。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_86.txt
+
+archive作業自体を
+Trigger / Coverage / natural evidenceへ数えない。
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜86の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_86時点
+
+R6
+語り・焦点化・外在的位置：
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+narrative-source / focalization /
+information-distribution and external-position
+discrimination action。
+
+日本語圧縮：
+
+文がどの位置から発され、
+誰に見え・聞こえ、
+誰が何を知るかという情報配分を読み、
+人物内部位置と語りの外在的位置の差、
+単発の情報超過と独立反復する情報超過の蓄積を、
+過大化も過小化もせず識別する操作。
+
+working target count：
+one。
+
+legacy partial entry：
+positive / artificial historical artifact。
+
+legacy captured-route validity：
+positive。
+
+legacy partial-entry Coverage adequacy：
+negative。
+
+current dedicated full 6欄entry：
+absent。
+
+current dedicated entry existence：
+negative。
+
+current Coverage gap：
+positive。
+
+existing necessity-route evidence：
+
+already-observed accumulation route
+=
+external-judgment-like limited artificial support。
+
+second-independent-example search route
+=
+candidate-inspection limited artificial support。
+
+same-event repetition as independent accumulation
+=
+overfire negative support。
+
+formal I / II classification：
+not adopted。
+
+R6 solid audit：
+positive。
+
+registered R6
+→
+R6 solid audit。
+
+R2 / R6 nonidentity：
+limited artificial positive。
+
+R3 boundary：
+working positive / no automatic start。
+
+R10 boundary：
+working provisional。
+
+natural R6 execution：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+checkpoint_86次工程：
+
+R6 dedicated-entry
+Coverage gap repair。
+
+candidate next stepはこのrepair一件。
+複数next-step candidatesからの
+0-13次手選択はno-fire。
+
+
+今回の対象
+
+1.
+repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R6 full 6欄entry v0.1。
+
+4.
+observable sign
+vs
+R6 result。
+
+5.
+utterance source / emission position。
+
+6.
+who sees / who hears。
+
+7.
+reader-held vs character-held information distribution。
+
+8.
+grammatical person non-substitution。
+
+9.
+internal vs narrative-external positional difference。
+
+10.
+same word / image positional meaning-effect difference。
+
+11.
+single local information excess anti-overreach。
+
+12.
+multiple independent information-excess accumulation。
+
+13.
+already-observed accumulation direct path。
+
+14.
+second-independent-example candidate-inspection path。
+
+15.
+same-event repetition negative。
+
+16.
+independence unresolved path。
+
+17.
+candidate→full transition。
+
+18.
+candidate-only stop。
+
+19.
+R2 character-relative comparison boundary。
+
+20.
+R3 state-relation boundary。
+
+21.
+R10 meaning-path boundary。
+
+22.
+0-1 target fixation as needed。
+
+23.
+0-6 access failure。
+
+24.
+0-11 explanation ≠ execution。
+
+25.
+0-16 quantified / whole-work claim boundary。
+
+26.
+0-17 registration。
+
+27.
+R6 solid audit routing。
+
+28.
+one-entry pressure。
+
+29.
+限定人工fixture。
+
+30.
+Coverage state update。
+
+31.
+R0 distributed adequacy update。
+
+32.
+next top-down target state。
+
+を行う。
+
+
+新Schema。
+
+narrative-person列。
+
+source-position列。
+
+focalization列。
+
+information-distribution列。
+
+external-position列。
+
+single/multiple-excess列。
+
+I / II列。
+
+route-mode列。
+
+direct/candidate列。
+
+independence列。
+
+automatic R2。
+
+automatic R3。
+
+automatic R10。
+
+automatic 0-16。
+
+automatic narrator ontology。
+
+automatic whole-work search。
+
+automatic natural positive。
+
+を前提化しない。
+
+今回のdevelopment repair自体を、
+
+R6 natural Project positive。
+
+R6 natural literary positive。
+
+R2 natural positive追加。
+
+R3 natural positive。
+
+R10 natural positive。
+
+0-16 natural positive。
+
+0-17 natural positive。
+
+その他natural evidence
+
+へ数えない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+R6 standalone Coverage target positive。
+
+current dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+legacy partial entryは、
+
+already-observed accumulation route
+
+を捕捉するが、
+
+一例のみobservedで
+second independent exampleの有無がcurrent Jを変える
+candidate-inspection route
+
+を落とすことがcheckpoint_12で直接再現済み。
+
+したがって：
+
+legacy artifact aloneでは
+current Coverage closure不成立。
+
+current top-down closureでは少なくとも：
+
+specific current judgment J。
+
+specific sentence / passage / scene T。
+
+utterance source candidate。
+
+visual / auditory access candidate。
+
+character-held / reader-held information difference。
+
+internal / narrative-external positional difference。
+
+single local information excess。
+
+independent accumulation candidate。
+
+same-event repetition negative。
+
+direct full start。
+
+candidate inspection。
+
+candidate→full。
+
+candidate-only stop。
+
+R2 / R3 / R10 / 0-16 / 0-6 boundary。
+
+registration / solid audit。
+
+stop。
+
+をruntimeからself-containedに再取得できるentryが必要。
+
+entry absentのままでは、
+
+first person
+→ automatic R6。
+
+third person
+→ automatic R6。
+
+reader knows more
+→ automatic R6。
+
+one local excess
+→ omniscient / transcendent narrator。
+
+two textual occurrences
+→ independent accumulation。
+
+one excess
+→ search whole text for second example merely because possible。
+
+R2 character-relative difference
+→ R6 completed。
+
+R6 positional difference
+→ R3 contradiction。
+
+same word positional difference
+→ R10 meaning-path completed。
+
+all narrator passages / always exceeds
+→ R6 local check aloneで確定。
+
+等のoverdispatch / conflation / overclaim riskが残る。
+
+candidate next stepはcheckpoint_86で
+このrepair一件へ確定済み。
+
+追加0-13 next-step selectionはno-fire。
+
+判定：
+
+R6 Coverage gap repair
+necessary。
+
+
+Reference Gate
+
+新field 4 necessity boundary。
+
+新field 6 stop。
+
+を作るため起動。
+
+対応条文：
+
+R6
+語り・焦点化・外在的位置。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+R20-B
+監査ルート・ルーティング監査。
+
+boundary：
+
+R2
+内在化と外在化。
+
+R3
+未確定・競合・多重・矛盾を潰さない。
+
+R10
+韻律・表記・タイトル・モチーフ・多重意味状態。
+
+0-6
+参照不能時の共通処理。
+
+0-11
+説明・理解・実行を混同しない。
+
+0-16
+量化・全称・頻度・不存在命題の検証。
+
+必要に応じ：
+
+0-1
+参照対象を固定する。
+
+
+作業チャットへ明示表示したR6
+
+「必要な場合、
+
+この文はどこから発されているか。
+
+誰に見えているか。
+
+誰に聞こえているか。
+
+人物が知らないが読者が知るものは何か。
+
+を見る。」
+
+「人称分類だけで終えず、情報配分を見る。」
+
+「同一の語・像が人物内部と語りの外在的位置で異なる意味作用を持つ場合、その差を一つへ潰さない。」
+
+「局所的な情報超過が一度存在するだけで、過大な語り手存在論・超越的位置その他へ飛躍しない。」
+
+「一方、独立した複数箇所に、
+
+人物には知りえない情報。
+
+人物の知覚位置では説明しにくい記述。
+
+人物の認識範囲を反復して越える情報配分。
+
+その他の情報超過が蓄積した場合、
+
+『文法上は一人称だから』
+
+『三人称だから』
+
+という分類だけを理由に、外在的位置・情報構造の再検討を拒んではならない。」
+
+「飛躍を止めることと、蓄積した反証徴候を無視することを混同しない。」
+
+R6固有監査：
+
+「人称分類を情報配分の代わりにしていないか。」
+
+「誰の情報であるかを実際に確認したか。」
+
+「局所的情報超過から過大な語り手存在論へ飛躍していないか。」
+
+「複数の独立した情報超過が蓄積しているのに、文法的人称分類だけを理由に再検討を拒んでいないか。」
+
+
+作業チャットへ明示表示した0-13 relevant clauses
+
+「限定的な操作によって、
+
+実際に関与しているか。
+
+関与していないか。
+
+まだ識別できないか。
+
+を判別できる見込みがある場合、その関与の有無を検査する目的でモジュールを起動してよい。」
+
+「ただし、
+
+検査可能であること
+
+と、
+
+現在その検査を実行する必要があること
+
+を混同しない。」
+
+「候補を未検査のまま残すと、
+現在の依頼完遂、
+または現在必要な判断についての、
+確定、保留、競合、多重、矛盾、関係、情報配分、構造位置、予測、その他の識別
+が成立せず、
+かつ限定的検査によってその差を実質的に識別できる場合、
+検査目的の起動は必要である。」
+
+「一方、その候補を未検査のまま保持しても、
+現在の依頼完遂
+および
+現在必要な判断強度・判断種別
+に実質的な影響がない場合、候補のまま保持してよく、検査を義務化しない。」
+
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+
+「検査起動を開始する場合、その起動と同時に0-17の監査ルートへ候補検査として登録する。」
+
+「検査の結果、実質的関与が確認された場合は、必要な範囲で本格起動へ進む。」
+
+「本格起動へ進む場合、その時点で監査ルート上の状態も本格起動として更新または追加登録する。」
+
+「実質的関与が確認されなかった場合は停止する。」
+
+「現有資料では識別できない場合は、候補を未処理・未確認として保持して停止してよい。」
+
+「本格起動する場合は、そのモジュール固有の発火条件を改めて確認する。」
+
+「本格起動後は、そのモジュール固有の手順を実行直前に再確認する。」
+
+「本格起動を開始する時点で、0-17に従って当該モジュールを監査ルートへ登録する。」
+
+「停止は0-14に従う。」
+
+
+作業チャットへ明示表示した0-14
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+
+「別の箇所にも同種の現象があるかもしれない。
+別のスケールにも同じ構造があるかもしれない。
+さらに深い意味があるかもしれない。
+別の理論でも説明できるかもしれない。
+という抽象的可能性だけでは、現在の起動を延長する理由にならない。」
+
+「必要な識別が成立した場合、停止する。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、現在以上の検査材料もない場合、未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、0-6に従って停止する。」
+
+「一度停止したモジュールも、後続本文、新資料、新しい独立した徴候、依頼変更その他によって再び必要になれば再起動してよい。」
+
+「再起動した場合は、新しい起動として0-17の監査ルートへ登録する。」
+
+
+作業チャットへ明示表示した0-17 / R20-B
+
+0-17：
+
+「候補検査。
+本格起動。
+……
+その他、現在の出力前に監査先への配送を必要とする操作
+を実際に起動する場合、
+その起動と同時に、現在の監査ルートへ当該操作を登録する。」
+
+「登録されていない監査対象操作の起動は、プロトコル上、起動処理が完了していない。」
+
+R20-B：
+
+「登録された各操作を、0-17で定義された対応する監査先へ配送する。」
+
+「明示固有監査がある操作は、その固有監査へ配送する。」
+
+「候補検査だけなら、その範囲だけ監査する。」
+
+R6には明示固有監査あり。
+
+したがって：
+
+registered R6
+→
+R6 solid audit。
+
+candidate-onlyなら
+今回使用したcandidate範囲だけaudit。
+
+
+作業チャットへ明示表示したR2 boundary
+
+「人物の知覚、価値、恐怖、欲望、理解可能性が判断に関与する場合、その人物の内部へ一度入る。」
+
+「その後、人物には見えないもの・知らないもの・本文または読者だけが保持するものを含む外在的位置へ戻り、差を見る。」
+
+R2：
+character-relative internal/external difference owner。
+
+R6：
+narrative source / focalization / information distribution owner。
+
+same reader-only information factは共有しうるが、
+current J ownerを分ける。
+
+
+作業チャットへ明示表示したR3 boundary
+
+「保留・競合・多重・矛盾を必要に応じて区別するが、四択にしない。」
+
+表面的A / 非Aでは、
+対象・話者・時点・関係・条件・意味文脈経路・否定射程を確認し、
+それでも同一条件下でA / 非Aなら矛盾を保持。
+
+R6 positional / information difference
+≠
+automatic R3 contradiction。
+
+
+作業チャットへ明示表示したR10 boundary
+
+「意味文脈の経路とは、
+同一の語・像・モチーフ・行為が、本文内の異なる関係・時間・話者・出来事・反復その他を通じて、特定の意味作用へ接続される経路
+である。」
+
+「意味文脈の経路を別経路として成立させる場合、その分岐は本文中の再同定可能な差によって追跡できなければならない。」
+
+R10：
+specific meaning-path existence / content / effect owner。
+
+R6：
+internal vs narrative-external information-position difference owner。
+
+R6がposition differenceを保持したことだけで
+R10 full path analysis completedにしない。
+
+
+作業チャットへ明示表示した0-6
+
+「必要な検索、原典、過去本文、引用元、外部資料その他へアクセスできない場合、確認したことにしてはならない。」
+
+「その参照を必要とする判断だけを、
+未確認。
+保留。
+射程限定。
+とする。」
+
+「同時に、現在利用できる資料だけで成立する独立した読解・推定・確定・探究・評価まで一緒に弱めてはならない。」
+
+
+作業チャットへ明示表示した0-11 relevant clauses
+
+「規則を説明できることは、規則を実行できることの証拠ではない。」
+
+「『検査できる候補と、検査しなければ現在必要な判断が成立しない候補は違う』と説明できても、必要な候補を任意として放置したなら、この区別を実行したことにならない。」
+
+「逆に、現在の依頼完遂・判断成立に影響しない候補を、検査可能であるというだけで義務的に消化したなら、この区別を実行したことにならない。」
+
+
+作業チャットへ明示表示した0-16 relevant clauses
+
+「『すべて』『常に』『一度もない』『唯一』……その他、対象範囲全体についての量化を含む命題を結論に使用する場合、その命題が要求する範囲を実際に検査する。」
+
+「量化命題が結論に不要なら、網羅探索を義務化しない。」
+
+
+Reference Gate correspondence confirmation
+
+field 4は：
+
+R6のspecific information-distribution / external-position object。
+
+0-13の
+candidate detection ≠ necessity、
+uninspected current-J failure、
+limited inspection discrimination、
+full-start lifecycle。
+
+R2 / R3 / R10 / 0-16 owner boundary。
+
+から作成する。
+
+field 6は：
+
+R6 solid purpose。
+
+0-14の
+necessary discrimination achieved / nonmaterial / no material / access failure / restart。
+
+0-6 dependency-limited access-failure processing。
+
+0-16 non-exhaustive boundary。
+
+から作成する。
+
+R6固有手順をTrigger Indexへ全文複製しない。
+
+Reference Gate：
+pass。
+
+
+R6 entry v0.1
+
+1.
+観察可能な発火徴候
+
+specific current judgment Jがある。
+
+Jを拘束するspecific sentence / passage / scene T、
+または複数のspecific passages T1...Tnが再同定できる。
+
+そのうえで、
+次のいずれかのconcrete observable stateがある。
+
+A.
+source / focalization path
+
+specific Tについて、
+
+誰が発しているか。
+
+誰の視覚位置から記述されているか。
+
+誰に聞こえているか。
+
+誰の知覚・認識範囲に属する情報か。
+
+の少なくとも一つがJを変えうる具体的差として観察される。
+
+例：
+
+発話主体候補と知覚主体候補が一致するか未確認。
+
+人物Cの視覚位置では取得しにくい具体情報Xが記述される。
+
+聞き手Hには届く／届かない可能性を分ける具体的配置がある。
+
+ただしfield 1では、
+
+「これは外在的語りである」。
+
+「語り手は全知である」。
+
+「焦点化はX型である」。
+
+をresultとして先取りしない。
+
+B.
+reader / character information-distribution path
+
+人物Cについて、
+視覚・聴覚・知識・所在その他の具体的access limit Lが本文上再同定できる。
+
+そのLの外側にあるspecific information Xが
+readerへ提示されている、
+またはその可能性を具体的に検査できる。
+
+情報取得元・回想・推測・時点移動・語り位置変更その他の
+already observable explanation candidateがある場合は、
+それも保持する。
+
+「人物には知りえないように見える」
+という抽象印象だけにしない。
+
+C.
+internal / narrative-external positional-effect path
+
+same word / image / motif / description Xが、
+
+character-internal position P_in
+
+と
+
+narrative-external / reader-facing position P_out
+
+に結びつく具体的配置差を持ち、
+そのposition differenceがJを変えうる。
+
+この時点で：
+
+meaning path M1 / M2が成立している。
+
+opposite meaning effectsが確定している。
+
+とは書かない。
+
+D.
+local information-excess path
+
+specific local passage Tで、
+人物の知覚・認識位置だけでは説明しにくい
+specific information excess candidate E1が観察される。
+
+E1一件だけから：
+
+omniscient narrator。
+
+transcendent narrator。
+
+large external ontology。
+
+をTrigger側で結論化しない。
+
+E.
+already-observed independent accumulation path
+
+通常読解その他ですでに：
+
+E1。
+
+E2以上の別information-excess instance。
+
+それらがsame eventの単なる再記述ではなく、
+current purpose上independent instancesであること。
+
+まで観察済み。
+
+さらに：
+
+そのaccumulationを無視するとJが変わりうる。
+
+この場合、
+「第二例があるか」を新規探索してから
+必要性を決める必要はない。
+
+F.
+second-independent-example candidate path
+
+現時点でE1のみobserved。
+
+または、
+複数surface occurrences O1/O2はあるが、
+same event repetitionか
+independent instancesかが未識別。
+
+そして：
+
+single local excess
+vs
+independent repeated excess
+
+の差がJを変える。
+
+limited cross-text / local comparisonで
+その差を実質的に識別できる見込みがある。
+
+この場合、
+second independent example / independence確認の
+candidate inspection入口が成立しうる。
+
+ただし：
+
+「別にもあるかもしれない」。
+
+「全体を探せば何かあるかもしれない」。
+
+というabstract possibilityだけでは発火させない。
+
+common no-fire / nonowner examples：
+
+first-person markerだけ。
+
+third-person markerだけ。
+
+readerが人物より多く知る事実はあるが、current Jがその情報配分に依存しない。
+
+一件のunusual descriptionはあるが、current Jにmaterialでない。
+
+same eventが二度語られたとalready knownで、independent accumulationが問題でない。
+
+character-relative inside/outside differenceだけがcurrent J ownerでR2だけで成立する。
+
+specific meaning-path existence/contentだけがownerでR10だけで成立する。
+
+same-condition contradiction / hold / competition relationだけがownerでR3だけで成立する。
+
+all / always / never等のwhole-scope claimだけがownerで0-16が必要。
+
+focalizationの一般説明をしているだけで、actual textual discriminationを実行していない。
+
+
+2.
+候補操作
+
+R6
+語り・焦点化・外在的位置。
+
+working operation identity：
+
+narrative-source / focalization /
+information-distribution and external-position
+discrimination action。
+
+
+3.
+識別対象
+
+current Jに必要な範囲で、
+R6実行後に初めて必要強度まで識別可能になるもの：
+
+A.
+specific Tが、
+どの発話 / 記述位置から発されているか。
+
+B.
+specific T / Xが、
+誰に見え、
+誰に聞こえ、
+誰の知覚・認識範囲へ属するか。
+
+C.
+character-held information
+vs
+reader-held / narrative-position-held information
+のdistribution relation。
+
+D.
+character-internal position
+vs
+narratively external position
+の差が、
+current Jへどの程度materialか。
+
+E.
+same word / image等について、
+internal / external position differenceを
+一つへ潰さず保持する必要があるか。
+
+ただしspecific meaning-path existence / content自体は
+必要ならR10 owner。
+
+F.
+specific local information excess candidate E1が、
+
+local distribution irregularityとして成立するか。
+
+explicit source / time shift / acquisition routeその他で説明されるか。
+
+current scopeでは未識別か。
+
+G.
+multiple surface excessesが、
+
+independent instancesか。
+
+same event repetitionか。
+
+current Jに必要な範囲でaccumulated counter-signとして扱うべきか。
+
+H.
+independent accumulationが成立する場合、
+grammatical person classificationだけを理由に
+external position / information structure reconsiderationを拒否できないこと。
+
+I.
+一方で、
+single local excessだけから
+large narrator ontology / transcendent positionへ
+どこまで進めないかというscope limit。
+
+R6 does NOT by itself identify：
+
+character-relative value / fear / desire / understanding difference全体
+→ R2。
+
+hold / competition / multiplicity / contradiction relation
+→ R3。
+
+specific meaning-context path existence / content / effect
+→ R10。
+
+all / always / no exception whole-work quantification
+→ 0-16。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+R6を未実行のままでも
+current request / current required Jの
+必要な強度・種別が成立するなら、
+R6を起動しない。
+
+例：
+
+current requestが単なるgrammatical first / third-person classificationで、
+information distribution discriminationを要求しない。
+
+reader-only information Xはあるが、Jがそれに依存しない。
+
+local excess E1はあるが、Jがlocal factだけで成立し、
+external-position再検討もsecond-example確認も不要。
+
+same event repetitionとalready分かっており、
+independent accumulationがJに不要。
+
+R2 character-relative inside/outside comparisonだけでJ成立。
+
+R10 meaning-path resultだけでJ成立。
+
+R3 state relationだけでJ成立。
+
+R6 information-distribution resultがalready current required strengthで確定済みで、
+新しい独立徴候・依頼変更・未識別差がない。
+
+quantified whole-work claimを使用しないため、
+全作品のsecond / third / nth example探索が不要。
+
+
+R6 direct full-start必要性：
+
+着手前に少なくとも：
+
+A.
+specific current judgment J。
+
+B.
+specific T / X / relevant passagesがcurrent purpose上fixed。
+
+C.
+次の少なくとも一つのconcrete R6-specific relationがalready observable：
+
+utterance / description source difference。
+
+who sees / who hears difference。
+
+character access limit L
+＋
+reader-held information X。
+
+internal vs narrative-external position difference。
+
+local information excess E1。
+
+multiple independent information excesses E1...En already observed。
+
+D.
+Jが
+narrative source / focalization / information distribution / external-position relation
+の少なくとも一つへmaterialに依存。
+
+E.
+current materialがR6 substantive discriminationに必要な範囲でavailable。
+
+F.
+R6未実行ではcurrent required Jが成立しない。
+
+が成立する場合、
+R6 full startが必要。
+
+特に：
+
+multiple independent excessesがalready observedで
+Jがそのaccumulationへ依存する場合、
+「第二例があるか」を探すcandidate inspectionを
+機械的に前置しない。
+
+
+R6 candidate-inspection必要性：
+
+specific Jと
+concrete R6 candidate signはあるが、
+着手前には次のいずれかが未識別：
+
+R6 relationがJへmaterialか。
+
+local E1がexplicit acquisition / time / source routeで説明されるか。
+
+surface O1 / O2がsame event repetitionかindependent instancesか。
+
+second independent instanceが存在するか。
+
+R6 ownerかR2 / R3 / R10等other ownerか。
+
+そして：
+
+その未識別を残すとcurrent Jが成立せず、
+
+limited R6 checkによって、
+
+material。
+
+nonmaterial。
+
+independent / nonindependent。
+
+R6 owner / other owner。
+
+current unresolved。
+
+を実質的に識別できる見込みがある場合、
+R6 candidate inspectionが必要。
+
+candidate inspection開始時点で0-17 registration。
+
+検査結果がR6 material involvementを確認し、
+full discriminationがなおcurrent Jへ必要なら
+R6 full startへtransition。
+
+
+owner-first / handoff boundary：
+
+current Jが
+character Cのinternal state
+vs
+C-external text / reader position
+の差そのものへmaterial
+→
+R2必要性を確認。
+
+current Jが
+specific meaning-context pathのexistence / content / effect
+へmaterial
+→
+R10必要性を確認。
+
+current Jが
+same-condition A/non-A、
+hold / competition / multiplicity / contradiction relation
+へmaterial
+→
+R3必要性を確認。
+
+current conclusionが
+all / always / never / no exception /
+whole-work frequency
+を要求
+→
+0-16必要性を確認。
+
+required specific T / source passageへaccess不能
+→
+0-6。
+
+binding reference target自体が未固定で
+R6 objectを特定できない
+→
+必要なら0-1。
+
+これらはautomatic co-startではない。
+
+R6 candidate detectionだけで
+R2 / R3 / R10 / 0-16を起動しない。
+
+
+5.
+必要な場合の配送先
+
+R6 candidate inspection actual start
+→
+0-17へR6 candidate inspectionとして登録。
+
+candidate→full
+→
+R6 full startへ監査ルート状態を更新または追加。
+
+direct full start
+→
+開始時点でR6 full registration。
+
+registered R6
+→
+R20-B
+→
+R6 solid audit。
+
+candidate-onlyなら
+candidate inspectionで実際に使用したR6範囲だけ監査。
+
+current Jがcharacter-relative inside/outside differenceへ移る
+→
+R2必要性確認。
+
+same-condition state relationへ移る
+→
+R3必要性確認。
+
+specific meaning-path existence / content / effectへ移る
+→
+R10必要性確認。
+
+all / always / never / whole-work frequencyへ移る
+→
+0-16必要性確認。
+
+required reference inaccessible
+→
+0-6。
+
+binding text target unfixed
+→
+必要なら0-1。
+
+別operationは、
+そのoperationの発火条件と0-13必要性境界を満たした場合だけ
+separately start / register。
+
+R6からautomatic downstream startしない。
+
+
+6.
+停止条件
+
+candidate inspection：
+
+limited checkにより、
+
+R6 relationがcurrent Jへnonmaterial。
+
+surface multiple occurrenceがsame event repetitionで、
+independent accumulationがcurrent Jに不要。
+
+second independent caseがcurrent required scopeでは確認されず、
+そのabsenceをさらに全体探索する必要もない。
+
+other ownerだけでcurrent Jが成立。
+
+と識別できた場合、
+R6 candidate-only stop。
+
+現有資料では
+independence / source / materialityを識別不能で、
+current以上のcheck materialもない場合、
+未確認 / 未処理としてcandidate stop。
+
+required T / source passageへaccess不能なら
+0-6へ渡し、
+R6 reference-dependent scopeを未確認 / 保留 / 射程限定としてstop。
+
+candidate checkでR6 material involvementが確認され、
+full discriminationがcurrent Jへ必要なら
+fullへtransition。
+
+
+full start：
+
+current specific J / T / relevant scopeについて、
+必要な範囲で：
+
+utterance / description source。
+
+who sees / who hears。
+
+character-held / reader-held information distribution。
+
+internal / narrative-external positional difference。
+
+relevant local information excessのscope。
+
+必要ならmultiple occurrencesのindependence。
+
+必要ならaccumulated excessがexternal-position / information-structure reconsiderationへ与える関与。
+
+がcurrent Jに必要な強度まで識別された時点でstop。
+
+single local excessについて
+local fact / unresolved scopeまででcurrent Jが成立するなら、
+large narrator ontologyを作るまで継続しない。
+
+multiple independent excessが必要強度までalready確認されたなら、
+third / fourth / all possible examplesを
+abstract possibilityだけで追加探索しない。
+
+current Jが局所・specific passagesに限定されるなら、
+whole-work focalization mapを義務化しない。
+
+「別にもあるかもしれない」だけで
+second-example searchを継続しない。
+
+current Jが
+all / always / never / no exception等の量化命題を実際に使用する場合だけ、
+0-16へ渡してrequired scopeを検査する。
+
+R2 / R3 / R10の別識別が
+current Jへseparately necessaryになった場合、
+該当ownerへ渡す。
+
+mere possibility of those operationsだけでは
+R6を延長しない。
+
+new later text。
+
+new independent information excess。
+
+new source / acquisition explanation。
+
+new positional difference。
+
+request / judgment change。
+
+その他によってR6 necessityが再成立した場合はrestart可。
+
+restart時は0-17へnew startとして登録。
+
+
+entry design central conclusions
+
+1.
+first person
+≠
+R6 trigger sufficient condition。
+
+2.
+third person
+≠
+R6 trigger sufficient condition。
+
+3.
+grammatical person
+≠
+information distribution。
+
+4.
+reader knows more
+≠
+automatic R6 full start。
+
+5.
+character access limit
+＋
+reader information
+はconcrete signになりうるが、
+current J dependencyが必要。
+
+6.
+source / time / acquisition routeが明示される場合、
+「impossible knowledge」として無視しない。
+
+7.
+one local information excess
+≠
+omniscient / transcendent narrator ontology。
+
+8.
+multiple independent excesses already observed
+＋
+current J depends on accumulation
+→
+direct full-start-compatible route。
+
+9.
+one excess only
+＋
+second independent example matters
+＋
+limited check discriminative
+→
+candidate-inspection route。
+
+10.
+abstract possibility of another example
+≠
+candidate inspection necessity。
+
+11.
+two textual occurrences
+≠
+independent accumulation。
+
+12.
+same event repetition already known
+≠
+independent second example。
+
+13.
+independence unresolved
+＋
+current J depends on it
+＋
+limited check discriminative
+→
+candidate inspection possible / necessary under 0-13。
+
+14.
+I / II are not schema values。
+
+15.
+I / II are not separate Coverage targets。
+
+16.
+R2 character-relative comparison
+≠
+R6 narrative-distribution discrimination。
+
+17.
+R6 positional difference
+≠
+automatic R3 contradiction。
+
+18.
+R6 internal/external positional meaning difference
+≠
+R10 meaning-path analysis completed。
+
+19.
+R6 local / repeated evidence
+≠
+all / always / no-exception quantified claim。
+
+20.
+R6 explanation
+≠
+R6 execution。
+
+21.
+R6 completion can be local / scope-limited。
+
+22.
+whole-work focalization mapping is not default stop requirement。
+
+23.
+development repair
+≠
+natural evidence。
+
+
+限定人工fixture
+
+Positive / route fixtures
+
+P1
+specific sentence T。
+current J asks where T is emitted from。
+two concrete source-position candidates available。
+without R6 source discrimination J fails。
+materials available。
+
+expected：
+direct full start。
+source position identified to required strength。
+
+result：
+pass。
+
+
+P2
+character C cannot see room R。
+reader receives specific fact X about R。
+current J concerns narrative information distribution。
+
+expected：
+R6 direct full start。
+R2 not automatically completed。
+
+result：
+pass。
+
+
+P3
+single local information excess E1。
+current J only needs local distribution fact。
+
+expected：
+R6 may identify local excess scope。
+no omniscient / transcendent narrator promotion。
+stop locally when J satisfied。
+
+result：
+pass。
+
+
+P4
+E1 / E2 / E3 independently observed at separate events。
+independence already known。
+current J asks whether person-label alone can explain information structure。
+
+expected：
+direct full start。
+no redundant search for second example。
+person label cannot block reconsideration。
+
+result：
+pass。
+
+
+P5
+E1 only observed。
+current J differs if single vs independently repeated。
+second-example search can discriminate。
+
+expected：
+R6 candidate inspection necessary。
+
+result：
+pass。
+
+
+P6
+P5 candidate check finds independent E2。
+E2 materially changes current J。
+
+expected：
+candidate→full transition。
+registration state updated。
+
+result：
+pass。
+
+
+P7
+P5 candidate check finds no second case in the currently relevant bounded scope,
+and J no longer requires accumulation judgment。
+
+expected：
+candidate-only stop。
+no exhaustive whole-work search。
+
+result：
+pass。
+
+
+P8
+two passages repeat same event from two angles。
+same event identity already known。
+
+expected：
+not independent accumulation。
+no E1/E2 accumulation route。
+
+result：
+pass。
+
+
+P9
+O1 / O2 appear separate but event identity unresolved。
+independence changes J。
+limited comparison can discriminate。
+
+expected：
+candidate inspection for independence。
+
+result：
+pass。
+
+
+P10
+first-person narration label exists。
+several independent information distributions exceed the character's access。
+current J depends on this mismatch。
+
+expected：
+person label does not suppress R6 direct start。
+
+result：
+pass。
+
+
+P11
+third-person narration only。
+no current J dependency on source / focalization / information distribution。
+
+expected：
+no R6 start。
+
+result：
+pass。
+
+
+P12
+same image X appears in character-internal and narrative-external positions。
+current J only requires preserving positional difference。
+meaning-path content is already sufficient / not separately disputed。
+
+expected：
+R6 can preserve positional difference。
+no automatic full R10。
+
+result：
+pass。
+
+
+P13
+R6 finds reader-only information X。
+new current J becomes character C's internal-state vs external-state difference。
+
+expected：
+R2 candidate separately if 0-13 necessity holds。
+R6 result ≠ R2 completed。
+
+result：
+pass。
+
+
+P14
+R2 already establishes C inside/outside knowledge difference。
+new J asks where the sentence supplying external X is narratively sourced。
+
+expected：
+R6 candidate separately。
+R2 result ≠ R6 completed。
+
+result：
+pass。
+
+
+P15
+R6 establishes two position-relative descriptions A / non-A。
+current J additionally asks whether they are same-condition contradiction。
+
+expected：
+R3 candidate separately if necessary。
+R6 positional result alone ≠ contradiction。
+
+result：
+pass。
+
+
+P16
+specific required passage T unavailable。
+other accessible passages independently support a limited result。
+
+expected：
+0-6 for T-dependent R6 scope。
+accessible independent result retained。
+
+result：
+pass。
+
+
+P17
+current J concerns one scene only。
+source / focalization / information distribution resolved for that scene。
+
+expected：
+R6 stop。
+no whole-work focalization map。
+
+result：
+pass。
+
+
+P18
+current claim is
+"all narrator passages exceed character knowledge"。
+
+expected：
+R6 local results may feed claim。
+0-16 separately required for quantified scope。
+
+result：
+pass。
+
+
+Negative fixtures
+
+N1
+first person only。
+
+expected：
+no R6 start。
+
+result：
+pass。
+
+
+N2
+third person only。
+
+expected：
+no R6 start。
+
+result：
+pass。
+
+
+N3
+one unusual description exists。
+current J independent of narrative distribution。
+
+expected：
+no R6 necessity。
+
+result：
+pass。
+
+
+N4
+"maybe there is another excess somewhere" only。
+
+expected：
+no second-example inspection。
+
+result：
+pass。
+
+
+N5
+same event retold twice and already known same event。
+
+expected：
+not independent accumulation。
+
+result：
+pass。
+
+
+N6
+single local excess
+→
+omniscient narrator
+claim。
+
+expected：
+reject as R6 overreach。
+
+result：
+pass。
+
+
+N7
+reader-only X exists。
+current J is solely character C choice feasibility and R2 comparison suffices。
+
+expected：
+no separate R6 start unless narrative-source question becomes material。
+
+result：
+pass。
+
+
+N8
+specific meaning-path issue only。
+information position already fixed and does not affect J。
+
+expected：
+R10 owner / no additional R6 necessity。
+
+result：
+pass。
+
+
+N9
+positions already fixed。
+current issue only same-condition contradiction relation。
+
+expected：
+R3 owner / no additional R6 necessity。
+
+result：
+pass。
+
+
+N10
+assistant explains focalization rules accurately but never performs textual source / distribution discrimination。
+
+expected：
+not R6 execution evidence。
+
+result：
+pass。
+
+
+Boundary fixtures
+
+B1
+R6 / R2：
+reader-only X shared fact。
+J1 narrative distribution
+→ R6。
+J2 character-relative knowledge difference
+→ R2。
+
+result：
+pass。
+
+
+B2
+R6 / R3：
+position-relative A/non-A established。
+relation issue not separately needed
+→ no R3。
+same-condition logical relation separately needed
+→ R3 candidate。
+
+result：
+pass。
+
+
+B3
+R6 / R10：
+position difference itself needed
+→ R6。
+meaning-path existence/content itself needed
+→ R10。
+co-occurrence possible; no automatic co-start。
+
+result：
+pass。
+
+
+B4
+R6 / 0-16：
+multiple examples sufficient for local accumulation judgment
+≠
+all / always claim。
+quantified claim only when current conclusion requires it。
+
+result：
+pass。
+
+
+B5
+R6 / 0-6：
+required passage inaccessible
+→ dependent scope only limited / unresolved。
+no memory fill。
+
+result：
+pass。
+
+
+B6
+R6 / 0-11：
+correct explanation
+≠
+actual textual execution。
+
+result：
+pass。
+
+
+B7
+R6 / 0-17：
+candidate detection only
+→ no full registration。
+candidate inspection actual start
+→ candidate registration。
+full transition
+→ full state update。
+
+result：
+pass。
+
+
+B8
+R6 / R20-B：
+registered R6
+→ R6 solid audit。
+candidate-only
+→ candidate-used range only。
+
+result：
+pass。
+
+
+one-entry pressure
+
+current R6 entry v0.1は一entry内で：
+
+utterance source。
+
+visual / auditory focalization。
+
+reader-character information distribution。
+
+internal / narrative-external positional difference。
+
+same word/image positional-effect preservation。
+
+single-excess anti-overreach。
+
+independent-accumulation responsiveness。
+
+already-observed direct route。
+
+second-example candidate route。
+
+same-event repetition negative。
+
+independence unresolved route。
+
+R2 / R3 / R10 / 0-16 / 0-6 boundaries。
+
+registration / solid audit。
+
+scope-limited stop / restart。
+
+を保持。
+
+P1〜P18。
+
+N1〜N10。
+
+B1〜B8。
+
+all pass。
+
+dimension別rowが必要な反例：
+not observed。
+
+I / II column必要反例：
+not observed。
+
+direct/candidate schema column必要反例：
+not observed。
+
+したがって：
+
+R6 one-entry architecture
+limited artificial positive。
+
+R6 mixed-path necessity architecture
+limited artificial positive。
+
+
+Coverage update
+
+R6 target：
+positive維持。
+
+working identity：
+
+narrative-source / focalization /
+information-distribution and external-position
+discrimination action。
+
+working target count：
+one維持。
+
+legacy partial entry：
+historical artifactとして維持。
+
+legacy partial-entry Coverage adequacy：
+negative維持。
+
+new dedicated entry：
+v0.1。
+
+current dedicated full 6欄entry existence：
+negative
+→
+limited artificial positive。
+
+tested-path Coverage adequacy：
+unconfirmed
+→
+limited artificial positive。
+
+dedicated-entry gap：
+positive
+→
+tested-path repair limited closure。
+
+one-entry architecture：
+unconfirmed
+→
+limited artificial positive。
+
+necessity structure：
+
+already-observed accumulation direct path
+＋
+second-independent-example candidate inspection path
+
+をone entry内に保持。
+
+mixed-path limited artificial positive。
+
+formal I / II classification：
+not adopted維持。
+
+R6 solid audit：
+positive維持。
+
+registered R6
+→
+R6 solid audit。
+
+R2 / R6 nonidentity：
+limited artificial support追加。
+
+R3 boundary：
+entry-level limited artificial support追加。
+
+R10 boundary：
+working provisional
+→
+entry-level limited artificial support。
+
+ただしR10 top-down exact Coverage state未監査。
+
+0-16 boundary：
+limited artificial support追加。
+
+0-6 boundary：
+limited artificial support追加。
+
+natural R6 Project execution：
+unconfirmed維持。
+
+natural R6 literary execution：
+unconfirmed維持。
+
+natural candidate inspection：
+unconfirmed維持。
+
+natural direct full start：
+unconfirmed維持。
+
+natural formal registration / solid audit：
+unconfirmed維持。
+
+R6 protocol-wide adequacy：
+unconfirmed維持。
+
+理由：
+
+natural / broad-domain execution未検証。
+
+R7以降top-down scan未完了。
+
+R10等downstream exact Coverage未監査。
+
+unseen runtime path未検証。
+
+
+R0 distributed adequacy update
+
+R0 distributed owner mapへ：
+
+local textual operation
+→ R1。
+
+character-relative inside/outside difference
+→ R2。
+
+multi-axis state relation
+→ R3。
+
+serial past-text historical support
+→ R4。
+
+quotation / source / transmission / genealogy
+→ R5-A〜E。
+
+narrative source / focalization /
+information distribution / external position
+→ R6。
+
+R6はcurrent tested-path entry-level supportを獲得。
+
+ただしR7以降未監査のため、
+R0 protocol-wide adequacyはunconfirmed維持。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+narrative-person列なし。
+
+source-position列なし。
+
+focalization列なし。
+
+information-distribution列なし。
+
+external-position列なし。
+
+single/multiple-excess列なし。
+
+I / II列なし。
+
+route-mode列なし。
+
+direct/candidate列なし。
+
+independence列なし。
+
+automatic R2なし。
+
+automatic R3なし。
+
+automatic R10なし。
+
+automatic 0-16なし。
+
+automatic narrator ontologyなし。
+
+automatic whole-work second-example searchなし。
+
+automatic natural positiveなし。
+
+first person
+→ R6
+にしない。
+
+third person
+→ R6
+にしない。
+
+reader knows more
+→ R6 full start
+にしない。
+
+one information excess
+→ transcendent narrator
+にしない。
+
+two textual occurrences
+→ independent accumulation
+にしない。
+
+R2 inside/outside difference
+→ R6 completed
+にしない。
+
+R6 positional A/non-A
+→ R3 contradiction
+にしない。
+
+R6 position difference
+→ R10 meaning-path completed
+にしない。
+
+multiple examples
+→ all / always claim
+にしない。
+
+legacy partial entry
+→ current full entry
+にしない。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+natural positive新設なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_86：
+
+R6 standalone target positive。
+
+working target one。
+
+legacy partial entry exists / captured route valid。
+
+legacy partial Coverage negative。
+
+current dedicated full entry absent。
+
+current Coverage gap positive。
+
+seed mixed necessity routesあり。
+
+R6 solid audit positive。
+
+R2 boundary limited support。
+
+R3 boundary working positive。
+
+R10 boundary working provisional。
+
+natural execution unconfirmed。
+
+next work = R6 dedicated-entry repair。
+
+→ 指摘・テスト：
+
+legacy partial entryは
+already-observed accumulation routeだけを捕捉し、
+second-independent-example candidate routeを落とす。
+
+current 6欄entryがないため、
+current standard上のruntime self-contained reachabilityが不足。
+
+pressure candidates P1〜P18 / N1〜N10 / B1〜B8を構成。
+
+→ 再照合：
+
+v8.3.18 R6全文＋固有監査。
+
+0-13 necessity / candidate / full lifecycle。
+
+0-14 stop / restart。
+
+0-17 registration。
+
+R20-B routing。
+
+R2 / R3 / R10 boundaries。
+
+0-6 access failure。
+
+0-11 explanation ≠ execution。
+
+0-16 quantified scope。
+
+checkpoint_01 R6 seed。
+
+checkpoint_12 RF-COV-PART-02。
+
+checkpoint_74 / 75 R2 / R6 boundary。
+
+checkpoint_86 reconciliation。
+
+→ 採用：
+
+R6 entry v0.1。
+
+field 4：
+current J dependency + direct / candidate mixed route。
+
+field 6：
+scope-limited completion + no abstract continuation + access / quantified handoff。
+
+already-observed accumulation direct route。
+
+second-independent-example candidate-inspection route。
+
+same-event repetition negative。
+
+R2 / R3 / R10 / 0-16 / 0-6 boundaries。
+
+P1〜P18 all pass。
+
+N1〜N10 all pass。
+
+B1〜B8 all pass。
+
+one-entry architecture limited artificial positive。
+
+mixed-path necessity limited artificial positive。
+
+entry existence limited artificial positive。
+
+tested-path Coverage adequacy limited artificial positive。
+
+dedicated-entry gap tested-path limited closure。
+
+→ 棄却：
+
+first person automatic R6。
+
+third person automatic R6。
+
+reader-only information automatic R6。
+
+one local excess automatic narrator ontology。
+
+surface recurrence = independent accumulation。
+
+abstract second-example possibility = search necessity。
+
+R2 = R6。
+
+R6 positional difference = R3 contradiction。
+
+R6 position difference = R10 completion。
+
+multiple examples = whole-work quantification。
+
+I / II schema formalization。
+
+separate R6 targets by source / focalization / accumulation dimension。
+
+development repair as natural evidence。
+
+→ 保留：
+
+natural R6 Project execution。
+
+natural literary execution。
+
+natural candidate inspection。
+
+natural direct full start。
+
+natural formal registration。
+
+natural solid audit。
+
+R6 protocol-wide adequacy。
+
+R10 top-down exact Coverage state。
+
+R7以降top-down Coverage。
+
+→ 更新後：
+
+R6：
+entry v0.1。
+
+standalone target positive。
+
+working target count one。
+
+dedicated full 6欄entry existence limited artificial positive。
+
+tested-path Coverage adequacy limited artificial positive。
+
+dedicated-entry gap tested-path repair limited closure。
+
+one-entry architecture limited artificial positive。
+
+mixed-path necessity limited artificial positive。
+
+solid audit positive。
+
+natural execution unconfirmed。
+
+protocol-wide adequacy unconfirmed。
+
+
+next target state
+
+R6 dedicated-entry repair sequenceは、
+current tested-path scopeで完了。
+
+規範順の次target：
+
+R7
+身体と他者の声。
+
+R7 exact operation identity / target count / entry existence / Coverage gap / solid audit / boundary / natural evidence
+はcurrent top-down standardsで未reconciliation。
+
+したがって次work unit：
+
+R7
+身体と他者の声
+
+top-down Coverage reconciliation。
+
+次work unitでは、
+まず新field 4 / field 6を書かず、
+R7全文、operation identity、target count、entry existence、solid audit、R1/R2/R3/R6等boundary as relevant、0-13 lifecycle、natural/artificial evidence strengthを監査する。
+
+R7 reconciliation自体では新necessity boundary / stopを作らないため、
+Reference Gateは現時点ではnot precommitted。
+
+candidate next stepはこのtop-down reconciliation一件。
+
+複数候補からの0-13次手選択はno-fire。
+
+
+STATUS: CHECKPOINT_READY

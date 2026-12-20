@@ -1,0 +1,1676 @@
+Trigger_Index_seed_checkpoint_63
+
+保存構造基準
+
+履歴正本コンテナ：
+
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+
+checkpoint_61：
+第三archive後のactive standalone logical checkpoint。
+
+checkpoint_62：
+0-14 operation identity / Coverage target identification。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_62.txt
+
+第三archive作業は
+physical container integrationのみ。
+
+checkpoint_44〜60の
+logical checkpoint identity / historical state
+はarchive内で維持。
+
+archive作業自体を
+Trigger / Coverage / natural evidenceへ数えない。
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜62の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_62時点
+
+0-14：
+
+standalone Coverage target：
+not adopted。
+
+operation identity：
+
+common stop / restart
+execution-state transition discipline
+
+＋
+
+distributed owner-operation-specific stop execution。
+
+dedicated entry：
+absent / unnecessary under current identity。
+
+dedicated Coverage gap：
+negative。
+
+common-rule Project-use support：
+positive / existing。
+
+distributed protocol-wide adequacy：
+unconfirmed。
+
+次target：
+
+0-15
+プロトコル本文の再参照と運搬
+
+operation identity /
+Coverage target identification。
+
+
+checkpoint_62仮説
+
+A.
+0-15は
+仕様状態への再アクセス / transportを
+独立runtime targetとして持つ。
+
+B.
+0-15は
+各moduleの
+「実行直前に固有手順へ戻る」
+common constraintだけ。
+
+C.
+common specification-access discipline
+＋
+independent protocol-transport runtime action。
+
+
+今回の対象
+
+0-15について、
+
+1.
+operation identity。
+
+2.
+Coverage target identification。
+
+3.
+individual module just-in-time re-reference。
+
+4.
+long-term protocol transport block。
+
+5.
+仕様状態。
+
+6.
+R17 reading ledgerとのboundary。
+
+7.
+0-17 audit route / route transportとのboundary。
+
+8.
+0-6 required-reference inaccessibilityとのboundary。
+
+9.
+0-10 preservation compressionとのboundary。
+
+10.
+0-11 execution-evidence disciplineとのboundary。
+
+11.
+他席外在化とのboundary。
+
+12.
+explicit entry existence。
+
+13.
+Coverage gap。
+
+14.
+distributed Coverage dependency。
+
+15.
+natural / Project evidence strength。
+
+16.
+次工程。
+
+をtop-down Coverage側から監査する。
+
+
+新しいnecessity boundary。
+
+新しいstop。
+
+full 6欄entry。
+
+は今回作成しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+
+checkpoint_archive_025_043。
+
+checkpoint_archive_044_060。
+
+Trigger_Index_seed_checkpoint_61。
+
+Trigger_Index_seed_checkpoint_62。
+
+
+特に：
+
+checkpoint_20〜24
+R17 / 0-17 / 0-15 ownership separation。
+
+checkpoint_41
+0-3 specification-reference clauseを
+0-15へroute。
+
+checkpoint_55
+0-10 preservation disciplineと
+0-15 relationを保留。
+
+checkpoint_56
+0-11 specification access ownerを
+0-15へroute。
+
+checkpoint_62
+0-15 identity仮説A/B/C。
+
+
+新人工fixtureなし。
+
+新自然対象実行なし。
+
+
+今回のCoverage / operation-identity audit自体を、
+
+0-15 natural positive。
+
+protocol transport natural positive。
+
+R17 natural positive。
+
+0-17 natural positive。
+
+0-6 natural positive。
+
+その他natural evidence
+
+へ数えない。
+
+
+Reference Gate status
+
+今回、
+
+operation identity。
+Coverage target identification。
+ownership / boundary。
+entry existence。
+Coverage gap。
+next target。
+
+まで。
+
+
+新しいnecessity boundary。
+新しいstop。
+
+を作成・変更しない。
+
+
+したがってReference Gateなし。
+
+
+0-15規範再照合
+
+0-15
+プロトコル本文の再参照と運搬。
+
+
+本プロトコルの実行には、
+
+参照対象についての状態を保持すること。
+
+本プロトコル自身の必要な手順へ再アクセスできること。
+
+今回どの監査対象操作を実際に起動し、
+どの監査先へ戻る必要があるかを保持すること。
+
+がある。
+
+
+これらを混同しない。
+
+
+R17の読解台帳：
+
+主として
+対象状態・認識状態を運搬。
+
+
+0-17の監査ルート：
+
+現在の監査単位における
+実行状態から
+監査先を識別。
+
+
+プロトコル運搬ブロック：
+
+仕様状態、
+
+すなわち
+必要な実行規則への到達可能性
+
+を補助。
+
+
+他席とのやり取り：
+
+必要に応じて
+前提・手続き・判断を外在化する記録にはなりうる。
+
+
+ただし、
+
+読解台帳。
+
+監査ルート。
+
+プロトコル運搬ブロック。
+
+のいずれかへ
+自動的に置換しない。
+
+
+individual module re-reference：
+
+個別moduleを起動する際、
+
+そのmodule本文または固有手順へ
+現在再アクセスできるなら、
+
+実際に再参照する。
+
+
+再アクセスできない場合、
+
+記憶。
+一般的理解。
+類似手順。
+以前の要約。
+
+だけから
+固有手順を復元し、
+
+正確に再参照したことにしない。
+
+
+long-term transport：
+
+長期運用で
+
+protocol全文が継続して利用可能
+
+であることが
+実行環境上
+明示的に保証されていない場合、
+
+必要に応じて
+読解台帳とは別に
+
+プロトコル運搬ブロック
+
+を使用してよい。
+
+
+運搬内容：
+
+次回実行で失うと
+operationが変形する規則
+
+だけを
+必要範囲で含める。
+
+
+negative：
+
+protocol全文が常設され、
+
+必要module / audit destinationへ
+確実に再アクセスできる環境なら、
+
+毎回transportする必要なし。
+
+
+最終separation：
+
+読解台帳。
+
+監査ルート。
+
+プロトコル運搬ブロック。
+
+を一つに潰さない。
+
+
+0章common execution kernelとの再照合
+
+個別moduleを起動する場合、
+
+common principlesを覚えていることを
+
+module-specific procedure保持の代わりにしない。
+
+
+必要な個別moduleは、
+
+実行直前に
+
+発火条件。
+固有手順。
+
+を再確認。
+
+
+protocol本文 / 必要固有手順へ
+再アクセスできない場合、
+
+memoryだけから
+固有手順を再構成し、
+
+正確実行したことにしない。
+
+
+長期運用時の
+protocol自身の参照・運搬
+→
+0-15。
+
+
+central observation 1
+0-15 heading内部に二種類ある
+
+0-15には少なくとも、
+
+A.
+individual module start時の
+just-in-time specification re-reference。
+
+B.
+long-term operationにおける
+protocol transport block。
+
+がある。
+
+
+両者を
+同じ必要性状態へ潰さない。
+
+
+Aは、
+
+owner operationを
+実際に起動する時点に結合した
+
+common pre-execution
+specification-access discipline。
+
+
+Bは、
+
+future specification availabilityの保証不足に対して、
+
+必要なrulesを
+次回runtimeへ運ぶ
+
+independent support action。
+
+
+central observation 2
+individual re-referenceのidentity
+
+individual re-referenceは、
+
+「どのmoduleを使うか」
+を
+0-15が独自に選ぶoperationではない。
+
+
+先に、
+
+substantive owner operation O
+
+が
+Trigger / necessityによって
+実行対象として成立。
+
+
+そのOを実際に起動する際、
+
+O本文 / O固有手順へ
+actual runtime access。
+
+
+したがって、
+
+O start
+→
+O specification re-reference
+→
+O execution
+
+という
+common execution dependency。
+
+
+ここで、
+
+0-15が
+Oとは別のsubstantive judgment objectを
+識別するわけではない。
+
+
+「module本文へ戻るべきか」
+を毎回別0-15 candidate judgmentへすると、
+
+v8.3.18の
+
+起動時には実際に再参照
+
+というcommon requirementを
+
+不要な二段階decisionへ変える。
+
+
+したがって、
+
+individual just-in-time re-reference：
+
+standalone Coverage target
+not adopted。
+
+
+identity：
+
+common pre-execution
+specification-access discipline。
+
+
+ただし、
+
+commonだから
+Coverage監査不要
+
+ではない。
+
+
+owner operationをruntime dispatchしたのに
+
+必要module本文へ到達できない
+
+なら、
+
+protocol execution capabilityが欠ける。
+
+
+したがって、
+
+distributed specification-access adequacy：
+
+unconfirmed。
+
+
+central observation 3
+protocol transport blockのidentity
+
+protocol transport blockは、
+
+owner operation Oの
+substantive executionとは別に、
+
+長期 / multi-turn runtimeで
+
+next execution時の
+specification accessが保証されない
+
+という仕様状態に対して、
+
+rulesのavailabilityを
+future executionへ運ぶ
+
+明示的runtime action。
+
+
+このactionは、
+
+対象状態を保存するR17。
+
+current audit routeを持つ0-17。
+
+other-seat externalization。
+
+のいずれとも
+目的が異なる。
+
+
+したがって、
+
+protocol transport block：
+
+Coverage target identification
+positive。
+
+
+working target identity：
+
+future-runtime specification-access preservation / transport。
+
+
+正式protocol名称を変更しない。
+
+
+central observation 4
+heading = one rowではない
+
+0-15 heading全体を
+
+one operation = one row
+
+として圧縮すると、
+
+individual module re-reference
+
+と
+
+long-term protocol transport
+
+の
+
+trigger structure。
+necessity structure。
+execution timing。
+target state。
+
+の差が潰れる。
+
+
+一方、
+
+individual re-referenceを
+独立row化することも
+現在は採用しない。
+
+
+したがって、
+
+0-15 operation identity：
+
+common specification-access discipline
+
+＋
+
+independent protocol-transport runtime action。
+
+
+checkpoint_62仮説：
+
+C採用。
+
+
+Aは、
+
+re-referenceまで
+すべてstandalone targetにする点で
+過大。
+
+
+Bは、
+
+explicit protocol transport blockという
+independent runtime actionを落とすため
+不足。
+
+
+R17 boundary
+
+R17：
+
+対象状態。
+認識状態。
+参照位置。
+問い状態。
+更新履歴。
+その他後続判断へ必要な
+reading / epistemic persistence。
+
+台帳は本文代替ではなく
+本文へ戻る索引。
+
+
+0-15：
+
+protocol自身のrules。
+
+module procedure。
+
+audit destinationへのrule access。
+
+その他
+specification state。
+
+
+したがって：
+
+reading-state persistence
+≠
+specification-state persistence。
+
+
+R17 checkpoint / ledgerが存在
+=
+protocol carry成立
+
+ではない。
+
+
+protocol transport blockに
+対象読解内容を無差別に混ぜない。
+
+
+0-17 boundary
+
+0-17：
+
+今回実際に起動した
+監査対象operationについて、
+
+current audit unitで
+どのaudit destinationへ戻るか
+
+を保持する
+temporary execution record。
+
+
+前回audit unitが
+未閉包のままなら
+
+audit route transport block
+
+として
+必要範囲をcarry可能。
+
+
+0-15：
+
+必要なexecution rules
+そのものへの
+future accessを補助。
+
+
+したがって：
+
+audit-route transport
+≠
+protocol transport。
+
+
+前者：
+
+execution state / audit route。
+
+
+後者：
+
+specification state。
+
+
+0-17本文も、
+
+audit route transport blockを
+
+reading ledger
+または
+protocol transport block
+
+へ混ぜない。
+
+
+0-6 boundary
+
+0-15：
+
+必要module text / procedureへ
+再アクセスできない場合、
+
+memory reconstructionを
+正確再参照として扱わない。
+
+
+0-6：
+
+具体的なrequired reference Xへの
+observed access failure後、
+
+そのfailureが
+current judgment / operationの
+どのscopeへ影響するかを処理。
+
+
+したがって、
+
+0-15は
+
+specification-access requirement
+と
+memory-substitution prohibition
+
+を所有。
+
+
+0-6は
+
+実際にrequired specification referenceへ
+access failureが生じ、
+
+current judgment / execution scopeを
+限定する必要が成立した場合の
+failure-impact processing候補。
+
+
+ただし、
+
+0-15 spec-access failure
+=
+automatic every-time 0-6 launch
+
+を今回formalizeしない。
+
+
+repair時に
+necessary boundaryとして再照合。
+
+
+0-10 boundary
+
+checkpoint_55で保留：
+
+0-15に
+0-10 preservation disciplineが
+どの範囲で適用されるか。
+
+
+0-15本文は、
+
+protocol transport blockへ
+
+次回失うとoperationが変形するrulesだけを
+必要範囲で含める
+
+とする。
+
+
+これは、
+
+all protocol全文の無条件copy
+
+ではない。
+
+
+また、
+
+rule distinctionを失って
+operationが変形する圧縮
+
+も不適切。
+
+
+したがって、
+
+0-10 preservation-compression discipline
+
+とのstrong relationあり。
+
+
+ただし今回、
+
+0-15 transport compressionの
+新procedure / necessity / stop
+
+は書かない。
+
+
+formal boundaryは
+0-15 repairでReference Gate後。
+
+
+0-11 boundary
+
+「protocolへアクセスできる」
+と説明すること
+
+≠
+
+actual runtime re-reference。
+
+
+「carrierがある」
+と説明すること
+
+≠
+
+必要rulesが次回access可能。
+
+
+later reconstruction
+
+≠
+
+past specification access。
+
+
+0-11 common execution-evidence disciplineを維持。
+
+
+other-seat boundary
+
+other-seat chatは
+
+externalization recordになりうる。
+
+
+しかし、
+
+other-seat transcriptがある
+=
+protocol transport block
+
+ではない。
+
+
+other-seatが
+protocol ruleを説明した
+=
+canonical protocol procedureへ
+re-accessした
+
+でもない。
+
+
+必要なspecification sourceへ
+戻る。
+
+
+entry existence audit
+
+Project canonical sourcesについて、
+
+0-15 entry。
+
+0-15 entry v0.x。
+
+0-15 full 6欄entry。
+
+protocol transport Trigger。
+
+プロトコル運搬ブロック Trigger。
+
+0-15 Coverage gap。
+
+specification transport entry。
+
+等を検索。
+
+
+確認できたもの：
+
+v8.3.18
+0-15本文。
+
+
+0章common kernelの
+module-start re-reference requirement。
+
+
+checkpoint_20〜24
+R17 / 0-17 / 0-15 ownership separation。
+
+
+checkpoint_41
+specification-reference capabilityを
+0-15へroute。
+
+
+checkpoint_55
+0-10 / 0-15 preservation relation保留。
+
+
+checkpoint_56
+actual specification accessのownerを
+0-15へ明示。
+
+
+確認できなかったもの：
+
+0-15 dedicated full 6欄Trigger entry。
+
+0-15 entry v0.x。
+
+protocol transport block dedicated entry。
+
+protocol transport block tested-path adequacy。
+
+
+したがって、
+
+independent protocol-transport target
+
+について：
+
+explicit entry existence
+negative。
+
+
+Coverage gap
+positive。
+
+
+一方、
+
+individual just-in-time re-reference
+
+については：
+
+standalone target not adopted。
+
+
+dedicated entry absence
+≠
+Coverage gap。
+
+
+ただし、
+
+distributed pre-execution spec-access coverage
+はunconfirmed。
+
+
+Coverage target identification
+
+0-15 heading-level：
+
+one-row standalone target
+not adopted。
+
+
+internal identity：
+
+A.
+just-in-time module re-reference
+
+=
+common pre-execution specification-access discipline。
+
+standalone target：
+not adopted。
+
+
+B.
+protocol transport block
+
+=
+independent future-runtime specification-access
+preservation / transport action。
+
+Coverage target：
+positive。
+
+
+explicit entry：
+absent。
+
+
+Coverage gap：
+positive。
+
+
+0-15 overall working identity：
+
+common specification-access discipline
+
+＋
+
+independent protocol-transport runtime action。
+
+
+existing support state
+
+R17とのrole separation：
+positive / existing。
+
+
+0-17とのrole separation：
+positive / existing。
+
+
+0-11 actual-access evidence distinction：
+positive / existing。
+
+
+0-10 preservation relation：
+relation positive、
+formal 0-15-specific adequacy unconfirmed。
+
+
+0-6 boundary：
+conceptual ownership separation positive、
+spec-access failure interaction未formal。
+
+
+Project runtime-use evidence
+
+個別module再参照：
+
+多数のReference Gate / protocol rechecksで
+actual protocol textへ戻ったdevelopment historyは存在。
+
+
+ただし、
+
+これを
+
+0-15 natural target positive
+
+へ新加算しない。
+
+
+理由：
+
+current work itselfが
+protocol development / Coverage auditであり、
+
+specification re-referenceが
+作業構造上強く要求されるため。
+
+
+Project-use / development-use supportとしてのみ扱う。
+
+
+protocol transport block：
+
+明示的natural execution positive
+unconfirmed。
+
+
+現在Project sources / protocol fileが
+利用可能であること自体を、
+
+過去または未来の
+transport necessity / transport execution positive
+
+へ変換しない。
+
+
+third archive / checkpoint storage：
+
+対象 / development historyの保存であり、
+
+protocol transport block natural positiveへ数えない。
+
+
+Coverage state update
+
+0-15：
+
+heading-level one-row target：
+not adopted。
+
+
+operation identity：
+
+common specification-access discipline
+＋
+independent protocol-transport runtime action。
+
+
+just-in-time module re-reference：
+
+common pre-execution discipline。
+
+standalone target：
+not adopted。
+
+dedicated gap：
+negative。
+
+distributed adequacy：
+unconfirmed。
+
+
+protocol transport block：
+
+Coverage target identification：
+positive。
+
+explicit entry：
+absent。
+
+Coverage gap：
+positive。
+
+entry existence：
+negative。
+
+
+natural Project execution：
+unconfirmed。
+
+
+natural target：
+unconfirmed。
+
+
+tested-path adequacy：
+unconfirmed。
+
+
+protocol-wide adequacy：
+unconfirmed。
+
+
+Reference Gate：
+not used。
+
+
+new entry：
+none。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+specification-state列なし。
+
+transport-mode列なし。
+
+re-reference-mode列なし。
+
+availability-guarantee列なし。
+
+carrier列なし。
+
+0-15 heading one-row化なし。
+
+individual re-reference dedicated rowなし。
+
+protocol transport automatic always-onなし。
+
+protocol全文の毎回full carryなし。
+
+R17吸収なし。
+
+0-17吸収なし。
+
+0-6吸収なし。
+
+0-10吸収なし。
+
+0-11吸収なし。
+
+other-seat transcript吸収なし。
+
+automatic 0-17 registrationなし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+Coverage completeness正式段階化なし。
+
+全モジュール横展開なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_62：
+
+0-14 standalone target not adopted。
+
+次target：
+
+0-15 operation identity /
+Coverage target identification。
+
+
+hypothesis：
+
+A.
+re-access / transport independent。
+
+B.
+common re-reference only。
+
+C.
+common specification access
+＋
+independent transport。
+
+
+→ 再照合：
+
+v8.3.18 0-15全文。
+
+0章 common kernel。
+
+R17。
+
+0-17。
+
+0-6。
+
+0-10。
+
+0-11。
+
+checkpoint_20〜24。
+
+checkpoint_41。
+
+checkpoint_55。
+
+checkpoint_56。
+
+
+→ 発見 1：
+
+0-15内部に
+
+individual module just-in-time re-reference
+
+と
+
+long-term protocol transport block
+
+がある。
+
+
+→ 発見 2：
+
+individual re-referenceは
+
+owner operation startへ結合した
+common pre-execution discipline。
+
+
+0-15が
+substantive owner moduleを
+独自選択するわけではない。
+
+
+→ 発見 3：
+
+protocol transport blockは
+
+future runtimeでの
+specification accessを保持する
+
+独立runtime action。
+
+
+R17 / 0-17と
+state axis / purposeが異なる。
+
+
+→ 発見 4：
+
+heading全体を一rowへすると
+
+common just-in-time access
+
+と
+
+conditional long-term transport
+
+のexecution差を失う。
+
+
+→ 発見 5：
+
+protocol transport blockの
+dedicated full 6欄entryは
+確認できない。
+
+
+→ 採用：
+
+hypothesis C。
+
+
+0-15 overall identity：
+
+common specification-access discipline
+＋
+independent protocol-transport runtime action。
+
+
+protocol transport block：
+
+Coverage target positive。
+
+explicit entry absent。
+
+Coverage gap positive。
+
+
+individual just-in-time re-reference：
+
+standalone target not adopted。
+
+distributed coverage dependency。
+
+
+→ 棄却：
+
+0-15 heading = one row。
+
+moduleが起動するたび
+「再参照するか」を別0-15判断として起動。
+
+protocol transport blockを
+common disciplineだけとして消す。
+
+long-termだから毎回transport。
+
+protocol全文を毎回全量carry。
+
+R17 ledger = protocol transport。
+
+0-17 audit route = protocol transport。
+
+audit-route carry = protocol carry。
+
+other-seat transcript = protocol carry。
+
+memory reconstruction = actual re-reference。
+
+current protocol source availability
+=
+past/future transport execution positive。
+
+archive work
+=
+0-15 natural positive。
+
+
+→ 維持：
+
+specification state
+≠
+target / epistemic / execution audit-route state。
+
+R17 ownership。
+
+0-17 ownership。
+
+0-11 execution-evidence discipline。
+
+0-10 preservation relation保留。
+
+0-6 failure-scope ownership。
+
+現6欄Schema。
+
+Trigger Index / Coverage Map分離。
+
+target identification / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+row-unit working principle。
+
+one operation = one row未採用。
+
+全モジュール横展開なし。
+
+
+→ 保留：
+
+0-15 protocol transport full 6欄entry architecture。
+
+protocol transport necessity boundary。
+
+protocol transport stop。
+
+protocol transport routing / registration。
+
+0-10 preservation-compression relationの具体化。
+
+0-6 spec-access failure interaction。
+
+individual re-reference distributed protocol-wide adequacy。
+
+protocol transport natural Project positive。
+
+protocol transport natural target positive。
+
+0-15 protocol-wide Coverage adequacy。
+
+Coverage Map正式Schema。
+
+
+次工程
+
+0-15
+protocol transport block
+Coverage gap repair。
+
+
+次work unit冒頭でReference Gate。
+
+
+少なくとも明示表示・再照合する条文：
+
+0章 common execution kernel
+個別module実行直前の発火条件 / 固有手順再確認。
+
+0-15
+プロトコル本文の再参照と運搬。
+
+0-13
+necessity discipline。
+
+0-14
+common stop。
+
+0-17
+registration / routing
+ただし0-15 automatic registrationを先取りしない。
+
+0-6
+required-reference inaccessibility scope。
+
+0-10
+preservation compression。
+
+0-11
+explanation / actual specification access non-substitution。
+
+R17
+reading ledger / persistence boundary。
+
+
+repair時の検査一点
+
+protocol transport entryを、
+
+1.
+long-term / multi-turn operation自体
+をTriggerにしない。
+
+2.
+protocol全文のfuture availabilityが
+explicitly guaranteedされない
+だけでもautomatic full carryにしない。
+
+3.
+next executionで失うと
+specific operation Oが変形する
+rule / procedure Rが具体的に存在。
+
+4.
+Rのfuture runtime re-accessが
+current environmentで保証されない。
+
+5.
+既存canonical source / stable re-access pathで
+Rへ確実に戻れるなら
+transport不要。
+
+6.
+transportする場合も
+Rだけを必要範囲でcarry。
+
+7.
+compressionで
+Rのdiscriminative boundaryを失わない。
+
+8.
+R17 target-state ledger。
+
+9.
+0-17 audit route / audit-route transport。
+
+10.
+0-6 current access failure。
+
+11.
+individual JIT re-reference。
+
+と混同しない。
+
+12.
+memory-only reconstructionを
+spec access recoveryとしない。
+
+13.
+transport completed
+≠
+owner operation executed。
+
+14.
+transport completed
+≠
+future actual re-reference completed。
+
+15.
+current source available
+≠
+future guarantee。
+
+16.
+future uncertaintyだけで
+全部carryしない。
+
+17.
+protocol transport necessityを
+0-13のcurrent-judgment boundaryと
+どう接続するか。
+
+18.
+stopを
+「全文を保存し終えた」
+にしない。
+
+19.
+necessary rule reachabilityを
+next executionへ保てる状態
+でstopできるか。
+
+20.
+explicit 0-17 registration obligationの有無を
+条文から確認。
+
+をReference Gate後に圧力試験。
+
+
+新Schema。
+
+transport-guarantee列。
+
+rule-loss-risk列。
+
+carrier-type列。
+
+spec-state列。
+
+を先取りしない。
+
+
+STATUS: CHECKPOINT_READY

@@ -1,31 +1,6 @@
-# Notice
+# Permissions and attribution
+Copyright © 2026 639228. AI assisted with design, writing, coding and testing. 639228 is responsible for publication.
 
-Copyright © 2026 639228
+[MIT](kit/experiments/execution-observatory/LICENSE) covers original programs, including tools/package.py and kit/carry.py. [CC BY 4.0](LICENSE.md) covers the original protocol, specifications, essay, development history, documentation, indexes and original editorial material within the owner's authority. Third-party works, quotations, marks, platform materials and other rights outside that authority are excluded. Preserve notices and credit. Identify modifications. No endorsement is implied.
 
-## License application
-
-Except where otherwise noted, material in this public distribution for which 639228 has licensing authority is licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
-
-The standard license text is provided in `LICENSE.md`.
-
-## Scope
-
-This license applies only to material for which 639228 has authority to grant the license.
-
-Third-party material, quotations, trademarks, platform content, or other separately identified material is not relicensed beyond the rights held by the Licensor. Any separate notices or applicable rights remain in effect.
-
-## Attribution
-
-When sharing or adapting licensed material, provide appropriate attribution to:
-
-**639228**
-
-Where reasonably practicable, also identify the work and version being used, provide a link to the source or official release location, link to the CC BY 4.0 license, and indicate whether changes were made.
-
-Suggested attribution format:
-
-> 構造的読解プロトコル — 639228 — CC BY 4.0 — version as identified in the cited distribution.
-
-## No endorsement
-
-The license does not imply endorsement by 639228 of adaptations, downstream implementations, derivative works, or uses by third parties.
+[詳細な適用範囲・出典 / Scope and sources](kit/NOTICE-HANDOFF.md) ｜ [引用 / Citation](CITATION.md)

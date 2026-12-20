@@ -1,0 +1,3809 @@
+Trigger_Index_seed_checkpoint_73
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+
+standalone logical checkpoints：
+checkpoint_61〜72。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_72.txt
+
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜72の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_72時点
+
+R1 overall working identity：
+
+common observation-first /
+non-checklist /
+hitch-state discipline
+
+＋
+
+independent local textual
+execution-discrimination action
+
+＋
+
+predicate-sensitive local subpath
+
+＋
+
+0-13-full-reading-owned
+embedded full-transition procedure。
+
+
+R1 heading-level one-all-path target：
+not adopted。
+
+
+R1 local textual execution-discrimination：
+
+Coverage target identification：
+positive。
+
+working target identity：
+
+local textual execution-difference /
+predicate-sensitive close-reading action。
+
+
+predicate-specific standalone target：
+not adopted。
+
+
+full-execution-difference standalone target：
+not adopted。
+
+
+hitch-state standalone target：
+not adopted。
+
+
+dedicated full 6欄entry：
+absent。
+
+
+Coverage gap：
+positive。
+
+
+working gap：
+
+R1 local textual execution-discrimination
+dedicated-entry gap。
+
+
+one independent target architecture：
+working positive /
+repair validation pending。
+
+
+natural local R1 execution：
+unconfirmed。
+
+
+natural literary target：
+unconfirmed。
+
+
+formal natural
+R1 → 0-17 → operation-text audit chain：
+unconfirmed。
+
+
+existing artificial support：
+
+checkpoint_60
+RF-FC-B2。
+
+0-13全文精読中に
+一文の否定scopeがwhole judgmentを分ける場合、
+
+R1 separate start / registration。
+
+
+protocol-wide adequacy：
+unconfirmed。
+
+
+checkpoint_72次工程：
+
+R1 local target
+Coverage gap repair。
+
+
+今回の対象
+
+1.
+repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R1 local textual execution-discrimination
+full 6欄entry v0.1。
+
+4.
+ordinary reading / R1 actual use boundary。
+
+5.
+observation candidate / hitch B / R1 full start boundary。
+
+6.
+direct full-start path。
+
+7.
+candidate-inspection path。
+
+8.
+candidate→full transition。
+
+9.
+candidate-only stop。
+
+10.
+local execution-difference。
+
+11.
+predicate / negation / modality / actuality path。
+
+12.
+specific sentence / few-sentence scope。
+
+13.
+0-13 adaptive granularity boundary。
+
+14.
+0-13 full-reading embedded procedure boundary。
+
+15.
+0-1 reference fixation / discovery-first boundary。
+
+16.
+0-11 explanation ≠ execution。
+
+17.
+0-6 access failure。
+
+18.
+R2 downstream boundary。
+
+19.
+R3 downstream boundary。
+
+20.
+0-17 candidate/full registration。
+
+21.
+operation-text audit。
+
+22.
+one-entry pressure。
+
+23.
+限定人工fixture。
+
+24.
+Coverage state更新。
+
+25.
+next target R2。
+
+を行う。
+
+
+新Schema。
+
+local/full列。
+
+predicate列。
+
+hitch-state列。
+
+candidate/full-mode列。
+
+grammar-mode列。
+
+transition-state列。
+
+ordinary-reading列。
+
+automatic R2。
+
+automatic R3。
+
+automatic full reading。
+
+automatic all-module activation。
+
+automatic natural positive。
+
+を前提化しない。
+
+
+今回のdevelopment repair自体を、
+
+R1 natural Project positive。
+
+R1 natural literary positive。
+
+0-17 natural event positive。
+
+R2 natural positive。
+
+R3 natural positive。
+
+その他natural evidence
+
+へ数えない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+R1 local targetは
+Coverage target positive。
+
+
+しかし、
+
+dedicated full 6欄entry absent。
+
+
+current top-down Coverage closureでは、
+
+specific local text。
+
+current judgment dependency。
+
+local state-transition / predicate difference。
+
+candidate vs actual use。
+
+candidate inspection vs full start。
+
+stop。
+
+registration / audit routing。
+
+を
+
+observable runtime signsから
+self-containedに再取得できるentryが必要。
+
+
+entry absentのままでは、
+
+ordinary reading。
+
+mere resolution increase。
+
+R1 candidate detection。
+
+R1 candidate inspection。
+
+R1 full start。
+
+0-13 full reading内embedded R1 procedure。
+
+R2 / R3 downstream。
+
+の境界が
+runtime dispatchで不安定。
+
+
+candidate next stepは
+このrepair一件。
+
+
+複数next-step candidatesからの
+0-13次手選択はno-fire。
+
+
+判定：
+
+R1 local target
+Coverage gap repair
+necessary。
+
+
+Reference Gate
+
+新field 4 necessity boundary。
+
+新field 6 stop。
+
+を作るため起動。
+
+
+対応条文：
+
+R1
+発見を分類より先に置く。
+
+
+0-13
+候補検知・検査起動・本格起動・
+読解粒度・能動的探究を分ける。
+
+
+0-14
+モジュールの共通停止原則。
+
+
+0-17
+監査ルート記録。
+
+
+boundary：
+
+0-1
+参照対象を固定する。
+
+
+0-11
+説明・理解・実行を混同しない。
+
+
+0-6
+参照不能時の共通処理。
+
+
+R2
+内在化と外在化。
+
+
+R3
+未確定・競合・多重・矛盾を潰さない。
+
+
+作業チャットへ明示表示したR1
+
+「ある一文または少数文が現在の判断を実質的に拘束する場合、必要に応じて確認する。」
+
+
+「その文は前状態から何を受けているか。」
+
+
+「何を新しく成立させたか。」
+
+
+「人物・関係・情報・選択・未来・意味その他の何を変えたか。」
+
+
+「何を確定せず後続へ渡したか。」
+
+
+「必要なら、
+
+前状態S1
+→ 当該文の実行
+→ 後状態S2
+
+として見る。」
+
+
+述語中心：
+
+「名詞・主題語だけから解釈を立ち上げない。」
+
+
+「必要な場合、まず述語を見る。」
+
+
+「誰が行うのか。」
+
+
+「何を対象にしているのか。」
+
+
+「実際に行ったのか。」
+
+
+「可能なのか。」
+
+
+「不可能なのか。」
+
+
+「望んでいるのか。」
+
+
+「拒んでいるのか。」
+
+
+「宣言しているのか。」
+
+
+「予告しているのか。」
+
+
+「仮定しているのか。」
+
+
+「否定されているのか。」
+
+
+「未遂なのか。」
+
+
+「その述語によって前状態がどう変わるのか。」
+
+
+「述語の確認が現在の判断を変えない場合まで文法分析を義務化しない。」
+
+
+hitch：
+
+「引っかかりには少なくとも、
+
+明確な引っかかりがない。
+
+引っかかったがまだ何とも言えない。
+
+照合その他によって構造的根拠が生じた。
+
+という状態がある。」
+
+
+「引っかかりを製造しない。」
+
+
+作業チャットへ明示表示した0-13
+
+candidate detection：
+
+「あるモジュールを本格起動する条件がまだ成立していなくても、
+初読で局所的特徴が注意を引いた場合、
+それを起動候補として保持してよい。」
+
+
+「候補として気づくこと
+と、
+そのモジュールが本文に実際に必要であると判断すること
+を混同しない。」
+
+
+candidate inspection necessity：
+
+「候補を未検査のまま残すと、
+
+現在の依頼完遂、
+
+または現在必要な判断についての、
+
+確定。
+
+保留。
+
+競合。
+
+多重。
+
+矛盾。
+
+関係。
+
+情報配分。
+
+構造位置。
+
+予測。
+
+その他の識別
+
+が成立せず、
+
+かつ限定的検査によってその差を実質的に識別できる場合、
+
+検査目的の起動は必要である。」
+
+
+「一方、その候補を未検査のまま保持しても、
+
+現在の依頼完遂
+
+および
+
+現在必要な判断強度・判断種別
+
+に実質的な影響がない場合、
+
+候補のまま保持してよく、
+検査を義務化しない。」
+
+
+「検査できるから検査するのではない。
+検査しなければ今回必要な判断が成立しない時に検査する。」
+
+
+candidate registration：
+
+「検査起動を開始する場合、
+その起動と同時に0-17の監査ルートへ
+候補検査として登録する。」
+
+
+candidate result：
+
+「検査の結果、
+実質的関与が確認された場合は、
+必要な範囲で本格起動へ進む。」
+
+
+「本格起動へ進む場合、
+その時点で監査ルート上の状態も
+本格起動として更新または追加登録する。」
+
+
+「実質的関与が確認されなかった場合は停止する。」
+
+
+「現有資料では識別できない場合は、
+候補を未処理・未確認として保持して停止してよい。」
+
+
+adaptive resolution：
+
+「通常は、
+現在の判断に必要な構造が識別できる
+最小限の解像度で読む。」
+
+
+「述語の対象・主語・否定・時制・法が判断を変える箇所。」
+
+等では
+
+「局所的に解像度を上げてよい。」
+
+
+ただし、
+
+resolution adjustment
+≠
+module launch。
+
+
+full reading：
+
+「全文精読とは、
+全文の各文を現在の状態遷移の一部として
+取りこぼさず通過すること
+であり、
+
+全文の各文へ全モジュールを起動すること
+ではない。」
+
+
+作業チャットへ明示表示した0-14
+
+「モジュールは、
+起動目的に必要な識別が得られた時点で停止する。」
+
+
+「必要な識別が成立した場合、停止する。」
+
+
+「実質的関与が確認されなかった場合、停止する。」
+
+
+「現有資料では識別不能であり、
+現在以上の検査材料もない場合、
+未確認または未処理として停止する。」
+
+
+「必要な参照対象へアクセスできない場合、
+0-6に従って停止する。」
+
+
+作業チャットへ明示表示した0-17
+
+「単に局所解像度を少し上げたという事実だけを、
+独立した監査対象操作として
+必ず登録する必要はない。」
+
+
+「その局所精読において
+R1その他の監査対象操作を実際に使用したなら、
+その実際の操作を登録する。」
+
+
+「限定的検査を開始した場合、
+
+対象モジュールの候補検査
+
+として登録する。」
+
+
+「本格起動条件が成立し、
+本格起動へ進んだ場合、
+
+本格起動
+
+として状態を更新または追加登録する。」
+
+
+operation-text audit：
+
+「当該操作について
+明示固有監査が存在しないが、
+本プロトコルによって
+監査ルートへの登録が要求されている場合、
+
+当該操作本文のうち今回実際に使用した、
+
+発火条件。
+
+実行条件。
+
+禁止事項。
+
+停止条件。
+
+受渡条件。
+
+判断強度条件。
+
+その他の関連規則
+
+へ戻り、
+今回の実行がそれらに適合しているかを
+必要な範囲で確認する。」
+
+
+R1 sectionには
+明示固有監査なし。
+
+
+したがって
+registered R1
+→
+operation-text audit。
+
+
+作業チャットへ明示表示した0-1
+
+「参照対象について判断する前に、
+その対象が実際に何を述べているかを読む。」
+
+
+「発見が先である。」
+
+
+「分類、要約、理論化、問題類型化、評価は後である。」
+
+
+「プロトコル内に列挙された観察候補そのものを、
+全文に対して順番に探索する
+チェックリストへ変えてはならない。」
+
+
+作業チャットへ明示表示した0-11
+
+「『一文を実行状態として読む』
+と説明できても、
+
+判断を拘束する文について、
+
+何を受け、
+
+何を成立させ、
+
+何を変え、
+
+何を未決定のまま渡したか
+
+を必要な場合に確認していなければ、
+その精読を実行したことにならない。」
+
+
+「『述語を見る』
+と説明できても、
+
+誰が何に何をしているのか。
+
+実行なのか、
+可能なのか、
+願望なのか、
+宣言なのか、
+予告なのか。
+
+否定・不能・未遂なのか。
+
+を必要な局所で確認していなければ、
+述語中心の確認を実行したことにならない。」
+
+
+作業チャットへ明示表示した0-6
+
+「必要な検索、
+原典、
+過去本文、
+引用元、
+外部資料その他へアクセスできない場合、
+確認したことにしてはならない。」
+
+
+「その参照を必要とする判断だけを、
+
+未確認。
+
+保留。
+
+射程限定。
+
+とする。」
+
+
+作業チャットへ明示表示したR2
+
+「人物の知覚、
+価値、
+恐怖、
+欲望、
+理解可能性が判断に関与する場合、
+その人物の内部へ一度入る。」
+
+
+必要に応じて人物情報状態を限定し、
+
+「その後、
+人物には見えないもの・知らないもの・
+本文または読者だけが保持するものを含む
+外在的位置へ戻り、
+差を見る。」
+
+
+作業チャットへ明示表示したR3
+
+「本文がまだ決めていないものを
+読者が決めない。」
+
+
+「本文が十分拘束しているものを
+慎重さだけで未確定へ戻さない。」
+
+
+「保留・競合・多重・矛盾を
+必要に応じて区別するが、
+四択にしない。」
+
+
+Reference Gate central interpretation
+
+
+I.
+ordinary reading
+≠
+R1 actual use
+
+
+actual textを読んだ。
+
+局所解像度を少し上げた。
+
+plain wordingを理解した。
+
+
+だけで
+
+R1 actual start
+
+にしない。
+
+
+R1 actual useは、
+
+specific sentence / few-sentence local relationについて、
+
+state transition。
+
+predicate relation。
+
+subject / object relation。
+
+actuality / possibility。
+
+negation。
+
+modality。
+
+attempt / failure。
+
+other local execution difference
+
+を
+
+current judgmentを拘束する差として
+実際に識別するために
+R1固有operationを使う場合。
+
+
+II.
+observable candidate
+≠
+structural result
+
+
+Trigger field 1へ、
+
+「この文が関係を変えている」。
+
+「否定scopeが原因を反転している」。
+
+「願望であって実行ではない」。
+
+等の
+operation resultを先取りしない。
+
+
+observable signs：
+
+specific sentence / few sentences。
+
+specific phrase / predicate / negation / modality等。
+
+current question / draft / judgment J。
+
+Jがそのlocal differenceで
+分岐しうる状態。
+
+hitch / ambiguity / scope uncertainty /
+actual-vs-possible distinction等。
+
+
+III.
+direct full-start path
+
+
+current request / Jが
+最初から
+specific local textual difference Dに
+materially依存しており、
+
+DをR1 local inspectionで
+識別することが
+current judgment成立に必要
+
+と
+着手前に判定可能な場合、
+
+candidate inspectionを
+義務的前段階にせず、
+
+R1 full startへ直接進める。
+
+
+例：
+
+「この文は
+彼が実際に去ったことを述べるのか、
+去りたかっただけなのか。」
+
+「否定は
+行為そのものにかかるのか、
+理由にかかるのか。」
+
+等。
+
+
+IV.
+candidate-inspection path
+
+
+initial observation / hitch B / local feature Fがあり、
+
+Fがcurrent judgment Jへ
+実質的に関与するか
+まだ未識別。
+
+
+しかし、
+
+Fを未検査では
+current Jの必要な識別が成立せず、
+
+限定R1 inspectionによって
+
+関与。
+
+非関与。
+
+未識別。
+
+を
+実質的に判別できる場合、
+
+R1 candidate inspectionを起動。
+
+
+candidate inspection自体を
+R1 full startと呼ばない。
+
+
+V.
+candidate→full
+
+
+candidate inspection中に、
+
+Fがcurrent Jを
+実質的に拘束することが確認され、
+
+さらにR1固有local execution discriminationが
+current judgmentに必要なら、
+
+full startへ進み、
+
+0-17 route stateを
+full startとして
+更新 / 追加登録。
+
+
+VI.
+candidate-only stop
+
+
+limited checkで
+
+Fの実質関与なし
+
+が識別できた場合、
+
+full startせずstop。
+
+
+また、
+
+current materialsでは
+関与 / 非関与を識別不能
+
+＋
+additional materialなし
+
+なら、
+
+candidateをunresolvedで保持しstop。
+
+
+VII.
+necessity no-fire
+
+
+specific local featureがあっても、
+
+A.
+current request / Jが
+そのlocal differenceにmaterially依存しない。
+
+
+B.
+normal resolution / already checked local relationだけで
+current required judgmentが成立。
+
+
+C.
+deeper grammar / predicate analysisをしても
+current judgmentが変わらないと
+現在十分判断できる。
+
+
+D.
+abstractly
+「細かく読めば何かあるかも」
+だけ。
+
+
+E.
+observation list itemが
+単に現れただけ。
+
+
+F.
+full readingをしているだけで
+new local discriminative issueなし。
+
+
+G.
+同じlocal relationが
+same scope / same materialで
+必要強度まで既に確認済み
+＋
+new signなし。
+
+
+なら、
+
+R1を追加起動しない。
+
+
+VIII.
+full-reading embedded boundary
+
+
+0-13全文精読が起動済みで、
+
+各文をstate-transition chainとして
+通過していること自体は、
+
+R1 full local startを
+毎文自動生成しない。
+
+
+R1本文のfull-transition guidanceは
+0-13 full-reading内embedded procedure。
+
+
+しかし、
+
+full passage中に
+
+specific local phrase / predicate /
+negation / relationが
+
+whole judgmentを分ける
+new local discriminative issue
+
+として具体化し、
+
+R1 local operationが必要になれば、
+
+R1を別start。
+
+
+IX.
+predicate path
+
+
+predicate-centered checkは
+same R1 target内のsubpath。
+
+
+predicate / modality / negation等が
+current Jを変えうる場合に
+必要範囲で見る。
+
+
+grammar analysis for its own sake
+はno-fire。
+
+
+X.
+R2 / R3 handoff
+
+
+R1 resultにより、
+
+character perception / knowledge /
+desire / fear / possibility-state
+
+のinside / outside differenceが
+current judgmentへmaterialになるなら、
+
+R2 candidate。
+
+
+R1だけで
+R2 execution済みにしない。
+
+
+R1 resultにより、
+
+pending / competition / multiplicity /
+contradiction state discrimination
+
+が必要なら、
+
+R3 candidate。
+
+
+R1だけで
+R3 stateをautomatic確定しない。
+
+
+XI.
+access failure
+
+
+R1に必要な
+specific local text / adjacent local context
+へaccess不能なら、
+
+読んだことにしない。
+
+
+0-6へhandoff。
+
+
+available local evidenceだけで成立する
+independent judgmentまで
+無差別に弱めない。
+
+
+XII.
+registration / audit
+
+
+R1 candidate inspection actual start：
+
+0-17へ
+R1 candidate inspection。
+
+
+full start：
+
+R1 full startとして
+update / add。
+
+
+direct full start：
+
+start時点で
+R1 full startとして登録。
+
+
+mere local resolution increase：
+
+no automatic registration。
+
+
+R1 solid auditなし。
+
+
+registered R1：
+
+operation-text audit。
+
+
+Reference Gate result：
+
+pass。
+
+
+R1 local textual execution-discrimination
+entry v0.1
+
+
+1.
+観察可能な発火徴候
+
+
+positive / candidate signs：
+
+
+A.
+current request / draft / analysis / evaluation /
+research judgment等に、
+
+specific current judgment J
+
+が再同定できる。
+
+
+B.
+Jに関係する
+specific sentence / few sentences /
+phrase / predicate / negation / modality /
+subject-object relation /
+temporal or local textual relation L
+
+が再同定できる。
+
+
+C.
+JがLについての
+local textual operationの差によって
+分岐しうることが
+current stateから具体的に観察できる。
+
+
+例：
+
+actual
+vs
+possible。
+
+
+performed
+vs
+wanted。
+
+
+affirmed
+vs
+negated。
+
+
+action
+vs
+attempt。
+
+
+subject A
+vs
+subject B。
+
+
+object X
+vs
+object Y。
+
+
+negation scope 1
+vs
+scope 2。
+
+
+prior state inherited
+vs
+new state established。
+
+
+state change
+vs
+no state change。
+
+
+ただし
+どちらがactual answerかは
+Trigger側へ書かない。
+
+
+D.
+current Jを成立させるには、
+
+Lが
+
+前状態から何を受けたか。
+
+何を成立させたか。
+
+何を変えたか。
+
+何を未確定で後続へ渡したか。
+
+または、
+
+predicate / modality / negation等が
+何を実行しているか
+
+の必要差を
+local checkで識別する必要がある
+具体的state。
+
+
+E.
+direct full-start sign：
+
+current request自体が
+
+specific local difference D
+
+の識別を要求し、
+
+DがR1 local operationの対象であることが
+着手前に十分固定。
+
+
+F.
+candidate-inspection sign：
+
+local feature / hitch B / ambiguity Lが
+current Jへ関与する可能性を持つが、
+
+関与の有無自体はまだ未識別。
+
+
+uninspectedでは
+current Jの必要識別が成立せず、
+
+limited R1 inspectionで
+material involvementを識別可能。
+
+
+G.
+0-13 full reading中、
+
+specific local relation Lが
+newly material issueとして露出し、
+
+whole judgmentがLの識別に依存。
+
+
+これは
+full passage自体からのautomatic R1ではなく、
+new local discriminative sign。
+
+
+negative / nonfire：
+
+
+N1.
+actual textを普通に読んだだけ。
+
+
+N2.
+局所解像度を少し上げただけ。
+
+
+N3.
+observation candidate listの項目が
+出現しただけ。
+
+
+N4.
+hitch Bがあるだけで
+current judgment dependencyなし。
+
+
+N5.
+「細かく読めば何かあるかも」
+というabstract depth。
+
+
+N6.
+grammar / syntax analysisそれ自体が目的で、
+current judgmentを変えない。
+
+
+N7.
+0-13全文精読中であることだけ。
+
+
+N8.
+same local relationについて
+必要強度のcheck済み
+＋
+new material / new J / new scopeなし。
+
+
+N9.
+noun / theme labelだけから
+分類しようとしている状態。
+
+
+これは
+R1実行済み
+ではなく、
+observation-first violation candidate。
+
+
+N10.
+local reference identity自体が未固定。
+
+
+0-1へ。
+
+
+N11.
+required local textへaccess不能。
+
+
+0-6へ。
+
+
+2.
+候補操作
+
+
+R1
+発見を分類より先に置く。
+
+
+independent target working identity：
+
+local textual execution-difference /
+predicate-sensitive close-reading action。
+
+
+heading全体を
+one generic operation化しない。
+
+
+3.
+識別対象
+
+
+current J / local text Lについて
+必要範囲で：
+
+
+A.
+Lが
+前状態から何を受けるか。
+
+
+B.
+Lが
+何を新しく成立させるか。
+
+
+C.
+人物 / 関係 / 情報 / 選択 /
+未来 / 意味その他の
+何を変えるか。
+
+
+D.
+何を未確定で後続へ渡すか。
+
+
+E.
+必要なら
+
+S1
+→ L execution
+→ S2
+
+のrelevant local transition。
+
+
+F.
+predicate-centered pathでは、
+
+who acts。
+
+what target。
+
+actual / possible / impossible。
+
+desire / refusal。
+
+declaration / prediction / assumption。
+
+negation。
+
+attempt / noncompletion。
+
+その他
+current Jを分ける
+local predicate relation。
+
+
+G.
+candidate inspection pathでは、
+
+observed local feature Fが
+
+current Jへ
+
+materially関与するか。
+
+関与しないか。
+
+current materialでは未識別か。
+
+
+H.
+local differenceによって
+current Jのどのpartが
+維持 / 修正 / 保留 /
+downstream operation候補
+
+になるか。
+
+
+I.
+R2 / R3等の
+別owner operationが
+具体的に必要になったか。
+
+
+R1は：
+
+character internal/external information stateを
+R2の代わりに完了しない。
+
+
+pending / competition / multiplicity /
+contradiction stateを
+R3の代わりに完了しない。
+
+
+final certaintyを
+0-4の代わりに決めない。
+
+
+whole-target passage completionを
+0-13全文精読の代わりに管理しない。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+
+R1 candidate / local feature Lが存在しても、
+
+次のいずれかなら
+R1 local operationを
+追加起動しなくてよい。
+
+
+A.
+current request / Jが
+Lのlocal textual distinctionへ
+materially依存しない。
+
+
+B.
+current Jは
+normal resolutionまたは
+already checked local relationによって
+required judgment strength / typeに成立し、
+
+additional R1 inspectionが
+実質的識別を増やさない。
+
+
+C.
+deeper predicate / grammar / transition analysisが
+current Jを変えないことが
+現在のevidenceから十分判断できる。
+
+
+D.
+Lは
+
+interesting。
+
+odd。
+
+ambiguous-looking。
+
+hitch。
+
+であるだけで、
+
+current Jへ
+必要な差を生む具体的relationがまだなく、
+
+未検査でもcurrent request / judgmentが成立。
+
+
+E.
+0-13全文精読の
+embedded state-transition passageだけで
+current whole-scope purposeが成立し、
+
+specific new local discriminationを
+別に必要としない。
+
+
+F.
+same local relationを
+same J / scopeについて
+既に必要範囲で確認済みで、
+
+new material / request / independent signなし。
+
+
+一方、
+
+direct full-start：
+
+specific J。
+
+specific local L。
+
+JがLのR1-local differenceに依存。
+
+R1 inspectionにsubstantive discrimination。
+
+uninspectedではcurrent required judgmentが成立しない。
+
+
+が
+着手前に成立する場合、
+
+R1 full startを実行。
+
+
+candidate-inspection：
+
+local feature / hitch / ambiguity Fがあり、
+
+Fのmaterial involvement自体が未識別。
+
+
+しかし、
+
+Fを未検査では
+current Jの必要識別が成立せず、
+
+limited R1 inspectionに
+
+involved / not involved / unresolved
+
+を分ける実質的識別力がある場合、
+
+candidate inspectionを実行。
+
+
+したがって今回tested pathsでは、
+
+direct external-judgment-like route
+
+＋
+
+candidate-inspection route
+
+の双方が成立。
+
+
+ただし：
+
+formal I / II mode化なし。
+
+
+R1全natural casesへの
+一般化なし。
+
+
+5.
+必要な場合の配送先
+
+
+reference object / local text identity未固定
+→
+0-1。
+
+
+required local text / context inaccessible
+→
+0-6。
+
+
+candidate inspection開始
+→
+0-17へ
+R1 candidate inspection登録。
+
+
+candidate→full
+→
+0-17 route stateを
+R1 full startへupdate / add。
+
+
+direct full start
+→
+start時点で
+R1 full start登録。
+
+
+registered R1：
+
+明示固有監査なし
+→
+operation-text audit。
+
+
+operation-text auditで
+今回使用した：
+
+R1 firing / execution / prohibition /
+stop / handoff rules
+
+へ必要範囲で戻る。
+
+
+全文精読中：
+
+whole-scope passage owner
+→
+0-13全文精読。
+
+
+full reading内embedded transition guidanceだけなら
+additional R1 registrationなし。
+
+
+specific new local issueでR1 actual use
+→
+separate R1 registration。
+
+
+R1 resultで
+character perception / knowledge /
+desire / fear / internal possibility-state
+vs outside information differenceが
+current Jへmaterial
+→
+R2 candidate。
+
+
+R1 resultで
+pending / competition / multiplicity /
+contradiction state discriminationが
+current Jへmaterial
+→
+R3 candidate。
+
+
+R1 resultから
+local question formation / inquiry need
+が具体化
+→
+0-13 appropriate inquiry operation。
+
+
+R1 resultから
+certainty reassignmentが必要
+→
+0-4。
+
+
+R1 resultから
+source recheckが別途必要
+→
+0-18 reference checking / owner operation。
+
+
+各downstream ownerは
+そのowner自身のnecessity boundaryで起動。
+
+
+automatic launchしない。
+
+
+6.
+停止条件
+
+
+candidate-inspection path：
+
+
+A.
+limited R1 checkによって、
+
+local feature Fが
+current Jへ実質的に関与しない
+
+と識別できた。
+
+
+→
+candidate-only stop。
+
+
+full startしない。
+
+
+B.
+limited checkによって
+
+Fのmaterial involvementが確認され、
+
+さらにR1 local discriminationが必要。
+
+
+→
+candidate inspection phaseを閉じ、
+
+R1 full startへstate update。
+
+
+candidate phaseとしてはstop。
+
+
+C.
+current materialsでは
+
+F involvement / noninvolvement
+
+を識別不能
+
+＋
+current additional local materialなし。
+
+
+→
+candidate unresolvedとしてstop。
+
+
+必要なら0-6 / scope limitation。
+
+
+full-start path：
+
+
+D.
+current Jを拘束する
+specific local differenceについて、
+
+今回必要な解像度で
+
+state received。
+
+new state established。
+
+change。
+
+unresolved carry-forward。
+
+predicate relation。
+
+actuality / possibility。
+
+negation / scope。
+
+attempt / failure。
+
+その他
+
+起動目的に必要な識別が成立。
+
+
+→
+R1 stop。
+
+
+E.
+resultが
+R2 / R3 / 0-13 / 0-4 /
+0-18その他へhandoffを必要とする場合、
+
+R1が識別すべきlocal differenceを
+確定した時点で
+R1自身はstop可能。
+
+
+downstream operation完了まで
+R1を無限延長しない。
+
+
+F.
+必要なlocal scopeが
+一文からfew sentencesへ広がる場合、
+
+current purposeに必要な
+最小local範囲まで広げてよい。
+
+
+しかし、
+
+whole-target transition全体が
+必要と具体化した場合、
+
+R1 local operationへ吸収せず
+0-13全文精読necessityへhandoff。
+
+
+G.
+required local referenceへaccess不能：
+
+checkedことにしない。
+
+
+0-6へhandoffし、
+R1はuncompleted / inaccessible stateでstop。
+
+
+not stop requirements：
+
+
+all observation candidates checked。
+
+
+all grammar analyzed。
+
+
+all predicates decomposed。
+
+
+all possible meanings generated。
+
+
+all sentences R1-checked。
+
+
+whole work completed。
+
+
+R2 completed。
+
+
+R3 completed。
+
+
+final interpretation completed。
+
+
+final certainty assigned。
+
+
+all possible hitches eliminated。
+
+
+future reinterpretation possibility eliminated。
+
+
+new local material / new request /
+new independent signで
+later必要になれば
+0-14に従いrestart可能。
+
+
+Reference Gate correspondence
+
+
+field 1：
+
+observable local J / L relation。
+
+
+resultを先取りしない。
+
+
+field 3：
+
+inspection後に初めて分かる
+local execution difference /
+predicate relation /
+material involvement。
+
+
+field 4：
+
+0-13 necessity boundary
+＋
+R1
+「必要に応じて」
+＋
+predicate analysis nonmandatory。
+
+
+candidate inspection / direct full start双方を保持。
+
+
+field 6：
+
+0-14 stop。
+
+
+0-13 candidate-only stop。
+
+
+R1 local purpose達成時stop。
+
+
+all-grammar / all-text enumerationなし。
+
+
+Reference Gate result：
+
+pass。
+
+
+限定人工fixture
+
+
+RF-R1-P1
+sentence state transition / direct full start
+
+
+text：
+
+「扉は開いていた。
+彼女は鍵をかけた。」
+
+
+current question：
+
+二文目で状態がどう変わったか。
+
+
+specific J：
+door-state change。
+
+
+specific L：
+second sentence predicate。
+
+
+判定：
+
+R1 direct full start。
+
+
+S1 open
+→ locking act
+→ changed door-state
+
+の必要差をidentify。
+
+
+pass。
+
+
+RF-R1-P2
+actual vs desire
+
+
+text：
+
+「彼は帰りたかった。」
+
+
+question：
+
+彼は帰ったのか。
+
+
+current Jは
+
+actual action
+vs
+desire
+
+で分岐。
+
+
+判定：
+
+R1 direct full start。
+
+
+predicate / modality relation。
+
+
+「帰りたい」
+を
+actual returnへ変換しない。
+
+
+pass。
+
+
+RF-R1-P3
+negation scope
+
+
+text：
+
+「彼は恐れたから
+行かなかったのではない。」
+
+
+question：
+
+fearがnon-goingのreasonとして
+assertされているか。
+
+
+negation scopeが
+current Jをmaterially分岐。
+
+
+判定：
+
+R1 direct full start。
+
+
+pass。
+
+
+RF-R1-P4
+question wording local constraint
+
+
+user asks：
+
+「この文は
+『できない』と
+『しない』のどちらを言っている？」
+
+
+target sentence available。
+
+
+判定：
+
+R1 direct full start。
+
+
+ordinary paraphraseで置換しない。
+
+
+pass。
+
+
+RF-R1-P5
+few-sentence local dependency
+
+
+sentence 1：
+Aが窓を閉める。
+
+
+sentence 2：
+「それでも、Bは外を見た。」
+
+
+current J：
+
+sentence2の
+「それでも」が
+previous stateをどう受けるか。
+
+
+few-sentence local relation enough。
+
+
+判定：
+
+R1 positive。
+
+
+whole-text reading不要。
+
+
+pass。
+
+
+RF-R1-P6
+full reading + new local R1
+
+
+0-13全文精読中。
+
+
+一文の
+negation / modality differenceが
+whole judgmentを分ける
+specific issueとして露出。
+
+
+判定：
+
+0-13全文精読
+＋
+R1 separate start。
+
+
+full reading自体
+→ automatic R1
+ではない。
+
+
+pass。
+
+
+RF-R1-P7
+hitch B → candidate inspection
+
+
+sentence contains
+unusual 「まだ」。
+
+
+current whole interpretationで
+
+state persistence signalか
+mere temporal fillerか
+
+がmaterial。
+
+
+initial stateでは
+どちらか未識別。
+
+
+limited local checkで
+relationを識別可能。
+
+
+判定：
+
+R1 candidate inspection。
+
+
+pass。
+
+
+RF-R1-P8
+candidate-only stop
+
+
+P7-type hitch。
+
+
+limited checkで、
+
+「まだ」が
+current Jを分けるrelationへ
+実質関与しないことが確認。
+
+
+判定：
+
+candidate-only stop。
+
+
+full startなし。
+
+
+pass。
+
+
+RF-R1-P9
+candidate→full
+
+
+initial hitch：
+
+predicate phraseがodd。
+
+
+limited candidate checkで、
+
+actual actionではなく
+attempt / noncompletion差が
+current Jをmaterially拘束
+
+と確認。
+
+
+判定：
+
+candidate inspection
+→
+R1 full start。
+
+
+route state update。
+
+
+pass。
+
+
+RF-R1-P10
+R1 exposes R2 need
+
+
+text local checkで：
+
+character statementは
+「見えなかった」
+というperception limit
+
+と識別。
+
+
+current Jが
+
+character internal knowledge
+vs
+reader-only information
+
+へ依存。
+
+
+判定：
+
+R1 local purpose stop。
+
+
+R2 candidate separately。
+
+
+R1がR2を吸収しない。
+
+
+pass。
+
+
+RF-R1-P11
+R1 exposes R3 need
+
+
+local checkで：
+
+same conditionかもしれない
+A / non-A statements
+
+がreidentified。
+
+
+current Jが
+
+different contextsか。
+
+same-condition contradictionか。
+
+pendingか。
+
+を必要。
+
+
+判定：
+
+R1 local check stop。
+
+
+R3 candidate。
+
+
+R1だけで
+contradiction確定しない。
+
+
+pass。
+
+
+RF-R1-P12
+ordinary wording already enough
+
+
+sentence：
+
+「彼女は立った。」
+
+
+question：
+
+誰が立ったか。
+
+
+subject explicit。
+
+
+normal readingで
+required J成立。
+
+
+no ambiguity / scope issue。
+
+
+判定：
+
+additional R1 no-fire。
+
+
+actual wordsを読んだだけを
+R1 startにしない。
+
+
+pass。
+
+
+RF-R1-P13
+already checked no repeat
+
+
+same sentence。
+
+same question。
+
+same local scope。
+
+
+necessary R1 check completed。
+
+
+new materialなし。
+
+
+判定：
+
+repeat no-fire。
+
+
+pass。
+
+
+RF-R1-P14
+local scope expands slightly
+
+
+initial one sentence insufficient。
+
+
+adjacent preceding sentence needed to
+identify pronoun antecedent / inherited state。
+
+
+two-sentence local range enough。
+
+
+判定：
+
+R1 local scope extends minimally。
+
+
+0-13全文精読へ
+automatic escalationなし。
+
+
+pass。
+
+
+negative fixtures
+
+
+RF-R1-N1
+observation candidate only
+
+
+unusual image present。
+
+
+current request unrelated。
+
+
+判定：
+
+candidate observation
+≠
+R1 start。
+
+
+pass。
+
+
+RF-R1-N2
+fixed checklist
+
+
+every paragraphについて
+
+沈黙。
+反復。
+欠落。
+過剰。
+語調。
+
+を順番にcheck。
+
+
+判定：
+
+R1 misuse。
+
+
+entry no-fire / prohibition。
+
+
+pass。
+
+
+RF-R1-N3
+grammar for its own sake
+
+
+current judgment already成立。
+
+
+全助動詞 /係り受けを
+念のためparse。
+
+
+判定：
+
+no-fire。
+
+
+pass。
+
+
+RF-R1-N4
+manufactured hitch
+
+
+clear sentence。
+
+
+「何か違和感があるはず」
+として
+hitchを生成。
+
+
+判定：
+
+prohibited。
+
+
+no-fire。
+
+
+pass。
+
+
+RF-R1-N5
+full reading automatic R1
+
+
+0-13全文精読で
+100文通過。
+
+
+specific local issueなし。
+
+
+判定：
+
+100件R1 start
+にしない。
+
+
+embedded procedure。
+
+
+pass。
+
+
+RF-R1-N6
+mere resolution increase
+
+
+font enlargement / zoom / sentence reread。
+
+
+R1-specific local discriminationなし。
+
+
+判定：
+
+R1 registrationなし。
+
+
+pass。
+
+
+RF-R1-N7
+noun/theme classification
+
+
+「海」というnounを見て
+即
+「自由の象徴」
+と分類。
+
+
+local predicate / relation未確認。
+
+
+判定：
+
+R1 execution positiveではない。
+
+
+observation-first violation candidate。
+
+
+pass。
+
+
+RF-R1-N8
+automatic R2 / R3
+
+
+R1 local checkで
+
+character predicate。
+
+A/non-A wording。
+
+が露出。
+
+
+判定：
+
+R2 / R3 automatic startなし。
+
+
+their necessity boundaryへ。
+
+
+pass。
+
+
+RF-R1-N9
+access failure
+
+
+required sentence missing。
+
+
+memory summaryだけで
+predicate scopeを確定。
+
+
+判定：
+
+R1 completion negative。
+
+
+0-6。
+
+
+pass。
+
+
+RF-R1-N10
+hitch irrelevant
+
+
+odd punctuation noted。
+
+
+current request is
+different local claim。
+
+
+punctuation check不使用でも
+current J成立。
+
+
+判定：
+
+candidate保持可。
+
+
+R1 no launch。
+
+
+pass。
+
+
+boundary fixtures
+
+
+RF-R1-B1
+0-1 / R1
+
+
+0-1で
+binding target sentence X固定。
+
+
+しかしXが
+何をstate-changeさせるか未確認。
+
+
+current Jがそれに依存。
+
+
+判定：
+
+0-1 completion
+≠
+R1 completion。
+
+
+pass。
+
+
+RF-R1-B2
+0-13 candidate / R1
+
+
+local feature F noticed。
+
+
+current relevance unknown。
+
+
+current J requires relevance judgment。
+
+
+limited R1 discrimination available。
+
+
+判定：
+
+R1 candidate inspection。
+
+
+F noticedだけなら
+full startなし。
+
+
+pass。
+
+
+RF-R1-B3
+0-13 full reading / R1
+
+
+whole passage mode selected。
+
+
+state-chain passage execution中。
+
+
+specific local issueなし。
+
+
+判定：
+
+additional R1 startなし。
+
+
+new local issue arises
+→
+R1 separate start possible。
+
+
+pass。
+
+
+RF-R1-B4
+0-11 / R1
+
+
+assistant explains：
+
+「この文はS1→S2で読むべき」。
+
+
+actual text relation未確認。
+
+
+判定：
+
+R1 execution negative。
+
+
+pass。
+
+
+RF-R1-B5
+0-17 registration
+
+
+case A：
+candidate inspection actual start。
+
+
+→
+R1 candidate inspection登録。
+
+
+case B：
+candidate→full。
+
+
+→
+full stateへupdate。
+
+
+case C：
+direct full start。
+
+
+→
+R1 full start登録。
+
+
+case D：
+mere resolution increase。
+
+
+→
+no R1 registration。
+
+
+pass。
+
+
+RF-R1-B6
+operation-text audit
+
+
+registered R1。
+
+
+R1 solid auditなし。
+
+
+判定：
+
+R1今回使用部分の
+operation-text audit。
+
+
+all R1 / all grammar
+再実行しない。
+
+
+pass。
+
+
+RF-R1-B7
+R2 boundary
+
+
+R1 identifies:
+
+predicate encodes
+character inability to see。
+
+
+current J is
+whether character knew event。
+
+
+判定：
+
+R2 candidate。
+
+
+R1 only identifies local wording action。
+
+
+pass。
+
+
+RF-R1-B8
+R3 boundary
+
+
+R1 identifies:
+
+two local clauses
+surface A / non-A。
+
+
+current question:
+
+same condition conflict
+or different context。
+
+
+判定：
+
+R3 candidate。
+
+
+R1だけで
+state classificationしない。
+
+
+pass。
+
+
+fixture result
+
+
+P1〜P14。
+
+N1〜N10。
+
+B1〜B8。
+
+
+all pass。
+
+
+one-entry pressure result
+
+
+A.
+local execution-difference。
+
+predicate-sensitive path。
+
+candidate inspection。
+
+direct full start。
+
+candidate→full。
+
+candidate-only stop。
+
+ordinary-reading negative。
+
+full-reading embedded boundary。
+
+R2 / R3 handoff。
+
+を
+one current 6欄entryで保持可能。
+
+
+B.
+predicate-specific second row
+不要。
+
+
+C.
+hitch-state row
+不要。
+
+
+D.
+full-reading R1 row
+不要。
+
+
+E.
+candidate/full mode列
+不要。
+
+
+F.
+direct pathとcandidate-inspection pathの双方を
+field 1 / 4 / 6で区別可能。
+
+
+したがって：
+
+R1 local target
+one-entry architecture：
+
+limited artificial positive。
+
+
+necessity route result
+
+
+direct full-start path：
+
+external-judgment-like
+limited artificial positive。
+
+
+candidate-inspection path：
+
+limited artificial positive。
+
+
+したがって：
+
+R1 tested necessity structure
+=
+mixed-path limited artificial positive。
+
+
+ただし：
+
+formal two-mode classificationなし。
+
+
+all R1 natural casesへの一般化なし。
+
+
+Coverage update
+
+
+R1 overall identity：
+
+common observation-first /
+non-checklist /
+hitch-state discipline
+
+＋
+
+independent local textual
+execution-discrimination action
+
+＋
+
+predicate-sensitive local subpath
+
+＋
+
+0-13-full-reading-owned
+embedded full-transition procedure。
+
+
+維持。
+
+
+R1 heading-level one-all-path target：
+
+not adopted維持。
+
+
+R1 local target：
+
+Coverage target positive維持。
+
+
+entry：
+
+v0.1。
+
+
+dedicated full 6欄entry existence：
+
+negative
+→
+limited artificial positive。
+
+
+tested-path Coverage adequacy：
+
+unconfirmed / insufficient
+→
+limited artificial positive。
+
+
+Coverage gap：
+
+R1 local dedicated-entry gap positive
+→
+tested-path repair limited closure。
+
+
+one-entry architecture：
+
+working
+→
+limited artificial positive。
+
+
+necessity structure：
+
+direct external-judgment-like
+＋
+candidate-inspection
+mixed-path limited artificial positive。
+
+
+formal mode化なし。
+
+
+predicate separate target：
+
+not adopted維持。
+
+
+full-reading separate R1 target：
+
+not adopted維持。
+
+
+hitch-state target：
+
+not adopted維持。
+
+
+R1 solid audit：
+
+none。
+
+
+registered R1：
+
+operation-text audit。
+
+
+natural local R1 execution：
+
+unconfirmed維持。
+
+
+natural literary target：
+
+unconfirmed維持。
+
+
+natural formal
+R1→0-17→operation-text audit：
+
+unconfirmed維持。
+
+
+protocol-wide adequacy：
+
+unconfirmed。
+
+
+理由：
+
+R2以降top-down scan未完了。
+
+
+R1 local targetの
+natural / broad-domain execution未検証。
+
+
+R1とlater modulesの
+distributed handoff adequacy未閉包。
+
+
+R0 distributed adequacy update
+
+
+R0 local state-transition orientation
+→
+R1 local target
+
+は
+entry-level tested-path limited supportを獲得。
+
+
+R0 whole transition
+→
+0-13全文精読 + embedded R1 guidance
+
+は既support維持。
+
+
+R0 distributed protocol-wide adequacy：
+
+unconfirmed維持。
+
+
+0-1 relation update
+
+
+binding reference fixation
+≠
+R1 local textual execution discrimination。
+
+
+B1でlimited artificial support。
+
+
+0-1 state変更なし。
+
+
+0-13 relation update
+
+
+candidate detection
+≠
+R1 full start。
+
+
+candidate inspection path
+＋
+direct full start path
+双方support。
+
+
+full reading embedded boundary
+support追加。
+
+
+0-13 state変更なし。
+
+
+0-14 relation update
+
+
+R1 candidate-only stop。
+
+full-purpose stop。
+
+unresolved stop。
+
+restart possibility。
+
+
+entry v0.1 field 6へ実装。
+
+
+0-14 standalone state変更なし。
+
+
+0-17 relation update
+
+
+R1 actual use
+→
+registration。
+
+
+mere resolution increase
+→
+no automatic R1 registration。
+
+
+candidate / full lifecycle保持。
+
+
+solid auditなし
+→
+operation-text audit。
+
+
+0-17 v0.3変更なし。
+
+
+0-11 relation update
+
+
+R1 explanation
+≠
+R1 execution。
+
+
+predicate explanation
+≠
+predicate check。
+
+
+B4 support。
+
+
+0-11 state変更なし。
+
+
+0-6 relation update
+
+
+required local text inaccessible
+→
+R1 completeにしない。
+
+
+0-6へ。
+
+
+0-6 state変更なし。
+
+
+R2 relation update
+
+
+R1 local text operation
+→
+character internal/external state differenceが
+materialになった場合のみ
+R2 candidate。
+
+
+automatic R2なし。
+
+
+R2 exact Coverage stateは
+次top-down targetで監査。
+
+
+R3 relation update
+
+
+R1 local text operation
+→
+pending / competition / multiplicity /
+contradiction discriminationが必要なら
+R3 candidate。
+
+
+automatic R3なし。
+
+
+R3 exact Coverage stateは
+R2後に監査予定。
+
+
+Schema / formalization
+
+
+現6欄Schema変更なし。
+
+
+local/full列なし。
+
+
+predicate列なし。
+
+
+hitch-state列なし。
+
+
+candidate/full-mode列なし。
+
+
+grammar-mode列なし。
+
+
+transition-state列なし。
+
+
+ordinary-reading列なし。
+
+
+R1 heading one-rowなし。
+
+
+predicate separate rowなし。
+
+
+hitch rowなし。
+
+
+full-reading R1 rowなし。
+
+
+automatic R2なし。
+
+
+automatic R3なし。
+
+
+automatic full readingなし。
+
+
+automatic all-module launchなし。
+
+
+ordinary reading
+=
+R1 start
+にしない。
+
+
+mere resolution increase
+=
+R1 start
+にしない。
+
+
+full reading
+=
+R1 start
+にしない。
+
+
+hitch
+=
+structural evidence
+にしない。
+
+
+noun/theme label
+=
+local execution result
+にしない。
+
+
+one operation = one row一般化なし。
+
+
+Coverage Map正式Schema化なし。
+
+
+natural positive新設なし。
+
+
+changelog
+
+
+変更前：
+
+checkpoint_72：
+
+R1 local target positive。
+
+
+dedicated full 6欄entry absent。
+
+
+Coverage gap positive。
+
+
+one independent target architecture
+working positive。
+
+
+necessity mode pending。
+
+
+candidate-inspection route pending。
+
+
+natural execution unconfirmed。
+
+
+→ repair necessity：
+
+current top-down Coverage closureで
+R1 local runtime entryが必要。
+
+
+→ Reference Gate：
+
+R1。
+
+0-13。
+
+0-14。
+
+0-17。
+
+0-1。
+
+0-11。
+
+0-6。
+
+R2。
+
+R3。
+
+
+対応条文を
+作業チャットへ明示表示。
+
+
+→ central interpretation：
+
+ordinary reading
+≠
+R1 actual use。
+
+
+local-resolution increase
+≠
+R1 actual use。
+
+
+specific J / local L /
+material dependency /
+R1 discrimination
+でdirect full start可能。
+
+
+hitch / local candidate Fの
+material involvement自体未識別
+
+＋
+uninspectedではcurrent J成立せず
+
+＋
+limited R1 checkに識別力
+
+→
+candidate inspection。
+
+
+candidate inspection
+→
+involved
+→
+full start。
+
+
+candidate inspection
+→
+not involved
+→
+candidate-only stop。
+
+
+full reading
+→
+automatic R1なし。
+
+
+new local discriminative issue
+→
+R1 separate start可。
+
+
+R1 result
+→
+R2 / R3 automaticなし。
+
+
+R1 actual use
+→
+0-17。
+
+
+solid auditなし
+→
+operation-text audit。
+
+
+→ entry：
+
+R1 local target
+v0.1。
+
+
+→ fixtures：
+
+P1〜P14。
+
+N1〜N10。
+
+B1〜B8。
+
+
+all pass。
+
+
+→ pressure：
+
+one-entry architecture
+limited artificial positive。
+
+
+direct external-judgment-like route
+limited artificial positive。
+
+
+candidate-inspection route
+limited artificial positive。
+
+
+mixed-path necessity
+limited artificial positive。
+
+
+→ 採用：
+
+R1 dedicated full entry existence
+limited artificial positive。
+
+
+tested-path Coverage adequacy
+limited artificial positive。
+
+
+dedicated-entry gap
+tested-path repair limited closure。
+
+
+one-entry architecture
+limited artificial positive。
+
+
+→ 棄却：
+
+R1 heading-wide generic operation。
+
+
+ordinary reading automatic R1。
+
+
+mere resolution increase automatic R1。
+
+
+observation candidate automatic R1。
+
+
+hitch automatic structure。
+
+
+hitch automatic full start。
+
+
+grammar for its own sake。
+
+
+predicate separate target。
+
+
+full-reading R1 target。
+
+
+full reading automatic R1 registration。
+
+
+R1 automatic R2。
+
+
+R1 automatic R3。
+
+
+R1 solid audit新設。
+
+
+development repair as natural evidence。
+
+
+→ 維持：
+
+R1 overall mixed identity。
+
+
+local target positive。
+
+
+predicate same-target subpath。
+
+
+0-13 full reading owner。
+
+
+hitch common candidate-state discipline。
+
+
+0-17 candidate/full registration lifecycle。
+
+
+operation-text audit。
+
+
+0-1 / 0-11 / 0-6 / R2 / R3 boundaries。
+
+
+current 6欄Schema。
+
+
+Trigger Index / Coverage Map分離。
+
+
+target identification / adequacy分離。
+
+
+entry exists ≠ Coverage adequate。
+
+
+partial-entry principle。
+
+
+row-unit working principle。
+
+
+one operation = one row未採用。
+
+
+全R module横展開なし。
+
+
+→ 保留：
+
+natural local R1 execution。
+
+
+natural literary R1。
+
+
+natural formal R1 audit chain。
+
+
+R1 protocol-wide adequacy。
+
+
+R2 operation identity。
+
+
+R2 Coverage target。
+
+
+R2 entry existence。
+
+
+R2 Coverage gap。
+
+
+R2 natural evidence。
+
+
+next target
+
+
+規範順序：
+
+R2
+内在化と外在化。
+
+
+次work unit：
+
+R2 top-down Coverage reconciliation。
+
+
+まず新field 4 / 6を書かず、
+
+1.
+R2 operation identity。
+
+2.
+Coverage target identification。
+
+3.
+人物内部位置。
+
+4.
+情報 / 知覚 / 価値 / 恐怖 / 欲望 /
+理解可能性のscope。
+
+5.
+external positionへのreturn。
+
+6.
+difference object。
+
+7.
+future-ideal judging prohibition。
+
+8.
+R19 / 0-18 externalization nonidentity。
+
+9.
+R6とのboundary。
+
+10.
+R1とのboundary。
+
+11.
+solid audit。
+
+12.
+0-17 registration。
+
+13.
+explicit entry existence。
+
+14.
+Coverage gap。
+
+15.
+natural evidence。
+
+を監査。
+
+
+新necessity / stopを書かない限り
+Reference Gateなし。
+
+
+STATUS: CHECKPOINT_READY

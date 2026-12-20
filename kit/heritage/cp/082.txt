@@ -1,0 +1,2716 @@
+Trigger_Index_seed_checkpoint_82
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+
+standalone logical checkpoints：
+checkpoint_77〜81。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_81.txt
+
+archive作業自体を
+Trigger / Coverage / natural evidenceへ数えない。
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜81の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_81時点
+
+R5 heading：
+standalone substantive target negative。
+dispatch / noncollapse boundary。
+
+R5-A：
+entry v0.1。
+standalone Coverage target positive。
+dedicated full 6欄entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+dedicated-entry gap tested-path repair limited closure。
+working one-target / one-entry architecture limited artificial positive。
+necessity mixed-path limited artificial positive。
+solid audit positive。
+natural execution unconfirmed。
+protocol-wide adequacy unconfirmed。
+
+R5-B：
+standalone Coverage target positive。
+working identity：
+utterance-origin/current-speaker/listener
+and reownership-relation discrimination。
+working target count one。
+solid audit positive。
+dedicated full 6欄entry absent。
+Coverage gap positive。
+natural execution unconfirmed。
+
+R5-C / D / E：
+各standalone Coverage target positive。
+各dedicated full 6欄entry absent。
+各Coverage gap positive。
+
+checkpoint_81末尾で：
+0-13 next-step selection actual restart。
+R5-B dedicated-entry repairを次手として選択。
+R5-B substantive start自体とは混同しない。
+
+
+今回の対象
+
+1.
+R5-B repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R5-B full 6欄entry v0.1。
+
+4.
+observable sign
+vs
+R5-B result。
+
+5.
+origin speaker / current speaker。
+
+6.
+listener / nonlistener。
+
+7.
+use / understanding / transformation / reownership。
+
+8.
+reownership ≠ origin erasure。
+
+9.
+same words / dual meaning paths。
+
+10.
+direct full-start。
+
+11.
+candidate inspection。
+
+12.
+candidate→full。
+
+13.
+candidate-only stop。
+
+14.
+0-1 target fixation。
+
+15.
+0-6 access failure。
+
+16.
+0-7 fact / inference provenance。
+
+17.
+0-18 reference-checking boundary。
+
+18.
+R5-A source/origin verification boundary。
+
+19.
+R5-C transmission / medium boundary。
+
+20.
+R12 qualification / authenticity boundary。
+
+21.
+R10 meaning-path boundary。
+
+22.
+0-17 registration。
+
+23.
+R5-B solid audit。
+
+24.
+one-entry pressure。
+
+25.
+限定人工fixture。
+
+26.
+Coverage state update。
+
+27.
+next repair selection。
+
+を行う。
+
+
+新Schema。
+
+speaker列。
+
+listener列。
+
+use列。
+
+understanding列。
+
+transformation列。
+
+reownership列。
+
+authenticity列。
+
+meaning-path列。
+
+direct/candidate列。
+
+automatic R5-A。
+
+automatic R5-C。
+
+automatic R12。
+
+automatic R10。
+
+automatic 0-18 duplicate。
+
+automatic natural positive。
+
+を前提化しない。
+
+今回のdevelopment repair自体を、
+
+R5-B natural Project positive。
+
+R5-B natural textual execution positive。
+
+R5-A natural positive追加。
+
+R5-C natural positive。
+
+R12 natural positive。
+
+R10 natural positive。
+
+0-17 natural positive。
+
+その他natural evidence
+
+へ数えない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+R5-B standalone Coverage target positive。
+
+dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+current R5 top-down reconciliationでは、
+
+specific utterance / phrase T。
+
+origin speech event O。
+
+current speech event C。
+
+origin speaker / current speaker。
+
+listener / nonlistener。
+
+use / understanding / transformation / reownership relation。
+
+origin-preservation。
+
+dual meaning-path possibility。
+
+direct full start。
+
+candidate inspection。
+
+candidate→full。
+
+candidate-only stop。
+
+R5-A / R5-C / R12 / R10 / 0-7 boundary。
+
+registration / solid audit。
+
+stop。
+
+をruntimeから
+self-containedに再取得できるentryが必要。
+
+entry absentのままでは、
+
+same words
+→ reownership。
+
+correct repetition
+→ understanding。
+
+wording change
+→ transformation / reownership。
+
+current speaker use
+→ origin erased。
+
+multiple speakers
+→ dual meaning paths。
+
+speaker difference
+→ authenticity issue。
+
+source identity issue
+→ R5-B。
+
+transmission chain issue
+→ R5-B。
+
+actual utterance relation
+→ R12。
+
+等のconflation / overdispatch riskが残る。
+
+checkpoint_81で次repairはR5-Bへ選択済み。
+
+したがってrepair着手前に
+追加0-13 next-step selectionは起動しない。
+
+判定：
+
+R5-B Coverage gap repair
+necessary。
+
+
+Reference Gate
+
+新field 4 necessity boundary。
+
+新field 6 stop。
+
+を作るため起動。
+
+対応条文：
+
+R5 heading
+引用・出所・伝達・研究系譜。
+
+R5-B
+話者と再所有。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+boundary：
+
+0-1
+参照対象を固定する。
+
+0-6
+参照不能時の共通処理。
+
+0-7
+確認・推論・情報状態を分ける。
+
+0-18
+監査支援の三経路。
+
+R5-A
+引用・出典探索。
+
+R5-C
+出所・媒体・伝達経路。
+
+R12
+発話の資格と真正性。
+
+R10
+韻律・表記・タイトル・モチーフ・多重意味状態。
+
+
+作業チャットへ明示表示したR5 heading
+
+「R5-A〜Eは関連するが、発火条件を共有しない。」
+
+「一つが非該当であることを理由に、他を休止させない。」
+
+「別操作が必要になった場合、その発火条件を確認し、起動時点で監査ルートへ登録する。」
+
+
+作業チャットへ明示表示したR5-B
+
+「必要な場合、
+誰が最初に言ったか。
+今は誰が言っているか。
+誰に聞こえているか。
+誰には聞こえていないか。
+を区別する。」
+
+「使用。
+理解。
+変形。
+再所有。
+を同一視しない。」
+
+「再所有は起源の抹消ではない。」
+
+「同一の言葉が、
+原話者の意味経路
+と、
+現在話者の意味経路
+を同時に保持する場合もある。」
+
+R5-B固有監査：
+
+「起源・現在の話者・聞き手を混同していないか。」
+
+「使用・理解・変形・再所有を一つへ潰していないか。」
+
+「再所有を起源の消去と読んでいないか。」
+
+
+作業チャットへ明示表示した0-13
+
+「候補を未検査のまま残すと、現在の依頼完遂、または現在必要な判断についての、確定、保留、競合、多重、矛盾、関係、情報配分、構造位置、予測、その他の識別が成立せず、かつ限定的検査によってその差を実質的に識別できる場合、検査目的の起動は必要である。」
+
+「一方、その候補を未検査のまま保持しても、現在の依頼完遂および現在必要な判断強度・判断種別に実質的な影響がない場合、候補のまま保持してよく、検査を義務化しない。」
+
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+
+「検査起動を開始する場合、その起動と同時に0-17の監査ルートへ候補検査として登録する。」
+
+「検査の結果、実質的関与が確認された場合は、必要な範囲で本格起動へ進む。」
+
+「実質的関与が確認されなかった場合は停止する。」
+
+「現有資料では識別できない場合は、候補を未処理・未確認として保持して停止してよい。」
+
+
+作業チャットへ明示表示した0-14
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+
+「必要な識別が成立した場合、停止する。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、現在以上の検査材料もない場合、未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、0-6に従って停止する。」
+
+
+作業チャットへ明示表示した0-17
+
+「限定的検査を開始した場合、対象モジュールの候補検査として登録する。」
+
+「本格起動条件が成立し、本格起動へ進んだ場合、本格起動として状態を更新または追加登録する。」
+
+「候補検査だけで停止した場合、本格起動したことにしない。」
+
+明示固有監査あり
+→
+R5-B solid auditへ配送。
+
+
+作業チャットへ明示表示したR12
+
+「必要な場合、
+誰が使えるか。
+誰が理解できるか。
+誰が変形できるか。
+誰が自分自身の言葉として言えるか。
+を見る。」
+
+「使用能力・理解・変形・再所有を区別する。」
+
+「借りた言葉を正しく再生できることと、自己の経験へ接続して自分の発話として使えることを区別する。」
+
+「同一の発話が、起源側の意味。現在話者の意味。聞き手に成立する意味。を別経路として同時に持つ場合がある。」
+
+
+作業チャットへ明示表示したR5-C
+
+「出所・伝達・媒体が判断に関与する場合に起動する。」
+
+「出所と媒体を分ける。」
+
+「A → B → C と伝わったものをA → Cへ圧縮しない。」
+
+
+作業チャットへ明示表示した0-7
+
+「本文で確認した事実。
+外部資料で確認した事実。
+当事者証言。
+推論。
+仮説。
+未確認情報。
+を混同しない。」
+
+
+Reference Gate central interpretation
+
+I.
+observable sign
+≠
+R5-B result
+
+field 1へ、
+
+「current speaker has reowned T」。
+
+「current speaker understands T」。
+
+「origin meaning remains」。
+
+「dual meaning paths are established」。
+
+を
+R5-B実行後に初めて必要強度で識別しうる結果として先取りしない。
+
+observable側では、
+
+specific utterance / phrase T。
+
+specific origin/current speech-event candidates。
+
+speaker/listener arrangement candidate。
+
+same / transformed wording。
+
+current judgment J。
+
+current analysisが
+use / understanding / transformation / reownershipを
+同一視しそうなexecution state。
+
+を使う。
+
+II.
+same words / repeated words
+≠
+R5-B full start
+
+same phrase recurs。
+
+another character says it。
+
+quotation exists。
+
+だけではfull startしない。
+
+current Jが
+origin/current/listener relation
+または
+use / understanding / transformation / reownership distinction
+へmaterialに依存する必要がある。
+
+III.
+direct full-start path
+
+着手前に：
+
+A.
+specific current J。
+
+B.
+specific target utterance T / speech events fixed。
+
+C.
+origin/current speaker and/or relevant listener positionsが
+current materialで必要範囲までavailable。
+
+D.
+Jが、
+
+who first said T。
+
+who now says T。
+
+who hears / does not hear。
+
+current utterance actが
+use / understanding / transformation / reownershipの
+どのrelationとして扱われるか。
+
+reownershipとorigin persistenceのrelation。
+
+の少なくとも一つへmaterialに依存。
+
+E.
+R5-B discriminationにsubstantive識別力。
+
+F.
+R5-B未実行ではcurrent required J成立せず。
+
+→
+R5-B full start。
+
+IV.
+candidate-inspection path
+
+observable：
+
+specific T / events / Jあり。
+
+speaker change / reuse / listener difference等の
+concrete candidateあり。
+
+しかし、
+
+R5-B relationがJへmaterialか。
+
+mere repetition / nonmaterial relationか。
+
+R5-A / R5-C / R12 / R10等
+other owner issueか。
+
+が未識別。
+
+未検査ではJ成立せず、
+limited R5-B checkで
+
+material。
+
+nonmaterial。
+
+other-owner-needed。
+
+current unresolved。
+
+を実質識別可能。
+
+→
+R5-B candidate inspection。
+
+V.
+R5-A boundary
+
+origin source / original utterance / source identity自体が
+未確認で、
+その確認なしにはR5-B relationを必要強度で識別できない
+→
+R5-A candidate/full first as needed。
+
+R5-Aでsource / original speaker differenceが確認された
+≠
+R5-B relation discrimination executed。
+
+ただしcurrent Jが
+source / speaker-change factだけで成立し、
+use / understanding / transformation / reownership relation不要なら
+R5-B追加起動なし。
+
+VI.
+R5-C boundary
+
+questionが
+
+how T moved。
+
+which medium carried it。
+
+A→B→C chain。
+
+direct receipt / external verifiability。
+
+difference occurred at which transmission stage。
+
+へmaterial
+→
+R5-C owner。
+
+questionが
+current speech eventでの
+speaker/listener/reownership relation
+→
+R5-B owner。
+
+co-occurrence possible。
+
+automatic co-startなし。
+
+VII.
+R12 boundary
+
+R5-B：
+actual utterance event上、
+who said / hears / uses / understands / transforms / reowns
+というrelationを識別。
+
+R12：
+who can use / understand / transform / speak as own word
+というqualification / authenticityを識別。
+
+actual current speakerがTを使った
+≠
+その人物に真正な再所有資格がある。
+
+R5-Bでreownership relationを識別した
+≠
+R12 authenticity judgment completed。
+
+current Jがactual-event relationだけなら
+R12不要。
+
+current Jがqualification / authenticityへmaterialなら
+R12 candidate。
+
+VIII.
+R10 boundary
+
+same wordsに
+origin-side / current-speaker-side
+meaning pathsがありうることはR5-B本文が保持。
+
+しかし、
+
+specific meaning pathのexistence / content / effect
+自体が未識別なら
+R10 / relevant local owner。
+
+R10等でpathsが必要強度までestablished済みで、
+current Jがそのpathsを
+origin/current speaker relationへどう保持するか
+→
+R5-B可能。
+
+R5-Bがmeaning pathを捏造しない。
+
+IX.
+0-7 boundary
+
+same wordsをsaid
+というconfirmed fact
+≠
+understood / reowned
+というconfirmed fact。
+
+理解・再所有が
+textual factなのか。
+
+inferenceなのか。
+
+hypothesisなのか。
+
+を保持。
+
+R5-B relation labelを付けるために
+provenanceを潰さない。
+
+X.
+0-1 boundary
+
+何のutterance T / event O/Cを
+比較するのか未固定。
+
+「どこかで誰かが似たことを言った」だけ。
+
+→
+0-1 / R5-A / local reading first。
+
+R5-Bをunbounded speaker-history searchへしない。
+
+XI.
+0-6 boundary
+
+required original / past utterance / sourceへaccess不能。
+
+→
+R5-B completed扱いにしない。
+
+accessible current speech eventから成立する
+speaker/listener factsは保持。
+
+origin-dependent relationだけ
+unconfirmed / scope-limited。
+
+XII.
+0-18 boundary
+
+R5-B current discriminationのために
+same binding utterance eventsへactual returnして
+speaker/listener/relationを比較するactを
+R5-B operation内で実行した場合、
+
+same actをadditional standalone 0-18へ
+mechanically duplicate startしない。
+
+別source / 別claim / separable reference checkが必要なら
+0-18 candidate。
+
+このowner-embedded relationを
+R5-B全ケースのformal ruleへ拡張しない。
+
+XIII.
+reownership
+≠
+origin erasure
+
+current speakerがTを
+自己の言葉として再所有したと識別できても、
+
+origin speaker fact。
+
+origin-side meaning relation。
+
+quotation/reuse history。
+
+を自動消去しない。
+
+ただし、
+origin-side meaning pathが現在もactualに成立するかは
+必要ならR10 / text evidenceで確認。
+
+XIV.
+dual path is possible completion,
+not automatic result
+
+same words。
+
+two speakers。
+
+origin/current distinction。
+
+だけで
+origin/current dual meaning pathsをautomatic成立させない。
+
+両pathがalready text-supportedなら、
+R5-Bはreownershipがorigin erasureでないrelationを保持できる。
+
+XV.
+listener / nonlistener
+
+who hears / does not hearが
+current Jのinformation / relation差へmaterialなら
+R5-B対象になりうる。
+
+全発話について
+全listener setを義務列挙しない。
+
+XVI.
+use / understanding / transformation / reownership
+
+use observed
+≠
+understanding established。
+
+understanding established
+≠
+transformation established。
+
+transformation observed
+≠
+reownership established。
+
+reownership established
+≠
+origin erased。
+
+これらは同一scale上の必須step列ではない。
+
+XVII.
+completion can be partial / axis-specific
+
+current Jが
+speaker identityだけを要求するなら、
+reownershipまで義務判定しない。
+
+current Jが
+listener distributionだけを要求するなら、
+meaning pathを義務生成しない。
+
+current Jが
+use vs reownershipだけを要求するなら、
+transmission chainを義務追跡しない。
+
+Reference Gate correspondence
+
+field 1：
+T / speech-event candidates / speaker-listener arrangement / concrete reuse or shift / J dependency。
+
+resultであるreownership / understanding / dual-path establishmentを先取りしない。
+
+field 3：
+operation後に初めて必要強度で識別する
+origin/current/listener relationと
+use/understanding/transformation/reownership distinction。
+
+field 4：
+0-13 generic necessityを用い、
+J dependencyとlimited discriminationから
+no-fire / direct full / candidate inspectionを分ける。
+
+field 6：
+0-14 common stop。
+candidate-only stop。
+other-owner handoff。
+access-failure scope limit。
+required relation識別完了。
+を使用。
+
+Reference Gate result：
+
+pass。
+
+
+R5-B entry v0.1
+
+
+1.
+観察可能な発火徴候
+
+positive / candidate signs：
+
+A.
+current task / reading / analysis /
+evaluation / inquiry / researchに
+
+specific current judgment J
+
+がある。
+
+B.
+Jに関係する
+specific utterance / phrase / speech act T
+がある。
+
+Tは、
+
+quoted wording。
+
+repeated wording。
+
+reused sentence。
+
+borrowed phrase。
+
+same-work prior utterance。
+
+other concretely re-identifiable utterance unit
+
+等でよい。
+
+「似た言葉がある気がする」だけをTにしない。
+
+C.
+次のうち一つ以上がconcretely observable：
+
+C1.
+Tについて、
+origin-side speech event O
+と
+current speech event C
+がalready fixed / sufficiently established。
+
+C2.
+Tを言う人物が変わる。
+
+C3.
+Tが同じ人物 / 別人物によって再使用される。
+
+C4.
+Tについて、
+who hears / does not hear
+というlistener differenceが具体的に存在。
+
+C5.
+current analysis / draft / evaluationが、
+
+said T。
+
+used T。
+
+understood T。
+
+transformed T。
+
+reowned T。
+
+を同一関係として扱うと
+current Jが変わりうる状態。
+
+C6.
+source/origin relationはalready enough establishedだが、
+current speakerのTへのrelationが
+
+mere use。
+
+understanding。
+
+transformation。
+
+reownership。
+
+のどれとして扱われるべきかが
+current Jへmaterial。
+
+C7.
+origin/current meaning pathsが
+upstream ownerでalready establishedされ、
+current Jがそれらを
+speaker/reownership relationとして
+non-erasingに保持する必要。
+
+D.
+direct full-start sign：
+
+specific T / J。
+
+necessary speaker/listener material available。
+
+JがR5-B relationへmaterially依存。
+
+R5-B discriminationにsubstantive識別力。
+
+E.
+candidate-inspection sign：
+
+specific T / J / speaker shift等はあるが、
+
+R5-B relation materiality
+or
+R5-B vs other owner
+が未識別。
+
+limited R5-B checkで
+
+material。
+
+nonmaterial。
+
+other-owner-needed。
+
+unresolved。
+
+を識別可能。
+
+negative / no-fire：
+
+N1.
+same wordingが一度反復しただけ。
+
+N2.
+複数人物が似た語を使うだけで、
+同一T / origin-current relationがfixedでない。
+
+N3.
+source / original identity自体が未確認で、
+その確認がcurrent decisive issue。
+
+→
+R5-A side first as needed。
+
+N4.
+medium / relay chain / direct receiptだけがissue。
+
+→
+R5-C side。
+
+N5.
+current speakerがその語を使う資格・真正性だけがissue。
+
+→
+R12 side。
+
+N6.
+specific meaning pathのexistence / effectだけがissue。
+
+→
+R10 side。
+
+N7.
+current Jがlocal wording / syntaxだけで成立し、
+speaker/reownership relationがmaterialでない。
+
+N8.
+same R5-B relationをrequired scopeで完了済み
+＋
+new text / event / question / evidenceなし。
+
+
+2.
+候補操作
+
+R5-B
+話者と再所有。
+
+working identity：
+
+utterance-origin/current-speaker/listener
+and reownership-relation discrimination。
+
+正式名称は変更しない。
+
+
+3.
+識別対象
+
+current J / Tについて
+必要な範囲で：
+
+A.
+誰がTを最初に言ったと
+current evidence上扱えるか。
+
+B.
+現在のspeech eventで
+誰がTを言っているか。
+
+C.
+current Jへmaterialな範囲で、
+誰に聞こえているか / いないか。
+
+D.
+current utterance relationが、
+
+使用。
+
+理解。
+
+変形。
+
+再所有。
+
+のどの区別を必要とするか。
+
+一つを識別したことから
+他を自動成立させない。
+
+E.
+reownershipが成立する場合、
+origin fact / origin relationを
+消去せず保持する必要があるか。
+
+F.
+upstreamでmeaning pathsがalready establishedなら、
+origin-speaker pathと
+current-speaker pathを
+current J上どう併存保持する必要があるか。
+
+R5-B自身がpath existenceを捏造しない。
+
+G.
+current unresolvedが
+R5-B自身のspeaker/reownership relationか、
+または
+
+R5-A source identity。
+
+R5-C transmission chain。
+
+R12 qualification/authenticity。
+
+R10 meaning-path existence。
+
+0-7 provenance。
+
+other owner
+
+へ属するか。
+
+R5-B does not itself：
+
+search unknown sources instead of R5-A。
+
+resolve media / transmission chain instead of R5-C。
+
+judge qualification/authenticity instead of R12。
+
+invent meaning paths instead of R10。
+
+convert inference into confirmed fact instead of preserving 0-7 state。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+R5-B signsがあっても、
+次の場合は
+R5-B candidate/full operationを追加しなくてよい。
+
+A.
+same / repeated wordingはあるが、
+current Jがspeaker/listener/reownership relationへ依存しない。
+
+B.
+origin/current speaker differenceはalready knownで、
+current Jがそのfactだけで成立し、
+use / understanding / transformation / reownership discrimination不要。
+
+C.
+concrete R5-B candidateはあるが、
+未検査でもcurrent request / required judgment strength-typeが成立。
+
+D.
+current issueがR5-A / R5-C / R12 / R10等の
+別ownerだけで成立し、
+R5-B独自relation discriminationに追加識別力がない。
+
+E.
+same R5-B relationをrequired scopeで完了済み
+＋
+new material / question / eventなし。
+
+F.
+listener差はあるが、
+current Jへmaterialでない。
+
+G.
+dual meaning-path possibilityを思いつけるだけで、
+current Jがそのrelationを要求しない。
+
+
+direct full-start：
+
+1.
+specific current J。
+
+2.
+specific T / relevant speech events fixed。
+
+3.
+origin/current speaker and/or relevant listener materialが
+current purposeに十分available。
+
+4.
+Jが
+
+origin vs current speaker。
+
+listener / nonlistener。
+
+use vs understanding。
+
+use / understanding vs transformation。
+
+transformation vs reownership。
+
+reownership vs origin erasure。
+
+already-established origin/current meaning pathsの
+speaker relation
+
+のいずれかへmaterialに依存。
+
+5.
+R5-B actual discriminationにsubstantive識別力。
+
+6.
+R5-B未実行ではcurrent required J成立しない。
+
+→
+R5-B full start。
+
+
+candidate-inspection：
+
+1.
+specific J。
+
+2.
+specific T / speech event candidate。
+
+3.
+speaker shift / reuse / listener difference等の
+concrete signあり。
+
+4.
+しかし、
+
+R5-B relationがJへmaterialか。
+
+mere repetition / nonmaterialか。
+
+other owner issueか。
+
+が未識別。
+
+5.
+その差を未検査ではJ成立せず。
+
+6.
+limited R5-B checkで
+
+material。
+
+nonmaterial。
+
+other-owner-needed。
+
+current unresolved。
+
+を実質識別可能。
+
+→
+R5-B candidate inspection。
+
+
+owner-first / owner-handoff：
+
+specific T / speech event未固定
+→
+0-1 / local owner。
+
+source / original identity未確認がdecisive
+→
+R5-A。
+
+required source inaccessible
+→
+0-6。
+
+confirmed fact vs inference stateがdecisive
+→
+0-7。
+
+medium / transmission chainがdecisive
+→
+R5-C。
+
+qualification / authenticityがdecisive
+→
+R12。
+
+meaning-path existence / effectがdecisive
+→
+R10。
+
+separable reference returnがdecisive
+→
+0-18。
+
+これらだけでcurrent Jが成立し、
+R5-B独自relationに追加識別力がない場合、
+R5-B full startしない。
+
+formal direct/candidate type化なし。
+
+
+5.
+必要な場合の配送先
+
+R5-B candidate inspection actual start
+→
+0-17
+R5-B candidate inspection。
+
+candidate→full
+→
+0-17 route stateを
+R5-B full startへupdate / add。
+
+direct full start
+→
+start時点で
+R5-B full start。
+
+registered R5-B
+→
+R20-B
+→
+R5-B solid audit。
+
+candidate-onlyなら
+今回使用したcandidate範囲だけaudit。
+
+R5-B solid audit：
+
+origin / current speaker / listener conflation禁止。
+
+use / understanding / transformation / reownership collapse禁止。
+
+reownership = origin erasure禁止。
+
+specific target未固定
+→
+0-1。
+
+source / original identity needed
+→
+R5-A candidate。
+
+required source inaccessible
+→
+0-6。
+
+fact / inference provenance needed
+→
+0-7。
+
+medium / transmission chain needed
+→
+R5-C candidate。
+
+qualification / authenticity needed
+→
+R12 candidate。
+
+meaning-path existence / content needed
+→
+R10 candidate。
+
+R5-B own comparisonで
+same binding utterance eventsへactual return済みの場合、
+同一actのduplicate standalone 0-18を機械的に追加しない。
+
+separable another reference check
+→
+0-18 candidate。
+
+current relationが
+hold / competition / multiplicity / contradiction等の
+cross-axis state管理へ発展し、
+その識別が別途必要
+→
+R3 candidate as separately necessary。
+
+final conclusion strength
+→
+0-4 as separately necessary。
+
+各ownerは
+own necessity boundaryでstart。
+
+R5-B result
+≠
+automatic downstream start。
+
+
+6.
+停止条件
+
+candidate-inspection path：
+
+A.
+limited R5-B checkで、
+observed reuse / speaker difference / listener differenceが
+current Jへnonmaterialと識別。
+
+→
+candidate-only stop。
+
+full startなし。
+
+B.
+limited R5-B checkで、
+R5-B relationがcurrent Jへmaterialと確認。
+
+さらにfull discrimination必要。
+
+→
+candidate phase closure。
+
+R5-B full startへupdate。
+
+C.
+limited checkでdecisive issueが
+
+R5-A source/original identity。
+
+R5-C transmission / medium。
+
+R12 qualification / authenticity。
+
+R10 meaning path。
+
+0-7 provenance。
+
+0-1 target fixation。
+
+other owner
+
+と識別され、
+R5-B full operationに独立追加識別力なし。
+
+→
+R5-B candidate stop。
+
+必要ownerへhandoff。
+
+owner result後、R5-B still neededならrestart / derived start。
+
+D.
+candidate purposeに必要な範囲で
+speaker/relation materialityを識別できず、
+current additional materialなし。
+
+→
+R5-B candidate unresolved stop。
+
+
+full-start path：
+
+E.
+current purposeに必要な
+origin/current speaker / listener relationを
+必要強度で識別。
+
+→
+stop可。
+
+F.
+current purposeに必要な
+use / understanding / transformation / reownership distinctionを
+必要強度で識別。
+
+一部axisだけ必要なら
+そのaxisでstop可。
+
+G.
+reownershipがcurrent Jへmaterialで、
+origin erasureとの区別を保持できた。
+
+→
+stop可。
+
+origin meaning pathの全内容まで
+R5-Bで義務確定しない。
+
+H.
+upstream-established meaning pathsについて、
+current Jに必要なspeaker/reownership relationを保持できた。
+
+→
+stop可。
+
+all possible meaning pathsを探索しない。
+
+I.
+required original / past utteranceへaccess不能。
+
+→
+R5-B completed扱いにしない。
+
+0-6へhandoff。
+
+origin-dependent relationを
+unconfirmed / scope-limited。
+
+accessible current-event factsは保持。
+
+J.
+current required discriminationが
+source identity / transmission / authenticity / meaning path等
+別ownerなしでは成立不能。
+
+→
+R5-B dependent part unresolved。
+
+必要ownerへhandoff。
+
+R5-B独立成立部分は保持。
+
+K.
+current purposeに必要な
+speaker/listener/reownership discriminationが成立した時点でstop。
+
+not stop requirements：
+
+all speakers in work enumerate。
+
+all listeners identify。
+
+all uses classify。
+
+all possible understanding infer。
+
+all transformations trace。
+
+all reownership events search。
+
+all origin meanings reconstruct。
+
+all current meanings reconstruct。
+
+all transmission chains resolve。
+
+all authenticity questions create。
+
+を要求しない。
+
+new text。
+
+new speech event。
+
+new listener arrangement。
+
+new source verification。
+
+new meaning-path evidence。
+
+new current-J dependency。
+
+によりsame T relationを
+re-identifyする必要が生じれば、
+0-14に従いrestart可。
+
+
+Reference Gate correspondence check
+
+field 1：
+T / J / concrete speech-event arrangement / speaker shift / listener difference / reuse execution state。
+
+post-resultであるunderstanding / reownership / dual-path establishmentを置かない。
+
+field 3：
+post-operation relation discrimination。
+
+field 4：
+0-13 generic necessity + current-J dependency + limited discrimination。
+
+post-resultを前提にしない。
+
+field 6：
+0-14 common stop + candidate lifecycle + owner handoff + 0-6 access failure。
+
+対応確認：
+pass。
+
+
+限定人工fixture
+
+RF-R5B-P1
+direct full: origin/current relation
+
+O：speaker A says exact T。
+C：later speaker B says same T。
+source/event identity already confirmed。
+current J：Bの発話をmere useかreownershipか区別しないと解釈が変わる。
+relevant context available。
+
+判定：
+R5-B direct full start。
+
+pass。
+
+RF-R5B-P2
+same words but relation irrelevant
+
+A / B both say T。
+current JはTの局所構文だけ。
+speaker relation does not change J。
+
+判定：
+R5-B no-fire。
+
+pass。
+
+RF-R5B-P3
+source identity unresolved first
+
+current B says T。
+TがA由来かどうか自体が未確認。
+current Jがorigin relationへ依存。
+
+判定：
+R5-A first as needed。
+R5-B full startしない。
+
+pass。
+
+RF-R5B-P4
+candidate inspection
+
+O/C candidate fixed。
+B repeats T。
+current JがBのrelationへ依存する可能性は具体的。
+しかしmaterialityは未識別。
+limited local context checkで識別可能。
+
+判定：
+R5-B candidate inspection。
+
+pass。
+
+RF-R5B-P5
+candidate-only stop
+
+P4限定確認結果：
+BのT使用はcurrent Jを変えない背景反復。
+
+判定：
+candidate-only stop。
+
+pass。
+
+RF-R5B-P6
+candidate→full
+
+P4限定確認結果：
+BのT使用relationがcurrent Jの核心差。
+full distinction必要。
+
+判定：
+candidate→full。
+0-17 state update。
+
+pass。
+
+RF-R5B-P7
+use ≠ understanding
+
+B verbatim repeats T。
+text confirms utterance only。
+understanding evidenceなし。
+
+判定：
+use fact保持。
+understandingをautomatic成立させない。
+0-7 provenance保持。
+
+pass。
+
+RF-R5B-P8
+transformation ≠ reownership
+
+B changes wording of T。
+wording transformation is textually observable。
+self-experience connection / ownership relation未確認。
+
+判定：
+transformationを識別可。
+reownership automaticなし。
+
+pass。
+
+RF-R5B-P9
+reownership with origin preserved
+
+A-origin verified。
+B explicitly connects T to own experience and uses it as own utterance。
+current J requires reownership relation。
+
+判定：
+R5-B may identify reownership at required strength。
+A-originを消去しない。
+
+pass。
+
+RF-R5B-P10
+reownership rhetoric cannot erase origin
+
+B says “these are my words now”。
+A-origin remains independently verified。
+
+判定：
+current reownership claim / relationを扱っても
+origin factは保持。
+
+pass。
+
+RF-R5B-P11
+listener distribution material
+
+A says T privately to B。
+later B says T before C; A is absent。
+current J depends on who heard which event。
+
+判定：
+R5-B direct full possible。
+listener/nonlistener material。
+
+pass。
+
+RF-R5B-P12
+listener difference nonmaterial
+
+same arrangement as P11。
+current J only asks source wording。
+
+判定：
+R5-B listener analysis not required。
+R5-A/local source owner as needed。
+
+pass。
+
+RF-R5B-P13
+R12 authenticity boundary
+
+B clearly uses and rephrases T。
+current J asks whether B can legitimately speak T as own because of lived experience qualification。
+
+判定：
+actual use/transformation facts can feed R5-B。
+qualification/authenticity issue → R12。
+R5-B alone does not complete J。
+
+pass。
+
+RF-R5B-P14
+R10 meaning-path owner first
+
+A and B say same T。
+current J requires whether meanings actually diverge by context path。
+path existence/content is not established。
+
+判定：
+R10 / relevant local owner first。
+R5-B does not invent dual paths。
+
+pass。
+
+RF-R5B-P15
+already-established dual paths
+
+R10/local analysis already establishes:
+A-path meaning M1。
+B-path meaning M2。
+current J asks whether B reownership erases A-origin relation。
+
+判定：
+R5-B can use established paths and retain both relationally。
+no duplicate path creation。
+
+pass。
+
+RF-R5B-P16
+R5-C transmission boundary
+
+A says T to B。
+B’s edited note reaches C。
+C later says T。
+current J asks where wording difference entered A→B→C chain。
+
+判定：
+R5-C owner。
+R5-B only if C’s actual use/reownership relation separately needed。
+
+pass。
+
+RF-R5B-P17
+0-7 fact/inference boundary
+
+text confirms B heard A and later says T。
+text does not state B understood A’s meaning。
+analysis infers understanding from context。
+
+判定：
+utterance/hearing facts vs understanding inference separated。
+R5-B does not relabel inference as fact。
+
+pass。
+
+RF-R5B-P18
+0-6 partial access failure
+
+current event C available。
+original event O cited but inaccessible。
+current speaker/listener facts are directly available。
+origin wording / origin relation cannot be checked。
+
+判定：
+current-event facts retained。
+origin-dependent R5-B result scope-limited / unconfirmed。
+0-6 handoff。
+
+pass。
+
+RF-R5B-P19
+0-18 same-act duplicate boundary
+
+R5-B full operation returns to already-fixed O and C passages to compare speaker/listener relation。
+same O/C comparison is the R5-B act itself。
+
+判定：
+do not mechanically start duplicate standalone 0-18 for same act。
+separate source check remains possible。
+
+pass。
+
+RF-R5B-P20
+completed relation no restart
+
+same T / same J / same evidence scopeで
+R5-B required discrimination already completed。
+no new text / question / evidence。
+
+判定：
+no restart。
+
+pass。
+
+
+negative fixtures
+
+RF-R5B-N1
+same phrase once repeated
+→
+automatic reownership reject。
+
+pass。
+
+RF-R5B-N2
+two characters use similar but non-identical phrases;
+no fixed origin relation
+→
+automatic R5-B reject。
+
+pass。
+
+RF-R5B-N3
+utterance exists
+→
+authenticity problem automatic generation reject。
+
+pass。
+
+RF-R5B-N4
+wording changed
+→
+automatic reownership reject。
+
+pass。
+
+RF-R5B-N5
+verbatim repetition
+→
+automatic understanding reject。
+
+pass。
+
+RF-R5B-N6
+reownership established
+→
+origin erased reject。
+
+pass。
+
+RF-R5B-N7
+two speakers
+→
+automatic dual meaning paths reject。
+
+pass。
+
+RF-R5B-N8
+speech event exists
+→
+all listeners / nonlisteners exhaustive enumeration reject。
+
+pass。
+
+
+boundary fixtures
+
+RF-R5B-B1
+source identity / original verification
+→
+R5-A owner。
+
+pass。
+
+RF-R5B-B2
+medium / transmission chain
+→
+R5-C owner。
+
+pass。
+
+RF-R5B-B3
+qualification / authenticity
+→
+R12 owner。
+
+pass。
+
+RF-R5B-B4
+meaning-path existence / effect
+→
+R10 owner。
+
+pass。
+
+RF-R5B-B5
+confirmed fact vs inference
+→
+0-7 state preserved。
+
+pass。
+
+RF-R5B-B6
+required original inaccessible
+→
+0-6 dependent scope。
+
+pass。
+
+RF-R5B-B7
+same owner comparison already actual
+→
+duplicate standalone 0-18なし。
+
+pass。
+
+
+fixture result
+
+P1〜P20：
+all pass。
+
+N1〜N8：
+all pass。
+
+B1〜B7：
+all pass。
+
+observed failure：
+none in tested artificial set。
+
+
+one-entry pressure
+
+one current R5-B entryで、
+
+origin/current speaker。
+
+listener/nonlistener。
+
+use/understanding/transformation/reownership。
+
+reownership ≠ origin erasure。
+
+already-established dual-path relation。
+
+direct full。
+
+candidate inspection。
+
+candidate→full。
+
+candidate-only stop。
+
+R5-A / R5-C / R12 / R10 / 0-7 / 0-6 / 0-18 boundary。
+
+solid audit。
+
+をtested fixtures上
+規範差を失わず保持できた。
+
+別row必須反例：
+not observed。
+
+したがって：
+
+working one-target / one-entry architecture
+limited artificial positive。
+
+one operation = one row
+一般則にはしない。
+
+
+necessity structure result
+
+direct full-start：
+limited artificial positive。
+
+candidate inspection：
+limited artificial positive。
+
+candidate→full：
+limited artificial positive。
+
+candidate-only stop：
+limited artificial positive。
+
+owner-handoff：
+limited artificial positive。
+
+partial-axis completion：
+limited artificial positive。
+
+したがって：
+
+R5-B necessity
+=
+mixed-path limited artificial positive。
+
+formal boundary-mode列。
+
+direct/candidate列。
+
+をSchema化しない。
+
+
+solid audit pressure
+
+registered R5-B
+→
+R5-B solid audit。
+
+fixture P7 / P8 / P9 / P10 / P15で：
+
+起源・現在話者・聞き手混同なし。
+
+use / understanding / transformation / reownership collapseなし。
+
+reownership = origin erasureなし。
+
+candidate-only時はcandidate範囲だけaudit。
+
+solid audit routing：
+limited artificial positive。
+
+
+R5-B Coverage state update
+
+standalone Coverage target：
+positive維持。
+
+working identity：
+
+utterance-origin/current-speaker/listener
+and reownership-relation discrimination。
+
+working target count：
+one維持。
+
+entry：
+R5-B v0.1。
+
+dedicated full 6欄entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+dedicated-entry gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+necessity：
+mixed-path limited artificial positive。
+
+solid audit：
+positive。
+
+registered R5-B
+→
+R5-B solid audit。
+
+natural R5-B Project execution：
+unconfirmed。
+
+natural literary / quotation speech-event execution：
+unconfirmed。
+
+natural candidate inspection：
+unconfirmed。
+
+natural direct full start：
+unconfirmed。
+
+natural formal R5-B→0-17 registration：
+unconfirmed。
+
+natural R5-B solid audit：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+
+R5-B / R12 update
+
+R5-B：
+actual utterance event relation。
+
+R12：
+qualification / authenticity relation。
+
+entry-level boundary：
+limited artificial positive。
+
+automatic R12なし。
+
+R12 top-down formal state：
+future audit debt維持。
+
+
+R5-B / R5-A update
+
+R5-A：
+source identity / original verification / local source-current difference。
+
+R5-B：
+origin/current speaker/listener + use/reownership relation。
+
+R5-A result may feed R5-B。
+R5-A completion ≠ R5-B execution。
+
+entry-level boundary：
+limited artificial positive。
+
+R5-A state本体変更なし。
+
+
+R5-B / R5-C update
+
+R5-B：
+actual speaker/listener/reownership relation。
+
+R5-C：
+medium / transmission chain / direct receipt / difference-stage attribution。
+
+entry-level boundary：
+limited artificial positive。
+
+automatic R5-Cなし。
+
+R5-C Coverage gap：
+positive維持。
+
+
+R5-B / R10 update
+
+R5-B本文は
+origin/current meaning pathsのcoexistence可能性を保持。
+
+specific path existence / content ownerは
+R10 / local operation。
+
+entry-level working boundary：
+limited artificial positive。
+
+R10 top-down reconciliation未実施。
+formal closureなし。
+
+
+R5-B / 0-7 update
+
+utterance fact / hearing fact
+と
+understanding / reownership inference
+を分離。
+
+limited artificial boundary positive。
+
+0-7 state本体変更なし。
+
+
+R5-B / 0-18 update
+
+same owner comparison actを
+mechanically duplicate standalone 0-18にしない。
+
+separable reference checkは0-18 candidate。
+
+limited artificial support。
+
+0-18 state本体変更なし。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+R5-B second rowなし。
+
+speaker列なし。
+
+listener列なし。
+
+use列なし。
+
+understanding列なし。
+
+transformation列なし。
+
+reownership列なし。
+
+authenticity列なし。
+
+meaning-path列なし。
+
+direct/candidate列なし。
+
+automatic R5-Aなし。
+
+automatic R5-Cなし。
+
+automatic R12なし。
+
+automatic R10なし。
+
+automatic R3なし。
+
+automatic 0-18 duplicateなし。
+
+same words = reownershipなし。
+
+use = understandingなし。
+
+transformation = reownershipなし。
+
+reownership = origin erasureなし。
+
+two speakers = dual meaning pathsなし。
+
+R5-B = R12なし。
+
+R5-B = R5-Aなし。
+
+R5-B = R5-Cなし。
+
+R5-B = R10なし。
+
+development repair = natural positiveなし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_81：
+
+R5-B standalone target positive。
+
+working identity：
+utterance-origin/current-speaker/listener
+and reownership-relation discrimination。
+
+working target count one。
+
+solid audit positive。
+
+dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+natural execution unconfirmed。
+
+next repair：
+R5-B。
+
+→ 指摘・テスト：
+
+entry absentでは、
+
+same words / reownership。
+
+use / understanding。
+
+transformation / reownership。
+
+reownership / origin erasure。
+
+actual-event relation / authenticity。
+
+source identity / speaker relation。
+
+transmission chain / current speaker relation。
+
+meaning-path existence / speaker-path relation。
+
+candidate / direct lifecycle。
+
+stop / registration / solid audit。
+
+をruntimeからself-containedに分けられない。
+
+→ 再照合：
+
+R5 heading。
+
+R5-B full body。
+
+R5-B solid audit。
+
+0-13。
+
+0-14。
+
+0-17。
+
+0-1。
+
+0-6。
+
+0-7。
+
+0-18。
+
+R5-A。
+
+R5-C。
+
+R12。
+
+R10。
+
+→ Reference Gate：
+
+actual clausesを作業チャットへ明示表示。
+
+field 4 / field 6をdisplayed clausesから作成。
+
+correspondence確認。
+
+pass。
+
+→ test：
+
+P1〜P20。
+
+N1〜N8。
+
+B1〜B7。
+
+all pass。
+
+one-entry pressure：
+limited artificial positive。
+
+→ 採用：
+
+R5-B entry v0.1。
+
+dedicated full 6欄entry existence
+limited artificial positive。
+
+tested-path Coverage adequacy
+limited artificial positive。
+
+dedicated-entry gap
+tested-path repair limited closure。
+
+one-entry architecture
+limited artificial positive。
+
+mixed-path necessity
+limited artificial positive。
+
+direct full start。
+
+candidate inspection。
+
+candidate→full。
+
+candidate-only stop。
+
+partial-axis completion。
+
+R5-B / R5-A boundary。
+
+R5-B / R5-C boundary。
+
+R5-B / R12 boundary。
+
+R5-B / R10 working boundary。
+
+R5-B / 0-7 boundary。
+
+R5-B / 0-6 boundary。
+
+R5-B / 0-18 boundary。
+
+registered R5-B
+→
+R5-B solid audit。
+
+→ 棄却：
+
+same words automatic reownership。
+
+verbatim repetition automatic understanding。
+
+wording transformation automatic reownership。
+
+reownership automatic origin erasure。
+
+two speakers automatic dual meaning paths。
+
+utterance existence automatic authenticity problem。
+
+R5-A source confirmation = R5-B execution。
+
+R5-C chain resolution = R5-B execution。
+
+R5-B = R12。
+
+R5-B = R10。
+
+all listeners exhaustive check。
+
+development repair as natural evidence。
+
+→ 維持：
+
+current 6欄Schema。
+
+Trigger Index / Coverage Map分離。
+
+target identification / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+partial-entry principle。
+
+row-unit working principle。
+
+one operation = one row未採用。
+
+0-13 generic necessity lifecycle。
+
+0-14 common stop。
+
+0-17 registration lifecycle。
+
+0-7 provenance distinction。
+
+0-18 same-act duplicate prohibition as working cross-owner principle。
+
+archive work natural evidence非算入。
+
+→ 保留：
+
+natural R5-B Project execution。
+
+natural literary / quotation speech-event execution。
+
+natural candidate inspection。
+
+natural direct full start。
+
+natural formal registration。
+
+natural solid audit。
+
+R5-B protocol-wide adequacy。
+
+R5-C full entry。
+
+R5-D full entry。
+
+R5-E full entry。
+
+R10 top-down exact boundary。
+
+R12 top-down exact boundary。
+
+R5-E / R15-B exact boundary。
+
+
+next repair selection
+
+remaining dedicated-entry gaps：
+
+R5-C。
+
+R5-D。
+
+R5-E。
+
+複数候補あり。
+
+0-13 next-step selection
+actual restart。
+
+selection criteria：
+
+normative order。
+
+dependency。
+
+newly repaired R5-A / R5-B boundary usefulness。
+
+remaining gap closure。
+
+candidate：
+
+R5-C。
+
+R5-D。
+
+R5-E。
+
+R5-C選択理由：
+
+1.
+normative order next。
+
+2.
+R5-Aのsource/current differenceと
+R5-Bのorigin/current speaker relationの双方から、
+medium / transmission chainが必要になるhandoffを
+entry-levelで既に露出している。
+
+3.
+R5-C repairにより、
+source identity / speaker relation / transmission-stage attribution
+の三owner境界を連続的に圧力試験できる。
+
+4.
+R5-D / Eを先行させる方が
+current unresolvedを大きく減らすという識別利益は
+現在確認できない。
+
+判定：
+
+next repair =
+R5-C dedicated-entry Coverage gap repair。
+
+0-13 next-step selection：
+actual Project operation occurrence。
+
+R5-C substantive startとは混同しない。
+
+selection complete
+→
+0-13 next-step selection stop。
+
+natural evidence count：
+
+0-13 next-step selection
+existing natural Project occurrenceへ
+additional repetition support。
+
+same workflowなので
+independent countを機械的に増やさない。
+
+
+next target
+
+R5-C
+出所・媒体・伝達経路
+
+dedicated-entry Coverage gap repair。
+
+repair necessityを
+current Coverage closure上で判断。
+
+new field 4 / field 6
+→
+Reference Gate必須。
+
+最低限表示：
+
+R5 heading。
+
+R5-C全文。
+
+R5-C固有監査。
+
+0-13。
+
+0-14。
+
+0-17。
+
+0-1。
+
+0-6。
+
+0-7 as relevant。
+
+0-18 as relevant。
+
+R5-A source/local difference boundary。
+
+R5-B speaker/reownership boundary。
+
+0-16 quantified transmission / absence claim as relevant。
+
+pressure candidates：
+
+source vs medium。
+
+source identified / third-party verifiable / direct receipt axes。
+
+A→B→C noncompression。
+
+difference-stage attribution。
+
+intellectual environment vs direct transmission。
+
+R5-A local source difference boundary。
+
+R5-B actual speaker relation boundary。
+
+direct / candidate paths。
+
+one-entry pressure。
+
+
+STATUS: CHECKPOINT_READY

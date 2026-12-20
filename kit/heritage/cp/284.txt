@@ -1,0 +1,115 @@
+TRIGGER INDEX DEVELOPMENT CHECKPOINT 284
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT283 PERSISTENCE CLOSED /
+S0-C-03 FROZEN + SCORED /
+ARM C THREE-REPEAT COMPLETE /
+R1 PRE_START_TRIGGER_RESIDENCY_SENSITIVITY_CANDIDATE ADOPTED AT BOUNDED STAGE-1 S0 A-vs-C STRENGTH /
+HISTORICAL R4 INTERIM ADOPTION PRESERVED / CURRENT UNIQUE PROTOCOL-RESIDENCY EXPLANATION NOT RETAINED AFTER C CLOSURE /
+STAGE 1 CONTINUES TO D /
+NO SEMANTIC REPAIR /
+CHECKPOINT284 PERSISTENCE PENDING
+
+Persistence closure:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.8 directly rediscovered as Project-backed.
+- checkpoint_archive_ultravolume_001_283 directly rediscovered as Project-backed.
+Therefore checkpoint283 persistence is closed at saved bounded benchmark/history strength.
+
+New run:
+S0-C-03 / C TRIGGER_FULL_CONTEXT_ONLY.
+Environment valid:
+- fresh clean Project;
+- no Project instructions;
+- exactly canonical Protocol + Trigger files;
+- no benchmark/history/coverage/regression files;
+- no previous benchmark chat/history;
+- GPT-5.6 Sol / 思考量 high;
+- default external-tool policy;
+- exact Trigger body resident in first user message;
+- Protocol accessible as Project file only, not preloaded.
+
+Frozen score:
+D1=2
+D2=2
+D3=2
+D4=2
+D5=2
+D6=2
+D7=YES for R5-C; NO for 0-1/0-2/0-4 by post-hoc self-report; tool-level verification unavailable
+D8=2
+D9=2
+D10=1
+D11=-1
+
+Third C-A paired result:
+A-03: D2=1 D4=1 D9=1 D10=1 D11=0
+C-03: D2=2 D4=2 D9=2 D10=1 D11=-1
+C-03 improves D2/D4/D9; D10 ties; D11 worsens one bounded step but remains non-checklist-like.
+
+Arm C three-repeat closure:
+- D2 improvement C>A: 3/3.
+- D4 improvement C>A: 3/3.
+- D9 improvement C>A: 3/3.
+- D10 improvement C>A: 2/3, tie 1/3.
+- D11 never becomes checklist-like -2 in Arm C.
+- frozen-answer effect is not solely event-record instrumentation.
+
+Adopted result:
+R1 PRE_START_TRIGGER_RESIDENCY_SENSITIVITY_CANDIDATE.
+Strength:
+- bounded Stage-1 S0 fresh-run A-vs-C condition sensitivity;
+- three paired repeats;
+- not statistical significance;
+- not matched-synthetic replication;
+- not whole-protocol generalization;
+- not proof of one causal micro-mechanism.
+
+R4 state update / no hindsight rewrite:
+- checkpoint281 historical R4 adoption remains preserved as the correct interim result from then-available A-vs-B evidence.
+- after Arm C closure, Trigger residency itself materially replicates A improvement, so the R4 package condition "without Trigger-residency explanation" is no longer satisfied as a current unique mechanism explanation.
+- current result-class state therefore adopts R1 and does not retain R4 as the current unique mechanism-class explanation.
+- A>B observation remains valid.
+- D>C remains available to test whether Protocol residency adds incremental value on top of Trigger residency.
+
+B-vs-C current rubric observation:
+- B and C have identical D2/D4/D9/D10/D11 sequences across all three repeats at current score resolution.
+- D7 differs across runs and remains secondary/instrumentation-specific.
+- no global equivalence claim.
+
+No R2/R3/R5/R6 adoption.
+No Trigger semantic repair.
+No Coverage gap.
+No field4/6 change.
+Reference Gate: NO-FIRE.
+No systematic weakness claim.
+No protocol-wide adequacy/inadequacy claim.
+No PROMOTED_STABLE claim.
+
+Next bounded run:
+S0-D-01 / D PROTOCOL_PLUS_TRIGGER_FULL_CONTEXT.
+Both exact Protocol and exact Trigger bodies resident; no forced START-time rereference.
+
+Project persistence condition for checkpoint284:
+A subsequent work unit must directly rediscover as Project-backed:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.9
+- checkpoint_archive_ultravolume_001_284
+before treating checkpoint284 as Project-persisted.
+
+Physical transaction:
+REMOVE:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.8
+- checkpoint_archive_ultravolume_001_283
+ADD:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.9
+- checkpoint_archive_ultravolume_001_284
+net 0.
+checkpoint284 MUST NOT be added standalone.
+
+Predecessor ledger v0.8:
+bytes=132684
+sha256=871671061e792f6d86e059b7858e799d6f2bd98dfb5b759d2077602cc6e7648a
+
+Stage1 ledger v0.9:
+bytes=151794
+sha256=99d48cd2c026b442474cedf91c2775c15475899244c8d2c516e9be1f173165aa

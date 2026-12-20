@@ -1,0 +1,540 @@
+Trigger_Index_seed_checkpoint_19
+
+基準状態
+checkpoint_01〜18の既採否を維持する。
+規範仕様は構造的読解プロトコル v8.3.18。
+現6欄Schemaは変更しない。
+Trigger IndexとCoverage Mapは分離する。
+
+R18：
+entry v0.1を維持する。
+Coverage target identification positive。
+entry existence = limited artificial positive。
+natural Project regression = externalization/recheck update routeでpositive。
+Coverage adequacyは未確定。
+
+今回の対象
+checkpoint_18の次工程として、
+R18 更新
+と
+R17 台帳
+のinteractionを限定監査する。
+
+検査一点：
+同じ
+S1 → E → S2
+が記録されていても、
+
+何が状態更新そのものとしてR18を要求し、
+何が後続参照可能な保存・索引としてR17を要求するのか。
+
+両者はco-occurしうるが、
+一方の存在を他方の実行証明にしない。
+
+今回の目的は、
+R17 full Trigger row、
+R17必要性境界、
+R17停止条件
+を作ることではない。
+
+Reference Gate
+今回、新しい必要性境界・停止条件は作成／変更しない。
+R18 v0.1の既存境界も変更しない。
+したがって新規Reference Gateは起動しない。
+
+規範再照合
+
+R17 台帳：
+「台帳は本文ではない。」
+「本文へ戻るための索引である。」
+「必要な場合だけ使う。」
+
+記録候補には、
+引用・出典・原典差分・意味文脈の経路・認識更新・問いの発生根拠・問いの更新履歴・次の検査候補・選択した次手と理由・確定命題と証拠状態・条件変更と判断変化・外在化で露出した候補と自席再照合結果・全文精読時に後続判断へ必要な文単位状態遷移・その他後続判断に必要な対象状態／認識状態
+等が含まれうる。
+
+一方、
+監査配送用の一時的実行状態はR17ではなく0-17監査ルート、
+必要な実行規則への到達可能性は0-15プロトコル運搬ブロック
+が担う。
+
+他席対話の全発話を自動保存しない。
+全文精読結果を無期限に全量保存しない。
+後続判断に必要な状態差・参照位置・意味経路・更新契機へ戻れるように必要範囲で保存する。
+
+容量・圧縮上も、
+確定度差、
+旧／新状態差、
+更新理由、
+旧問い／新問い差、
+外在化前後判断差
+等、現在判断に必要な判別情報を黙って圧縮消去しない。
+
+R17固有監査では、
+台帳を本文代替にしていないか、
+参照位置から本文へ戻れるか、
+過去状態を保証なしに暗黙記憶へ置いていないか、
+複数状態軸を圧縮していないか、
+外在化候補と自席再照合結果を混同していないか、
+履歴容量限界を隠していないか、
+読解台帳と監査ルート／プロトコル運搬ブロックを混同していないか
+等を確認する。
+
+R18 更新：
+新しい本文・資料・自席再照合等により以前の状態が更新対象となる場合、
+旧状態S1、
+更新契機E、
+更新後状態S2
+を後知恵で上書きせず区別する。
+
+意味状態について、
+失効、
+追加・重層化、
+別経路並立、
+競合
+等を必要に応じて区別する。
+
+問いについても
+Q1 → 更新契機 → Q2
+を保持し、
+当時の証拠に対しても問いが不適切だった場合は問い設定上の誤り自体を履歴保存する。
+
+interactionの中核区別
+
+R18中心目的：
+状態を更新すること。
+すなわち、
+S1とEの関係を識別し、
+現在の状態S2が何であるか、
+S1からS2へ何がどう変わったか
+を成立させる。
+
+R17中心目的：
+後続判断に必要な情報・状態差・参照位置を、
+原資料へ戻れる形で、
+必要な判別力を失わず保存・索引化すること。
+
+したがって、
+
+R18：
+state transition / history update operation。
+
+R17：
+persistence / retrieval / indexing operation。
+
+と、実行目的を区別できる。
+
+同じ
+S1 → E → S2
+という表面記録形式だけでは、
+R18 / R17のどちらを実行したかは決まらない。
+
+人工interaction fixtures
+
+RF-INT-R17R18-01
+R18 without R17 candidate
+
+t1：
+現在の同一監査単位内で意味状態A=S1が成立。
+
+後続Eにより、
+A失効なのかA+B追加なのかを現在出力前に識別する必要が生じる。
+
+限定再照合で
+Aを保持したままB追加=S2
+と識別。
+
+S1→E→S2の差は、
+現在の作業文脈と今回出力内で必要な範囲を保持できる。
+後続ターン・別研究工程で再利用する独立した索引化要求は現在存在しない。
+
+判定：
+R18 candidate / positive。
+R17はこのfixtureだけから自動起動しない。
+
+0-9上の履歴非上書きは維持する。
+「履歴を保存する」
+ことを
+「必ずR17台帳を別途起動する」
+へ変換しない。
+
+RF-INT-R17R18-02
+R17 without R18 candidate
+
+現在、
+引用Q、
+出典位置P、
+その引用を次に確認する理由、
+または局所問いの発生根拠
+が確認済み。
+
+これらの状態内容は現在変化していない。
+
+しかし後続の別箇所比較・次ターン・研究工程で、
+Q/P/理由へ戻る必要がある。
+
+判定：
+R17 candidate。
+R18非発火。
+
+保存対象が存在すること
+と
+状態更新が存在すること
+を混同しない。
+
+RF-INT-R17R18-03
+R18 + R17 co-occurrence
+
+S1：
+「Coverageは少なくとも一つentryがあれば足りる」
+という旧working state。
+
+E：
+外在化候補＋自席再照合＋partial-entry fixtureにより、
+target identification と coverage adequacy を分離する必要が成立。
+
+S2：
+「entry exists ≠ Coverage adequate」。
+
+現在だけでなく、
+後続Coverage監査で
+旧基準、
+変更理由、
+新基準、
+反例fixture
+へ戻る必要がある。
+
+判定：
+R18：
+S1→E→S2の状態更新。
+
+R17：
+後続Coverage判断で必要な旧／新差・根拠・参照位置を再取得可能に保存。
+
+co-occurrence positive。
+
+ただしProject checkpoint/changelog workflowが保存を要求するため、
+R17 necessity-routeのunconfounded natural proofとはしない。
+
+RF-INT-R17R18-04
+R18 occurrence does not prove R17 adequacy
+
+S1→E→S2の更新自体は正しく識別されている。
+
+しかし保存物がS2だけを残し、
+S1、
+E、
+更新理由、
+参照位置
+を失っている。
+
+後続判断は、
+なぜS1を撤回したか、
+どの証拠でS2になったか
+へ戻る必要がある。
+
+判定：
+R18 operation occurrenceは成立しうる。
+
+しかしR17側の保存・索引機能は不十分。
+
+したがって、
+R18 positive
+→ R17 adequate
+とはならない。
+
+これはR17 full Coverage adequacyを確定するfixtureではなく、
+interaction上の非含意を示す。
+
+RF-INT-R17R18-05
+R17 record does not prove R18 occurrence
+
+台帳に
+
+S1
+→ E
+→ S2
+
+という形式の項目が存在する。
+
+しかし、
+S1が当時実際に成立した状態だったか、
+Eが同一更新対象へ具体的差をもたらしたか、
+S2が自席再照合で成立したか
+の実行履歴は確認できない。
+
+単なる説明用テンプレート、
+事後再構成、
+人工fixture
+の可能性を除けない。
+
+判定：
+記録形式だけからR18実行を証明しない。
+
+0-11およびcheckpoint_08の証拠規律を維持する。
+
+RF-INT-R17R18-06
+R17 is not R18 audit destination
+
+R18更新が成立し、
+後続判断でその差の再参照が必要になる。
+
+このときR17候補が派生してよい。
+
+しかし、
+R18を起動したから
+R17へ監査配送する
+とはしない。
+
+R18の監査配送はR18自身の監査規則に従う。
+
+R17は、
+後続参照可能な保存・索引という別の実行目的が必要になった場合に、
+別操作として発火条件を確認する対象。
+
+判定：
+R17はR18の監査destinationではない。
+interaction / derived operation candidateとして扱う。
+
+今回成立したこと
+
+1.
+R18とR17は、
+同じS1→E→S2表面形を共有しうるが、
+実行目的で分離できる。
+
+R18：
+何がどう更新されたかを成立させる。
+
+R17：
+後で必要な状態差・参照位置へ戻れるよう保存・索引化する。
+
+2.
+R18 ⇒ R17
+ではない。
+
+R18更新が現在監査単位内で完了し、
+後続参照用の独立索引が現在不要なら、
+R17を自動起動しない。
+
+3.
+R17 ⇒ R18
+でもない。
+
+安定した引用・出典・問い根拠・次手理由等を後続参照用に保存するだけでもR17は成立しうる。
+状態更新がなければR18は非発火。
+
+4.
+R18 + R17 co-occurrenceは成立しうる。
+
+更新された状態差が後続判断でも必要なら、
+R18で更新し、
+R17で再参照可能に保持する。
+
+5.
+一方の実行証拠を他方へ転送しない。
+
+R18 occurrence ≠ R17 adequate。
+R17 record existence ≠ R18 occurrence。
+
+6.
+R17をR18の監査配送先へしない。
+
+R18更新の結果、
+後続参照可能な保存が別途必要になった場合に、
+R17という別操作の候補が派生する。
+
+7.
+R17は、
+R18へ吸収できない独立runtime functionを持つ。
+
+R17-only fixtureが成立し、
+R18-only fixtureも成立した。
+
+したがって開発監査上、
+R17 Coverage target identification = positive
+とする。
+
+根拠は
+「R17という見出しがある」
+または
+「固有監査がある」
+だけではない。
+
+R18その他へ吸収できず、
+更新なしでも独立に必要となりうる
+保存・索引・再参照機能をv8.3.18が保持しているため。
+
+8.
+R17 entry existenceはまだ未確認。
+
+今回作成したのはinteraction discriminatorであり、
+R17の6欄full Trigger rowではない。
+
+したがってR17は、
+
+target identified
+/
+entry-validation debt
+
+の状態とする。
+
+9.
+R18の状態は変更しない。
+
+R18 target identification positive。
+entry existence = limited artificial positive。
+natural Project positive = externalization/recheck update routeでconfirmed。
+Coverage adequacy = 未確定。
+
+今回のR17 interactionだけからR18 adequacyを上げない。
+
+自然Project interaction
+
+checkpoint_09〜12のrow-unit / Coverage更新系列では、
+
+旧状態S1。
+外在化・テストE。
+自席再照合。
+更新後状態S2。
+
+が成立し、
+その差が後続checkpointで実際に再利用されている。
+
+したがって同じProject履歴には、
+
+R18 operation-purpose：
+状態更新。
+
+R17-like operation-purpose：
+後続再参照可能な保存・索引。
+
+のco-occurrenceが自然に見える。
+
+ただしProject規則自身がcheckpoint/changelog保存を要求するため、
+
+R17 necessity-routeのunconfounded natural proof
+にはしない。
+
+成立するのは、
+R17 storage/indexing purposeのnatural Project instantiation
+と
+R18/R17 co-occurrenceのnatural Project support
+まで。
+
+R17正式起動・0-17登録実行を事後推定しない。
+
+row-unit / Coverageへの含意
+
+row-unit：
+近接した保存／更新表面形を理由にR17/R18を一operationへ統合しない。
+
+Coverage：
+R17とR18は別Coverage targetとして保存する。
+一方のentryが他方をcoveredしたことにしない。
+
+同一runtime eventから両targetへ到達する場合があっても、
+target identityは別のまま。
+
+Schema / formalization
+
+現6欄Schema変更なし。
+新列追加なし。
+interaction mode列を追加しない。
+I/II formalizationなし。
+Coverage Map正式Schema化なし。
+全モジュール横展開なし。
+
+Reference Gate status
+
+今回、
+R17の新規必要性境界・停止条件は作っていない。
+R18既存境界も変更していない。
+
+したがってReference Gateなし。
+
+R17 full Trigger rowへ進む場合は、
+必要性境界・停止条件を新規作成するため、
+R17 / 0-13 / 0-14 / 0-17等についてReference Gateが必要。
+
+changelog
+
+変更前：
+R18 natural Project positive confirmed。
+R17交絡を認識。
+R18/R17 formal interactionは保留。
+
+→ 規範再照合：
+R17は本文へ戻るための索引。
+必要な場合だけ使用。
+後続判断に必要な対象状態・認識状態、
+更新履歴、
+外在化候補＋自席再照合結果等を保存可能。
+一時監査状態は0-17、
+仕様到達可能性は0-15へ分離。
+必要な状態差・参照位置・更新契機へ戻れるよう保存し、
+判別情報を黙って圧縮消去しない。
+
+R18は
+旧状態→更新契機→新状態
+の状態更新を担当。
+
+→ interaction fixtures：
+R18 without R17。
+R17 without R18。
+R18 + R17。
+R18 occurrence ≠ R17 adequacy。
+R17 record ≠ R18 occurrence。
+R17 is not R18 audit destination。
+
+→ 採用：
+R18/R17実行目的差。
+双方向の非含意。
+co-occurrence可能性。
+R17 Coverage target identification positive。
+R17 entry-validation debt。
+
+→ 棄却：
+R18起動時のR17自動起動。
+R17記録存在からR18実行を推定。
+R18をR17保存機能へ吸収。
+R17をR18の監査配送先とすること。
+checkpoint/changelog存在だけからR17 necessity-routeを自然証明すること。
+
+→ 保留：
+R17 full Trigger row。
+R17 necessity boundary。
+R17 stop。
+R17 entry existence。
+R17 Coverage adequacy。
+R17 necessity-routeのunconfounded natural proof。
+R17 natural target positive。
+R17履歴容量／履歴保証喪失entry。
+R18 Coverage adequacy。
+R18 natural target positive。
+Coverage Map正式Schema。
+全モジュール横展開。
+
+次工程
+
+R18/R17 interaction限定監査は閉包した。
+
+次に最も識別的なのは、
+R17 target identified / entry-validation debt
+を直接処理すること。
+
+R17 full rowへ進む場合、
+「保存したい情報がある」
+「後で役立つかもしれない」
+だけをTriggerにするとover-triggerする危険がある。
+
+したがって、
+後続判断が具体的に
+どの状態差・参照位置・問い根拠・更新理由等への再到達に依存するか
+というobservable signを、
+R17本文から作れるか限定fixtureで圧力試験する。
+
+その際、
+必要性境界・停止条件を新規作成するためReference Gateを通す。
+
+STATUS: CHECKPOINT_READY

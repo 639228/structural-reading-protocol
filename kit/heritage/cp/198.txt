@@ -1,0 +1,225 @@
+Trigger_Index_seed_checkpoint_198
+
+保存構造基準
+
+current normative source:
+構造的読解プロトコル v8.3.18。
+
+current immutable physical checkpoint history:
+checkpoint_archive_ultravolume_001_196.txt。
+
+latest standalone development checkpoint before this work unit:
+Trigger_Index_seed_checkpoint_197.txt。
+
+WORK-UNIT START
+
+Complete v0.7 refresh set direct Project-source rediscovery:
+PASS。
+
+checkpoint_197 direct Project-source rediscovery:
+PASS。
+
+checkpoint archive 001-196 direct Project-source rediscovery:
+PASS。
+
+actual Project source count before capacity repair:
+25 / 25。
+
+free slots:
+0。
+
+PHYSICAL CAPACITY REPAIR
+
+Created:
+Project_Source_Integration_Provenance_Archive_v0.2.txt
+bytes=43955
+sha256=914b984a526314e95931a66012350fb5063010bbbcb1ed72c69621e4ac814811
+
+Byte-preserved members:
+1. Project_Source_Integration_Provenance_Archive_v0.1.txt
+   bytes=23574
+   sha256=a4847ee854743f221712554033c99b4b0cb14c2b34031c05786c8ff813663491
+2. Post_Materialization_Composition_Delta_Integration_Audit_v0.4.txt
+   bytes=7859
+   sha256=e2391f58dc2a8443bef61cef2bd256a6794223d72c97d8e0006a69e92ca92adb
+3. Post_Materialization_Composition_Delta_Integration_Audit_v0.5.txt
+   bytes=7995
+   sha256=3b8c2085b9cd77d2558a833ae5a28883a46a0ea442fccf6d6f137ef8511120ce
+
+Current Integration Audit v0.6 remains standalone.
+
+Capacity effect:
+remove 3 + add 1 = net -2。
+25 / 25 -> 23 / 25。
+free 2。
+
+This is physical source management only。
+semantic/provenance retirement:
+none。
+
+V0.7 PROJECT-SOURCE DISCOVERY / PROMOTION
+
+Created:
+Project_Source_Refreshed_v0.7_Discovery_Audit_v0.1.txt
+bytes=6982
+sha256=fc57b6cb7a01e43b877ad122a9ddba2842b0e2e76dc7f91bae389c330d337602
+
+result:
+20 / 20 PASS。
+
+ADOPTED:
+PASS_PROJECT_SOURCE_V0.7_REFRESH_DISCOVERY。
+PREFERRED_CURRENT_LOOKUP_V0.7_PROMOTED。
+
+Current preferred lookup:
+PREFERRED_CURRENT_LOOKUP_V0.7_PROMOTED。
+
+Current owners:
+Regression:
+Regression_Fixtures_candidate_v0.7.txt
+bytes=1166426
+sha256=51d30ef55d8489b54f8e7f14d7657c8c06dcf4b5e479252956e087a6b4f97433
+74 blocks。
+1,563 / 1,563 unique RF IDs。
+
+Retrieval:
+Artifact_Retrieval_Index_candidate_v0.7.txt
+bytes=220117
+sha256=fe7cdcf80531387978d0817fbebdc637b8bd45b74a8d12203967618eef3b502a
+61 / 366 / 80 / 74 / 1,563 / 61。
+
+Cross:
+Cross_Artifact_Consistency_Audit_v0.8.txt
+bytes=5278
+sha256=99f888bbf42f0db951e34a586b920460d6dc06821cef869d036da60d487d2b8d
+58 / 58 PASS at saved local refresh strength。
+
+Current integration provenance:
+Post_Materialization_Composition_Delta_Integration_Audit_v0.6.txt
+bytes=8094
+sha256=03dbffd3158132ca36ff5af4fe97cc20cff9ffde86cbb39fa7d1c4ea088df60d。
+
+V0.6 PREDECESSOR STATE
+
+Regression_Fixtures_candidate_v0.6.txt:
+standalone predecessor retained。
+
+Artifact_Retrieval_Index_candidate_v0.6.txt:
+standalone predecessor retained。
+
+Cross_Artifact_Consistency_Audit_v0.7.txt:
+standalone predecessor retained。
+
+Retirement:
+NOT EXECUTED。
+
+Next required source-management judgment:
+v0.6 predecessor retirement judgment,
+but only after subsequent verification that this promotion audit and checkpoint_198 are Project-indexed
+and after enough capacity is created without circular retirement.
+
+REFERENCE GATE
+
+new field 4:
+none。
+
+new field 6:
+none。
+
+existing field 4 / field 6 rewrite:
+none。
+
+new Trigger row:
+none。
+
+new Coverage target:
+none。
+
+new runtime operation:
+none。
+
+Schema:
+unchanged。
+
+Reference Gate:
+not used。
+
+EVIDENCE BOUNDARY
+
+current concrete runtime Coverage gap:
+none discovered。
+
+Pass 7:
+56 / 56 limited artificial only。
+
+Regression fixture identities:
+1,563。
+
+Not established:
+- full 1,563 semantic dispatcher replay；
+- natural intellectual-product evaluation；
+- natural evidence-revision execution；
+- natural literary execution；
+- natural serial-literary execution；
+- natural whole-protocol execution；
+- protocol-wide adequacy。
+
+PROJECT PERSISTENCE TRANSACTION
+
+Starting Project:
+25 / 25。
+
+REMOVE:
+1. Project_Source_Integration_Provenance_Archive_v0.1.txt
+2. Post_Materialization_Composition_Delta_Integration_Audit_v0.4.txt
+3. Post_Materialization_Composition_Delta_Integration_Audit_v0.5.txt
+
+ADD:
+1. Project_Source_Integration_Provenance_Archive_v0.2.txt
+2. Project_Source_Refreshed_v0.7_Discovery_Audit_v0.1.txt
+3. Trigger_Index_seed_checkpoint_198.txt
+
+Expected final Project:
+25 / 25。
+free 0。
+
+Do not remove:
+- Post_Materialization_Composition_Delta_Integration_Audit_v0.6.txt
+- Regression_Fixtures_candidate_v0.6.txt
+- Artifact_Retrieval_Index_candidate_v0.6.txt
+- Cross_Artifact_Consistency_Audit_v0.7.txt
+- any v0.7 current owner
+- Pass 1–7 stress artifacts
+- checkpoint archive。
+
+NEXT WORK UNIT
+
+First direct Project-source rediscover:
+- Project_Source_Integration_Provenance_Archive_v0.2.txt
+- Project_Source_Refreshed_v0.7_Discovery_Audit_v0.1.txt
+- Trigger_Index_seed_checkpoint_198.txt
+- current v0.7 owner set
+- checkpoint_archive_ultravolume_001_196.txt
+
+Verify actual count:
+25 / 25。
+
+Then recover exactly two slots for:
+1. Project_Source_Predecessor_Retirement_Audit_v0.6.txt
+2. Trigger_Index_seed_checkpoint_199.txt
+
+Preferred next capacity mechanism:
+checkpoint-class physical consolidation of
+checkpoint_archive_ultravolume_001_196.txt
++ checkpoint_197
++ checkpoint_198
+into one successor immutable checkpoint carrier,
+if all three are directly rediscovered and exact byte preservation passes.
+
+Only after that capacity repair:
+execute the separate v0.6 predecessor-retirement judgment。
+
+STATUS:
+PREFERRED_CURRENT_LOOKUP_V0.7_PROMOTED
+PROJECT_PERSISTENCE_PENDING
+V0.6_PREDECESSOR_RETIREMENT_PENDING_SEPARATE_JUDGMENT

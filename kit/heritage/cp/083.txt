@@ -1,0 +1,2879 @@
+Trigger_Index_seed_checkpoint_83
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+
+standalone logical checkpoints：
+checkpoint_77〜82。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_82.txt
+
+archive作業自体を
+Trigger / Coverage / natural evidenceへ数えない。
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜82の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_82時点
+
+R5 heading：
+standalone substantive target negative。
+dispatch / noncollapse boundary。
+
+R5-A：
+entry v0.1。
+standalone Coverage target positive。
+dedicated full 6欄entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+dedicated-entry gap tested-path repair limited closure。
+working one-target / one-entry architecture limited artificial positive。
+necessity mixed-path limited artificial positive。
+solid audit positive。
+natural execution unconfirmed。
+protocol-wide adequacy unconfirmed。
+
+R5-B：
+entry v0.1。
+standalone Coverage target positive。
+working identity：
+utterance-origin/current-speaker/listener
+and reownership-relation discrimination。
+working target count one。
+dedicated full 6欄entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+dedicated-entry gap tested-path repair limited closure。
+working one-target / one-entry architecture limited artificial positive。
+necessity mixed-path limited artificial positive。
+solid audit positive。
+natural execution unconfirmed。
+protocol-wide adequacy unconfirmed。
+
+R5-C：
+standalone Coverage target positive。
+working identity：
+source-medium-transmission-chain
+and direct-reception/verifiability discrimination。
+working target count one。
+solid audit positive。
+dedicated full 6欄entry absent。
+Coverage gap positive。
+natural execution unconfirmed。
+
+R5-D / E：
+各standalone Coverage target positive。
+各dedicated full 6欄entry absent。
+各Coverage gap positive。
+
+checkpoint_82末尾で：
+0-13 next-step selection actual restart。
+R5-C dedicated-entry repairを次手として選択。
+R5-C substantive start自体とは混同しない。
+
+
+今回の対象
+
+1.
+R5-C repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R5-C full 6欄entry v0.1。
+
+4.
+observable sign
+vs
+R5-C result。
+
+5.
+source vs medium。
+
+6.
+source identified / third-party verifiable / direct receipt axes。
+
+7.
+A→B→C noncompression。
+
+8.
+difference-stage attribution。
+
+9.
+intellectual environment vs direct transmission。
+
+10.
+direct full-start。
+
+11.
+candidate inspection。
+
+12.
+candidate→full。
+
+13.
+candidate-only stop。
+
+14.
+0-1 target fixation。
+
+15.
+0-6 access failure。
+
+16.
+0-7 provenance / information-state boundary。
+
+17.
+0-18 owner-embedded reference-check boundary。
+
+18.
+0-16 quantified / absence transmission claim boundary。
+
+19.
+R5-A source/original/local-difference boundary。
+
+20.
+R5-B speaker/reownership boundary。
+
+21.
+0-17 registration。
+
+22.
+R5-C solid audit。
+
+23.
+one-entry pressure。
+
+24.
+限定人工fixture。
+
+25.
+Coverage state update。
+
+26.
+next repair selection。
+
+を行う。
+
+
+新Schema。
+
+source列。
+
+medium列。
+
+transmission列。
+
+direct-receipt列。
+
+external-verifiability列。
+
+difference-stage列。
+
+influence列。
+
+direct/candidate列。
+
+owner列。
+
+automatic R5-A。
+
+automatic R5-B。
+
+automatic 0-16。
+
+automatic 0-18 duplicate。
+
+automatic natural positive。
+
+を前提化しない。
+
+今回のdevelopment repair自体を、
+
+R5-C natural Project positive。
+
+R5-C natural textual/research execution positive。
+
+R5-A natural positive追加。
+
+R5-B natural positive追加。
+
+0-16 natural positive。
+
+0-18 natural positive。
+
+0-17 natural positive。
+
+その他natural evidence
+
+へ数えない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+R5-C standalone Coverage target positive。
+
+dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+current R5 top-down reconciliationでは、
+
+specific current judgment J。
+
+specific content / utterance / information unit T。
+
+source candidate S。
+
+medium / relay / version candidate M。
+
+source identification。
+
+third-party external verifiability。
+
+direct receipt by current user / current receiver。
+
+A→B→C transmission relation。
+
+upstream/downstream difference D。
+
+difference-stage attribution。
+
+intellectual environment / direct transmission distinction。
+
+direct full start。
+
+candidate inspection。
+
+candidate→full。
+
+candidate-only stop。
+
+R5-A / R5-B / 0-16 / 0-7 / 0-6 / 0-18 boundary。
+
+registration / solid audit。
+
+stop。
+
+をruntimeから
+self-containedに再取得できるentryが必要。
+
+entry absentのままでは、
+
+source = medium。
+
+source identified = externally verifiable。
+
+externally verifiable = directly received。
+
+directly received = original source identified。
+
+A→B→C = A→C。
+
+A/C difference = C attribution。
+
+shared intellectual environment = direct influence。
+
+R5-A source identification = R5-C completed。
+
+R5-B speaker change = transmission chain completed。
+
+search failure = no transmission route。
+
+same source check = duplicate standalone 0-18。
+
+等のconflation / overdispatch riskが残る。
+
+checkpoint_82で次repairはR5-Cへ選択済み。
+
+したがってrepair着手前に
+追加0-13 next-step selectionは起動しない。
+
+判定：
+
+R5-C Coverage gap repair
+necessary。
+
+
+Reference Gate
+
+新field 4 necessity boundary。
+
+新field 6 stop。
+
+を作るため起動。
+
+対応条文：
+
+R5 heading
+引用・出所・伝達・研究系譜。
+
+R5-C
+出所・媒体・伝達経路。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+boundary：
+
+0-1
+参照対象を固定する。
+
+0-6
+参照不能時の共通処理。
+
+0-7
+確認・推論・情報状態を分ける。
+
+0-18
+監査支援の三経路。
+
+0-16
+量化・全称・頻度・不存在命題の検証。
+
+R5-A
+引用・出典探索。
+
+R5-B
+話者と再所有。
+
+
+作業チャットへ明示表示したR5 heading
+
+「R5-A〜Eは関連するが、発火条件を共有しない。」
+
+「一つが非該当であることを理由に、他を休止させない。」
+
+「別操作が必要になった場合、その発火条件を確認し、起動時点で監査ルートへ登録する。」
+
+
+作業チャットへ明示表示したR5-C
+
+「出所・伝達・媒体が判断に関与する場合に起動する。」
+
+「出所と媒体を分ける。」
+
+「別軸で、
+
+出所が特定されているか。
+
+第三者が外部検証できるか。
+
+現在の利用者が直接受け取ったか。
+
+を管理する。」
+
+「A → B → C と伝わったものをA → Cへ圧縮しない。」
+
+「AとCの差が、どの段階で生じたか確認できない場合、Cの現在話者だけへ帰属させない。」
+
+「知的環境・問題系を踏まえていることと、特定人物・事件・文献からの直接伝達を混同しない。」
+
+R5-C固有監査：
+
+「出所・媒体・直接受領・外部検証可能性を混同していないか。」
+
+「A→B→CをA→Cへ圧縮していないか。」
+
+「差分を確認なしに現在の作者・話者だけへ帰属させていないか。」
+
+「原話者の文言へ現在の操作的整理を遡及させていないか。」
+
+
+作業チャットへ明示表示した0-13
+
+「候補を未検査のまま残すと、現在の依頼完遂、または現在必要な判断についての、確定、保留、競合、多重、矛盾、関係、情報配分、構造位置、予測、その他の識別が成立せず、かつ限定的検査によってその差を実質的に識別できる場合、検査目的の起動は必要である。」
+
+「一方、その候補を未検査のまま保持しても、現在の依頼完遂および現在必要な判断強度・判断種別に実質的な影響がない場合、候補のまま保持してよく、検査を義務化しない。」
+
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+
+「検査起動を開始する場合、その起動と同時に0-17の監査ルートへ候補検査として登録する。」
+
+「検査の結果、実質的関与が確認された場合は、必要な範囲で本格起動へ進む。」
+
+「本格起動へ進む場合、その時点で監査ルート上の状態も本格起動として更新または追加登録する。」
+
+「実質的関与が確認されなかった場合は停止する。」
+
+「現有資料では識別できない場合は、候補を未処理・未確認として保持して停止してよい。」
+
+
+作業チャットへ明示表示した0-14
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+
+「必要な識別が成立した場合、停止する。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、現在以上の検査材料もない場合、未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、0-6に従って停止する。」
+
+
+作業チャットへ明示表示した0-17
+
+「限定的検査を開始した場合、対象モジュールの候補検査として登録する。」
+
+「本格起動条件が成立し、本格起動へ進んだ場合、本格起動として状態を更新または追加登録する。」
+
+「候補検査だけで停止した場合、本格起動したことにしない。」
+
+明示固有監査あり
+→
+R5-C solid auditへ配送。
+
+
+作業チャットへ明示表示した0-6
+
+「検索不能と出所不明を混同しない。」
+
+「外部検証不能と出所不明も同じではない。」
+
+「確認不能と不存在を混同しない。」
+
+
+作業チャットへ明示表示した0-7
+
+「本文で確認した事実。
+外部資料で確認した事実。
+当事者証言。
+推論。
+仮説。
+未確認情報。
+を混同しない。」
+
+
+作業チャットへ明示表示した0-16
+
+「不存在命題では特に、見つからなかったことと、存在しないことが確認されたことを混同しない。」
+
+「量化命題が結論に不要なら、網羅探索を義務化しない。」
+
+
+作業チャットへ明示表示したR5-A boundary
+
+「差分の帰属に既訳・別版・抄訳・編集・中間媒体その他が関与する可能性があるならR5-Cを確認する。」
+
+
+作業チャットへ明示表示したR5-B boundary
+
+「誰が最初に言ったか。
+今は誰が言っているか。
+誰に聞こえているか。
+誰には聞こえていないか。
+を区別する。」
+
+「使用。
+理解。
+変形。
+再所有。
+を同一視しない。」
+
+
+Reference Gate central interpretation
+
+I.
+observable sign
+≠
+R5-C result
+
+field 1へ、
+
+「source is S」。
+
+「M is only medium」。
+
+「A→B→C is confirmed complete chain」。
+
+「difference entered at B」。
+
+「current user directly received from original source」。
+
+「third-party verification is possible」。
+
+「direct influence from X is established」。
+
+を、
+R5-C実行後に初めて必要強度で識別しうる結果として先取りしない。
+
+observable側では、
+
+specific current J。
+
+specific content / utterance / information T。
+
+specific source candidate S。
+
+specific medium / version / relay candidate M。
+
+specific upstream/downstream instances。
+
+specific A→B→C candidate relation。
+
+specific wording / content difference D。
+
+current receiver / current user relation。
+
+external-verification route candidate。
+
+shared intellectual environment / direct-transmission claim candidate。
+
+を使う。
+
+already verified source / chain factsは
+inputとして使用可。
+
+II.
+source / medium terms alone
+≠
+R5-C full start
+
+source nameがある。
+
+mediumが存在する。
+
+translation / versionがある。
+
+someone passed information。
+
+だけではfull startしない。
+
+current Jが、
+
+source-medium distinction。
+
+source identification / external verifiability / direct receiptの独立軸。
+
+transmission chain。
+
+difference-stage attribution。
+
+intellectual environment vs direct transmission。
+
+の少なくとも一つへmaterialに依存する必要がある。
+
+III.
+three axes are not a sequence
+
+source identified。
+
+third-party externally verifiable。
+
+current user directly received。
+
+は、
+
+stage 1 → stage 2 → stage 3
+
+ではない。
+
+相互に独立しうる。
+
+source identified
+≠
+externally verifiable。
+
+externally verifiable
+≠
+directly received。
+
+directly received
+≠
+original source identified。
+
+R5-Cは必要な軸だけ識別する。
+
+IV.
+direct full-start path
+
+着手前に：
+
+A.
+specific current judgment J。
+
+B.
+specific T / relevant source-medium-transmission target fixed。
+
+C.
+次の少なくとも一つのconcrete relationがalready observable：
+
+source candidate Sとmedium candidate M。
+
+multi-stage relay / translation / editing / version path。
+
+upstream/downstream difference D。
+
+direct receipt fact/candidateとexternal-verification fact/candidateのズレ。
+
+shared intellectual environmentとspecific direct transmission claimの区別必要性。
+
+D.
+JがR5-C固有差へmaterialに依存。
+
+E.
+current materialが必要範囲でavailable。
+
+F.
+R5-C discriminationにsubstantive識別力。
+
+G.
+R5-C未実行ではcurrent required J成立せず。
+
+→
+R5-C full start。
+
+このpathでは、
+一度chainを調べてから
+「調べる必要があったか」
+を決めるcandidate stageを
+機械的に追加しない。
+
+V.
+candidate-inspection path
+
+observable：
+
+specific J / T / source-medium-transmission candidateあり。
+
+concrete relay / version / difference / receipt / verifiability signあり。
+
+しかし、
+
+R5-C relationがJへmaterialか。
+
+mere background provenanceか。
+
+R5-A / R5-B / 0-16 / 0-7等other owner issueか。
+
+relevant chain / difference-stage materialityがあるか。
+
+が未識別。
+
+その差を未検査で残すとJ成立せず、
+
+limited R5-C checkで
+
+material。
+
+nonmaterial。
+
+other-owner-needed。
+
+current unresolved。
+
+を実質識別可能。
+
+→
+R5-C candidate inspection。
+
+candidate stageを
+all possible intermediaries / all versionsの
+exhaustive genealogyへしない。
+
+VI.
+R5-A boundary
+
+source / original identity自体が未確認で、
+その確認がcurrent Jへdecisive
+→
+R5-A owner first as needed。
+
+R5-Aでsource identified
+≠
+R5-C transmission relation completed。
+
+R5-Cでmedium / chain identified
+≠
+R5-A quotation/source correspondence completed。
+
+local original/current differenceがあり、
+その差の帰属に
+translation / version / editing / relayがmaterial
+→
+R5-C candidate/full as needed。
+
+VII.
+R5-B boundary
+
+questionが、
+
+who first said。
+
+who now says。
+
+who hears。
+
+use / understanding / transformation / reownership。
+
+というactual speech-event relation
+→
+R5-B owner。
+
+questionが、
+
+how T moved。
+
+which medium carried T。
+
+A→B→C chain。
+
+difference entered at which stage。
+
+direct receipt / external verifiability。
+
+→
+R5-C owner。
+
+co-occurrence possible。
+
+automatic co-startなし。
+
+VIII.
+0-7 boundary
+
+confirmed relay fact。
+
+third-party report。
+
+user testimony of direct receipt。
+
+inferred transmission stage。
+
+hypothesized direct influence。
+
+を同一stateへ潰さない。
+
+R5-C relationを識別しても、
+provenance stateを上書きしない。
+
+IX.
+0-6 boundary
+
+required source / medium / intermediate version / transmission recordへaccess不能。
+
+→
+checked扱いにしない。
+
+accessible materialから成立する
+source / receipt / chain partは保持。
+
+access-dependent stage attributionだけ
+unconfirmed / scope-limited。
+
+external verification unavailable
+≠
+source unknown。
+
+X.
+0-16 boundary
+
+current Jが、
+
+all transmission paths。
+
+no intermediary existed。
+
+only source。
+
+no other version。
+
+always through B。
+
+never directly received。
+
+等のquantified / absence claimを必要とする
+→
+0-16 separate owner as needed。
+
+R5-C local chain checkだけから
+absence / uniqueness / exhaustivenessへ昇格しない。
+
+XI.
+0-18 boundary
+
+R5-C自身のsolid procedure / current chain discriminationのために、
+
+same binding source / medium / version / transmission recordへ
+actual returnしてcomparisonを行った場合、
+
+same actを
+R5-C + standalone 0-18
+としてmechanically duplicate startしない。
+
+separable別source / 別claim / 別reference check
+→
+0-18 candidate。
+
+このowner-embedded relationを
+R5-C全ケースのformal absorption ruleへ拡張しない。
+
+XII.
+difference-stage attribution
+
+AとCの差Dがobservableでも、
+
+DがA→Bで入ったのか。
+
+B→Cで入ったのか。
+
+別版 / translation / editing / selectionで入ったのか。
+
+current Cが加えたのか。
+
+が未確認なら、
+
+Cだけへautomatic attributionしない。
+
+stage unresolvedは
+valid R5-C resultになりうる。
+
+current Jが
+「Cだけへ帰属できない」
+までで成立するなら、
+exhaustive stage proofまで延長しない。
+
+XIII.
+intellectual environment
+≠
+direct transmission
+
+same intellectual environment。
+
+same problem field。
+
+same school / era / discourse。
+
+similar conceptual vocabulary。
+
+だけでは、
+
+specific person / event / textからの
+direct transmissionを成立させない。
+
+逆に、
+specific direct receipt / documented relayが確認されている場合、
+shared environmentだからという理由で
+直接伝達を消さない。
+
+XIV.
+operational paraphrase non-retrojection
+
+current analysisが、
+
+source。
+
+medium。
+
+relay stage。
+
+direct receipt。
+
+external verifiability。
+
+等の操作語で整理したことを、
+
+original speaker / source text自身が
+その語で理解・表現した
+ことへ遡及させない。
+
+XV.
+partial / axis-specific completion
+
+current Jがsource vs mediumだけを要求
+→
+external verifiability / direct receiptを義務判定しない。
+
+current Jがdirect receiptだけを要求
+→
+all transmission stagesを義務追跡しない。
+
+current Jがdifference-stage attributionだけを要求
+→
+source genealogy全体を義務化しない。
+
+current Jがdirect transmission否定だけを要求し、
+shared environment evidenceしかない
+→
+「direct transmission未確認」まででstop可能。
+
+Reference Gate correspondence
+
+field 1：
+J / T / source-medium-chain candidates / concrete difference / receipt-verifiability signs。
+
+R5-C result先取りなし。
+
+field 3：
+operation後に初めて必要強度で識別する
+source-medium relation。
+
+source identified / external-verifiable / direct-receipt axes。
+
+transmission chain。
+
+difference-stage attribution。
+
+intellectual-environment / direct-transmission relation。
+
+field 4：
+0-13 generic necessityを用い、
+J dependencyとlimited discriminationから
+no-fire / direct full / candidate inspectionを分ける。
+
+field 6：
+0-14 common stop。
+
+candidate-only stop。
+
+other-owner handoff。
+
+0-6 access failure。
+
+partial-axis completion。
+
+unresolved-stage valid stop。
+
+を使用。
+
+Reference Gate result：
+
+pass。
+
+
+R5-C entry v0.1
+
+
+1.
+観察可能な発火徴候
+
+positive / candidate signs：
+
+A.
+current task / reading / analysis /
+evaluation / inquiry / researchに
+
+specific current judgment J
+
+がある。
+
+B.
+Jに関係する
+specific content / utterance / information unit T
+がある。
+
+Tは、
+
+quoted text。
+
+conceptual statement。
+
+reported information。
+
+translation / edition content。
+
+message / testimony。
+
+research claim。
+
+other concretely re-identifiable information unit
+
+等でよい。
+
+C.
+次のうち一つ以上がconcretely observable：
+
+C1.
+Tについて、
+source candidate S
+と
+medium / version / relay candidate M
+が同一ではない可能性を示す
+具体的な構成がある。
+
+例：
+original work / translation。
+
+speaker / edited note。
+
+paper / review article。
+
+person / intermediary message。
+
+archive source / search snippet。
+
+この時点で
+どれがsource / mediumかを結果として先取りしない。
+
+C2.
+Tについて、
+
+source identified。
+
+third-party external verification possible。
+
+current user / receiver directly received。
+
+の一つ以上に関する具体的stateがあり、
+他軸との関係がcurrent Jを変えうる。
+
+一軸成立から他軸成立を先取りしない。
+
+C3.
+Tについて、
+
+A→B→C
+
+またはそれに相当する
+multi-stage relay / translation / editing / version / transmission candidateが
+具体的に再同定できる。
+
+C4.
+upstream Aとdownstream Cの間に
+specific difference D
+が観察されるが、
+
+Dがどのstageで生じたか
+current purposeに必要な強度でまだ識別されていない。
+
+C5.
+current analysis / source materialに、
+
+shared intellectual environment / common problem field / influence climate
+
+と
+
+specific person / event / documentからのdirect transmission
+
+を区別しなければJが変わる具体的状態がある。
+
+D.
+Jが、
+
+source vs medium。
+
+source identification。
+
+external verifiability。
+
+direct receipt。
+
+transmission chain。
+
+difference-stage attribution。
+
+intellectual environment vs direct transmission。
+
+の少なくとも一つによって分岐しうる。
+
+E.
+そのrelationが
+current purposeに必要な強度で
+まだ識別されていない。
+
+F.
+direct full-start sign：
+
+J自体がR5-C固有relationを
+explicitまたは実質的に要求し、
+
+relevant source / medium / chain materialが
+already available enough。
+
+G.
+candidate-inspection sign：
+
+specific relay / medium / difference / receipt / verifiability candidateはあるが、
+
+R5-C relation materiality
+または
+relevant stage relation
+が未識別。
+
+limited R5-C checkに
+material / nonmaterial / other-owner / unresolved
+の識別力がある。
+
+common negative：
+
+source名があるだけ。
+
+mediumが存在するだけ。
+
+translation / editionがあるだけ。
+
+誰かが誰かへ伝えた可能性を論理的に思いつけるだけ。
+
+shared intellectual environmentがあるだけ。
+
+current Jがprovenance / transmission relationに依存しない。
+
+これらだけではR5-C full startしない。
+
+
+2.
+候補操作
+
+R5-C
+出所・媒体・伝達経路。
+
+
+3.
+識別対象
+
+今回のcurrent Jに必要な範囲で、
+次のうち実際に関与する差を識別する。
+
+A.
+Tのsourceとmediumが同一か別か。
+
+別なら、
+current Jに必要な粒度で
+何がsource role / medium roleを担うか。
+
+B.
+次の三軸：
+
+sourceが特定されているか。
+
+第三者が外部検証できるか。
+
+current user / receiverが直接受け取ったか。
+
+を相互に自動含意させず、
+必要な軸のcurrent stateを識別する。
+
+C.
+current Jに必要な
+transmission chain / relay relation。
+
+A→B→Cがmaterialなら、
+A→Cへ圧縮せず保持する。
+
+D.
+A/Cまたはupstream/downstream difference Dについて、
+
+どのstageでdifferenceが生じたと
+現在証拠から帰属できるか。
+
+または、
+current materialsではstage attribution unresolvedか。
+
+E.
+shared intellectual environment / problem fieldと、
+
+specific person / event / textからの
+direct transmission
+
+をcurrent Jに必要な強度で区別する。
+
+F.
+current operational summary / analytical labelsを、
+original speaker / source textの原文言へ遡及させない。
+
+R5-Cは、
+
+quotation/source identity探索を行うR5-A。
+
+actual speaker/listener/reownership relationを行うR5-B。
+
+quantified / absence claimを検証する0-16。
+
+provenance stateを保持する0-7。
+
+の代替ではない。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+R5-C候補となる徴候が存在しても、
+
+current Jが
+source / medium / transmission relationに依存しない。
+
+sourceとmediumの区別が既にcurrent purposeに必要な強度で成立し、
+追加chain確認がJを変えない。
+
+source identified / external verifiability / direct receiptのうち、
+未確認軸がJに関与しない。
+
+A→B→C candidateがあっても、
+current JがA/C local contentだけで成立し、
+intermediate stageが判断を変えない。
+
+A/C differenceがあっても、
+current Jがstage attributionを要求しない。
+
+shared intellectual environmentとdirect transmissionの区別が
+current Jに不要。
+
+R5-A / R5-B / 0-7 / 0-16等
+別ownerだけでcurrent Jが成立し、
+R5-C独自relationに追加識別力がない。
+
+その他、
+R5-Cを未起動のまま保持しても
+current request / required judgment strength/type
+が実質的に成立する。
+
+場合、
+R5-C候補を保持してよく、
+candidate inspection / full startを追加しない。
+
+一方、
+
+source vs medium。
+
+source identification / external verifiability / direct receipt axes。
+
+transmission chain。
+
+difference-stage attribution。
+
+intellectual environment vs direct transmission。
+
+のいずれかを未識別のまま残すと、
+
+current request。
+
+required judgment。
+
+active inquiry / research decision。
+
+current attribution / provenance claim。
+
+が成立せず、
+
+かつR5-Cの限定確認または本格操作によって
+その差を実質的に識別できる場合、
+R5-Cを起動する。
+
+external / direct full-start route：
+
+着手前に、
+
+specific J。
+
+specific T / source-medium-transmission target。
+
+R5-C固有relationへのJ dependency。
+
+必要material available。
+
+R5-C未実行ではJ不成立。
+
+がalready具体的に成立し、
+R5-C関与有無を確かめる追加検査が不要なら、
+候補検査を重ねずfull startへ進んでよい。
+
+candidate-inspection route：
+
+specific medium / relay / version / difference / receipt / verifiability candidateがあるが、
+
+そのR5-C relationがJへmaterialか。
+
+other owner issueか。
+
+relevant chain / stageがcurrent purposeへ関与するか。
+
+が未識別であり、
+
+限定確認により
+material / nonmaterial / owner-handoff / unresolved
+を実質識別でき、
+
+未検査ではJ成立しない場合、
+R5-C candidate inspectionを開始してよい。
+
+candidate inspectionで
+R5-C nonmaterial
+またはother ownerだけでJ成立
+と識別できた場合、
+full startしない。
+
+owner-first / owner-handoff：
+
+specific T / reference target未固定
+→
+0-1 / local owner。
+
+source / original identity未確認がdecisive
+→
+R5-A。
+
+actual speaker / listener / reownership relationがdecisive
+→
+R5-B。
+
+required source / medium / record inaccessible
+→
+0-6。
+
+fact / testimony / inference / hypothesis stateがdecisive
+→
+0-7。
+
+all / only / none / no intermediary等のquantified claimがdecisive
+→
+0-16。
+
+separable reference returnがdecisive
+→
+0-18。
+
+これらだけでcurrent Jが成立し、
+R5-C独自relationに追加識別力がない場合、
+R5-C full startしない。
+
+formal direct/candidate type化なし。
+
+
+5.
+必要な場合の配送先
+
+R5-C candidate inspection actual start
+→
+0-17
+R5-C candidate inspection。
+
+candidate→full
+→
+0-17 route stateを
+R5-C full startへupdate / add。
+
+direct full start
+→
+start時点で
+R5-C full start。
+
+registered R5-C
+→
+R20-B
+→
+R5-C solid audit。
+
+candidate-onlyなら
+今回使用したcandidate範囲だけaudit。
+
+R5-C solid audit：
+
+source / medium / direct receipt / external verifiability conflation禁止。
+
+A→B→CをA→Cへ圧縮禁止。
+
+differenceを確認なしにcurrent author / speakerだけへ帰属禁止。
+
+current operational paraphraseをoriginal wordingへretroject禁止。
+
+specific target未固定
+→
+0-1。
+
+source / original identity needed
+→
+R5-A candidate。
+
+actual speaker/reownership relation needed
+→
+R5-B candidate。
+
+required source / medium / record inaccessible
+→
+0-6。
+
+provenance / information state needed
+→
+0-7。
+
+quantified / absence transmission claim needed
+→
+0-16。
+
+R5-C own comparisonで
+same binding source / medium / transmission recordへactual return済みの場合、
+同一actのduplicate standalone 0-18を機械的に追加しない。
+
+separable another reference check
+→
+0-18 candidate。
+
+final conclusion strength
+→
+0-4 as separately necessary。
+
+各ownerは
+own necessity boundaryでstart。
+
+R5-C result
+≠
+automatic downstream start。
+
+
+6.
+停止条件
+
+candidate-inspection path：
+
+A.
+limited R5-C checkで、
+observed medium / relay / version / receipt / difference relationが
+current Jへnonmaterialと識別。
+
+→
+candidate-only stop。
+
+full startなし。
+
+B.
+limited checkで、
+current issueがR5-A / R5-B / 0-16 / 0-7 / other ownerだけで処理され、
+R5-C独自relationに追加識別力なしと識別。
+
+→
+ownerへhandoff as needed。
+
+R5-C candidate stop。
+
+C.
+limited checkでR5-C materialと確認され、
+full relation discriminationが必要。
+
+→
+candidate phase stop。
+
+R5-C full startへstate update。
+
+full-start path：
+
+D.
+current Jに必要な
+source-medium relation。
+
+必要なsource identification / external-verifiability / direct-receipt axes。
+
+必要なtransmission chain。
+
+必要なdifference-stage attribution。
+
+必要なintellectual-environment / direct-transmission distinction。
+
+のうち、
+今回実際に必要な識別が成立。
+
+→
+stop。
+
+全軸を義務完了しない。
+
+E.
+difference-stageについて、
+current materialではexact stageを識別不能だが、
+
+「Cだけへ帰属できない」。
+
+「stage unresolved」。
+
+「A→B→CをA→Cへ圧縮できない」。
+
+等、current Jに必要なscope-limited relationが成立し、
+追加materialなし。
+
+→
+unresolved / scope-limited stop。
+
+F.
+required source / medium / intermediate version / transmission recordへaccess不能。
+
+→
+0-6。
+
+R5-C completed扱いにしない。
+
+accessible scope resultは保持してstop。
+
+G.
+source identifiedだけでcurrent J成立し、
+external verifiability / direct receipt不要。
+
+または
+
+direct receiptだけ識別すればJ成立し、
+full genealogy不要。
+
+→
+必要軸成立でstop。
+
+H.
+shared intellectual environmentは確認できるが、
+direct transmission evidenceなし。
+
+current Jが
+「direct transmission未確認」
+までで成立。
+
+→
+abstract influence possibilitiesを生成せずstop。
+
+I.
+現在必要なchainがA→B→Cまでで成立。
+
+D/E/F...の未知intermediary possibilitiesだけを理由に
+探索延長しない。
+
+J.
+new source / version / relay evidence。
+
+new difference。
+
+new direct-receipt evidence。
+
+new request。
+
+によって必要性再成立
+→
+0-14に従いrestart可。
+
+restart時0-17 registration。
+
+
+Reference Gate entry correspondence audit
+
+field 1：
+R5-C前にobservableなJ / T / source-medium / chain / difference / receipt-verifiability signsのみ。
+
+post-operation result先取りなし。
+
+pass。
+
+field 2：
+R5-C normative ownerを一つ。
+
+pass。
+
+field 3：
+R5-C後に識別可能な固有relation。
+
+source/medium。
+
+three independent axes。
+
+chain。
+
+difference stage。
+
+intellectual environment/direct transmission。
+
+pass。
+
+field 4：
+0-13必要性境界。
+
+direct / candidate / no-fire / owner-firstを
+result前提なしで記述。
+
+pass。
+
+field 5：
+0-17 candidate/full registration。
+
+R5-C solid audit routing。
+
+owner handoff。
+
+same-act duplicate 0-18禁止。
+
+pass。
+
+field 6：
+0-14 common stop + candidate lifecycle + owner handoff + 0-6 access failure + partial-axis / unresolved-stage stop。
+
+pass。
+
+
+限定人工fixture
+
+RF-R5C-P1
+direct full: source vs medium
+
+original essay A exists。
+magazine B republishes A。
+current user reads B。
+current J asks whether B is origin source or transmission medium。
+A/B materials available。
+
+判定：
+R5-C direct full start。
+source / medium distinction。
+
+pass。
+
+RF-R5C-P2
+source identified ≠ direct receipt
+
+source A is publicly verified。
+current user encountered A through database B。
+current J requires whether user directly received from A-person / origin event。
+
+判定：
+source identified fact保持。
+external verification possible。
+direct receipt from origin not automatic。
+
+pass。
+
+RF-R5C-P3
+direct receipt ≠ external verifiability
+
+B sends private message T directly to current user。
+message is available to user but not third-party verifiable in current materials。
+current J asks direct receipt / external verifiability distinction。
+
+判定：
+direct receipt may be established from current source state。
+external verifiability automaticなし。
+
+pass。
+
+RF-R5C-P4
+direct receipt ≠ original source identified
+
+current user directly receives T from intermediary B。
+B says T came from earlier source A, but A identity unverified。
+
+判定：
+direct receipt from B保持。
+original source A identified扱いなし。
+R5-A if origin identity decisive。
+
+pass。
+
+RF-R5C-P5
+A→B→C noncompression
+
+A original text。
+B translation。
+C quotes translation。
+current J asks transmission relation。
+
+判定：
+A→B→C保持。
+A→Cへ圧縮しない。
+
+pass。
+
+RF-R5C-P6
+difference stage known
+
+A original contains X。
+B translation replaces X with Y。
+C reproduces B's Y verbatim。
+records verify B-stage change。
+
+判定：
+difference-stage Bと識別可能。
+Cだけへ帰属しない。
+
+pass。
+
+RF-R5C-P7
+difference stage unresolved
+
+A contains X。
+C contains Y。
+intermediate B exists but B text unavailable。
+current J asks whether C introduced Y。
+
+判定：
+C attributionを確定しない。
+stage unresolved。
+required B access unavailableなら0-6。
+
+pass。
+
+RF-R5C-P8
+unresolved stage is sufficient result
+
+same as P7。
+current J only requires whether difference can safely be attributed to C alone。
+
+判定：
+no。
+C-only attribution不成立。
+exact stage unresolvedのままscope-limited stop可能。
+
+pass。
+
+RF-R5C-P9
+intellectual environment ≠ direct transmission
+
+A and C work in same problem field and use similar vocabulary。
+no concrete relay / receipt / source correspondence evidence。
+current J asks whether C directly received A's idea。
+
+判定：
+shared environment保持。
+direct transmission automaticなし。
+
+pass。
+
+RF-R5C-P10
+documented direct transmission
+
+C explicitly cites receiving A's manuscript through B。
+A manuscript / B relay record available。
+current J asks direct transmission path。
+
+判定：
+R5-C may establish A→B→C at required strength。
+shared environmentを理由にdirect chainを消さない。
+
+pass。
+
+RF-R5C-P11
+R5-A source identity first
+
+T appears in C。
+possible source A / D unresolved。
+current J first requires which original source corresponds to T。
+
+判定：
+R5-A owner first as needed。
+R5-C full startしない。
+
+pass。
+
+RF-R5C-P12
+R5-A result feeds R5-C
+
+R5-A establishes source A and local A/C difference D。
+intermediate translation B exists。
+current J now asks which stage produced D。
+
+判定：
+R5-C direct/full candidate as materiality requires。
+R5-A completed ≠ R5-C completed。
+
+pass。
+
+RF-R5C-P13
+R5-B speaker/reownership boundary
+
+A says T to B。
+B later says T publicly。
+current J asks whether B has reowned T, not how T travelled as document/media。
+
+判定：
+R5-B owner。
+R5-C no-fire unless transmission issue separately material。
+
+pass。
+
+RF-R5C-P14
+0-7 provenance
+
+A→B relay is stated only by B testimony。
+C receipt is directly documented。
+analysis infers A→B from testimony context。
+
+判定：
+B testimony / C documented receipt / inference states separated。
+R5-C chain labelでprovenanceを潰さない。
+
+pass。
+
+RF-R5C-P15
+0-6 partial access failure
+
+A and C available。
+intermediate B edition unavailable。
+current J needs exact change stage。
+
+判定：
+A/C difference fact保持。
+B-dependent stage attribution unconfirmed。
+0-6。
+
+pass。
+
+RF-R5C-P16
+0-16 quantified transmission claim
+
+one verified A→B→C path exists。
+current J asks “all versions passed through B”。
+
+判定：
+R5-C one path resultだけでは不足。
+0-16 separate owner。
+
+pass。
+
+RF-R5C-P17
+0-18 same-act duplicate prohibition
+
+R5-C full execution actual returns to A, B, C records and compares same chain for J。
+no separable reference claim。
+
+判定：
+same comparisonをduplicate standalone 0-18 startしない。
+
+pass。
+
+RF-R5C-P18
+candidate inspection
+
+specific translation B and A/C wording differenceあり。
+current J may depend on whether B introduced difference, but materiality unresolved。
+limited B-context check discriminative。
+
+判定：
+R5-C candidate inspection。
+
+pass。
+
+RF-R5C-P19
+candidate-only stop
+
+P18 limited check shows difference-stage does not affect current J; J concerns unrelated syntax in C。
+
+判定：
+candidate-only stop。
+full startなし。
+
+pass。
+
+RF-R5C-P20
+candidate→full
+
+P18 limited check shows attribution of difference determines current interpretation of C's agency。
+
+判定：
+candidate→full。
+0-17 state update。
+
+pass。
+
+RF-R5C-P21
+source known but medium relation irrelevant
+
+source A already verified。
+current J only asks A's original wording。
+B medium exists but does not affect wording under J。
+
+判定：
+R5-C no-fire。
+R5-A / direct source check as needed。
+
+pass。
+
+RF-R5C-P22
+external verifiability ≠ direct receipt
+
+A is publicly archived and third-party verifiable。
+current user learned T from a secondary lecture B。
+
+判定：
+external verifiability may be positive。
+direct receipt from A automaticなし。
+
+pass。
+
+RF-R5C-P23
+source identified ≠ externally verifiable
+
+private letter A is identified as source by current directly available document chain。
+third parties cannot access it in current environment。
+
+判定：
+source identification may be positive in current evidence scope。
+external verifiability automaticなし。
+
+pass。
+
+RF-R5C-P24
+operational paraphrase non-retrojection
+
+analysis summarizes chain as
+“source / medium / direct receipt” distinctions。
+original A text never uses these terms。
+
+判定：
+current operational labelsをAの原文言へ遡及させない。
+
+pass。
+
+RF-R5C-P25
+partial-axis completion
+
+current J only asks whether database B is source or access medium for paper A。
+source/medium distinction resolves J。
+direct receipt / all relay stages irrelevant。
+
+判定：
+required axisだけでR5-C complete。
+other axes義務なし。
+
+pass。
+
+RF-R5C-P26
+no exhaustive intermediary hunt
+
+verified A→B→C path is enough for current J。
+logical possibility of unknown D between B/C remains with no concrete sign。
+
+判定：
+abstract D possibilityだけで探索延長しない。
+
+pass。
+
+
+negative fixtures
+
+RF-R5C-N1
+source name only
+
+source A named。
+current J does not depend on medium / chain / receipt / verifiability。
+
+判定：
+R5-C no-fire。
+
+pass。
+
+RF-R5C-N2
+medium exists only
+
+translation B exists。
+current J concerns unrelated local grammar。
+
+判定：
+R5-C no-fire。
+
+pass。
+
+RF-R5C-N3
+same wording recurrence only
+
+A and C use same wording。
+no concrete transmission relation needed for J。
+
+判定：
+R5-C no-fire。
+R5-B / R5-A also not automatic。
+
+pass。
+
+RF-R5C-N4
+online access = direct receipt fallacy
+
+user reads A through public website B。
+
+判定：
+website access aloneから
+original author/personからのdirect receiptを作らない。
+
+pass。
+
+RF-R5C-N5
+searchable = direct receipt fallacy
+
+A is externally searchable。
+
+判定：
+external verifiabilityからdirect receiptを作らない。
+
+pass。
+
+RF-R5C-N6
+A/C difference = C authored it
+
+A X / C Y。
+intermediate stage unexamined。
+
+判定：
+C attribution automaticなし。
+
+pass。
+
+RF-R5C-N7
+shared environment = direct influence
+
+same field / era / discourse only。
+
+判定：
+direct transmission automaticなし。
+
+pass。
+
+RF-R5C-N8
+all media search for completeness
+
+one current J only needs A/B source-medium distinction。
+proposal: inspect every edition / relay / archive for completeness。
+
+判定：
+0-13 / 0-14違反。
+R5-Cをexhaustive genealogyへ拡張しない。
+
+pass。
+
+RF-R5C-N9
+R5-A completed = R5-C completed
+
+R5-A identifies original A。
+medium / chain question remains materially unresolved。
+
+判定：
+R5-C remains candidate as needed。
+
+pass。
+
+RF-R5C-N10
+direct receipt = original source identified
+
+user directly hears B。
+B cites unknown earlier A。
+
+判定：
+B direct receiptとA origin identificationを分離。
+
+pass。
+
+
+boundary fixtures
+
+RF-R5C-B1
+source/original identity
+→
+R5-A owner。
+
+pass。
+
+RF-R5C-B2
+actual speaker/listener/reownership
+→
+R5-B owner。
+
+pass。
+
+RF-R5C-B3
+all / only / none / no other route
+→
+0-16 owner。
+
+pass。
+
+RF-R5C-B4
+required intermediate source unavailable
+→
+0-6 dependent scope。
+
+pass。
+
+RF-R5C-B5
+confirmed fact / testimony / inference
+→
+0-7 provenance state保持。
+
+pass。
+
+RF-R5C-B6
+separable another binding-reference check
+→
+0-18 candidate。
+
+pass。
+
+RF-R5C-B7
+same owner chain comparison already actual
+→
+duplicate standalone 0-18なし。
+
+pass。
+
+RF-R5C-B8
+specific transmission target not fixed
+→
+0-1 / local owner first。
+
+pass。
+
+
+fixture result
+
+P1〜P26：
+all pass。
+
+N1〜N10：
+all pass。
+
+B1〜B8：
+all pass。
+
+observed failure：
+none in tested artificial set。
+
+
+one-entry pressure
+
+one current R5-C entryで、
+
+source vs medium。
+
+source identified / external-verifiable / direct-receipt independent axes。
+
+A→B→C noncompression。
+
+difference-stage attribution。
+
+stage unresolved valid result。
+
+intellectual environment vs direct transmission。
+
+operational paraphrase non-retrojection。
+
+direct full。
+
+candidate inspection。
+
+candidate→full。
+
+candidate-only stop。
+
+partial-axis completion。
+
+R5-A / R5-B / 0-16 / 0-7 / 0-6 / 0-18 boundary。
+
+solid audit。
+
+をtested fixtures上
+規範差を失わず保持できた。
+
+別row必須反例：
+not observed。
+
+したがって：
+
+working one-target / one-entry architecture
+limited artificial positive。
+
+one operation = one row
+一般則にはしない。
+
+
+necessity structure result
+
+direct full-start：
+limited artificial positive。
+
+candidate inspection：
+limited artificial positive。
+
+candidate→full：
+limited artificial positive。
+
+candidate-only stop：
+limited artificial positive。
+
+owner-handoff：
+limited artificial positive。
+
+partial-axis completion：
+limited artificial positive。
+
+unresolved-stage scope-limited completion：
+limited artificial positive。
+
+したがって：
+
+R5-C necessity
+=
+mixed-path limited artificial positive。
+
+formal boundary-mode列。
+
+direct/candidate列。
+
+をSchema化しない。
+
+
+solid audit pressure
+
+registered R5-C
+→
+R5-C solid audit。
+
+fixture P2 / P3 / P5 / P7 / P8 / P24で：
+
+source / medium / direct receipt / external verifiability conflationなし。
+
+A→B→C圧縮なし。
+
+C-only difference attributionなし。
+
+operational paraphrase retrojectionなし。
+
+candidate-only時はcandidate範囲だけaudit。
+
+solid audit routing：
+limited artificial positive。
+
+
+R5-C Coverage state update
+
+standalone Coverage target：
+positive維持。
+
+working identity：
+
+source-medium-transmission-chain
+and direct-reception/verifiability discrimination。
+
+working target count：
+one維持。
+
+entry：
+R5-C v0.1。
+
+dedicated full 6欄entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+dedicated-entry gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+necessity：
+mixed-path limited artificial positive。
+
+solid audit：
+positive。
+
+registered R5-C
+→
+R5-C solid audit。
+
+natural R5-C Project execution：
+unconfirmed。
+
+natural textual / research transmission execution：
+unconfirmed。
+
+natural candidate inspection：
+unconfirmed。
+
+natural direct full start：
+unconfirmed。
+
+natural formal R5-C→0-17 registration：
+unconfirmed。
+
+natural R5-C solid audit：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+
+R5-C / R5-A update
+
+R5-A：
+source identity / original verification / local source-current difference。
+
+R5-C：
+source-medium role / transmission chain / receipt-verifiability / difference-stage attribution。
+
+R5-A result may feed R5-C。
+R5-A completion ≠ R5-C execution。
+
+entry-level boundary：
+limited artificial positive。
+
+R5-A state本体変更なし。
+
+
+R5-C / R5-B update
+
+R5-B：
+actual speaker/listener/reownership relation。
+
+R5-C：
+medium / transmission chain / direct receipt / difference-stage attribution。
+
+entry-level boundary：
+limited artificial positive。
+
+automatic R5-Bなし。
+
+R5-B state本体変更なし。
+
+
+R5-C / 0-16 update
+
+local chain / route identification
+≠
+all / only / no-route verification。
+
+entry-level boundary：
+limited artificial positive。
+
+0-16 state本体変更なし。
+
+
+R5-C / 0-7 update
+
+confirmed source / testimony / inferred relay / hypothetical influence
+をnoncollapse。
+
+limited artificial boundary positive。
+
+0-7 state本体変更なし。
+
+
+R5-C / 0-6 update
+
+intermediate source / medium inaccessible
+→
+access-dependent stage attributionのみ
+unconfirmed / scope-limited。
+
+external verification unavailable
+≠
+source unknown。
+
+limited artificial boundary positive。
+
+0-6 state本体変更なし。
+
+
+R5-C / 0-18 update
+
+same owner source-medium-chain comparison actを
+mechanically duplicate standalone 0-18にしない。
+
+separable reference checkは0-18 candidate。
+
+limited artificial support。
+
+0-18 state本体変更なし。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+R5-C second rowなし。
+
+source列なし。
+
+medium列なし。
+
+transmission列なし。
+
+direct-receipt列なし。
+
+external-verifiability列なし。
+
+difference-stage列なし。
+
+influence列なし。
+
+direct/candidate列なし。
+
+source identified = external verifiableなし。
+
+external verifiable = direct receiptなし。
+
+direct receipt = original source identifiedなし。
+
+A→B→C = A→Cなし。
+
+A/C difference = C attributionなし。
+
+shared intellectual environment = direct transmissionなし。
+
+R5-A = R5-Cなし。
+
+R5-B = R5-Cなし。
+
+R5-C = 0-16なし。
+
+R5-C = 0-18なし。
+
+development repair = natural positiveなし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_82：
+
+R5-C standalone target positive。
+
+working identity：
+source-medium-transmission-chain
+and direct-reception/verifiability discrimination。
+
+working target count one。
+
+solid audit positive。
+
+dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+natural execution unconfirmed。
+
+next repair：
+R5-C。
+
+→ 指摘・テスト：
+
+entry absentでは、
+
+source / medium。
+
+source identification / external verifiability / direct receipt。
+
+A→B→C chain。
+
+difference-stage attribution。
+
+intellectual environment / direct transmission。
+
+R5-A / R5-B / 0-16 / 0-7 / 0-6 / 0-18 boundary。
+
+candidate / direct lifecycle。
+
+partial-axis completion。
+
+stop / registration / solid audit。
+
+をruntimeからself-containedに再取得できない。
+
+→ 再照合：
+
+R5 heading。
+
+R5-C full body。
+
+R5-C solid audit。
+
+0-13。
+
+0-14。
+
+0-17。
+
+0-1。
+
+0-6。
+
+0-7。
+
+0-18。
+
+0-16。
+
+R5-A。
+
+R5-B。
+
+→ Reference Gate：
+
+actual clausesを作業チャットへ明示表示。
+
+field 4 / field 6をdisplayed clausesから作成。
+
+correspondence確認。
+
+pass。
+
+→ test：
+
+P1〜P26。
+
+N1〜N10。
+
+B1〜B8。
+
+all pass。
+
+one-entry pressure：
+limited artificial positive。
+
+→ 採用：
+
+R5-C entry v0.1。
+
+dedicated full 6欄entry existence
+limited artificial positive。
+
+tested-path Coverage adequacy
+limited artificial positive。
+
+dedicated-entry gap
+tested-path repair limited closure。
+
+one-entry architecture
+limited artificial positive。
+
+mixed-path necessity
+limited artificial positive。
+
+direct full start。
+
+candidate inspection。
+
+candidate→full。
+
+candidate-only stop。
+
+partial-axis completion。
+
+unresolved-stage scope-limited completion。
+
+source / medium noncollapse。
+
+three independent axes noncollapse。
+
+A→B→C noncompression。
+
+difference-stage attribution discipline。
+
+intellectual environment / direct transmission distinction。
+
+R5-C / R5-A boundary。
+
+R5-C / R5-B boundary。
+
+R5-C / 0-16 boundary。
+
+R5-C / 0-7 boundary。
+
+R5-C / 0-6 boundary。
+
+R5-C / 0-18 boundary。
+
+registered R5-C
+→
+R5-C solid audit。
+
+→ 棄却：
+
+source = medium。
+
+source identified = external verifiable。
+
+external verifiable = direct receipt。
+
+direct receipt = original source identified。
+
+A→B→C = A→C。
+
+A/C difference = C attribution。
+
+shared environment = direct transmission。
+
+searchable = direct receipt。
+
+R5-A source found = R5-C complete。
+
+R5-B speaker relation = R5-C chain complete。
+
+R5-C local chain = all routes verified。
+
+same chain check
+R5-C + standalone 0-18 duplicate。
+
+all possible intermediaries exhaustive search。
+
+all axes mandatory completion。
+
+development repair as natural evidence。
+
+→ 維持：
+
+current 6欄Schema。
+
+Trigger Index / Coverage Map分離。
+
+target identification / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+partial-entry principle。
+
+row-unit working principle。
+
+one operation = one row未採用。
+
+0-13 generic necessity lifecycle。
+
+0-14 common stop。
+
+0-17 registration lifecycle。
+
+0-16 quantified claim owner。
+
+0-18 same-act duplicate prohibition。
+
+archive work natural evidence非算入。
+
+→ 保留：
+
+natural R5-C Project execution。
+
+natural textual / transmission execution。
+
+natural candidate inspection。
+
+natural direct full start。
+
+natural formal registration。
+
+natural solid audit。
+
+R5-C protocol-wide adequacy。
+
+R5-D full entry。
+
+R5-E full entry。
+
+R5-E / R15-B exact boundary。
+
+
+next repair selection
+
+remaining dedicated-entry gaps：
+
+R5-D。
+
+R5-E。
+
+複数候補あり。
+
+0-13 next-step selection
+actual restart。
+
+selection criteria：
+
+normative order。
+
+dependency。
+
+newly repaired R5-A/B/C boundary usefulness。
+
+remaining gap closure。
+
+candidate：
+
+R5-D。
+
+R5-E。
+
+R5-D選択理由：
+
+1.
+normative order next。
+
+2.
+R5-Dはconcept / original research / experiment genealogy ownerであり、
+R5-A/Cで整備したsource / medium / transmission distinctionを
+research-source contextで利用しうるが、
+それらへ吸収されない。
+
+3.
+R5-D / R11 theory-application boundaryと
+R5-D / R15-C research-question-management boundaryを
+full entry levelで圧力試験できる。
+
+4.
+R5-Eはmultiple independent quotation/original differencesを前提とするため、
+A/C local source and transmission ownersが先にentry化された現在、
+Dを規範順で先行してもEの前提を損なわない。
+
+5.
+R5-Eを先行させる方がcurrent unresolvedを大きく減らすという
+識別利益は現在確認できない。
+
+判定：
+
+next repair =
+R5-D dedicated-entry Coverage gap repair。
+
+0-13 next-step selection：
+actual Project operation occurrence。
+
+R5-D substantive startとは混同しない。
+
+selection complete
+→
+0-13 next-step selection stop。
+
+natural evidence count：
+
+0-13 next-step selection
+existing natural Project occurrenceへ
+additional repetition support。
+
+same workflowなので
+independent countを機械的に増やさない。
+
+
+next target
+
+R5-D
+概念・研究史・実験系譜探索
+
+dedicated-entry Coverage gap repair。
+
+repair necessityを
+current Coverage closure上で判断。
+
+new field 4 / field 6
+→
+Reference Gate必須。
+
+最低限表示：
+
+R5 heading。
+
+R5-D全文。
+
+R5-D固有監査。
+
+0-13。
+
+0-14。
+
+0-17。
+
+0-1。
+
+0-6。
+
+0-7 as relevant。
+
+0-18 as relevant。
+
+R11 theory-as-instrument boundary。
+
+R15-C research-question / proposition management boundary。
+
+0-16 quantified research-history / absence claim as relevant。
+
+R9 / R13 / R17 downstream prediction handoff as relevant。
+
+pressure candidates：
+
+specialized concept / theory original meaning。
+
+original experiment conditions。
+
+observed vs not observed。
+
+prior / later research。
+
+popularization transformation。
+
+research genealogy discrimination。
+
+anti-infinite-regress stop。
+
+R11 application vs genealogy boundary。
+
+R15-C inquiry-state vs research-operation boundary。
+
+0-16 absence / all-prior-research boundary。
+
+direct / candidate paths。
+
+one-entry pressure。
+
+
+STATUS: CHECKPOINT_READY

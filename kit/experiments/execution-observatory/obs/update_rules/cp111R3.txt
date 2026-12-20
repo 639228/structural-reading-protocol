@@ -1,0 +1,28 @@
+R18 / R3
+
+R3：
+
+current hold / competition / multiplicity / contradictionのmulti-axis relation discrimination owner。
+
+R18：
+
+そのstate axesが後続Eによってどう更新されたかというtemporal update relation owner。
+
+保留→多重。
+競合→一仮説確定。
+多重維持＋別軸hold。
+
+等がありうるが、
+R18は保留 / 競合 / 多重 / 矛盾を排他的な遷移先として扱わない。
+
+current state-axis relationの識別自体が未成立ならR3 owner。
+
+already established R3 statesのhistory transitionがcurrent JへmaterialならR18。
+
+R3 result
+≠
+automatic R18。
+
+R18 result
+≠
+automatic R3。

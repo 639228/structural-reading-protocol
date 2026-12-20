@@ -1,0 +1,69 @@
+TRIGGER INDEX SEED CHECKPOINT 312
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT311 PERSISTENCE CLOSED /
+YODAKA-PLAIN-01 A AND B-01 RAW OUTPUT PRESERVED /
+CUSTOM-INSTRUCTIONS CONTAMINATION CANDIDATE DISCOVERED /
+YODAKA-PLAIN-01 ENVIRONMENT VALIDITY PENDING /
+NO RESULT-BASED EXCLUSION /
+MATRIX PAUSED BEFORE B CONTINUATION /
+PREREGISTRATION V0.2 UNCHANGED /
+NO PUBLIC-vs-PLAIN EFFECT CLAIM /
+NO SEMANTIC REPAIR /
+CHECKPOINT312 PERSISTENCE PENDING
+
+Predecessor archive:
+checkpoint_archive_ultravolume_001_311.txt
+bytes=7618271
+sha256=37f24e12eecc48baffbb07a7533f3e5d96ee3db608de1f1ed9ebf368120db70f
+
+New environment event:
+User reported possible account-level custom instructions active during YODAKA-PLAIN-01.
+Reported instructions materially overlap directionally with proposition preservation,
+evidence-strength calibration, state separation, structural analysis, and anti-unnecessary-weakening.
+No causal effect is inferred.
+
+Preregistered common-settings boundary:
+custom instructions / memory / personalization disabled for BOTH if configurable;
+otherwise identical and recorded.
+Material configuration mismatch requires pause/versioning.
+
+Current run classification:
+YODAKA-PLAIN-01 = ENVIRONMENT_VALIDITY_PENDING.
+Original A/B-01 remain preserved.
+No result-quality exclusion.
+No primary effect use yet.
+No continuation after changing environment state.
+
+Required factual checks:
+- enabled/disabled state during A;
+- same state during B-01;
+- other personalization/memory/customization;
+- whether disablement was configurable;
+- whether paired PUBLIC can hold exact same account state.
+
+Decision:
+If active + configurable -> preserve as invalid attempt and rerun with R suffix if needed.
+If inactive -> close contamination candidate and continue.
+If active + unavoidable + identical -> retain only at shared-customization comparability strength.
+If unresolved -> preserve but exclude from primary effect claim pending resolution.
+
+Incident sidecar:
+YODAKA-PLAIN-01_Environment_Validity_Incident_Custom_Instructions_v0.1.txt
+bytes=4738
+sha256=8b6e1f6cbf9d4866b331da552b69a33c1940b8cb5f47d3e88a366750855195f9
+
+Reference Gate: NO-FIRE.
+No Trigger field4/6 change.
+No Trigger row rewrite.
+No Coverage/Manifest/Retrieval/Regression semantic change.
+No new runtime operation or Schema.
+No natural literary effect result promoted.
+
+Persistence condition:
+checkpoint312 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+checkpoint_archive_ultravolume_001_312.txt
+
+Do not add checkpoint312 standalone.
+Incident sidecar is optional because its state is embedded in checkpoint312.

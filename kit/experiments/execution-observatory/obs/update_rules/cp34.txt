@@ -1,0 +1,21 @@
+Reference Gate status
+
+checkpoint_32で変更されたのは
+R18 identification targetのみ。
+
+R18 necessity boundary。
+R18 routing。
+R18 stop。
+は変更されていない。
+
+checkpoint_33でも
+R18 necessity boundary。
+R18 stop。
+0-17 boundary。
+0-13 boundary。
+は変更されていない。
+
+今回checkpoint_34でも
+新しい必要性境界・停止条件を作成・変更しない。
+
+したがって新規Reference Gateは起動しない。

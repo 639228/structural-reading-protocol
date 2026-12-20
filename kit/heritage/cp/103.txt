@@ -1,0 +1,865 @@
+Trigger_Index_seed_checkpoint_103
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+checkpoint_archive_077_093.txt
+
+standalone logical checkpoints：
+Trigger_Index_seed_checkpoint_94.txt
+Trigger_Index_seed_checkpoint_95.txt
+Trigger_Index_seed_checkpoint_96.txt
+Trigger_Index_seed_checkpoint_97.txt
+Trigger_Index_seed_checkpoint_98.txt
+Trigger_Index_seed_checkpoint_99.txt
+Trigger_Index_seed_checkpoint_100.txt
+Trigger_Index_seed_checkpoint_101.txt
+Trigger_Index_seed_checkpoint_102.txt
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_102.txt
+
+第五archiveはphysical container integrationのみ。
+checkpoint_77〜93のlogical checkpoint identity / historical stateはarchive内で維持。
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+基準状態
+
+checkpoint_01〜102の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1. 観察可能な発火徴候。
+2. 候補操作。
+3. 識別対象。
+4. 未検査でも現在必要な判断が成立する条件。
+5. 必要な場合の配送先。
+6. 停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+Coverage target working principleは「v8.3.18上で独立実行到達を保存されるもの」。
+target identificationとcoverage adequacyを分離。
+entry exists ≠ Coverage adequate。
+row-unit working principleは「規範的境界を保存した最小実行entry」。
+one operation = one row一般則にはしない。
+
+checkpoint_102時点
+
+R14 限定的代替可能性・除去・復元：
+standalone Coverage target = positive。
+working identity = first-layer counterfactual structural-position / relation-dependence discrimination action。
+working target count = one。
+same target routes/supports = general substitution/removal/restoration、meaning-context-path detachment、inspection-compression manipulation support。
+R14 solid audit = positive。
+current dedicated full 6欄entry = absent。
+entry existence = negative。
+Coverage gap = positive。
+natural R14 execution = unconfirmed。
+R14 protocol-wide adequacy = unconfirmed。
+
+checkpoint_102次工程：
+R14 dedicated-entry Coverage gap repair。
+candidate next stepはこのrepair一件。
+複数next-step candidatesからの0-13次手選択はno-fire。
+
+今回の対象
+
+1. repair necessity直接判定。
+2. Reference Gate。
+3. R14 full 6欄entry v0.1。
+4. counterfactual possibility vs actual necessity。
+5. first-layer structural-position / relation-dependence。
+6. substitution / removal / restoration / detachment。
+7. what fixed / what changed。
+8. confound visibility without automatic invalidation。
+9. counterfactual-created path nonretrojection。
+10. direct full-start。
+11. candidate-inspection。
+12. candidate→full。
+13. candidate-only / unresolved stop。
+14. partial-route completion。
+15. 0-5 competitive condition-change boundary。
+16. E6 evaluation-layer boundary。
+17. E4 value/compression boundary。
+18. 0-10 inspection-compression relation。
+19. R10/R13/R8/R9/R3/R1/R17 boundary。
+20. 0-7/0-4/0-6/0-16/0-11 support boundary。
+21. 0-17 registration。
+22. R20-B / R14 solid audit routing。
+23. 限定人工fixture 80件。
+24. Coverage state更新。
+25. R0 distributed adequacy update。
+26. next top-down target state。
+
+新Schema・自動規則として前提化しないもの
+
+counterfactual列。changed-variable列。fixed-variable列。confound列。structural-position列。meaning-detachment列。value-layer列。route-mode列。direct/candidate列。owner列。
+
+general removal separate mandatory row。meaning-path detachment separate mandatory row。inspection compression separate mandatory row。
+
+X important-looking → automatic R14。
+any alternative imaginable → automatic R14。
+removable → structurally unnecessary。
+condition change → actual fact。
+counterfactual-created path → actual text path。
+confound exists → test invalid。
+R10/R13/R8/R9/R3 result → automatic R14。
+0-5 condition change → automatic R14 completion。
+R14 result → automatic E6/E4 value judgment。
+compression → automatic R14。
+local R14 → quantified whole-work claim。
+formal I/II classification。
+automatic natural positive。
+
+今回の証拠由来
+
+v8.3.18本文。
+checkpoint_archive_001_024。
+checkpoint_archive_025_043。
+checkpoint_archive_044_060。
+checkpoint_archive_061_076。
+checkpoint_archive_077_093。
+checkpoint_94〜102。
+限定人工fixture。
+
+特にcheckpoint_45/46の0-5/R14/E6 owner separation、checkpoint_55の0-10/R14/E4 distributed owner、checkpoint_89/91/93/101のR14 boundary fixture supportを維持する。
+これらはR14 natural execution証拠ではない。
+今回のdevelopment repair自体もnatural evidenceへ数えない。
+
+substantive repair necessity judgment
+
+current unresolved：R14 standalone target positive、working target count one、explicit solid audit positive、current dedicated full 6欄entry absent、Coverage gap positive。
+
+entry absentのままでは、論理的に代替可能というだけで反事実を起動する、反事実世界の可読性からXの不要性を断定する、交絡を無視してpure effectを捏造する、counterfactual-created pathをactual textへ戻す、0-5/E6/R10/R13等のownerを混同する、R14結果から価値判断へ跳ぶ、local manipulationから全称化する、等のoverdispatch / provenance loss / layer conflation / overclaim riskが残る。
+
+current Coverage closureには、observable runtime stateからR14 own necessity・candidate/full lifecycle・owner boundaries・audit・stopをself-containedに再取得できるdedicated entryが必要。
+
+candidate next stepはcheckpoint_102でこのrepair一件へ確定済み。追加0-13次手選択はno-fire。
+
+判定：R14 Coverage gap repair necessary。
+
+Reference Gate
+
+新field 4 necessity boundary、新field 6 stopを作るため起動。
+
+対応条文：R14、0-13、0-14、0-17、R20-B。boundaryとして0-5、E6、0-10、R10、R13、R8、R9、R3、R1、R17、0-7、0-4、0-6、0-16、0-11。
+
+作業チャットへ明示表示したR14 relevant clauses：
+「第一層でも、これでなくても成立したか、を問うことがある。」
+「目的は価値判定ではなく構造位置の確認である。」
+「語・人物・題名・引用・身体動作・図像・欠落・話者・関係・媒体その他を変更した時、本文内のどの関係が変わるかを見る。」
+「何を固定し、何を変更したかを明確にする。」
+「交絡条件がある場合は明示する。」
+「Xを特定の関係・話者・場面から切り離した時にどの意味作用が消えるか」を見ることもできる。
+「本文に存在しない経路を反事実の中で作り、その結果を本文事実へ戻さない。」
+固有監査：fixed/changed clarity、confound、counterfactual ≠ text fact、alternative possibility ≠ direct value judgment。
+
+作業チャットへ明示表示した0-13 relevant clauses：
+「検査可能であること」と「現在その検査を実行する必要があること」を混同しない。
+候補を未検査のまま残すと現在の依頼完遂または必要判断の識別が成立せず、かつ限定的検査で差を実質的に識別できる場合、検査目的の起動は必要。
+未検査でも現在の依頼完遂・必要判断強度/種別に実質的影響がない場合、候補保持でよい。
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+candidate inspection開始時は0-17へ登録し、materialならfull、nonmaterialならstop、識別不能ならunconfirmed/unprocessed stop可。
+
+作業チャットへ明示表示した0-14 relevant clauses：
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+必要識別成立、実質的関与なし、現有資料で識別不能かつ追加材料なし、参照不能で停止。後続本文・新資料・新しい独立徴候・依頼変更等で必要ならrestart可。
+
+作業チャットへ明示表示した0-17 / R20-B relevant clauses：
+監査対象操作を実際に起動する場合「その起動と同時に、現在の監査ルートへ当該操作を登録する。」
+candidate inspectionはcandidate registration、fullへ進めばfull state update/add。
+R20-Bはregistered operationを対応監査先へ配送。明示固有監査ありなら固有監査。candidate-onlyなら使用範囲だけaudit。R14にはexplicit solid auditあり。
+
+Reference Gate対応確認：以下のR14 entry v0.1 field 4 / field 6は上記表示条文から作成する。R14固有手順をTrigger Indexへ全文複製しない。
+
+Reference Gate central interpretation
+
+I. counterfactual possibility ≠ R14 result / necessity。
+field1へ「Xは不可欠」「Xは不要」「Xを変えるとYが消える」をexecution後resultとして先取りしない。observable sideではspecific J / actual baseline / specific X / concrete relation or effect candidate Y / bounded manipulation possibilityを使う。
+
+II. direct full start。
+着手前にJ、actual scope T、X、intended changed variable、保持するbaseline、current JがR14 own structural-position/relation-dependence distinctionへmaterialに依存すること、必要material availability、prerequisite ambiguity nonblocking、R14未実行ではJが成立しないことが具体化していればcandidate phaseを機械的に挟まずfull start可。
+
+III. candidate inspection。
+J/T/Xとconcrete relation candidate Yはあるが、R14 materiality、manipulationの識別力、0-5/E6/R10等ownerのいずれかが未識別で、その未識別がJをblockし、limited manipulationでmaterial/nonmaterial/other-owner/unresolvedを判別できる場合にcandidate inspection。
+
+IV. confound。
+交絡があることだけで検査を無効化しない。known confoundは起動前から明示可能。execution中に露出したconfoundはfield3結果へ追加し、pure effectを捏造せずcurrent Jに足りる射程へ限定する。
+
+V. completion。
+current Jが必要とする粒度で、fixed/changed relation、counterfactual result、actual textとの非同一、relevant confoundを保持しながらstructural-position/relation-dependenceを識別できれば停止可能。すべての代替候補を走査する必要はない。
+
+R14 entry v0.1
+
+1. 観察可能な発火徴候
+
+Common：
+- specific current judgment / request Jがある。
+- actual text / passage / scene / structure scope Tが再同定できる。
+- specific element / relation / omission / wording / speaker / medium等Xが再同定できる。
+- actual baseline Bを保持でき、XまたはXとの関係を限定的に変更する候補Mを具体化できる。
+- current Jが「XまたはXとの関係を変えた時、本文内のどのrelation / information distribution / future option / tension / meaning effect / other structural effectが変わるか」というfirst-layer structural-position / relation-dependence distinctionに依存する可能性がconcreteにある。
+
+Observable signsの例：
+A. 依頼または現在推論が「Xを除く／戻す／置換する／切り離すとYがどう変わるか」を具体的に問う。
+B. actual textでXとYの共存は観察済みだが、XがYへ関与するかをactual evidenceだけでは識別できず、bounded removal/restoration/substitutionが識別力を持ちうる。
+C. 0-10型のinspection compressionで、削除・短縮・平易化・置換によって何が失われるかがcurrent Jにmaterial。
+D. actual meaning pathは既識別だが、Xをspecific relation/speaker/sceneからdetachした時にどのmeaning effectが消えるかがcurrent Jにmaterial。
+E. upstream operationのactual resultは確立済みで、そのresultのstructural dependenceだけが別途current Jへ必要。
+
+field1で先取りしない：
+- Xはessential / nonessential。
+- X removalでYが必ず消える。
+- Xは価値が高い／低い。
+- counterfactual path C*はactual text path。
+- confound Zの存在／不存在の最終判定。
+
+非発火の代表：mere importance impression、any alternative imaginable、reader curiosity、actual unresolvedness alone、unchosen future alone、predictable future alone、multiple reading alone、evaluation-layer importance task alone、H1/H2 discriminationだけがpurpose、current Jがmanipulation resultに依存しない状態。
+
+2. 候補操作
+
+R14 限定的代替可能性・除去・復元。
+
+working identity：first-layer counterfactual structural-position / relation-dependence discrimination action。
+
+第一層で要素Xを限定的に代替・除去・復元・切離しし、what fixed / what changedとrelevant confoundを保持したまま、actual text内のどのrelation / meaning effect等がその条件差に依存するかを識別する。counterfactual settingをactual text factやvalue judgmentへ戻さない。
+
+3. 識別対象
+
+current Jに必要な範囲で：
+- manipulation前actual baseline B。
+- intended changed variable X / relation change Mと、比較上固定した条件C。
+- bounded counterfactual B*で変化した／維持されたspecific relation or effect Y。
+- X単独のpure effectと言えるか、confound Zを含む変更束Mの効果としてのみ言えるか。
+- Xのstructural position / relation-dependence / function sensitivity。
+- meaning-context detachmentの場合、どのactual meaning effectがCからの切離しで消える／維持されるか。
+- counterfactual-created path / setting / relationとactual text factのprovenance separation。
+- structural resultだけではvalue judgmentは未成立であること。
+
+必要なら、R14 own resultではなく別ownerへ属する未識別点も同定する：competitive H1/H2 → 0-5、evaluation importance → E6、actual meaning path → R10、actual requirement → R13、actual debt → R8、actual predictability → R9、state-axis relation → R3、local prerequisite → R1。
+
+4. 未検査でも現在必要な判断が成立する条件
+
+No inspection / no start：
+A. counterfactual manipulationを未実行でもcurrent Jの依頼完遂・判断強度・判断種別が成立する。
+B. Xの代替・除去・復元が論理的に可能というだけで、current Jへのmaterial dependencyがない。
+C. actual text evidenceだけでJが十分成立し、manipulation追加に実質的識別力がない。
+D. taskのownerが0-5 competitive discrimination / E6 evaluation / R10 actual path / R13 actual requirement / R8 actual debt / R9 predictability / R3 state relation等であり、R14 own structural-position distinctionが独立に不要。
+E. intended X / baseline / comparison targetが具体化できず、limited manipulationでJを識別する見込みがない。
+F. same J / same X / same scopeについて必要R14識別が既完了し、新material・新requestなし。
+
+Candidate inspection required：
+1. specific J / T / X / concrete comparison target Yがある。
+2. bounded manipulation Mを少なくとも一つ具体化できる。
+3. R14 own materiality、Mの識別力、またはother-ownerとの境界が未識別。
+4. その未識別を残すとcurrent Jが成立しない。
+5. limited R14 manipulationでmaterial / nonmaterial / other-owner / unresolvedを実質的に判別できる。
+→ candidate inspection actual start時に0-17へR14 candidate inspectionとして登録。materialなら必要範囲でfullへ。nonmaterialならstop。識別不能ならunconfirmed/unprocessed stop可。
+
+Direct full start：
+1. J / T / Xがspecific。
+2. actual baseline Bとintended changed variable / relation M、比較上保持する条件Cを起動前に具体化できる。
+3. current JがR14 own structural-position / relation-dependence distinctionへmaterialに依存する。
+4. 必要なactual text materialがcurrent purposeに十分available。
+5. prerequisite local ambiguityやother-owner ambiguityがfull startを妨げるほど残っていない。
+6. limited manipulationがcurrent Jへsubstantive discriminationを持つ。
+7. R14未実行ではcurrent required Jが成立しない。
+→ candidate phaseを機械的に重ねずfull start可。開始時に0-17へfull registration。
+
+Known confoundがある場合も、それだけでno-startにはしない。current Jが「pure X effect」を要求するならconfoundがblockingになりうるが、「変更束MでYがどう変わるか」までで足りるならconfound明示の上で起動可能。
+
+5. 必要な場合の配送先
+
+- R14 candidate/full actual start → 0-17へ対応stateで登録。
+- registered R14 → R20-B → R14 explicit solid audit。candidate-onlyは使用範囲だけaudit。
+- competitive H1/H2説明力差を識別するcondition changeがpurpose → 0-5。0-5 execution ≠ R14 completion。
+- second-layer structural importance / value sensitivityがpurpose → E6。R14 result ≠ E6 value judgment。
+- inspection compression form → 0-10 constraintsを保持。0-10説明 ≠ R14 execution。
+- actual meaning-path existence / contentが未識別でJにdecisive → R10。
+- actual incomplete / response requirement → R13。
+- actual prior choice / causal debt → R8。
+- actual predictability / anticipation effect → R9。
+- actual hold/competition/multiplicity/contradiction relation → R3。
+- manipulation target Xの指示・構文・局所事実が未固定 → R1/local owner。
+- persistence/retrieval of R14 resultが後続判断にmaterial → R17 candidate/full as needed。
+- actual fact / inference / counterfactual result provenance → 0-7。
+- R14 resultの結論強度調整 → 0-4。
+- required baseline/reference inaccessible → 0-6。
+- all/always/only/no-substitution等のquantified claimを使う → 0-16。
+- 「条件変更すべき」と説明しただけで実行完了にしない → 0-11。
+- no automatic fan-out。各deliveryはcurrent Jへの独立materialityがある場合だけ。
+
+6. 停止条件
+
+Candidate inspection：
+A. limited manipulationでR14 own materialityなしと識別 → candidate-only stop。
+B. materiality確認＋full discrimination必要 → fullへtransitionし監査route state update/add。
+C. decisive ownerが0-5/E6/R10/R13等で、独立R14 valueなし → handoffしR14 candidate stop。
+D. 現有materialではmaterial/nonmaterialを識別不能、追加材料なし → unresolved/unconfirmed stop。
+E. required baseline/reference inaccessible → 0-6へ渡しdependent scope stop。
+
+Full：
+F. current Jに必要な粒度で、actual baselineとcounterfactual条件を分離し、what fixed / what changedを保持したまま、specific relation/effect Yの変化／不変とR14 structural-position / relation-dependenceを識別できた → stop。
+G. relevant confoundを明示し、pure effectは言えないがcurrent Jに必要なbounded/confounded resultが成立した → stop可。
+H. meaning-context detachment routeでは、current target pathについて必要な消失／維持識別が成立した → stop。他のmeaning pathsをmandatory scanしない。
+I. general substitution/removal/restoration route完了後、abstractに別の代替候補が残るだけでは探索延長しない。
+J. counterfactual-created path / settingをactual text factへ戻さない。actual fact認定を追加目的にしない。
+K. structural-position resultからvalue judgmentを自動生成しない。evaluationが新たにmaterialなら別ownerへhandoffしてR14 own purpose完了後stop。
+L. current Jが一つのbounded manipulationだけを要求する場合、all possible substitutions / whole-work counterfactual scanを行わない。量化が必要なら0-16。
+M. new questionが生じてもR14 own purposeが完了していれば、必要なownerへ渡してR14はstop。
+
+Restart：後続本文、新資料、新しい独立徴候、依頼変更、別scope、別X、またはpreviously unavailable materialによってR14 needが再びmaterialになった場合のみ。抽象的な別可能性だけではrestartしない。停止せず同一操作を次監査単位で継続する場合は0-17監査上の再入。
+
+Reference Gate mapping confirmation
+
+field4：0-13の「検査可能性 ≠ 現在必要性」「未検査ではJ不成立＋限定検査に識別力→検査」「未検査でもJ成立→義務化しない」からcandidate/direct/no-startを構成。R14固有目的でfirst-layer structural-positionへ限定。
+field6：0-14の必要識別成立/nonmaterial/insufficient/access-failure stopとrestart、0-17のcandidate/full registration transition、R14固有監査のfixed/changed/confound/nonretrojection/non-value-jumpを停止時保持条件へ反映。
+対応確認：PASS。
+
+限定人工fixture
+
+fixture design：80件。Positive 20 / Negative 20 / Boundary 20 / Architecture 20。全件development artificial。自然証拠へ数えない。
+
+Positive fixtures
+
+P01
+観察状態：人物の身体動作Xを除いた時に、その場面の相互行為関係Yが維持されるかがcurrent Jを左右する。actual text baselineと除去条件が具体化済み。
+期待：R14 direct full start。X除去後のY変化／不変を第一層構造位置として識別する。
+結果：PASS。
+
+P02
+観察状態：題名Xを別語へ置換した時に、本文内の指示・反復関係Yがどこまで変わるかが問われている。価値判断は依頼されていない。
+期待：R14 direct full start。title replacementを本文意味の演繹にせずrelation-dependence testとして扱う。
+結果：PASS。
+
+P03
+観察状態：引用Xを除いた時に人物間の共有知識関係Yが消えるかを確かめないとcurrent Jが成立しない。引用元の真正性自体は既確認。
+期待：R14 direct full start。R5-A/Dではなくfirst-layer structural effectを識別する。
+結果：PASS。
+
+P04
+観察状態：本文で欠落している要素Xを限定的に復元すると、誰が何を知るかという情報配分Yが変わるかを確認する必要がある。
+期待：R14 full。復元はcounterfactualでありactual text factへ戻さない。
+結果：PASS。
+
+P05
+観察状態：同一文言を保ったまま話者Xだけを交換した時、発話が担う関係Yが変わるかを問う。
+期待：R14 full。fixed wording / changed speakerを明示して比較する。
+結果：PASS。
+
+P06
+観察状態：関係Xを反転させた時に選択肢Yの配置が変わるかがcurrent Jに必要。R8の実際の債務判断は別途不要。
+期待：R14 full。actual future/debtを生成せずstructural-positionのみ識別する。
+結果：PASS。
+
+P07
+観察状態：同一モチーフXを特定の話者・場面Cから切り離した時に意味作用Yが消えるかを確認する必要がある。actual meaning path自体はR10で確立済み。
+期待：R14 meaning-context detachment route。counterfactual-created pathをactual pathにしない。
+結果：PASS。
+
+P08
+観察状態：一段落の逡巡表現Xを短縮すると待機感Yが失われるかを確認しないと、現在の第一層説明が成立しない。
+期待：0-10のinspection-compression constraintsを保ちつつR14 first-layer testを実行。
+結果：PASS。
+
+P09
+観察状態：未回答の手紙Xを除去した時に、場面間を結ぶ未完了関係Yが消えるかが問われる。R13の要求有無は既に別判断済み。
+期待：R14 full。actual incompletion owner R13とcounterfactual dependenceを分離。
+結果：PASS。
+
+P10
+観察状態：反復句Xを除いた時に次場面への予測可能性Yが弱まるかを検査しないとcurrent Jが成立しない。R9のactual predictabilityは既確認。
+期待：R14 full。R9 actual effectをinputとして限定除去を行う。
+結果：PASS。
+
+P11
+観察状態：current Jが明示的に「Xを除いたら本文内のどの関係が変わるか」であり、X・baseline・変更条件・比較対象Yが起動前から具体的。
+期待：candidate phaseを機械的に挟まずR14 direct full start。
+結果：PASS。
+
+P12
+観察状態：XがYへ関与しているか未識別だが、限定除去でmaterial / nonmaterialを判別でき、その差を残すとJが成立しない。
+期待：R14 candidate inspectionを登録し、material確認後fullへtransition。
+結果：PASS。
+
+P13
+観察状態：人物交換で関係だけでなく知識条件も不可避に変わることが起動前から分かる。純粋効果は取れないが、交絡込みの限定結果でJは前進する。
+期待：R14を起動可。confoundを明示し、pure effectを捏造せず射程限定して識別する。
+結果：PASS。
+
+P14
+観察状態：X除去でYが変わるかを問うが、複数の付随変化が残る。current Jは「少なくともこの変更束でYが崩れるか」までで足りる。
+期待：R14 full。exact pure causal isolationをcompletion条件にしない。
+結果：PASS。
+
+P15
+観察状態：変形された語Xを本文内で原型候補X0へ戻すと、局所の照応関係Yが復元するかがcurrent Jに必要。原型X0の出典事実は既確認。
+期待：R14 restoration route。provenance調査そのものは重複しない。
+結果：PASS。
+
+P16
+観察状態：媒体Xだけを変更した限定条件で、同じ内容の情報到達関係Yが維持されるかを第一層で確認する必要がある。
+期待：R14 full。E6の価値評価へ自動移行しない。
+結果：PASS。
+
+P17
+観察状態：Xを除去しても指定されたrelation Yが変わらないこと自体がcurrent Jへ識別力を持つ。
+期待：R14結果はnon-dependenceでもよい。変更がないことを価値ゼロへ変換しない。
+結果：PASS。
+
+P18
+観察状態：current JはXがrelation Yに関与するかだけを問う。他の関係Z1...Znも変わる可能性はあるがJに不要。
+期待：Yについて必要識別が得られたら停止し、全関係スキャンを義務化しない。
+結果：PASS。
+
+P19
+観察状態：依頼が「この沈黙Xを削ると、直後の発話の圧力Yはどう変わるか」。actual passageは十分利用可能。
+期待：R14 direct full start。observable request＋specific X/Yが入口になる。
+結果：PASS。
+
+P20
+観察状態：actual text baseline Bとbounded counterfactual B−Xの比較がcurrent Jを直接識別し、結果をactual factとcounterfactual resultとして分離して保持できる。
+期待：R14 full。0-7 provenanceを保持したstructural-position discrimination。
+結果：PASS。
+
+Negative fixtures
+
+N01
+観察状態：Xが重要そうに見えるだけで、current JはXのstructural dependenceを必要としていない。
+期待：no-fire。important-lookingはR14 necessityではない。
+結果：PASS。
+
+N02
+観察状態：Xの代替案をいくつも想像できるが、どの代替もcurrent Jを変えない。
+期待：no-fire。logical alternative availabilityだけでcounterfactualを追加しない。
+結果：PASS。
+
+N03
+観察状態：モデル生成世界でXを除いても物語が一応読める。
+期待：「Xは不要／価値が低い」と結論しない。R14 resultにもE6 valueにも直結しない。
+結果：PASS。
+
+N04
+観察状態：current taskは第二層でXの構造的重要性を評価することだけで、必要な第一層構造関係は既確認。
+期待：ownerはE6。R14を重複起動しない。
+結果：PASS。
+
+N05
+観察状態：H1/H2の説明力差を露出するためだけに条件変更が必要。X自体のstructural positionは問われていない。
+期待：ownerは0-5 competitive condition-change。R14 no-fire。
+結果：PASS。
+
+N06
+観察状態：同一語Xがactual text内で二つの意味経路を持つかが未識別で、反事実操作は不要。
+期待：ownerはR10。R14 no-fire。
+結果：PASS。
+
+N07
+観察状態：未回答項目Uがactual textで後続応答を要求するかだけが問題。除去テストはJに不要。
+期待：ownerはR13。R14 no-fire。
+結果：PASS。
+
+N08
+観察状態：未選択の未来Fが本文に残っているだけ。
+期待：R8 objectの存在だけからwhat-if branchを生成しない。R14 no-fire。
+結果：PASS。
+
+N09
+観察状態：予測された未来Fが実現しなかったというactual historyだけが問題。
+期待：R9/R18側。R14 no-fire。
+結果：PASS。
+
+N10
+観察状態：A/Bという二つのactual readingの状態関係を識別するだけで、条件変更は不要。
+期待：R3 owner。R14 no-fire。
+結果：PASS。
+
+N11
+観察状態：読者が「もし別の人物なら」と興味を持つが、現在依頼・判断はその反事実を必要としない。
+期待：no-fire。curiosityは必要性を作らない。
+結果：PASS。
+
+N12
+観察状態：specific Xはあるが、Xを変えた結果がどうでもcurrent Jの判断強度・種別は変わらない。
+期待：field4 no-inspection。候補保持でよい。
+結果：PASS。
+
+N13
+観察状態：X変更をしても比較対象Yが定義できず、current Jを識別する見込みがない。
+期待：no start。限定操作にsubstantive discriminationがない。
+結果：PASS。
+
+N14
+観察状態：actual textの明示比較だけでXのstructural roleが十分成立しており、反事実を追加してもJは変わらない。
+期待：no-fire。検査可能でも不要。
+結果：PASS。
+
+N15
+観察状態：条件変更後の「自然／不自然」というモデル感覚しか得られない。
+期待：それ自体を確認済み証拠にせず、R14 conclusionを確定しない。
+結果：PASS。
+
+N16
+観察状態：AIが生成したcounterfactual setting C*がもっともらしい。
+期待：C*の現実妥当性・本文事実の証拠へ再投入しない。
+結果：PASS。
+
+N17
+観察状態：Xの指示対象が局所構文上未固定で、どのXを操作するか決められない。
+期待：R1/local prerequisite owner first。R14 full startしない。
+結果：PASS。
+
+N18
+観察状態：必要なactual baseline passageへアクセスできず、比較条件を作ると記憶補完になる。
+期待：0-6へ。依存scopeのR14は未確認で停止。
+結果：PASS。
+
+N19
+観察状態：一つの局所置換から「どの置換でも変わらない」と全称化したい。
+期待：0-16が必要。local R14 resultをquantified claimへ拡張しない。
+結果：PASS。
+
+N20
+観察状態：文章を30%短縮できたという量だけが得られた。
+期待：削れた量を冗長性・価値・R14 structural unimportanceへ変換しない。
+結果：PASS。
+
+Boundary fixtures
+
+B01
+観察状態：H1/H2差の識別が目的なら0-5、H1/H2なしでXのfirst-layer structural positionを直接問うならR14。
+期待：owner separation PASS。
+結果：PASS。
+
+B02
+観察状態：第一層relation-dependenceの識別はR14、結果変化から構造的重要性を第二層評価するのはE6。
+期待：layer separation PASS。
+結果：PASS。
+
+B03
+観察状態：R14のcompression manipulation結果から「冗長／優れている」を直接言わず、評価が必要ならE4/E6側へ。
+期待：value-jump禁止 PASS。
+結果：PASS。
+
+B04
+観察状態：削除・短縮・平易化・置換で何が失われるかという0-10 inspection-compression formはR14-compatibleだが、0-10説明だけでR14実行完了にしない。
+期待：0-10/R14 boundary PASS。
+結果：PASS。
+
+B05
+観察状態：actual meaning pathの成立・内容はR10、成立済みpathをrelation Cから切り離した時の消失感度はR14。
+期待：R10/R14 nonidentity PASS。
+結果：PASS。
+
+B06
+観察状態：actual unresolved Uのresponse requirementはR13、Uを除去した時にscene relationが崩れるかはR14。
+期待：R13/R14 nonidentity PASS。
+結果：PASS。
+
+B07
+観察状態：actual prior choice/debtはR8、その選択を反転したbounded counterfactualのstructural effectはR14。
+期待：R8/R14 nonidentity PASS。
+結果：PASS。
+
+B08
+観察状態：actual predictability/present effectはR9、反復Xを除いた時predictability effectが失われるかはR14。
+期待：R9/R14 nonidentity PASS。
+結果：PASS。
+
+B09
+観察状態：actual A/B state relationはR3、counterfactual output C*をactual third stateとしてR3へ入れない。
+期待：R3/R14 provenance PASS。
+結果：PASS。
+
+B10
+観察状態：操作対象Xの指示・範囲が曖昧ならR1を先行。固定後にstructural dependenceを問うならR14。
+期待：R1 prerequisite PASS。
+結果：PASS。
+
+B11
+観察状態：R14 resultの後続保存・再利用がmaterialならR17 candidate、R14実行自体がledger化を自動要求しない。
+期待：R17 boundary PASS。
+結果：PASS。
+
+B12
+観察状態：actual text fact Bとcounterfactual result C*を0-7 provenance上で分ける。C*をconfirmed actual factへ昇格させない。
+期待：0-7 boundary PASS。
+結果：PASS。
+
+B13
+観察状態：R14で得たbounded relation-dependenceの結論強度調整が必要なら0-4。R14自身はcertainty managementを吸収しない。
+期待：0-4 boundary PASS。
+結果：PASS。
+
+B14
+観察状態：required baseline/sourceがアクセス不能なら0-6へ。独立して成立するactual-text判断まで一緒に弱めない。
+期待：0-6 boundary PASS。
+結果：PASS。
+
+B15
+観察状態：「全置換で」「唯一この語だけ」等の量化を結論に使うなら0-16。単一R14 manipulationでは代替しない。
+期待：0-16 boundary PASS。
+結果：PASS。
+
+B16
+観察状態：candidate inspectionでXの変更がJにnonmaterialと分かった。
+期待：candidate-onlyで停止しfull起動扱いにしない。
+結果：PASS。
+
+B17
+観察状態：candidate inspectionでX変更がYへmaterialと分かり、R14 own structural discriminationが必要になった。
+期待：candidate→full state update / add registration。
+結果：PASS。
+
+B18
+観察状態：J/X/baseline/change/comparison targetが起動前から具体的で、R14 own distinctionが明示的に必要。
+期待：direct full start可。candidate mandatory化なし。
+結果：PASS。
+
+B19
+観察状態：confound Zがあるが、Zを明示すれば「X単独」ではなく「変更束M」の効果としてcurrent Jに十分。
+期待：confound existence ≠ automatic invalidation PASS。
+結果：PASS。
+
+B20
+観察状態：counterfactualで新しい意味経路C*を作って比較した。
+期待：C*はtest artifactとして保持し、actual text pathへretrojectしない。
+結果：PASS。
+
+Architecture fixtures
+
+A01
+観察状態：general substitution/removal/restorationとmeaning-context detachmentを同一entry内routeとして保持。
+期待：one-entry architecture PASS。
+結果：PASS。
+
+A02
+観察状態：inspection compressionを別R14 mandatory rowへ分割しない。
+期待：row over-splitting回避 PASS。
+結果：PASS。
+
+A03
+観察状態：counterfactual / changed-variable / fixed-variable / confound / owner等の新Schema列を追加しない。
+期待：6欄Schema維持 PASS。
+結果：PASS。
+
+A04
+観察状態：direct/candidateをformal I/II列やmodule classificationへ固定しない。
+期待：no formal I/II PASS。
+結果：PASS。
+
+A05
+観察状態：R14がone entryで保てたことからone operation = one row一般則を導かない。
+期待：generalization禁止 PASS。
+結果：PASS。
+
+A06
+観察状態：X important-lookingからautomatic R14を作らない。
+期待：overdispatch防止 PASS。
+結果：PASS。
+
+A07
+観察状態：R10 resultからautomatic R14を作らない。
+期待：owner fan-out防止 PASS。
+結果：PASS。
+
+A08
+観察状態：R13 unresolved resultからautomatic R14を作らない。
+期待：owner fan-out防止 PASS。
+結果：PASS。
+
+A09
+観察状態：R14 structural resultからautomatic E6を作らない。
+期待：layer fan-out防止 PASS。
+結果：PASS。
+
+A10
+観察状態：R14 counterfactual sensitivityから価値・冗長性を自動生成しない。
+期待：value-jump防止 PASS。
+結果：PASS。
+
+A11
+観察状態：general removal route完了後にmeaning-path detachment routeをmandatory scanしない。逆も同様。
+期待：partial-route completion PASS。
+結果：PASS。
+
+A12
+観察状態：what fixed / what changed / confoundはentry contentとして保持し、Schema列化しない。
+期待：content/schema separation PASS。
+結果：PASS。
+
+A13
+観察状態：direct full / candidate inspectionを同一field4で保持する。
+期待：mixed-path necessity PASS。
+結果：PASS。
+
+A14
+観察状態：candidate nonmaterial stopとcandidate→full transitionをfield6で保持する。
+期待：lifecycle preservation PASS。
+結果：PASS。
+
+A15
+観察状態：confoundが残る場合にpure effectを捏造せず、current Jに足りるbounded resultで停止可能。
+期待：confounded-completion PASS。
+結果：PASS。
+
+A16
+観察状態：local R14 resultからall/always/only counterfactual claimへ拡張しない。
+期待：quantification boundary PASS。
+結果：PASS。
+
+A17
+観察状態：actual candidate/full startを0-17へ登録し、registered R14をR20-BからR14 solid auditへ配送。
+期待：audit routing PASS。
+結果：PASS。
+
+A18
+観察状態：今回のdevelopment fixtureをR14 natural Project / literary positiveへ数えない。
+期待：evidence typing PASS。
+結果：PASS。
+
+A19
+観察状態：80 fixture PASSからR14 protocol-wide adequacyを確定しない。
+期待：strength discipline PASS。
+結果：PASS。
+
+A20
+観察状態：Trigger Index entry validationとCoverage Map target/adequacy stateを分離して記録する。
+期待：Index/Coverage separation PASS。
+結果：PASS。
+
+fixture result
+
+Total = 80。
+PASS = 80。
+FAIL = 0。
+
+Positive 20/20 PASS。
+Negative 20/20 PASS。
+Boundary 20/20 PASS。
+Architecture 20/20 PASS。
+
+fixture findings
+
+1. counterfactual possibilityとR14 necessityを同一化せずentry内で保持できた。
+2. direct full / candidate inspection / candidate→full / candidate-only / unresolved stopを新Schema列なしで保持できた。
+3. general substitution/removal/restorationとmeaning-context detachmentをone entry内で保持できた。
+4. 一方route完了から他route mandatory scanは生じない。
+5. known/revealed confoundを明示し、pure effectを捏造せずbounded resultで停止できた。
+6. 0-5 / E6 / E4 / 0-10 / R10 / R13 / R8 / R9 / R3 / R1 / R17 / 0-7 / 0-4 / 0-6 / 0-16 boundariesをentry-levelで保持できた。
+7. counterfactual-created pathをactual textへretrojectしない。
+8. R14 structural resultからvalue judgmentを自動生成しない。
+9. current tested-path scopeではone-entry architectureに破綻なし。
+10. natural evidenceおよびprotocol-wide adequacyは依然未確認。
+
+Coverage state update
+
+R14 entry v0.1。
+standalone Coverage target：positive。
+working identity：first-layer counterfactual structural-position / relation-dependence discrimination action。
+working target count：one。
+entry existence：limited artificial positive。
+tested-path Coverage adequacy：limited artificial positive。
+dedicated-entry gap：tested-path repair limited closure。
+one-entry architecture：limited artificial positive。
+mixed-path necessity：entry-level limited artificial positive。
+confound-aware bounded completion：limited artificial positive。
+actual/counterfactual provenance nonretrojection：limited artificial positive。
+R14 solid audit：positive。
+registered R14 → R14 solid audit。
+natural R14 execution：unconfirmed。
+natural literary execution：unconfirmed。
+natural candidate inspection：unconfirmed。
+natural direct full start：unconfirmed。
+natural 0-17 registration / solid audit：unconfirmed。
+R14 protocol-wide adequacy：unconfirmed。
+
+R0 distributed adequacy update
+
+R1 local textual operation。
+R2 character-relative inside/outside。
+R3 multi-axis state relation。
+R4 serial past-text historical support。
+R5-A〜E quotation / source / transmission / genealogy。
+R6 narrative source / focalization / information distribution / external position。
+R7 embodied action / spoken position / body-only / residual other voice。
+R8 alternative futures / choice closure / prior-state causal binding / debt。
+R9 predictable future / anticipation dynamics / present effect。
+R10 formal textual execution / motif-context path / layered meaning。
+R11 theory application / adoption discrimination / text-deformation control。
+R12 utterance qualification / authenticity / use-understanding-transformation-reownership。
+R13 incomplete state / response requirement / prediction-debt nonpromotion。
+R14 first-layer counterfactual structural-position / relation-dependence discrimination。
+R15-A onward current-standard top-down scan incomplete。
+R0 protocol-wide adequacy：unconfirmed。
+
+Schema / formalization after repair
+
+現6欄Schema変更なし。
+新counterfactual系columnsなし。
+R14 subroutesのmandatory row分割なし。
+formal I/IIなし。
+one operation = one row一般化なし。
+Coverage Map正式Schema化なし。
+0-5/R14/E6 mergeなし。
+automatic R14 fan-outなし。
+automatic value judgmentなし。
+automatic natural positiveなし。
+
+changelog
+
+変更前：
+checkpoint_102でR14 standalone target positive、working target count one、solid audit positive、dedicated full entry absent、Coverage gap positive。next = R14 dedicated-entry repair。
+
+→ 指摘・テスト：
+field4/field6新規作成のためReference Gate。R14/0-13/0-14/0-17/R20-Bを明示表示。0-5/E6/0-10その他boundary再照合。R14 entry v0.1作成。80 artificial fixturesでdirect/candidate/owner/confound/provenance/one-entryを圧力試験。
+
+→ 再照合：
+counterfactual possibility ≠ necessity。first-layer structural-position ownerを維持。0-5 competitive condition-change、E6 evaluation-layer sensitivityと非同一。confoundは明示するが存在だけでinvalidにしない。counterfactual artifactはactual factへ戻さない。value judgmentへ直接進まない。
+
+→ 採用：
+R14 entry v0.1。80/80 PASS。entry existence limited artificial positive。tested-path Coverage adequacy limited artificial positive。dedicated-entry gap tested-path repair limited closure。one-entry architecture / mixed-path necessity / confound-aware bounded completion / provenance nonretrojection limited artificial positive。
+
+→ 棄却：
+X important-lookingからautomatic R14。any alternative imaginableからautomatic R14。confound existsからautomatic invalid。R14 resultからautomatic value。0-5/R14/E6 merge。R14 subroute mandatory split。formal I/II。new schema columns。natural positive化。protocol-wide adequacy確定。
+
+→ 保留：
+natural R14 execution。natural literary execution。natural candidate/direct path。natural audit chain。protocol-wide adequacy。
+
+→ 更新後：
+R14 dedicated-entry repair sequence current tested-path scopeでlimited closure。
+
+next target state
+
+規範順の次target：
+R15-A 解釈仮説の強度。
+
+次work unit：R15-A top-down Coverage reconciliation。
+まず新field4/field6/full entryは作成しないため、reconciliation自体ではReference Gateをprecommitしない。
+
+candidate next stepはこのreconciliation一件。
+複数候補からの0-13次手選択はno-fire。
+
+validation requirements
+
+header：Trigger_Index_seed_checkpoint_103。
+active checkpoint：Trigger_Index_seed_checkpoint_102.txt。
+Reference Gate：PASS / used。
+R14 entry v0.1：present。
+fixture total：80。
+fixture result：80 / 80 PASS。
+entry existence：limited artificial positive。
+tested-path Coverage adequacy：limited artificial positive。
+dedicated gap：tested-path repair limited closure。
+natural R14：unconfirmed。
+next：R15-A top-down Coverage reconciliation。
+
+STATUS: CHECKPOINT_READY

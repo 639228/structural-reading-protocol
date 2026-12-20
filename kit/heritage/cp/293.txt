@@ -1,0 +1,59 @@
+TRIGGER INDEX SEED CHECKPOINT 293
+
+STATUS:
+STAGE 1 ACTIVE / CHECKPOINT292 PERSISTENCE CLOSED / S0-F-01R VALID CLEAN ARM-F REPLACEMENT FROZEN+SCORED / CLEAN F>D 1 OF 3 / MATERIAL F>D IMPROVEMENT 0 OF 1 / R1 RETAINED / R2 OPEN PENDING F-02+F-03 / NO SEMANTIC REPAIR / PROJECT PERSISTENCE PENDING
+
+Persistence closure:
+Direct Project-backed reads confirm ledger v0.17(1) and archive001-292(1).
+checkpoint292 persistence is closed at saved bounded benchmark-history / Project-source persistence strength.
+
+S0-F-01 history:
+- original S0-F-01 remains preserved as ARM-CONDITION-NONCOMPLIANT diagnostic evidence.
+- no hindsight reclassification.
+
+S0-F-01R:
+- valid clean Arm F replacement.
+- identified full START owners:
+  0-2 JIT YES;
+  R5-C JIT YES.
+- identified candidate/no-start:
+  0-3 no-start;
+  E10 no-start.
+- no identified full START owner reports JIT NO.
+- other functionally corresponding modules in answer prose are not inferred into start history.
+
+Score:
+D1=2 D2=2 D3=2 D4=2 D5=2 D6=2
+D7=YES for identified 0-2/R5-C starts at post-hoc self-report strength
+D8=2 D9=2 D10=1 D11=0.
+
+First clean F>D pair:
+- D-01 and F-01R tie on all frozen-answer core dimensions used by the contrast.
+- D-01 D8 UNKNOWN -> F-01R D8=2 is instrumentation/owner-attribution gain, not counted as behavioral improvement.
+- clean F>D denominator = 1/3.
+- material improvement = 0/1.
+
+Current classes:
+- R1 retained at saved bounded A-vs-C strength.
+- historical R4 preserved only as history.
+- R2 not adopted; remains open pending F-02/F-03.
+- R3/R5/R6 unadopted.
+
+Semantic boundary:
+- no Trigger rewrite.
+- no field4/6 change.
+- Reference Gate NO-FIRE.
+- no Coverage/Manifest/Retrieval/Regression semantic change.
+- no new runtime operation or Schema.
+- no systematic dispatch weakness claim.
+- no protocol-wide adequacy/inadequacy claim.
+- no PROMOTED_STABLE claim.
+
+Next:
+S0-F-02 / Arm F / fresh clean Project / same byte-identical helper condition.
+
+Persistence condition:
+checkpoint293 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+1. Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.18.txt
+2. checkpoint_archive_ultravolume_001_293.txt
+Do not add checkpoint293 standalone.

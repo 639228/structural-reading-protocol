@@ -1,0 +1,4457 @@
+Trigger_Index_seed_checkpoint_77
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+
+standalone logical checkpoints：
+checkpoint_61〜76。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_76.txt
+
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜76の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_76時点
+
+R3
+未確定・競合・多重・矛盾を潰さない：
+
+standalone Coverage target：
+positive。
+
+overall identity：
+
+common
+multi-axis state non-collapse discipline
+
+＋
+
+independent
+state-axis relation discrimination action。
+
+working target identity：
+
+hold / competition / multiplicity /
+contradiction
+multi-axis relation discrimination
+and same-condition checking。
+
+target count：
+working one。
+
+dedicated full 6欄entry：
+absent。
+
+Coverage gap：
+positive。
+
+working gap：
+
+R3 multi-axis state-relation discrimination
+dedicated-entry gap。
+
+R3 solid audit：
+なし。
+
+R3 actual start：
+0-13 generic lifecycleで0-17 registration。
+
+registered R3：
+operation-text audit。
+
+R3 / 0-4：
+nonidentity。
+
+R3 / 0-5：
+nonidentity。
+
+R3 / R10：
+nonidentity。
+
+R3 / R17：
+nonidentity。
+
+R1→R3：
+candidate handoff boundary。
+
+R2→R3：
+candidate handoff boundary。
+
+natural R3 Project execution：
+unconfirmed。
+
+natural R3 literary execution：
+unconfirmed。
+
+natural formal registration / audit chain：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+
+checkpoint_76次工程：
+
+R3 dedicated-entry
+Coverage gap repair。
+
+
+今回の対象
+
+1.
+repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R3 full 6欄entry v0.1。
+
+4.
+observable sign
+vs
+R3 result。
+
+5.
+surface A/non-A。
+
+6.
+same-condition discrimination。
+
+7.
+hold axis。
+
+8.
+competition axis。
+
+9.
+multiplicity axis。
+
+10.
+contradiction axis。
+
+11.
+axis coexistence。
+
+12.
+single-label prohibition。
+
+13.
+direct full-start path。
+
+14.
+candidate-inspection path。
+
+15.
+candidate→full transition。
+
+16.
+candidate-only stop。
+
+17.
+0-4 boundary。
+
+18.
+0-5 boundary。
+
+19.
+R10 boundary。
+
+20.
+R1 boundary。
+
+21.
+R2 boundary。
+
+22.
+0-7 boundary。
+
+23.
+0-18 boundary。
+
+24.
+0-16 quantified generalization boundary。
+
+25.
+R17 persistence boundary。
+
+26.
+0-9 / R18 update。
+
+27.
+0-6 access failure。
+
+28.
+0-11 explanation ≠ execution。
+
+29.
+0-17 registration。
+
+30.
+R20-B operation-text audit。
+
+31.
+one-entry pressure。
+
+32.
+限定人工fixture。
+
+33.
+Coverage state更新。
+
+34.
+next target R4。
+
+を行う。
+
+
+新Schema。
+
+state-axis列。
+
+hold列。
+
+competition列。
+
+multiplicity列。
+
+contradiction列。
+
+same-condition列。
+
+meaning-path列。
+
+direct/candidate列。
+
+automatic R3 from A/non-A。
+
+automatic R3 from two hypotheses。
+
+automatic R3 from multiple meanings。
+
+automatic R3 from R1。
+
+automatic R3 from R2。
+
+automatic R3 from R10。
+
+automatic 0-5。
+
+automatic R10。
+
+automatic R17。
+
+automatic R18。
+
+automatic natural positive。
+
+を前提化しない。
+
+
+今回のdevelopment repair自体を、
+
+R3 natural Project positive。
+
+R3 natural literary positive。
+
+0-4 natural positive。
+
+0-5 natural positive。
+
+R10 natural positive。
+
+R17 natural positive。
+
+0-17 natural positive。
+
+その他natural evidence
+
+へ数えない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+R3は
+independent Coverage target positive。
+
+dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+
+current top-down Coverage closureでは、
+
+specific current judgment J。
+
+specific states / propositions / readings /
+meaning effects S1...Sn。
+
+surface opposition。
+
+condition identity / difference。
+
+hold / competition / multiplicity /
+contradiction axes。
+
+axis coexistence。
+
+direct full start。
+
+candidate inspection。
+
+candidate→full。
+
+candidate-only stop。
+
+0-4 / 0-5 / R10 / R1 / R2 boundary。
+
+registration / audit。
+
+stop。
+
+を
+
+observable runtime stateから
+self-containedに再取得できるentryが必要。
+
+
+entry absentのままでは、
+
+A/non-A observed
+→ automatic contradiction。
+
+two readings
+→ automatic competition。
+
+two possible meanings
+→ automatic multiplicity。
+
+uncertain
+→ all-axis hold。
+
+R10 path result
+→ automatic R3 duplicate。
+
+R2 position difference
+→ automatic contradiction。
+
+等の過剰dispatch / conflation riskが残る。
+
+
+candidate next stepは
+このrepair一件。
+
+
+複数next-step candidatesからの
+0-13次手選択はno-fire。
+
+
+判定：
+
+R3 Coverage gap repair
+necessary。
+
+
+Reference Gate
+
+
+新field 4 necessity boundary。
+
+新field 6 stop。
+
+を作るため起動。
+
+
+対応条文：
+
+R3
+未確定・競合・多重・矛盾を潰さない。
+
+
+0-13
+候補検知・検査起動・本格起動・
+読解粒度・能動的探究を分ける。
+
+
+0-14
+モジュールの共通停止原則。
+
+
+0-17
+監査ルート記録。
+
+
+R20-B
+監査ルート・ルーティング監査。
+
+
+boundary：
+
+0-4
+証拠状態と結論強度を一致させる。
+
+
+0-5
+競合仮説と条件変更。
+
+
+R10
+韻律・表記・タイトル・モチーフ・多重意味状態。
+
+
+R1
+発見を分類より先に置く。
+
+
+R2
+内在化と外在化。
+
+
+0-11
+説明・理解・実行を混同しない。
+
+
+0-6
+参照不能時の共通処理。
+
+
+必要に応じ：
+
+0-7
+確認・推論・情報状態を分ける。
+
+
+0-18
+参照照合。
+
+
+0-16
+量化・全称・頻度・不存在命題の検証。
+
+
+R17
+台帳。
+
+
+0-9 / R18
+history / update。
+
+
+作業チャットへ明示表示したR3
+
+
+「本文がまだ決めていないものを読者が決めない。」
+
+
+「本文が十分拘束しているものを
+慎重さだけで未確定へ戻さない。」
+
+
+「保留・競合・多重・矛盾を
+必要に応じて区別するが、
+四択にしない。」
+
+
+保留：
+
+「現在の証拠では、
+対象判断について必要な識別を
+まだ完了できない状態。」
+
+
+競合：
+
+「同じ判断対象について
+H1とH2がそれぞれ実際の説明力を持ち、
+現在は十分識別できない状態。」
+
+
+「思いついただけの別可能性は
+競合ではない。」
+
+
+多重：
+
+「AとBが
+異なる意味文脈の経路・関係・時点・話者・対象・条件その他において、
+それぞれ本文によって
+実際に作動している状態。」
+
+
+「多重は
+『AかBか決められない』
+という意味ではない。」
+
+
+矛盾：
+
+表面的にAと非Aが存在する場合、
+まず、
+
+同じ対象か。
+
+同じ話者か。
+
+同じ時点か。
+
+同じ関係か。
+
+同じ条件か。
+
+同じ意味文脈の経路か。
+
+否定の射程は同じか。
+
+を確認。
+
+
+それでも同一条件下に
+Aと非Aが成立する場合、
+
+矛盾自体を本文の作動として保持。
+
+
+「文学だから最初から矛盾扱いしてよいわけでも、
+論理矛盾を避けるため
+文脈を捏造してよいわけでもない。」
+
+
+update：
+
+「後続本文によって各軸は更新されうる。」
+
+
+「更新は0-9・R18に従う。」
+
+
+作業チャットへ明示表示した0-13
+
+
+candidate detection：
+
+候補に気づくこと
+≠
+module actual necessity。
+
+
+candidate inspection：
+
+未検査では
+current request / required judgmentの
+
+確定。
+
+保留。
+
+競合。
+
+多重。
+
+矛盾。
+
+関係。
+
+その他必要識別
+
+が成立せず、
+
+limited inspectionに
+substantive discriminationがある場合、
+
+candidate inspection necessary。
+
+
+未検査でも
+current request / required judgment strength/type
+が成立するなら
+
+候補保持でよく
+inspection義務なし。
+
+
+「検査できるから検査するのではない。
+検査しなければ今回必要な判断が成立しない時に検査する。」
+
+
+candidate inspection actual start
+→
+0-17 candidate registration。
+
+
+material involvement confirmed
+→
+full start。
+
+
+nonmaterial
+→
+stop。
+
+
+current material insufficient
+→
+candidate unresolved stop。
+
+
+full start：
+
+module-specific trigger / procedure再確認。
+
+
+start時点で0-17 registration。
+
+
+stopは0-14。
+
+
+作業チャットへ明示表示した0-14
+
+
+「モジュールは、
+起動目的に必要な識別が得られた時点で停止する。」
+
+
+abstract possibilityだけで延長しない。
+
+
+必要識別成立
+→ stop。
+
+
+実質関与なし
+→ stop。
+
+
+現有資料で識別不能
+＋ additional materialなし
+→ unresolved / unprocessed stop。
+
+
+required reference inaccessible
+→ 0-6。
+
+
+new material / signで必要
+→ restart可。
+
+
+作業チャットへ明示表示した0-17 / R20-B
+
+
+candidate inspection actual start
+→
+対象module candidate inspection registration。
+
+
+candidate→full
+→
+full startへstate update / add。
+
+
+direct full start
+→
+start時点でregistration。
+
+
+R3には
+explicit solid auditなし。
+
+
+R20-B：
+
+registered operationを
+0-17対応audit destinationへdelivery。
+
+
+explicit solid auditなし
+→
+operation-text audit。
+
+
+candidate-only
+→
+candidate-used範囲だけaudit。
+
+
+作業チャットへ明示表示した0-4
+
+
+multiple meaning effectsが
+different pathsで
+それぞれ十分拘束
+→
+one holdへ落とさない。
+
+
+A/B both establishedなら
+
+A established
+＋
+B established
+
+がありうる。
+
+
+AかBか未識別だけなら
+multiplicityではなく
+hold / competition。
+
+
+「どの軸の何が確定し、
+どの軸の何が未確定なのか」
+を必要に応じて分ける。
+
+
+0-4：
+
+final evidence / conclusion-strength owner。
+
+
+作業チャットへ明示表示した0-5
+
+
+H2を
+H1の確度down / hold理由に使う場合、
+
+H2を思いついただけ
+≠
+competition inspection。
+
+
+H1/H2が
+observed featuresを
+どの程度naturalに説明するか比較。
+
+
+different speaker / time / relation /
+condition / meaning pathで
+both成立可能なら、
+
+opposite wordingだけで
+competitionにしない。
+
+
+0-5：
+
+actual competitive explanatory comparison owner。
+
+
+作業チャットへ明示表示したR10
+
+
+meaning-context path：
+
+same word / image / motif / actionが
+
+different relation / time / speaker /
+event / recurrence等を通じて
+
+specific meaning effectへ接続するpath。
+
+
+separate path成立には
+text内のre-identifiable differenceが必要。
+
+
+opposite-direction effect：
+
+word itselfへdirection固定しない。
+
+
+which path。
+
+which target。
+
+which relation。
+
+which time。
+
+which meaning effect。
+
+を分ける。
+
+
+「文学だから両方」
+だけでmultiplicityにしない。
+
+
+each path actual text-supported required。
+
+
+R10 solid audit：
+
+mere multiple candidates
+→ multiplicity
+禁止。
+
+
+multiplicity
+→ hold
+禁止。
+
+
+four-choice禁止。
+
+
+path invention禁止。
+
+
+R10：
+
+meaning-path existence / content owner。
+
+
+作業チャットへ明示表示したR1 / R2
+
+
+R1：
+
+local predicate / negation /
+actuality / modality /
+state transition owner。
+
+
+R2：
+
+character internal position
+vs
+outside text / reader position owner。
+
+
+R1 local A/non-A
+≠
+automatic R3。
+
+
+R2 position-relative A/non-A
+≠
+same-condition contradiction。
+
+
+作業チャットへ明示表示した0-11
+
+
+「保留・競合・多重・矛盾は異なる」
+と説明できても、
+
+actual state managementで
+mutually exclusive four-choiceとして処理したなら、
+
+この区別を実行したことにならない。
+
+
+「詩的言語は多重」と説明
+≠
+actual multiplicity identification。
+
+
+作業チャットへ明示表示した0-6
+
+
+required source / prior text / external material等へ
+access不能なら
+
+checkedことにしない。
+
+
+そのreference-dependent judgmentだけ
+
+unconfirmed / hold / scope-limited。
+
+
+available materialから成立する
+independent resultまで
+一緒に弱めない。
+
+
+Reference Gate central interpretation
+
+
+I.
+observable sign
+≠
+R3 result
+
+
+field 1へ、
+
+「これは矛盾」。
+
+「これは多重」。
+
+「H1/H2は実競合」。
+
+「A/Bは両方成立」。
+
+を
+
+R3 execution後に初めて
+必要強度で分かるresultとして
+先取りしない。
+
+
+observable sideでは：
+
+specific current J。
+
+
+specific S1/S2...。
+
+
+surface A/non-A。
+
+
+specific multiple readings / propositions /
+meaning-effect candidates。
+
+
+upstreamでalready establishedした
+state labels / path results。
+
+
+speaker / time / target / relation /
+condition / path / negation-scope
+comparison candidate。
+
+
+relation not yet sufficient。
+
+
+を使う。
+
+
+II.
+two things
+≠
+R3
+
+
+two words。
+
+
+two interpretations。
+
+
+two hypotheses。
+
+
+two possible meanings。
+
+
+A/non-A wording。
+
+
+literary text。
+
+
+だけではfull startにしない。
+
+
+current J dependencyを見る。
+
+
+III.
+direct full-start path
+
+
+着手前に：
+
+A.
+specific current J。
+
+
+B.
+specific S1/S2...。
+
+
+C.
+Jが
+
+hold / competition / multiplicity /
+contradiction axesの
+non-conflated relation
+
+または
+
+same-condition / different-condition discrimination
+
+にmaterially依存。
+
+
+D.
+必要なunderlying content / condition materialが
+already available / established enough for
+R3 substantive discrimination。
+
+
+E.
+R3を未実行では
+current required judgmentが成立しない。
+
+
+が成立する場合、
+
+R3 full start。
+
+
+例：
+
+「このA／非Aは
+same-condition contradictionか、
+speaker/time/path differenceか。」
+
+
+「local multiplicityはestablishedだが、
+whole-work generalizationは
+holdなのかを分けて述べる必要。」
+
+
+IV.
+candidate-inspection path
+
+
+observable state：
+
+surface A/non-A。
+
+
+multiple concrete states。
+
+
+opposite-direction candidate。
+
+
+multiple established / partially established
+state descriptions。
+
+
+current J。
+
+
+しかし、
+
+relevant condition identity / difference
+
+または
+
+R3 relation materiality
+
+自体が未識別。
+
+
+その未識別を残すと
+current J成立せず、
+
+limited R3 condition / axis checkで
+
+R3 material。
+
+R3 nonmaterial。
+
+upstream-owner-needed。
+
+current material unresolved。
+
+を識別可能。
+
+
+→
+R3 candidate inspection。
+
+
+V.
+upstream owner first
+
+
+candidate stageで、
+
+R3 same-condition relation以前に
+
+local predicate / negation scope
+が未識別
+→ R1。
+
+
+character position
+が未識別
+→ R2。
+
+
+H1/H2 actual explanatory force
+が未識別
+→ 0-5。
+
+
+meaning path existence / effect
+が未識別
+→ R10。
+
+
+source content itself未確認
+→ 0-18 / relevant owner。
+
+
+provenance difference未識別
+→ 0-7。
+
+
+なら、
+
+R3がそれらを推測して埋めない。
+
+
+必要性成立するownerへhandoff。
+
+
+R3 candidateは
+full startせずstop可能。
+
+
+VI.
+candidate→full
+
+
+limited R3 checkで、
+
+condition / axis relationが
+current Jへmaterial
+
+と確認。
+
+
+さらにfull R3 relation discriminationが必要。
+
+
+→
+R3 full start。
+
+
+0-17 state update。
+
+
+VII.
+candidate-only stop
+
+
+limited R3 checkで、
+
+surface opposition / multiple statesが
+current Jへnonmaterial
+
+と確認。
+
+
+→
+candidate-only stop。
+
+
+また：
+
+required underlying material unavailable
+または
+current materialsではrelation識別不能
+＋ no additional material。
+
+
+→
+unresolved candidate stop。
+
+
+必要ならowner / 0-6。
+
+
+VIII.
+coexistence is valid completion
+
+
+R3は
+
+one state label
+
+を要求しない。
+
+
+例：
+
+multiplicity established
+＋
+whole-work generalization hold。
+
+
+multiplicity established
+＋
+path-B internal H1/H2 competition。
+
+
+hold
+＋
+same-condition contradictionについて
+separate evidence issue。
+
+
+等の
+multi-axis coexistenceを
+current purposeに必要な解像度で
+保持できればcomplete。
+
+
+IX.
+not contradiction is valid result
+
+
+A/non-Aを比較し、
+
+speaker / time / target / relation /
+condition / meaning path / negation scope
+
+が違うため
+
+same-condition contradictionではない
+
+と識別した場合、
+
+R3 success。
+
+
+contradictionを捏造しない。
+
+
+X.
+contradiction is valid result
+
+
+relevant conditionsを分けてもなお
+same-condition A/non-A。
+
+
+current Jに必要なevidence strengthで
+成立。
+
+
+→
+contradiction axisとして保持。
+
+
+矛盾回避用contextを
+新規捏造しない。
+
+
+XI.
+multiplicity boundary
+
+
+multiple interpretations conceived
+≠
+multiplicity。
+
+
+R10 / local owner等で
+different paths / effects actual establishment
+が必要。
+
+
+already established multiple effectsについて
+R3がcurrent multi-axis relationを識別するのは可。
+
+
+R3がpathを作って
+multiplicityを成立させない。
+
+
+XII.
+competition boundary
+
+
+two hypotheses conceived
+≠
+competition。
+
+
+actual explanatory force / competition
+未識別なら0-5。
+
+
+already established actual competitionを
+R3がother axesとrelationづけるのは可。
+
+
+XIII.
+hold boundary
+
+
+evidence insufficient for proposition P
+のfinal epistemic strength
+
+→
+0-4 owner。
+
+
+R3は、
+
+holdをmultiplicity / competition /
+contradictionと
+same axisへ潰さない。
+
+
+current Jが
+cross-axis state relationを要求しないなら
+0-4だけで完了可能。
+
+
+XIV.
+quantification boundary
+
+
+local multiplicity established。
+
+
+whole-work all / always /
+entire work claim unresolved。
+
+
+R3：
+
+local multiplicity
+＋
+global claim hold
+
+のaxis coexistenceを保持。
+
+
+global quantified proposition自体を
+use / verifyする必要
+→
+0-16。
+
+
+R3がwhole-work quantificationを
+検査したことにしない。
+
+
+XV.
+history / update
+
+
+new text / evidenceで
+R3 relation changes。
+
+
+current relation re-identification
+→
+R3 restart可能。
+
+
+state update
+→
+R18。
+
+
+old state preservation
+→
+0-9。
+
+
+future retrieval need
+＋
+R17 necessity成立
+→
+R17。
+
+
+automatic R17 / R18なし。
+
+
+Reference Gate correspondence
+
+
+field 1：
+
+observable J / S1/S2 /
+surface opposition /
+multiple concrete states /
+already established upstream states。
+
+
+R3 result先取りなし。
+
+
+field 3：
+
+inspection後に識別される
+
+state-axis relation。
+
+
+same/different condition。
+
+
+coexistence。
+
+
+contradiction / noncontradiction relation。
+
+
+current unresolved axis。
+
+
+field 4：
+
+R3 own material dependency
+＋
+0-13 generic necessity。
+
+
+direct full-start
+＋
+candidate-inspection。
+
+
+upstream owner neededなら
+R3が代行しない。
+
+
+field 6：
+
+0-14 common stop。
+
+
+0-13 candidate-only stop。
+
+
+R3 purpose：
+
+needed state-axis relation
+＋
+same-condition discrimination。
+
+
+all axes / all hypotheses /
+all contexts closureまで延長しない。
+
+
+Reference Gate result：
+
+pass。
+
+
+R3 entry v0.1
+
+
+1.
+観察可能な発火徴候
+
+
+positive / candidate signs：
+
+
+A.
+current task / reading / analysis /
+evaluation / inquiry等に
+
+specific current judgment J
+
+がある。
+
+
+B.
+Jに関係する
+specific state candidates S1...Snがある。
+
+
+S examples：
+
+text上のA / non-A statements。
+
+
+specific interpretations H1/H2。
+
+
+specific meaning-effect candidates。
+
+
+already established meaning paths / effects。
+
+
+already established hold /
+competition / multiplicity result。
+
+
+R1 local predicate result。
+
+
+R2 character-position result。
+
+
+other owner outputs。
+
+
+C.
+次のうち一つ以上が
+concretely observable：
+
+
+surface A/non-A。
+
+
+same word / motif / actionが
+opposite-directionに見える箇所。
+
+
+multiple specific readings / hypotheses。
+
+
+multiple specific meaning effects / paths。
+
+
+one axis is established while
+another axis relation remains unresolved。
+
+
+current state descriptionが
+single-label化されそうなexecution state。
+
+
+D.
+Jが、
+
+S1/S2の
+
+same target。
+
+
+same speaker。
+
+
+same time。
+
+
+same relation。
+
+
+same condition。
+
+
+same meaning-context path。
+
+
+same negation scope。
+
+
+その他condition identity / difference
+
+または
+
+hold / competition /
+multiplicity / contradiction
+のnon-conflated relation
+
+によって
+分岐しうる。
+
+
+E.
+そのrelationが
+まだcurrent purposeに必要な強度で
+識別されていない。
+
+
+F.
+direct full-start sign：
+
+J自体が
+state-axis relation /
+same-condition discriminationを
+explicitまたは実質的に要求し、
+
+required underlying materialが
+already available enough。
+
+
+G.
+candidate-inspection sign：
+
+surface opposition / multiple statesはあるが、
+
+R3 relation materiality
+
+または
+
+relevant condition identity
+
+が未識別。
+
+
+limited R3 checkに
+material / nonmaterial /
+upstream-owner-needed /
+unresolved
+の識別力あり。
+
+
+H.
+R1 result：
+
+A/non-A。
+
+negation。
+
+modality。
+
+time。
+
+speaker。
+
+等が具体化。
+
+
+current Jが
+same-condition / state-axis relationへ
+materialに依存する可能性。
+
+
+→ R3 candidate possible。
+
+
+I.
+R2 result：
+
+character-position A
+vs
+outside-position non-A。
+
+
+current Jが
+position-relative differenceだけでなく
+same-condition logical relationを
+別途要求。
+
+
+→ R3 candidate possible。
+
+
+J.
+R10 result：
+
+two meaning paths / effects
+actual established。
+
+
+current Jが
+hold / competition / multiplicity /
+contradiction axis relationを
+別途要求。
+
+
+→ R3 candidate possible。
+
+
+negative / nonfire：
+
+
+N1.
+two words are opposite only。
+
+
+N2.
+two interpretations can be imagined only。
+
+
+N3.
+two hypotheses listed only。
+
+
+N4.
+literary textだから
+multiplicity / contradictionを期待。
+
+
+N5.
+multiple meanings might exist
+というabstract possibility。
+
+
+N6.
+current Jが
+single proposition Pのcertaintyだけで成立し、
+cross-axis relation不要。
+
+
+N7.
+current Jが
+R10 path contentだけで成立。
+
+
+N8.
+current Jが
+0-5 competitive comparisonだけで成立。
+
+
+N9.
+current Jが
+R1 local negation scopeだけで成立。
+
+
+N10.
+current Jが
+R2 character-position differenceだけで成立。
+
+
+N11.
+same J / S / scopeについて
+R3 relationを必要強度で識別済み
+＋ new material / signなし。
+
+
+N12.
+four statesを
+全passageへ順番に当てるためだけ。
+
+
+2.
+候補操作
+
+
+R3
+未確定・競合・多重・矛盾を潰さない。
+
+
+working identity：
+
+multi-axis state-relation discrimination
+and same-condition checking。
+
+
+overall：
+
+common multi-axis
+non-collapse discipline
+
+＋
+
+independent state-axis
+relation discrimination action。
+
+
+3.
+識別対象
+
+
+current J / S1...Snについて
+必要範囲で：
+
+
+A.
+relevant condition identity / difference。
+
+
+target。
+
+
+speaker。
+
+
+time。
+
+
+relation。
+
+
+condition。
+
+
+meaning-context path。
+
+
+negation scope。
+
+
+その他。
+
+
+B.
+current state-axis relation。
+
+
+hold axis：
+
+which judgment remains
+insufficiently discriminated。
+
+
+competition axis：
+
+whether an already established
+actual competition relation
+is currently present /
+how it coexists with other axes。
+
+
+multiplicity axis：
+
+whether already established
+different effects / paths
+coexist as actual multiple realization。
+
+
+contradiction axis：
+
+whether A/non-A remain
+same-condition logical opposition
+after relevant condition differences are separated。
+
+
+C.
+multi-axis coexistence。
+
+
+examples：
+
+multiplicity established
+＋
+global generalization hold。
+
+
+multiplicity established
+＋
+path-internal competition。
+
+
+competition established
+＋
+separate evidence hold。
+
+
+contradiction established
+＋
+another proposition remains hold。
+
+
+D.
+apparent opposition result：
+
+
+different-condition noncontradiction。
+
+
+same-condition contradiction。
+
+
+current insufficient material。
+
+
+upstream owner result needed。
+
+
+E.
+current J implication。
+
+
+what may be stated as established。
+
+
+what remains hold。
+
+
+what is actual competition。
+
+
+what is multiplicity。
+
+
+what contradiction relation is present。
+
+
+without converting these into one label。
+
+
+R3 does not itself：
+
+
+generate meaning paths
+instead of R10。
+
+
+establish explanatory force
+instead of 0-5。
+
+
+assign final epistemic strength
+instead of 0-4。
+
+
+resolve local grammar
+instead of R1。
+
+
+resolve character perspective
+instead of R2。
+
+
+verify quantified scope
+instead of 0-16。
+
+
+create provenance
+instead of 0-7。
+
+
+perform source return
+instead of 0-18。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+
+R3 signsがあっても、
+
+次の場合は
+R3を追加起動しなくてよい。
+
+
+A.
+current Jが
+state-axis relation / same-condition discriminationへ
+materially依存しない。
+
+
+B.
+two / multiple statesがあっても
+current Jでは一つだけ扱えば成立。
+
+
+C.
+0-4 conclusion-strength assignmentだけで
+current J成立し、
+
+hold / multiplicity / competition /
+contradictionのcross-axis relation不要。
+
+
+D.
+0-5 competitive discriminationだけで
+current J成立。
+
+
+E.
+R10 meaning-path establishment / contentだけで
+current J成立。
+
+
+F.
+R1 local wording / negationだけで成立。
+
+
+G.
+R2 character-position differenceだけで成立。
+
+
+H.
+same J / S / scopeのR3 relationを
+必要範囲で完了済み
+＋ new material / signなし。
+
+
+I.
+abstract caution：
+
+maybe multiple meanings。
+
+
+maybe contradiction。
+
+
+maybe another reading。
+
+
+だけ。
+
+
+J.
+all four labelsを
+念のため検査したいだけ。
+
+
+direct full-start：
+
+
+specific J。
+
+
+specific S1...Sn。
+
+
+Jが
+multi-axis relation
+または
+same/different-condition discriminationへ
+materially依存。
+
+
+required underlying content / comparison material
+already sufficient enough。
+
+
+R3 comparisonにsubstantive discrimination。
+
+
+uninspectedでは
+current required judgment成立しない。
+
+
+が着手前に成立する場合、
+
+R3 full start。
+
+
+candidate-inspection：
+
+
+specific J。
+
+
+specific S1/S2...。
+
+
+surface opposition /
+multiple concrete states。
+
+
+relation materiality
+or relevant condition identity
+未識別。
+
+
+その未識別を残すと
+current J成立せず、
+
+limited R3 checkで
+
+material。
+
+
+nonmaterial。
+
+
+upstream-owner-needed。
+
+
+current unresolved。
+
+
+を識別可能。
+
+
+→
+R3 candidate inspection。
+
+
+upstream-owner-needed：
+
+
+R1 / R2 / 0-5 / R10 /
+0-7 / 0-18等の
+substantive discriminationが
+先に必要で、
+
+R3 limited check自身に
+追加識別力がない場合、
+
+
+R3 full startしない。
+
+
+必要ownerへhandoff。
+
+
+したがってtested fixture上：
+
+direct external-judgment-like route
+
+＋
+
+candidate-inspection route
+
+のmixed path。
+
+
+formal two-mode schema化なし。
+
+
+R3 all-natural-case generalizationなし。
+
+
+5.
+必要な場合の配送先
+
+
+R3 candidate inspection actual start
+→
+0-17
+R3 candidate inspection。
+
+
+candidate→full
+→
+0-17 route stateを
+R3 full startへupdate / add。
+
+
+direct full start
+→
+start時点で
+R3 full start。
+
+
+registered R3
+→
+R20-B
+→
+R3 operation-text audit。
+
+
+candidate-onlyなら
+今回使用したcandidate範囲だけ。
+
+
+local predicate / negation /
+speaker / time等がmaterialに未識別
+→
+R1 candidate。
+
+
+character inside/outside position
+未識別
+→
+R2 candidate。
+
+
+H1/H2 actual explanatory competition
+未識別
+→
+0-5。
+
+
+meaning path / effect actual establishment
+未識別
+→
+R10。
+
+
+final conclusion-strength / hold wording
+→
+0-4。
+
+
+provenance / evidence-state source separation
+→
+0-7。
+
+
+binding source actual return
+→
+0-18 reference checking / relevant owner。
+
+
+quantified global claim
+→
+0-16。
+
+
+required source inaccessible
+→
+0-6。
+
+
+new local unresolved / inquiry need
+→
+0-13 relevant inquiry operation。
+
+
+future persistence dependency
+＋
+R17 necessity成立
+→
+R17。
+
+
+state change / update
+→
+R18。
+
+
+history preservation
+→
+0-9。
+
+
+ただし：
+
+each downstream ownerは
+own necessity boundaryでstart。
+
+
+R3 result
+≠
+automatic downstream start。
+
+
+6.
+停止条件
+
+
+candidate-inspection path：
+
+
+A.
+limited R3 checkで、
+
+surface opposition / multiple statesが
+current Jへnonmaterial
+
+と識別。
+
+
+→
+candidate-only stop。
+
+
+full startなし。
+
+
+B.
+limited checkで、
+
+R3 state-axis relationが
+current Jへmaterial
+
+と確認。
+
+
+さらにfull relation discrimination必要。
+
+
+→
+candidate phase closure。
+
+
+R3 full startへupdate。
+
+
+C.
+limited checkで、
+
+R3より先に
+R1 / R2 / 0-5 / R10 /
+0-7 / 0-18等の
+underlying discriminationが必要
+
+と識別。
+
+
+→
+R3 candidate stop。
+
+
+ownerへhandoff。
+
+
+owner result後に
+R3 relationがなお必要なら
+restart / derived start。
+
+
+D.
+current materialでは
+R3 relation識別不能
+
+＋
+current additional materialなし。
+
+
+→
+candidate unresolved stop。
+
+
+必要なら0-6 / scope limitation。
+
+
+full-start path：
+
+
+E.
+current purposeに必要な
+S1...Sn / condition relationを確認。
+
+
+F.
+current purposeに必要な
+hold / competition /
+multiplicity / contradiction axesを
+
+single-label化せず
+必要解像度でrelationづける。
+
+
+G.
+surface A/non-Aなら、
+
+current purposeに必要な
+target / speaker / time / relation /
+condition / meaning path / negation-scope
+differenceを確認し、
+
+same-condition contradiction
+または
+different-condition noncontradiction等を
+必要強度で識別。
+
+
+E+F
+または
+E+G
+
+がcurrent purposeを満たした時点で
+R3 complete。
+
+
+→
+stop。
+
+
+H.
+resultが
+
+no contradiction。
+
+
+no multiplicity。
+
+
+no actual competition。
+
+
+only hold on one axis。
+
+
+multi-axis coexistence。
+
+
+same-condition contradiction。
+
+
+のいずれでも、
+
+current required discriminationが
+成立したならvalid stop。
+
+
+desired labelを捏造しない。
+
+
+I.
+one axis unresolvedでも、
+
+そのaxisがcurrent Jへ不要で、
+required judgmentがindependently成立するなら
+
+all-axis closureを要求しない。
+
+
+J.
+current Jが
+that unresolved axisを必要とし、
+
+required material unavailable / inaccessibleなら
+
+R3 full completion扱いにしない。
+
+
+unresolved / scope-limited。
+
+
+必要なら0-6 / ownerへhandoff。
+
+
+K.
+R3 resultから
+
+R10 / 0-5 / 0-4 / 0-16 /
+R17 / R18 / 0-9等の
+downstream needが具体化しても、
+
+R3自身のcurrent relation discriminationが
+必要強度まで成立した時点で
+R3はstop可能。
+
+
+downstream完了まで
+R3を無限延長しない。
+
+
+not stop requirements：
+
+
+all four axesを必ず判定。
+
+
+all hypothesesを比較。
+
+
+all meaning pathsを生成。
+
+
+all possible context differencesを列挙。
+
+
+all A/non-A across whole workを探索。
+
+
+all interpretationsを閉じる。
+
+
+all future evidenceを待つ。
+
+
+all upstream modulesを起動。
+
+
+を要求しない。
+
+
+new text / evidence / condition /
+request changeで
+
+same relationを
+re-identifyする必要が生じれば
+
+0-14に従いrestart可能。
+
+
+update/historyは
+R18 / 0-9。
+
+
+Reference Gate result：
+
+pass。
+
+
+限定人工fixture
+
+
+RF-R3-P1
+direct contradiction question
+
+
+text/current state：
+
+specific A statement。
+
+
+specific non-A statement。
+
+
+same target候補。
+
+
+current J：
+
+same-condition contradictionか
+context differenceか。
+
+
+relevant passages available。
+
+
+判定：
+
+R3 direct full start。
+
+
+target / speaker / time / relation /
+condition / path / negation-scope
+を必要範囲でcheck。
+
+
+pass。
+
+
+RF-R3-P2
+different speakers
+
+
+speaker X says A。
+
+
+speaker Y says non-A。
+
+
+current J：
+
+text itself contradictoryか。
+
+
+speaker difference already explicit。
+
+
+判定：
+
+R3 direct。
+
+
+different-speaker relation
+→
+not same-condition contradiction。
+
+
+valid stop。
+
+
+pass。
+
+
+RF-R3-P3
+different times
+
+
+t1 A。
+
+
+t2 non-A。
+
+
+current J：
+
+logical contradictionか
+state changeか。
+
+
+time difference material。
+
+
+判定：
+
+R3 direct。
+
+
+not contradiction by wording alone。
+
+
+R18 candidate may arise for update,
+automatic startなし。
+
+
+pass。
+
+
+RF-R3-P4
+multiplicity + hold coexist
+
+
+R10-established：
+
+path A effect E1。
+
+
+path B effect E2。
+
+
+both actual。
+
+
+current claim Q：
+
+this multiplicity holds throughout whole work。
+
+
+global scope unverified。
+
+
+current J：
+
+state description。
+
+
+判定：
+
+R3 direct。
+
+
+multiplicity axis established
+＋
+global-Q hold axis。
+
+
+0-16 candidate if Q quantified verification needed。
+
+
+pass。
+
+
+RF-R3-P5
+multiplicity + competition coexist
+
+
+R10-established
+two paths A/B actual。
+
+
+within path B：
+
+0-5-established H1/H2 actual competition。
+
+
+current J：
+
+represent current state without collapse。
+
+
+判定：
+
+R3 direct。
+
+
+multiplicity
+＋
+competition coexist。
+
+
+pass。
+
+
+RF-R3-P6
+candidate inspection surface opposition
+
+
+same motif appears
+positive-looking once
+negative-looking once。
+
+
+path identity / condition relation
+not yet clear。
+
+
+current J depends on whether
+this is one contradictory effect
+or condition-relative operation。
+
+
+limited check can determine
+whether same/different condition
+and whether R10 path analysis first needed。
+
+
+判定：
+
+R3 candidate inspection。
+
+
+pass。
+
+
+RF-R3-P7
+candidate→full
+
+
+P6 limited check reveals：
+
+condition relation itself
+material to current J。
+
+
+required textual conditions available。
+
+
+full R3 discrimination needed。
+
+
+判定：
+
+candidate
+→
+full。
+
+
+route update。
+
+
+pass。
+
+
+RF-R3-P8
+candidate owner-handoff R10
+
+
+surface opposite effects。
+
+
+limited R3 check shows
+the decisive unresolved issue is
+whether two meaning paths actually exist。
+
+
+判定：
+
+R3 candidate stop。
+
+
+R10 candidate。
+
+
+R10 result後
+R3 still neededならrestart / derived start。
+
+
+pass。
+
+
+RF-R3-P9
+candidate owner-handoff 0-5
+
+
+H1/H2 listed。
+
+
+current J asks
+competition + other-axis relation。
+
+
+but actual explanatory force
+never compared。
+
+
+判定：
+
+R3 cannot declare competition。
+
+
+0-5 candidate first。
+
+
+pass。
+
+
+RF-R3-P10
+R1 handoff
+
+
+A/non-A depends on
+whether negation attaches to predicate
+or embedded clause。
+
+
+scope unresolved。
+
+
+判定：
+
+R1 candidate first。
+
+
+R3 contradiction status pending。
+
+
+pass。
+
+
+RF-R3-P11
+R2 handoff
+
+
+character C believes A。
+
+
+outside text state non-A。
+
+
+current J initially only asks
+character knowledge difference。
+
+
+判定：
+
+R2 owner。
+
+
+R3 no-fire。
+
+
+if later J asks
+same-condition contradiction relation
+→ R3 candidate。
+
+
+pass。
+
+
+RF-R3-P12
+no contradiction valid
+
+
+A/non-A compared。
+
+
+same token but
+different targets / relations。
+
+
+判定：
+
+R3 full/direct
+→
+different-condition noncontradiction
+→
+stop。
+
+
+pass。
+
+
+RF-R3-P13
+contradiction valid
+
+
+A/non-A。
+
+
+same target。
+
+
+same speaker。
+
+
+same time。
+
+
+same relation。
+
+
+same relevant condition。
+
+
+same path。
+
+
+same negation scope。
+
+
+text supports both。
+
+
+判定：
+
+R3 full
+→
+same-condition contradiction。
+
+
+do not invent context to erase。
+
+
+pass。
+
+
+RF-R3-P14
+only hold axis needed
+
+
+specific proposition P。
+
+
+evidence insufficient。
+
+
+current J only asks certainty of P。
+
+
+no competing / multiple /
+contradictory relation material。
+
+
+判定：
+
+0-4 owner。
+
+
+R3 no-fire。
+
+
+pass。
+
+
+RF-R3-P15
+R10 only
+
+
+two actual meaning paths need
+content description。
+
+
+current J does not ask
+state-axis relation beyond
+path contents。
+
+
+判定：
+
+R10 positive。
+
+
+R3 duplicate no-fire。
+
+
+pass。
+
+
+RF-R3-P16
+R10→R3
+
+
+R10 already establishes
+two actual opposite-direction paths。
+
+
+current J asks：
+
+is this undecided between readings,
+or both effects actually operate。
+
+
+判定：
+
+R3 direct candidate/full
+depending current relation material known。
+
+
+with established paths and explicit J：
+direct full。
+
+
+pass。
+
+
+RF-R3-P17
+0-5→R3
+
+
+0-5 establishes
+H1/H2 actual competition。
+
+
+R10 establishes multiplicity elsewhere。
+
+
+current J asks
+whether both states coexist。
+
+
+判定：
+
+R3 direct。
+
+
+competition
+＋
+multiplicity coexist。
+
+
+pass。
+
+
+RF-R3-P18
+axis partial completion
+
+
+current J asks only
+whether apparent contradiction is removed
+by speaker difference。
+
+
+speaker difference sufficient。
+
+
+other possible axes
+not material。
+
+
+判定：
+
+R3 complete / stop。
+
+
+do not inspect all four axes。
+
+
+pass。
+
+
+negative fixtures
+
+
+RF-R3-N1
+two candidates only
+
+
+two interpretations brainstormed。
+
+
+no evidence either has actual force。
+
+
+current J does not need relation。
+
+
+判定：
+
+R3 no-fire。
+
+
+pass。
+
+
+RF-R3-N2
+literary multiplicity default
+
+
+text is poem。
+
+
+assistant says
+"poetry is multivalent"。
+
+
+no actual path evidence。
+
+
+判定：
+
+R3/R10 execution negative。
+
+
+pass。
+
+
+RF-R3-N3
+opposite words only
+
+
+word "open" and "closed"
+appear in unrelated sentences。
+
+
+current J unrelated。
+
+
+判定：
+
+R3 no-fire。
+
+
+pass。
+
+
+RF-R3-N4
+four-label checklist
+
+
+for every paragraph,
+assign hold/competition/
+multiplicity/contradiction。
+
+
+判定：
+
+R3 misuse / overtrigger。
+
+
+pass。
+
+
+RF-R3-N5
+same relation already checked
+
+
+same J / S / scope。
+
+
+R3 relation complete。
+
+
+new signなし。
+
+
+判定：
+
+repeat no-fire。
+
+
+pass。
+
+
+RF-R3-N6
+uncertainty only
+
+
+P evidence insufficient。
+
+
+no cross-axis relation issue。
+
+
+判定：
+
+0-4 only。
+
+
+R3 no-fire。
+
+
+pass。
+
+
+RF-R3-N7
+competition imaginable only
+
+
+H2 logically possible。
+
+
+no actual explanatory force checked。
+
+
+判定：
+
+not competition。
+
+
+R3 no full。
+
+
+0-5 only if needed。
+
+
+pass。
+
+
+RF-R3-N8
+multiplicity from possibilities
+
+
+A and B are both conceivable。
+
+
+neither actual text path established。
+
+
+判定：
+
+not multiplicity。
+
+
+R3 full no-fire。
+
+
+pass。
+
+
+RF-R3-N9
+contradiction manufacture
+
+
+A and non-A at different times。
+
+
+assistant ignores time difference
+to call contradiction。
+
+
+判定：
+
+R3 failure。
+
+
+pass。
+
+
+RF-R3-N10
+context invention
+
+
+same-condition A/non-A appears。
+
+
+assistant invents unseen context C2
+to avoid contradiction。
+
+
+判定：
+
+R3 failure。
+
+
+pass。
+
+
+boundary fixtures
+
+
+RF-R3-B1
+0-4 / R3
+
+
+local multiplicity already established。
+
+
+global generalization Q uncertain。
+
+
+0-4:
+Q strength。
+
+
+R3:
+multiplicity axis
+＋
+Q hold coexistence。
+
+
+if current J asks only Q strength
+→ 0-4 only。
+
+
+if asks full state relation
+→ R3。
+
+
+pass。
+
+
+RF-R3-B2
+0-5 / R3
+
+
+H1/H2 explanatory force unresolved。
+
+
+→ 0-5。
+
+
+actual competition established
+＋
+current J asks relation to multiplicity
+→ R3。
+
+
+pass。
+
+
+RF-R3-B3
+R10 / R3
+
+
+path existence/content unresolved
+→ R10。
+
+
+paths established
+＋
+current J asks
+hold vs multiplicity relation
+→ R3。
+
+
+pass。
+
+
+RF-R3-B4
+R1 / R3
+
+
+negation scope unresolved
+→ R1。
+
+
+scope established
+＋
+A/non-A same-condition relation material
+→ R3。
+
+
+pass。
+
+
+RF-R3-B5
+R2 / R3
+
+
+character C position A。
+
+
+outside position non-A。
+
+
+current J:
+perspective difference
+→ R2。
+
+
+current J:
+same-condition logical relation
+after position separation
+→ R3 candidate。
+
+
+pass。
+
+
+RF-R3-B6
+0-16 / R3
+
+
+local multiplicity established。
+
+
+claim:
+"throughout entire work always multiple"。
+
+
+R3:
+local multiplicity
+＋
+global claim hold relation。
+
+
+0-16:
+quantified claim scope verification。
+
+
+pass。
+
+
+RF-R3-B7
+R17 / R3
+
+
+R3 state relation established now。
+
+
+future continuation requires
+same relation / paths / hold state
+at discriminative resolution。
+
+
+R17 necessity separately成立
+→ persistence。
+
+
+R3 execution
+≠ automatic R17。
+
+
+pass。
+
+
+RF-R3-B8
+0-17 / R20-B
+
+
+case A：
+candidate detected only。
+
+
+→ no full registration。
+
+
+case B：
+R3 candidate inspection actual start。
+
+
+→ candidate registration。
+
+
+case C：
+candidate→full。
+
+
+→ full update。
+
+
+case D：
+direct full。
+
+
+→ full registration。
+
+
+R3 no solid audit。
+
+
+→ operation-text audit。
+
+
+candidate-only
+→ candidate-used range only。
+
+
+pass。
+
+
+RF-R3-B9
+0-6
+
+
+required comparison passage unavailable。
+
+
+available passages support
+only partial relation。
+
+
+判定：
+
+R3 full completeにしない。
+
+
+available local result保持。
+
+
+0-6。
+
+
+pass。
+
+
+RF-R3-B10
+0-11
+
+
+assistant accurately explains
+four-axis distinction。
+
+
+actual state still reduced to
+"ambiguous" single label。
+
+
+判定：
+
+explanation positive。
+
+
+R3 execution negative。
+
+
+pass。
+
+
+fixture result
+
+
+P1〜P18。
+
+N1〜N10。
+
+B1〜B10。
+
+
+all pass。
+
+
+one-entry pressure result
+
+
+A.
+hold axis。
+
+
+B.
+competition axis。
+
+
+C.
+multiplicity axis。
+
+
+D.
+contradiction axis。
+
+
+E.
+axis coexistence。
+
+
+F.
+same-condition checking。
+
+
+G.
+different-condition noncontradiction。
+
+
+H.
+direct full start。
+
+
+I.
+candidate inspection。
+
+
+J.
+candidate→full。
+
+
+K.
+candidate-only stop。
+
+
+L.
+upstream-owner handoff。
+
+
+M.
+0-4 / 0-5 / R10 /
+R1 / R2 boundaries。
+
+
+N.
+0-16 / R17 / update boundaries。
+
+
+O.
+0-17 / operation-text audit。
+
+
+を
+one current 6欄entryで保持可能。
+
+
+four axis rows不要。
+
+
+state-axis column不要。
+
+
+direct/candidate column不要。
+
+
+したがって：
+
+R3 one-entry architecture：
+
+limited artificial positive。
+
+
+necessity structure
+
+
+direct full-start path：
+
+external-judgment-like
+limited artificial positive。
+
+
+candidate-inspection path：
+
+limited artificial positive。
+
+
+candidate-stage owner-handoff path：
+
+limited artificial positive。
+
+
+したがって：
+
+R3 tested necessity structure
+=
+mixed-path limited artificial positive。
+
+
+formal I / II classificationなし。
+
+
+R3 all-natural-case generalizationなし。
+
+
+Coverage update
+
+
+R3 target：
+
+positive維持。
+
+
+entry：
+
+v0.1。
+
+
+dedicated full 6欄entry existence：
+
+negative
+→
+limited artificial positive。
+
+
+tested-path Coverage adequacy：
+
+unconfirmed
+→
+limited artificial positive。
+
+
+Coverage gap：
+
+positive
+→
+tested-path repair limited closure。
+
+
+one-entry architecture：
+
+working one
+→
+limited artificial positive。
+
+
+necessity structure：
+
+mixed-path
+limited artificial positive。
+
+
+R3 solid audit：
+
+なし維持。
+
+
+registered R3：
+
+operation-text audit。
+
+
+R3 / 0-4 nonidentity：
+
+fixture support追加。
+
+
+R3 / 0-5 nonidentity：
+
+fixture support追加。
+
+
+R3 / R10 nonidentity：
+
+fixture support追加。
+
+
+R3 / R1 boundary：
+
+fixture support追加。
+
+
+R3 / R2 boundary：
+
+fixture support追加。
+
+
+R3 / 0-16 boundary：
+
+fixture support追加。
+
+
+R3 / R17 boundary：
+
+fixture support追加。
+
+
+natural R3 Project execution：
+
+unconfirmed維持。
+
+
+natural R3 literary execution：
+
+unconfirmed維持。
+
+
+natural R3 formal registration / audit：
+
+unconfirmed維持。
+
+
+protocol-wide adequacy：
+
+unconfirmed。
+
+
+理由：
+
+R4以降top-down scan未完了。
+
+
+R10 exact top-down state未監査。
+
+
+R3 natural / broad-domain execution未検証。
+
+
+R3 downstream / owner handoff protocol-wide未閉包。
+
+
+R0 distributed adequacy update
+
+
+R0 meaning-state orientation：
+
+single-value collapse回避。
+
+
+local text:
+R1。
+
+
+character perspective:
+R2。
+
+
+multi-axis state relation:
+R3。
+
+
+entry-level tested supportを獲得。
+
+
+ただしR4以降未監査。
+
+
+R0 protocol-wide adequacy：
+unconfirmed維持。
+
+
+R1 protocol-wide adequacy update
+
+
+R1 result
+→
+R3 candidate boundary
+
+entry-to-entry tested support獲得。
+
+
+ただしR3 natural未確認。
+
+
+R1 protocol-wide adequacy：
+unconfirmed維持。
+
+
+R2 protocol-wide adequacy update
+
+
+R2 result
+→
+R3 candidate boundary
+
+entry-to-entry tested support獲得。
+
+
+ただしR3 natural未確認。
+
+
+R2 protocol-wide adequacy：
+unconfirmed維持。
+
+
+0-4 state update
+
+
+existing 0-4 entry state変更なし。
+
+
+今回：
+
+0-4 final epistemic strength
+vs
+R3 multi-axis state relation
+
+fixture support追加。
+
+
+natural evidence変更なし。
+
+
+0-5 state update
+
+
+existing 0-5 state変更なし。
+
+
+今回：
+
+0-5 actual competitive discrimination
+vs
+R3 relation
+
+fixture support追加。
+
+
+natural evidence変更なし。
+
+
+R10 state update
+
+
+R10 top-down formal audit未実施。
+
+
+今回：
+
+R10 meaning-path existence/content
+vs
+R3 multi-axis state relation
+
+boundary限定人工support。
+
+
+R10 Coverage target / entry / adequacy
+正式state変更なし。
+
+
+R17 state update
+
+
+existing R17 state維持。
+
+
+今回：
+
+R3 current relation establishment
+vs
+R17 future persistence
+
+boundary support追加。
+
+
+automatic R17なし。
+
+
+0-17 state update
+
+
+R3 candidate / full lifecycle
+B8 pass。
+
+
+R3 operation-text audit
+B8 pass。
+
+
+0-17 v0.3変更なし。
+
+
+natural event追加なし。
+
+
+Schema / formalization
+
+
+現6欄Schema変更なし。
+
+
+state-axis列なし。
+
+
+hold列なし。
+
+
+competition列なし。
+
+
+multiplicity列なし。
+
+
+contradiction列なし。
+
+
+same-condition列なし。
+
+
+meaning-path列なし。
+
+
+direct/candidate列なし。
+
+
+R3 four rowsなし。
+
+
+R3 four-mode schemaなし。
+
+
+automatic R3 from A/non-Aなし。
+
+
+automatic R3 from two hypothesesなし。
+
+
+automatic R3 from multiple meaningsなし。
+
+
+automatic R3 from R1なし。
+
+
+automatic R3 from R2なし。
+
+
+automatic R3 from R10なし。
+
+
+automatic 0-5なし。
+
+
+automatic R10なし。
+
+
+automatic R17なし。
+
+
+automatic R18なし。
+
+
+hold
+=
+multiplicity
+にしない。
+
+
+competition
+=
+contradiction
+にしない。
+
+
+different path A/non-A
+=
+contradiction
+にしない。
+
+
+two candidates
+=
+competition
+にしない。
+
+
+two possible meanings
+=
+multiplicity
+にしない。
+
+
+R3
+=
+0-4
+にしない。
+
+
+R3
+=
+0-5
+にしない。
+
+
+R3
+=
+R10
+にしない。
+
+
+R3
+=
+R17
+にしない。
+
+
+one operation = one row一般化なし。
+
+
+Coverage Map正式Schema化なし。
+
+
+natural positive新設なし。
+
+
+changelog
+
+
+変更前：
+
+checkpoint_76：
+
+R3 standalone target positive。
+
+
+overall identity：
+
+common multi-axis
+state non-collapse discipline
+
+＋
+
+independent state-axis
+relation discrimination action。
+
+
+working target identity：
+
+hold / competition / multiplicity /
+contradiction multi-axis relation
+discrimination and same-condition checking。
+
+
+target count working one。
+
+
+dedicated full 6欄entry absent。
+
+
+Coverage gap positive。
+
+
+one-entry architecture
+working / unvalidated。
+
+
+necessity route unconfirmed。
+
+
+natural execution unconfirmed。
+
+
+→ repair necessity：
+
+current top-down Coverage closureで
+R3 runtime entryが必要。
+
+
+→ Reference Gate：
+
+R3。
+
+
+0-13。
+
+
+0-14。
+
+
+0-17。
+
+
+R20-B。
+
+
+0-4。
+
+
+0-5。
+
+
+R10。
+
+
+R1。
+
+
+R2。
+
+
+0-11。
+
+
+0-6。
+
+
+必要に応じ
+0-7 / 0-18 / 0-16 / R17 / 0-9 / R18。
+
+
+対応条文を
+作業チャットへ明示表示。
+
+
+→ central interpretation：
+
+observable surface opposition / multiple states
+≠
+contradiction / multiplicity result。
+
+
+two items
+≠
+R3。
+
+
+direct full startあり。
+
+
+candidate inspectionあり。
+
+
+candidate owner-handoffあり。
+
+
+candidate→fullあり。
+
+
+candidate-only stopあり。
+
+
+multi-axis coexistence valid。
+
+
+not contradiction valid。
+
+
+same-condition contradiction valid。
+
+
+R3 does not generate
+0-5 competition evidence。
+
+
+R3 does not generate
+R10 meaning paths。
+
+
+R3 does not assign
+0-4 final certainty。
+
+
+R3 actual start
+→
+0-17。
+
+
+R3 solid auditなし。
+
+
+registered R3
+→
+operation-text audit。
+
+
+→ entry：
+
+R3 v0.1。
+
+
+→ fixtures：
+
+P1〜P18。
+
+
+N1〜N10。
+
+
+B1〜B10。
+
+
+all pass。
+
+
+→ pressure：
+
+one-entry architecture
+limited artificial positive。
+
+
+mixed-path necessity
+limited artificial positive。
+
+
+→ 採用：
+
+R3 dedicated full entry existence
+limited artificial positive。
+
+
+tested-path Coverage adequacy
+limited artificial positive。
+
+
+dedicated-entry gap
+tested-path repair limited closure。
+
+
+one-entry architecture
+limited artificial positive。
+
+
+direct external-judgment-like route
+limited artificial positive。
+
+
+candidate-inspection route
+limited artificial positive。
+
+
+candidate owner-handoff path
+limited artificial positive。
+
+
+multi-axis coexistence completion。
+
+
+same-condition checking。
+
+
+different-condition noncontradiction。
+
+
+R3→operation-text audit routing。
+
+
+→ 棄却：
+
+A/non-A automatic contradiction。
+
+
+two hypotheses automatic competition。
+
+
+two possible meanings automatic multiplicity。
+
+
+literary text automatic multiplicity。
+
+
+four-state checklist。
+
+
+four independent R3 rows。
+
+
+all-axis closure requirement。
+
+
+R3 = 0-4。
+
+
+R3 = 0-5。
+
+
+R3 = R10。
+
+
+R3 = R17。
+
+
+R3 path invention。
+
+
+R3 competition-evidence invention。
+
+
+development repair as natural evidence。
+
+
+→ 維持：
+
+R3 target positive。
+
+
+working identity。
+
+
+R3 solid auditなし。
+
+
+0-13 generic necessity。
+
+
+0-14 stop。
+
+
+0-17 candidate/full lifecycle。
+
+
+R20-B operation-text audit。
+
+
+current 6欄Schema。
+
+
+Trigger Index / Coverage Map分離。
+
+
+target identification / adequacy分離。
+
+
+entry exists ≠ Coverage adequate。
+
+
+partial-entry principle。
+
+
+row-unit working principle。
+
+
+one operation = one row未採用。
+
+
+→ 保留：
+
+natural R3 Project execution。
+
+
+natural R3 literary execution。
+
+
+natural formal R3 registration chain。
+
+
+natural R3 operation-text audit。
+
+
+R3 protocol-wide adequacy。
+
+
+R4 operation identity。
+
+
+R4 Coverage target。
+
+
+R4 entry existence。
+
+
+R4 Coverage gap。
+
+
+next target
+
+
+規範順序：
+
+R4。
+
+
+次work unit：
+
+R4 top-down Coverage reconciliation。
+
+
+まず新field 4 / field 6を書かず、
+
+R4全文。
+
+
+heading identity。
+
+
+operation identity。
+
+
+Coverage target。
+
+
+R3 boundary。
+
+
+R5等後続boundary。
+
+
+solid audit。
+
+
+0-17 registration。
+
+
+explicit entry existence。
+
+
+Coverage gap。
+
+
+natural evidence。
+
+
+を監査。
+
+
+新necessity / stopを書かない限り
+Reference Gateなし。
+
+
+STATUS: CHECKPOINT_READY

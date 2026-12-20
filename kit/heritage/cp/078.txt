@@ -1,0 +1,2379 @@
+Trigger_Index_seed_checkpoint_78
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+
+active standalone logical checkpoint：
+Trigger_Index_seed_checkpoint_77.txt
+
+第四archive作業は
+physical container integrationのみ。
+
+checkpoint_61〜76の
+logical checkpoint identity / historical state
+はarchive内で維持。
+
+archive作業自体を
+Trigger / Coverage / natural evidenceへ数えない。
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜77の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_77時点
+
+R3：
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+common multi-axis state non-collapse discipline
+
+＋
+
+independent state-axis relation discrimination action。
+
+entry：
+v0.1。
+
+dedicated full 6欄entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+dedicated-entry gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+necessity structure：
+mixed-path limited artificial positive。
+
+R3 solid audit：
+なし。
+
+registered R3
+→
+operation-text audit。
+
+natural R3 Project execution：
+unconfirmed。
+
+natural R3 literary execution：
+unconfirmed。
+
+natural formal registration / audit：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+checkpoint_77次工程：
+
+R4
+連載では実際の過去本文へ戻る
+
+top-down Coverage reconciliation。
+
+
+今回の対象
+
+1.
+R4全文再照合。
+
+2.
+heading identity。
+
+3.
+operation identity。
+
+4.
+standalone Coverage target identification。
+
+5.
+actual past-text return。
+
+6.
+memory / ledger / summary non-substitution。
+
+7.
+later-established meaning path。
+
+8.
+retroactive projection prohibition。
+
+9.
+past-text support discrimination。
+
+10.
+unrelated-past-text overread prohibition。
+
+11.
+R4固有監査。
+
+12.
+0-18 reference checking boundary。
+
+13.
+0-8 proxy boundary。
+
+14.
+R17 ledger boundary。
+
+15.
+0-9 history boundary。
+
+16.
+R18 update boundary。
+
+17.
+R3 state-relation boundary。
+
+18.
+R10 meaning-path boundary。
+
+19.
+R5 quotation / genealogy boundary。
+
+20.
+0-6 access-failure boundary。
+
+21.
+0-1 reference fixation boundary。
+
+22.
+0-17 registration lifecycle。
+
+23.
+R20-B audit destination。
+
+24.
+one-target / multi-target status。
+
+25.
+explicit entry existence。
+
+26.
+Coverage gap。
+
+27.
+natural / Project evidence strength。
+
+28.
+R0 distributed adequacy update。
+
+29.
+R3 downstream adequacy update。
+
+30.
+next repair。
+
+をtop-down Coverage側から監査する。
+
+
+今回、
+
+新しいfield 4 necessity boundary。
+
+新しいfield 6 stop。
+
+full 6欄entry。
+
+は作成しない。
+
+
+したがってReference Gateは起動しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+
+checkpoint_archive_025_043。
+
+checkpoint_archive_044_060。
+
+checkpoint_archive_061_076。
+
+Trigger_Index_seed_checkpoint_77。
+
+
+特に：
+
+checkpoint_17：
+R18 entry v0.1。
+後続本文→過去本文再読の人工fixture。
+R18 / R4 interaction保留。
+
+checkpoint_41：
+0-3 memory clauseから、
+actual past-text reread owner候補としてR4を明示。
+
+checkpoint_53 / 54：
+0-9 historical non-overwrite。
+
+checkpoint_69 / 70：
+0-18 reference checking
+embedded owner operation
+vs
+separable support action。
+
+checkpoint_76 / 77：
+R3 current state-axis relation
+vs
+0-9 / R18 update/history boundary。
+
+新人工fixtureなし。
+
+新自然対象実行なし。
+
+
+今回のCoverage / operation-identity audit自体を、
+
+R4 natural positive。
+
+R18 natural positive追加。
+
+R17 natural positive。
+
+0-18 natural positive。
+
+R3 natural positive。
+
+R10 natural positive。
+
+0-17 natural positive。
+
+その他natural evidence
+
+へ数えない。
+
+
+Reference Gate status
+
+今回扱うのは：
+
+operation identity。
+
+Coverage target identification。
+
+ownership / boundary。
+
+registration status。
+
+audit destination。
+
+entry existence。
+
+Coverage gap。
+
+natural evidence state。
+
+next target。
+
+
+新necessity boundary / stopなし。
+
+
+したがって：
+
+Reference Gate
+not used。
+
+
+R4規範再照合
+
+
+見出し：
+
+R4
+連載では実際の過去本文へ戻る。
+
+
+本文：
+
+「新しい回が来た時、
+過去を記憶だけで扱わない。」
+
+
+「必要な箇所へ実際に戻る。」
+
+
+「新しい意味経路が
+後続本文によって成立した場合も、
+
+その意味を過去へ自動遡及させず、
+
+過去文自体に
+その経路を支える作動が存在していたか
+
+を確認する。」
+
+
+R4固有監査：
+
+「過去本文そのものへ戻ったか。」
+
+
+「記憶・台帳・要約を
+本文の代用にしていないか。」
+
+
+「後から成立した意味を
+再確認なしに
+最初から存在したものへ
+変えていないか。」
+
+
+「更新対象と無関係な過去本文まで
+義務的に再読していないか。」
+
+
+central observation 1
+R4 is a concrete owner operation
+
+
+R4は、
+
+「記憶に頼らない」
+
+というcommon attitudeだけではない。
+
+
+具体的execution：
+
+A.
+serial / continuing targetに
+new installment / later textがある。
+
+
+B.
+current judgmentに関係する
+past-text locationへactual return。
+
+
+C.
+later textで成立した
+meaning path / interpretation / relation等を
+
+past textへ自動投影しない。
+
+
+D.
+past text itselfに
+
+later-established pathを支える
+textual operationがあったか
+
+を確認。
+
+
+という
+specific runtime actionを持つ。
+
+
+さらにexplicit solid auditあり。
+
+
+したがって：
+
+R4は
+common disciplineのみではない。
+
+
+independent substantive target
+positive。
+
+
+central observation 2
+R4 identification object
+
+
+R4実行後に
+必要強度で識別可能になる中心差：
+
+current later-established meaning / path / relation
+について、
+
+past text itselfが
+そのpathを支える作動を
+actually持っていたか。
+
+
+または：
+
+later stateから見た
+retrospective projectionにすぎないか。
+
+
+ここで重要なのは、
+
+later meaningが現在成立していること
+
+と
+
+past textでそのmeaning pathが
+当時からtextually supportedだったこと
+
+を分離すること。
+
+
+したがってworking identification object：
+
+historical textual support
+for a later-established meaning path / reading relation。
+
+
+central observation 3
+heading scope is serial / continuing-text specific
+
+
+R4 headingは
+「連載では」。
+
+本文も
+「新しい回が来た時」。
+
+を明示。
+
+
+したがって：
+
+all historical source checking。
+
+all prior turns。
+
+all previous documents。
+
+all archive files。
+
+へ
+R4を一般化しない。
+
+
+R4は少なくとも
+
+serial / installment / continuing-text
+past-text relation
+
+を中心scopeとする。
+
+
+他のsource returnは
+0-18 / R5 / 0-16 /
+owner substantive operation等。
+
+
+ただし、
+
+「連載」の厳密な外延を
+今回新規仕様化しない。
+
+
+episode / installment / continuing textual sequence
+以外へ一般化するには
+追加証拠が必要。
+
+
+central observation 4
+new installment alone is not whole-history reread
+
+
+R4本文は
+
+「必要な箇所へ実際に戻る」。
+
+固有監査は
+
+「更新対象と無関係な過去本文まで
+義務的に再読していないか」。
+
+とする。
+
+
+したがって：
+
+new installment exists
+→
+all past text reread
+
+ではない。
+
+
+これはR4専用field 4を
+今回作ることとは別。
+
+
+少なくともoperation identity上、
+
+targeted past-text return
+
+であり、
+
+whole-history mandatory reread
+ではない。
+
+
+central observation 5
+R4 / 0-18 reference checking
+
+
+0-18：
+
+binding reference Xへ
+actual returnし、
+
+current judgment Jと
+Xをcompareする
+generic reference-checking action。
+
+
+checkpoint_69 / 70：
+
+specific owner operation Oが
+same X / same comparison actを
+自身の固有procedureとしてalready owns
+＋
+actual executionしている場合、
+
+same actをadditional 0-18として
+duplicate startしない。
+
+
+R4自身が：
+
+past textへactual return。
+
+current later meaningと
+past text operationのcomparison。
+
+を
+固有procedureとして明示所有。
+
+
+したがって：
+
+R4 actual past-text returnは、
+
+0-18 reference-checking functionを
+owner-embeddedで実行するpath。
+
+
+same past-text checkを
+
+R4
+＋
+0-18 standalone
+
+として
+二重startしない。
+
+
+一方：
+
+R4外の別binding source Xへの
+separable source returnが
+current judgmentに必要なら、
+
+0-18 standalone candidateはありうる。
+
+
+したがって：
+
+R4
+≠
+0-18全体。
+
+
+R4は
+serial past-text support checkのsubstantive owner。
+
+
+0-18は
+generic separable reference-return owner。
+
+
+central observation 6
+R4 / 0-8
+
+
+0-8：
+
+reference object
+vs
+proxy / substitute role。
+
+
+記憶。
+
+要約。
+
+台帳。
+
+search snippet。
+
+other-seat reading。
+
+その他が
+primary referenceの代替になっていないかを区別。
+
+
+R4：
+
+past serial textそのものへactual returnし、
+
+past textual operationを読む。
+
+
+したがって：
+
+0-8
+=
+what is source / proxy。
+
+
+R4
+=
+actual past-text reread
+＋
+historical support discrimination。
+
+
+0-8だけ実行しても
+R4 past-text rereadは完了しない。
+
+
+R4実行時、
+
+memory / ledger / summaryを
+past text代用にしない。
+
+
+central observation 7
+R4 / R17
+
+
+R17：
+
+future retrieval / persistence /
+indexing owner。
+
+
+R17 ledgerは
+本文へ戻る索引。
+
+
+R4：
+
+ledger / pointerを使って
+past locationへ到達してよいが、
+
+ledger contentを
+past textそのものとして
+R4 resultへ使わない。
+
+
+したがって：
+
+R17
+=
+preserve / retrieve path。
+
+
+R4
+=
+retrieved past text actual reread
+＋
+historical support check。
+
+
+R17 positive
+≠
+R4 execution。
+
+
+R4 positive
+≠
+automatic R17。
+
+
+central observation 8
+R4 / 0-9
+
+
+0-9：
+
+old historical stateを
+later stateから遡及上書きしない。
+
+
+R4：
+
+later textで成立したmeaningを
+past textへ自動遡及させず、
+
+past text自体へ戻って
+support有無を確認。
+
+
+近接するが：
+
+0-9
+=
+history-state preservation / no overwrite。
+
+
+R4
+=
+source-side past-text reread /
+historical textual support discrimination。
+
+
+R4の結果を
+past-state historyとして保持する必要があれば
+0-9 / R18等へ接続しうる。
+
+
+R4自身が
+history ledger ownerになるわけではない。
+
+
+central observation 9
+R4 / R18
+
+
+R18：
+
+new evidence / new textにより
+old state S1が変わる場合の
+actual state-update operation。
+
+
+重要なupdateでは
+update targetのpast textを
+実際に読み直すことも明示。
+
+
+R4：
+
+serial / later-text contextで、
+
+later-established meaningを
+past textへretroactively projectせず、
+
+past text自体に
+supporting operationがあったかを確認。
+
+
+したがって：
+
+R4
+=
+past-text source-side support check。
+
+
+R18
+=
+old state → update event → new state
+のupdate classification / history management。
+
+
+co-occurrence possible。
+
+
+example：
+
+new installment Eにより
+current reading Bが成立。
+
+
+past episode Pが
+Bをhistorically supportしていたか
+→ R4。
+
+
+P reread resultを含め、
+
+old reading Aが
+
+失効。
+
+A+B重層。
+
+different paths。
+
+competition。
+
+その他
+
+へどうupdateされるか
+→ R18。
+
+
+R18本文の
+important-update past reread clauseは、
+
+R4とのcompatibility / overlap evidence。
+
+
+しかし：
+
+R18 artificial fixtureで
+past rereadしたこと
+
+=
+natural R4 execution
+
+にはしない。
+
+
+また：
+
+R4 result
+→
+automatic R18
+
+にも
+しない。
+
+
+current state update自体が必要な場合だけ
+R18 candidate。
+
+
+central observation 10
+R4 / R3
+
+
+R3：
+
+current hold / competition /
+multiplicity / contradiction等の
+multi-axis state relation discrimination。
+
+
+R4：
+
+later meaning / pathについて
+past text supportの有無を確認。
+
+
+したがって：
+
+R4 resultが
+
+past path A supported。
+
+past path B not supported。
+
+same/different condition。
+
+等のstate evidenceを出しても、
+
+current Jが
+cross-axis relationを必要とする場合だけ
+R3 candidate。
+
+
+R3をR4へ吸収しない。
+
+
+R4をR3へ吸収しない。
+
+
+central observation 11
+R4 / R10
+
+
+R10：
+
+meaning-context pathの
+existence / content / effect owner
+として既boundary historyあり。
+
+
+ただしR10 exact top-down Coverage stateは
+未監査。
+
+
+R4：
+
+later text側で成立した
+meaning path Mについて、
+
+past text自身に
+Mをsupportするoperationがあったか
+historical supportを確認。
+
+
+したがってcurrent working boundary：
+
+meaning path M自体の
+existence / content未識別
+→
+R10 / relevant local owner candidate。
+
+
+Mはcurrent later textで
+必要強度までestablished。
+
+問題が
+
+past textでM-supportがあったか
+
+→
+R4。
+
+
+R4が
+meaning pathを捏造して
+past supportありにしない。
+
+
+ただし：
+
+R10正式target / entry / adequacy未監査。
+
+
+このboundaryは
+working / top-down provisional。
+
+
+central observation 12
+R4 / R5
+
+
+R5：
+
+quotation。
+
+source。
+
+transmission。
+
+research genealogy。
+
+
+R4：
+
+same continuing text / serial past installment
+へのreturn。
+
+
+past installment内のphraseが
+
+external quotationか。
+
+どのsourceから来たか。
+
+transmission routeは何か。
+
+がcurrent issueなら、
+
+R5-A〜Eの該当owner。
+
+
+R4は
+external quotation genealogyを
+代行しない。
+
+
+逆に：
+
+external source issueがなく、
+
+current serial past passage自身を
+再確認するだけなら、
+
+R5をautomatic startしない。
+
+
+central observation 13
+R4 / 0-6
+
+
+required past textへ
+actual accessできない場合、
+
+R4を
+memory / ledger / summaryで
+completedことにしない。
+
+
+0-6：
+
+required reference inaccessible
+のdependent-scope processing owner。
+
+
+R4 target positive
+≠
+R4 success guaranteed。
+
+
+access failureは
+R4 resultを捏造しない。
+
+
+今回、
+R4 field 6は書かない。
+
+
+central observation 14
+R4 / 0-1
+
+
+0-1：
+
+current judgmentを拘束する
+reference target Xを固定。
+
+
+R4：
+
+specific past text Xへ
+actual returnし、
+historical supportを確認。
+
+
+したがって：
+
+0-1
+=
+which past text / passage is binding reference。
+
+
+R4
+=
+actual reread / support discrimination。
+
+
+reference identity未固定なら
+0-1 candidate。
+
+
+past text identity fixed
+≠
+R4 execution completed。
+
+
+central observation 15
+R4 solid audit
+
+
+R4には
+explicit solid auditあり。
+
+
+audit points：
+
+past text itself actual return。
+
+
+memory / ledger / summary non-substitution。
+
+
+later meaning retroactive projection prohibition。
+
+
+unrelated past-text mandatory reread prohibition。
+
+
+したがって：
+
+registered R4
+→
+R20-B
+→
+R4 solid audit。
+
+
+operation-text auditではない。
+
+
+solid auditを理由に
+
+all past text reread。
+
+all later meanings historical check。
+
+all serial history reanalysis。
+
+へ膨張させない。
+
+
+central observation 16
+registration
+
+
+R4 section自身に
+special 0-17 registration clauseは
+見当たらない。
+
+
+ただし0-13 generic lifecycle：
+
+candidate inspectionをactual start
+→
+candidate inspectionとして0-17 registration。
+
+
+full start
+→
+full startとして0-17 registration。
+
+
+したがってcurrent working registration：
+
+R4 candidate inspection actual start
+→
+0-17 R4 candidate inspection。
+
+
+R4 full start
+→
+0-17 R4 full start。
+
+
+registered R4
+＋
+explicit solid audit
+→
+R4 solid audit。
+
+
+special R4-specific registration ruleを
+新設しない。
+
+
+central observation 17
+one target / multi-target
+
+
+candidate A：
+
+R4は
+memory non-substitution common ruleのみ。
+
+
+candidate B：
+
+R4内部に
+
+1.
+past-text actual return。
+
+2.
+retroactive-meaning support check。
+
+の二independent Coverage targetsがある。
+
+
+candidate C：
+
+targeted past-text actual reread
+＋
+later-meaning retroactivity discrimination
+
+を一つの
+serial historical-text verification targetとして扱う。
+
+
+判定：
+
+C working adopt。
+
+
+A棄却理由：
+
+actual past-text return
+＋
+support confirmation
+＋
+explicit solid audit
+というconcrete runtime actionがある。
+
+
+Bを現時点で採用しない理由：
+
+retroactive-support checkは
+past-text actual returnを
+同一purpose内で前提とし、
+
+同じhistorical-support judgmentへ収束。
+
+
+別registration。
+
+別solid audit。
+
+別handoff owner。
+
+別necessity structure。
+
+が必要という証拠は
+今回確認できない。
+
+
+したがって：
+
+working target count：
+one。
+
+
+ただしrepair fixtureで
+one-entry preservationを圧力試験する。
+
+
+central observation 18
+working operation identity
+
+
+R4 overall working identity：
+
+serial-continuation
+past-text rereading /
+non-retroactive historical-support
+discrimination action。
+
+
+日本語圧縮：
+
+後続本文によって生じた現在の意味を
+過去へ自動投影せず、
+
+必要な過去本文へ実際に戻って、
+
+その過去文自体が
+現在問題となる意味経路・関係を
+支えていたかを確認する操作。
+
+
+正式protocol名称は
+R4
+連載では実際の過去本文へ戻る
+のまま。
+
+
+Coverage target identification
+
+
+R4 standalone Coverage target：
+
+positive。
+
+
+理由1：
+
+specific runtime object：
+
+past serial text。
+
+
+理由2：
+
+specific execution：
+
+actual return。
+
+
+理由3：
+
+specific discrimination：
+
+later-established meaning
+vs
+past-text-supported meaning。
+
+
+理由4：
+
+explicit anti-retroactive prohibition。
+
+
+理由5：
+
+explicit solid audit。
+
+
+理由6：
+
+0-3 memory-role auditでも、
+
+past-text rereadの
+specific owner候補として
+R4が明示されている。
+
+
+理由7：
+
+0-18 generic reference checkingがあっても、
+
+owner-embedded source returnを
+duplicate 0-18 startしないprincipleにより、
+
+R4 substantive identityは
+消えない。
+
+
+entry existence audit
+
+
+Project canonical sourcesで検索した対象：
+
+R4 entry。
+
+R4 entry v0.x。
+
+R4 full 6欄entry。
+
+R4 candidate operation。
+
+R4 Coverage gap。
+
+R4 fixture。
+
+R4 natural execution。
+
+
+確認できた：
+
+v8.3.18 R4 normative body。
+
+
+R4 explicit solid audit。
+
+
+checkpoint_41
+memory non-substitution
+→ R4 owner candidate。
+
+
+checkpoint_17 / R18
+past-text reread artificial interaction。
+
+
+checkpoint_69 / 70
+0-18 embedded-owner boundary。
+
+
+checkpoint_77
+R4 next target。
+
+
+確認できなかった：
+
+R4 dedicated full 6欄Trigger entry。
+
+
+R4 entry v0.x。
+
+
+R4 dedicated fixture set。
+
+
+natural serial-text R4 execution record。
+
+
+natural R4 candidate inspection。
+
+
+natural R4 full start。
+
+
+natural R4 registration / solid audit chain。
+
+
+したがって：
+
+dedicated full 6欄entry：
+absent。
+
+
+entry existence：
+negative。
+
+
+Coverage gap：
+positive。
+
+
+working gap：
+
+R4 serial past-text
+historical-support discrimination
+dedicated-entry gap。
+
+
+natural evidence state
+
+
+natural R4 Project execution：
+unconfirmed。
+
+
+natural serial/literary R4 execution：
+unconfirmed。
+
+
+natural candidate inspection：
+unconfirmed。
+
+
+natural direct full start：
+unconfirmed。
+
+
+natural formal
+0-17 registration：
+unconfirmed。
+
+
+natural R4 solid audit：
+unconfirmed。
+
+
+R18 checkpoint_17 fixture：
+
+artificial。
+
+
+R4 natural execution証拠ではない。
+
+
+checkpoint_41 owner mention：
+
+development boundary evidence。
+
+
+R4 natural execution証拠ではない。
+
+
+今回top-down audit：
+
+development-use。
+
+
+natural evidenceへ数えない。
+
+
+R0 distributed adequacy update
+
+
+R0 first-layer state-transition / meaning-path orientationへ
+
+R4 owner追加：
+
+local text：
+R1。
+
+
+character perspective：
+R2。
+
+
+multi-axis state relation：
+R3。
+
+
+serial historical past-text support：
+R4。
+
+
+ただし：
+
+R5以降未監査。
+
+
+R0 distributed protocol-wide adequacy：
+
+unconfirmed維持。
+
+
+R3 protocol-wide adequacy update
+
+
+R3 current state relation
+vs
+R4 historical textual support
+owner boundaryを追加。
+
+
+R4 resultから
+same-condition / multiplicity / hold等が
+current Jへmaterialなら
+R3 candidate possible。
+
+
+automatic R3なし。
+
+
+R3 protocol-wide adequacy：
+unconfirmed維持。
+
+
+0-18 state update
+
+
+R4 past-text actual returnは
+owner-embedded reference-checking function。
+
+
+same actを
+duplicate 0-18 standalone startしない。
+
+
+0-18 v0.1 state変更なし。
+
+
+0-18 distributed protocol-wide adequacy：
+
+R4 owner boundary確認分だけ
+support追加。
+
+
+still unconfirmed。
+
+
+R17 state update
+
+
+R17：
+
+ledger / persistence / retrieval。
+
+
+R4：
+
+actual past-text reread。
+
+
+nonidentity support追加。
+
+
+R17 state変更なし。
+
+
+R18 state update
+
+
+R18：
+
+state update / history relation。
+
+
+R4：
+
+past-text source-side support check。
+
+
+co-occurrence / handoff boundaryを
+top-downで明確化。
+
+
+checkpoint_17で保留されていた
+R18 / R4 interactionについて、
+
+owner-level boundaryをlimited resolution。
+
+
+ただし：
+
+R4 entry未作成。
+
+natural interaction未確認。
+
+
+R18 Coverage state変更なし。
+
+
+R10 state update
+
+
+working owner boundary：
+
+meaning-path existence/content
+→
+R10。
+
+
+historical past-text support
+→
+R4。
+
+
+ただしR10 top-down未監査。
+
+
+formal state変更なし。
+
+
+0-17 state update
+
+
+R4 actual candidate / full start
+→
+0-13 generic lifecycleでregistration。
+
+
+R4 solid audit positive。
+
+
+registered R4
+→
+R4 solid audit。
+
+
+0-17 v0.3変更なし。
+
+
+natural event追加なし。
+
+
+Schema / formalization
+
+
+現6欄Schema変更なし。
+
+
+serial列なし。
+
+
+past-text列なし。
+
+
+retroactivity列なし。
+
+
+historical-support列なし。
+
+
+owner列なし。
+
+
+embedded/separable列なし。
+
+
+R4 two-row splitなし。
+
+
+automatic all-past rereadなし。
+
+
+new installment
+→ automatic R4 full start
+を仕様化しない。
+
+
+R4
+=
+0-18
+にしない。
+
+
+R4
+=
+R17
+にしない。
+
+
+R4
+=
+0-9
+にしない。
+
+
+R4
+=
+R18
+にしない。
+
+
+R4
+=
+R3
+にしない。
+
+
+R4
+=
+R10
+にしない。
+
+
+R4
+=
+R5
+にしない。
+
+
+memory / ledger / summary
+=
+past text
+にしない。
+
+
+later-established meaning
+=
+past-established meaning
+にしない。
+
+
+R18 artificial fixture
+=
+R4 natural positive
+にしない。
+
+
+one operation = one row一般化なし。
+
+
+Coverage Map正式Schema化なし。
+
+
+natural positive新設なし。
+
+
+changelog
+
+
+変更前：
+
+checkpoint_77：
+
+R3 entry v0.1完成。
+
+
+R3 dedicated-entry gap
+tested-path repair limited closure。
+
+
+次target：
+
+R4 top-down Coverage reconciliation。
+
+
+R4について：
+
+operation identity。
+Coverage target。
+entry existence。
+Coverage gap。
+
+保留。
+
+
+→ 再照合：
+
+v8.3.18 R4全文。
+
+
+R4 solid audit。
+
+
+0-3 memory / ledger role boundary。
+
+
+0-8 proxy boundary。
+
+
+0-9 history boundary。
+
+
+R17 ledger / persistence。
+
+
+R18 update。
+
+
+0-18 reference checking。
+
+
+checkpoint_69 / 70
+embedded owner / separable reference check。
+
+
+R3。
+
+
+R10 working meaning-path owner boundary。
+
+
+R5 heading / R5-A。
+
+
+0-6。
+
+
+0-1。
+
+
+0-13 generic lifecycle。
+
+
+0-17 / R20-B。
+
+
+→ 発見1：
+
+R4は
+common memory cautionだけではなく、
+
+actual past-text return
+
+＋
+
+later-established meaningの
+non-retroactive historical-support check
+
+というconcrete actionを持つ。
+
+
+→ 発見2：
+
+explicit solid auditあり。
+
+
+→ 発見3：
+
+R4 past-text returnは
+0-18 generic reference-checking functionを
+owner-embeddedで含む。
+
+
+same actを
+R4 + 0-18でduplicate startしない。
+
+
+→ 発見4：
+
+R4とR18は非同一。
+
+
+R4：
+source-side past textual support。
+
+
+R18：
+state update / history transition。
+
+
+co-occurrence possible。
+
+
+→ 発見5：
+
+R4とR17は非同一。
+
+
+R17：
+return path / persistence。
+
+
+R4：
+actual returned text reading。
+
+
+→ 発見6：
+
+R4とR3は非同一。
+
+
+R3：
+current state-axis relation。
+
+
+R4：
+historical past-text support。
+
+
+→ 発見7：
+
+R4 dedicated full 6欄entry
+not found。
+
+
+→ 採用：
+
+R4 standalone Coverage target
+positive。
+
+
+working identity：
+
+serial-continuation
+past-text rereading /
+non-retroactive historical-support
+discrimination action。
+
+
+working target count：
+one。
+
+
+R4 solid audit：
+positive。
+
+
+registered R4
+→
+R4 solid audit。
+
+
+R4 / 0-18
+owner-embedded boundary。
+
+
+R4 / 0-8
+proxy vs actual return boundary。
+
+
+R4 / R17
+retrieval vs reread boundary。
+
+
+R4 / 0-9
+history vs source reread boundary。
+
+
+R4 / R18
+support check vs update boundary。
+
+
+R4 / R3
+historical support vs current relation boundary。
+
+
+R4 / R5
+serial past text vs quotation/genealogy boundary。
+
+
+R4 dedicated entry absence。
+
+
+Coverage gap positive。
+
+
+→ 棄却：
+
+R4 common caution only。
+
+
+R4 = generic 0-18。
+
+
+R4 = R17。
+
+
+R4 = R18。
+
+
+R4 = 0-9。
+
+
+R4 = R3。
+
+
+new installmentだけで
+all-past automatic reread。
+
+
+memory / ledger / summaryを
+past-text confirmationへ使うこと。
+
+
+later-established meaningを
+past-established meaningへ
+automatic projection。
+
+
+R4をall historical sourcesへ一般化。
+
+
+R18 artificial fixtureを
+R4 natural executionへ昇格。
+
+
+development auditを
+natural positiveへ昇格。
+
+
+→ 維持：
+
+current 6欄Schema。
+
+
+Trigger Index / Coverage Map分離。
+
+
+target identification / adequacy分離。
+
+
+entry exists ≠ Coverage adequate。
+
+
+partial-entry principle。
+
+
+row-unit working principle。
+
+
+one operation = one row未採用。
+
+
+0-13 generic necessity lifecycle。
+
+
+0-14 common stop。
+
+
+0-17 registration lifecycle。
+
+
+0-18 same-act duplicate prohibition。
+
+
+archive work natural evidence非算入。
+
+
+→ 保留：
+
+R4 full 6欄entry。
+
+
+R4 field 1 observable signs。
+
+
+R4 field 3 exact compression。
+
+
+R4 field 4 necessity boundary。
+
+
+direct full-start route。
+
+
+candidate-inspection route。
+
+
+R4 field 6 stop。
+
+
+one-entry tested adequacy。
+
+
+R4 / R10 exact boundary。
+
+
+natural serial/literary R4 execution。
+
+
+natural R4 candidate inspection。
+
+
+natural R4 direct full start。
+
+
+natural formal R4 registration chain。
+
+
+natural R4 solid audit。
+
+
+R4 protocol-wide adequacy。
+
+
+R5 heading / R5-A top-down Coverage state。
+
+
+next target
+
+
+current top-down Coverage gap：
+
+R4 serial past-text
+historical-support discrimination
+dedicated full 6欄entry absent。
+
+
+次work unit：
+
+R4 dedicated-entry
+Coverage gap repair。
+
+
+repair necessityを
+current Coverage closure上で直接判断。
+
+
+candidate next step一件なら
+0-13次手選択は原則no-fire。
+
+
+repair時：
+
+Reference Gate必須。
+
+
+最低限、
+作業チャットへ実文表示・再照合する条文：
+
+R4全文。
+
+
+R4固有監査。
+
+
+0-13 generic necessity /
+candidate detection /
+candidate inspection /
+full start。
+
+
+0-14 common stop。
+
+
+0-17 registration / solid-audit routing。
+
+
+0-18 reference checking /
+same-operation duplicate prohibition。
+
+
+0-8 proxy boundary。
+
+
+R17 ledger boundary。
+
+
+0-9 history。
+
+
+R18 update。
+
+
+0-6 access failure。
+
+
+0-1 reference fixation。
+
+
+必要に応じ：
+
+R3。
+
+
+R10。
+
+
+R5。
+
+
+0-11 explanation ≠ execution。
+
+
+repair pressure candidates：
+
+P1.
+new installment N
+＋
+current Jがspecific past episode Pの
+textual supportへ依存
+＋
+P available。
+
+
+P2.
+later-established meaning path M
+＋
+past PでM support有無がcurrent Jを分ける。
+
+
+P3.
+past P reread shows
+textual support exists。
+
+
+P4.
+past P reread shows
+support absent
+→
+retroactive projection rejection。
+
+
+P5.
+R17 ledger points to P
+→
+actual P reread required。
+
+
+P6.
+R18 update needs
+P source-side support check。
+
+
+P7.
+R4 result
+→ R18 update candidate。
+
+
+P8.
+R4 result
+→ R3 relation candidate。
+
+
+P9.
+R4 past text contains
+potential external quotation
+→ R5 candidate。
+
+
+P10.
+R4 past text access unavailable
+→ 0-6。
+
+
+candidate pressure：
+
+C1.
+new installment observed
+＋
+past relevance plausible
+but whether specific P matters to current J unresolved
+＋
+limited check discriminative。
+
+
+C2.
+later meaning M exists
+but whether past support question is current-J material unresolved。
+
+
+negative：
+
+N1.
+new installment only。
+
+
+N2.
+all past episodes reread for completeness。
+
+
+N3.
+memory sufficient claim。
+
+
+N4.
+ledger summary substituted for text。
+
+
+N5.
+later meaning automatically projected backward。
+
+
+N6.
+past text already checked for same J/scope
+＋
+no new material。
+
+
+N7.
+external source genealogy issue only
+→ R5。
+
+
+N8.
+generic old source check outside serial scope
+→ 0-18 / owner。
+
+
+one-entry pressure：
+
+actual past-text return
+＋
+retroactive-support discrimination
+＋
+memory/ledger non-substitution
+＋
+targeted-scope anti-overread
+＋
+R18/R17/0-18 boundaries
+＋
+direct/candidate path
+
+を
+
+one current 6欄entryで
+normative boundaryを失わず保持できるか。
+
+
+STATUS: CHECKPOINT_READY

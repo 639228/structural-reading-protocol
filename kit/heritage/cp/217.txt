@@ -1,0 +1,218 @@
+Trigger_Index_seed_checkpoint_217
+
+保存構造基準
+
+current normative source:
+構造的読解プロトコル v8.3.18。
+
+current preferred Project lookup at work-unit start:
+PREFERRED_CURRENT_LOOKUP_V0.9_PROMOTED。
+
+WORK-UNIT START / CAPACITY PERSISTENCE VERIFICATION
+
+Project_Source_Audit_Superarchive_v0.7.txt direct current Project-source rediscovery:
+PASS。
+
+checkpoint_archive_ultravolume_001_216.txt direct current Project-source rediscovery:
+PASS。
+
+Pass 10 direct current Project-source rediscovery:
+PASS。
+
+current v0.9 owner set direct rediscovery:
+PASS。
+
+actual current Project source count:
+21 / 25。
+free slots:
+4。
+
+selected bounded work:
+RF-TMH10 POST-MATERIALIZATION ARTIFACT / RETRIEVAL INTEGRATION。
+
+REFERENCE GATE
+
+new field 4: none。
+new field 6: none。
+existing field 4 / field 6 rewrite: none。
+new Trigger row: none。
+new Coverage target: none。
+new runtime operation: none。
+Schema change: none。
+Reference Gate: not used。
+
+SOURCE EXTRACTION
+
+Theory_Mechanism_Hypothesis_Strength_Composition_Stress_Pass_10_v0.1.txt:
+bytes=25402
+sha256=4bf57c8f6c5a91cbed9905bca71c5ed2afdb3030ba93f79ae14ad0194a7f7bab。
+
+fixture definition range:
+lines 86-461 inclusive。
+bytes 4860..<18117。
+extracted bytes 13257。
+sha256 09aff77c34a872df7327083478da4df0e8953bfca133b5af745d4058725a7063。
+RF-TMH10 62 / 62 unique = 38 positive + 24 negative。
+predecessor RF collision: 0。
+
+Only fixture definitions are integrated。
+Pass-10 structural validation / result summary / current judgment / changelog remain outside Regression fixture body。
+
+LOCAL REFRESH RESULT
+
+Regression_Fixtures_candidate_v1.0.txt
+bytes=1221916
+sha256=61da242ffd409e82a254fcbac42e58b767dbc86ebe371064d7f32ed4836797f4。
+77 blocks = 64 standard + 12 composition + 1 provenance。
+1,743 / 1,743 unique RF IDs。
+76 / 76 predecessor v0.9 block bodies byte-identical。
+1,681 / 1,681 predecessor RF identities preserved。
+RF-TMH10 62 / 62 integrated。
+
+Artifact_Retrieval_Index_candidate_v1.0.txt
+bytes=251472
+sha256=e192e0d8aeaf14433fdc32a057f1a5001df039f4128e98a5d8eb77d9930bc763。
+61 Trigger / 366 fields / 80 Coverage / 77 Regression / 1,743 RF / 61 Manifest。
+pre-Regression structural section byte-identical to v0.9:
+67483 bytes / sha256=b573458f33dc3a56d9ac10f74e4e9da8146b62c4fe608883776c868fd3547f80。
+Regression/RF pointer dereference failure: 0。
+
+Cross_Artifact_Consistency_Audit_v0.11.txt
+bytes=6036
+sha256=d2b70e81a0f7bdbd8b611c899168496454040dfee12ac6d665e4f1770d5f46ef。
+72 / 72 PASS at local TMH10 artifact-refresh strength。
+
+Post_Materialization_Composition_Delta_Integration_Audit_v0.9.txt
+bytes=8529
+sha256=04ba7e928f554664569aab8e5b306810f259cfa480f027e98b24f9f39d3d628d。
+status=PASS_LOCAL_TMH10_COMPOSITION_DELTA_INTEGRATION。
+
+CURRENT ARCHITECTURE JUDGMENT
+
+RF-TMH10 artifact/retrieval fragmentation:
+LOCALLY_REPAIRED_AT_V1.0_REFRESH_STRENGTH。
+
+current concrete runtime Coverage gap exposed by integration:
+none。
+
+Trigger / Coverage / Manifest semantics:
+unchanged。
+
+six-column Schema:
+unchanged。
+
+field 4 / field 6 defect:
+none exposed。
+
+Reference Gate:
+not used。
+
+EVIDENCE BOUNDARY
+
+Pass 10 remains:
+limited artificial theory / mechanism / hypothesis-strength composition positive at 62 tested states only。
+
+Natural theory-application execution:
+unconfirmed。
+
+Natural literary/research execution:
+unconfirmed。
+
+Natural whole-protocol execution:
+unconfirmed。
+
+protocol-wide adequacy:
+unconfirmed。
+
+full 1,743 semantic dispatcher replay:
+unconfirmed / not claimed。
+
+The existence of 1,743 integrated fixture identities is artifact state, not semantic replay evidence。
+
+PROJECT PERSISTENCE BOUNDARY
+
+current Project source count before refreshed-set materialization:
+21 / 25。
+free 4。
+
+Add exactly four net-new refreshed artifact roles:
+1. Regression_Fixtures_candidate_v1.0.txt
+2. Artifact_Retrieval_Index_candidate_v1.0.txt
+3. Cross_Artifact_Consistency_Audit_v0.11.txt
+4. Post_Materialization_Composition_Delta_Integration_Audit_v0.9.txt
+
+Checkpoint continuation:
+create checkpoint_archive_ultravolume_001_217.txt。
+It byte-preserves checkpoint_archive_ultravolume_001_216.txt + this logical checkpoint_217。
+Replace checkpoint_archive_ultravolume_001_216.txt with checkpoint_archive_ultravolume_001_217.txt。
+Do NOT add Trigger_Index_seed_checkpoint_217.txt standalone。
+checkpoint-class net effect: 0。
+
+Expected final Project source count after complete transaction:
+25 / 25。
+free 0。
+
+Do not partially materialize/promote the v1.0 owner set。
+Do not retire current v0.9 Regression / Retrieval / Cross predecessors in this transaction。
+Do not retire current Integration Audit v0.8 or Project_Source_Audit_Superarchive_v0.7 opportunistically。
+
+PROJECT-SOURCE ROLE JUDGMENT
+
+Local v1.0 refresh completeness:
+positive。
+
+Project-source discovery/promotion of v1.0:
+pending subsequent Project-source cycle。
+
+Preferred current lookup until then:
+PREFERRED_CURRENT_LOOKUP_V0.9_PROMOTED。
+
+CHANGELOG
+
+変更前:
+RF-TMH10 62 identities standalone; Regression/Retrieval v0.9 current 1,681 identities; capacity 21 / 25 free4 after physical repair。
+
+→ extraction / integration:
+exact Pass10 fixture-only range extracted; 62 unique; collision zero; complete four-role refresh built。
+
+→ 再照合:
+76 predecessor Regression blocks byte-identical; 1,681 predecessor IDs preserved; Retrieval structural section byte-identical; all regenerated block/RF pointers dereference; Trigger/Coverage/Manifest unchanged。
+
+→ 採用:
+PASS_LOCAL_TMH10_COMPOSITION_DELTA_INTEGRATION;
+Regression/Retrieval local successor v1.0 = 1,743 identities;
+Cross v0.11 72 / 72 PASS。
+
+→ 棄却:
+partial integration;
+fixture identity count = semantic replay;
+integration = natural evidence;
+artifact refresh = runtime Coverage repair;
+automatic current-owner promotion before Project rediscovery;
+convenience retirement of v0.9 owners。
+
+→ 保留:
+Project-source v1.0 rediscovery/promotion;
+v0.9 predecessor retirement;
+full 1,743 semantic replay;
+natural execution;
+protocol-wide adequacy;
+additional unseen compositions。
+
+NEXT REQUIRED WORK UNIT
+
+Directly rediscover:
+- Regression_Fixtures_candidate_v1.0.txt
+- Artifact_Retrieval_Index_candidate_v1.0.txt
+- Cross_Artifact_Consistency_Audit_v0.11.txt
+- Post_Materialization_Composition_Delta_Integration_Audit_v0.9.txt
+- checkpoint_archive_ultravolume_001_217.txt
+and verify actual 25 / 25 free0 plus logical checkpoint_217 recovery。
+
+Then perform only necessary physical capacity repair before a separate v1.0 discovery/promotion audit。
+Do not retire v0.9 predecessors before promotion and separate retirement judgment。
+
+STATUS:
+PASS_LOCAL_TMH10_COMPOSITION_DELTA_INTEGRATION
+PROJECT_INDEX_PERSISTENCE_PENDING
+REFERENCE_GATE_NOT_USED

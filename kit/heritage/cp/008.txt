@@ -1,0 +1,149 @@
+Trigger_Index_seed_checkpoint_08
+
+基準状態
+checkpoint_01〜07の既採否を維持する。
+規範仕様は構造的読解プロトコル v8.3.18。
+現6欄Schemaは変更しない。
+Seed Cross-Comparisonのpost-hoc階層
+Trigger validity
+→ necessity-stage presence
+→ stageがある場合のnecessity-resolution route
+は、Trigger行作成手順・正式Schema列ではなく、事後比較語彙として維持する。
+
+今回の目的
+checkpoint_07で未確定だった「自然実行での再現性」について、
+人工fixtureを追加せず、このProjectで実際に発生した開発履歴をRegression Fixture候補として再利用した。
+
+自然Regressionの証拠規律
+1. 実行を説明した記述と、実際の実行履歴を区別する。
+2. 0-11に従い、「登録すべき」「起動した場合は登録」と説明しただけでは、実際に登録した証拠にしない。
+3. 開発履歴を自然Regressionに使えるのは、その履歴が当該操作の実際の対象・実行状態になっている範囲まで。
+4. Project開発上の自然実行と、文学本文その他の対象上の自然実行を混同しない。
+5. 自然positiveが存在しない操作について、人工fixtureや説明記述から自然再現済みにしない。
+
+RF-NAT-01　0-16
+実履歴：
+checkpoint_05で初期seed
+E9 / R19 / 0-17 / 0-16 / 0-13 / R8
+について「全件少なくとも一度の直接圧力試験が完了」と結論した。
+固定された有限集合全体を拘束する量化命題を実際の開発結論として使用している。
+各seedの試験履歴をcheckpoint_01〜05で確認したうえで全件命題を確定している。
+
+結果：
+0-16の「量化命題を現在の結論に使用する場合、必要範囲を検査する」が人工fixture外のProject実行で再現。
+量化を保持したまま0-16を任意化する独立必要性段階は観察されない。
+0-16 necessity-stageなしについて、自然Project実行のpositive regression 1件成立。
+
+強度：
+0-16についての自然Project実行証拠。
+necessity-stageなしを正式Schema軸へ一般化する証拠にはまだしない。
+
+RF-NAT-02　0-13 次手選択
+実履歴：
+checkpoint_06で複数の未確定事項から、後続分類を最も識別的に進めるものとしてE9必要性境界の再圧力試験を選択した。
+checkpoint_07では、人工fixture追加より自然実行履歴のRegression再利用を次工程として選択した。
+
+結果：
+0-13の「現在の未解決を固定し、識別力ある次手を選ぶ」操作がProject開発の実作業で生じている。
+0-13を一つの汎用必要性ゲートだけへ圧縮せず、自身の実操作として次手選択入口を持つcheckpoint_04の整理と整合する。
+
+制限：
+実際の0-17監査ルート登録ログは現在の保存履歴から確認できない。
+したがって自然Regressionとして確認できるのは次手選択操作の発生までであり、登録完全性までは証拠化しない。
+
+RF-NAT-03　R19下流配線
+実履歴：
+複数回の「外在化帰還処理」でOpus候補が提示され、
+自席は候補をそのまま根拠化せず、
+v8.3.18・既存checkpointへ再照合し、
+採用／棄却／保留を分けた。
+例：
+R19 II経路不要という候補を0-13/0-17へ戻して棄却。
+Seed Cross-Comparisonの証拠強度について一部採用・一部修正。
+E9のdirect-obligation留保について一部採用・一部保留。
+
+結果：
+R19
+→ 外在化による新候補露出
+→ 候補を証拠化しない
+→ 自席再照合
+→ 採用／棄却／保留
+という下流配線は自然Project実行で再現。
+checkpoint_05の「0-13 → R19 → 新候補 → 0-13／再照合」という生成連鎖と整合する。
+
+制限：
+Projectの作業制御規則がEXTERNALIZE_READY時の外在化を要求しているため、
+R19を実際に使用した事実そのものは、v8.3.18上のR19発火必要性I/IIの自然証拠にしない。
+R19 current = 経路別 I / II provisional は人工seed試験由来のまま。
+
+RF-NAT-04　0-17
+現在保存されているProject履歴には、
+起動イベントと同時に結合された監査ルート登録状態を、自然実行証拠として再確認できる明示ログがない。
+「R19起動時は0-17登録」「0-16を登録する」等のTrigger行・説明記述は存在するが、0-11により実行証明へ変換しない。
+
+結果：
+0-17 necessity-stageなしの自然実行再現は未確認。
+これは0-17 seed v0.2への反証ではない。
+自然Regressionに必要な実行計装証拠が現在の保存履歴から得られない、という証拠不足。
+
+RF-NAT-05　E9
+現在のProject履歴では、Trigger Indexの設計・検証が主作業であり、
+対象について独創性・外部的新規性・独立到達・歴史的先取性を実際に評価するE9 positive executionは確認できない。
+能力への感想や「新しい」等の語の出現だけをE9起動へ変換しない。
+
+結果：
+E9 necessity-stageなしの自然positive regressionは未確認。
+E9 seed v0.3への反証ではない。
+自然positive対象が現在履歴にない。
+
+I / II自然再現性
+R6 / R8のI/IIは人工fixture由来。
+R19の実使用はProject外在化規則による起動という交絡があるため、R19必要性I/IIの自然証拠にしない。
+したがって、necessity-resolution routeとしてのI/IIが自然対象実行でも再現するかは未確定のまま。
+
+Seed Cross-Comparison更新
+necessity-stageなしの構造的・人工seed証拠：
+0-17 / 0-16 / E9 の三例を維持。
+
+自然Project実行での再現：
+0-16：positive 1件。
+0-17：実行計装ログ不足で未確認。
+E9：positive execution不在で未確認。
+
+R19：
+発火必要性I/IIの自然再現は未確認。
+ただし外在化後の新候補生成→自席再照合→採否という下流配線は自然Project実行で再現。
+
+0-13：
+次手選択操作の自然Project実行を確認。
+ただし0-17登録状態までは証拠化しない。
+
+Regression Fixture provenance
+今後、Regression Fixtureでは少なくとも証拠の由来を区別する必要がある。
+人工fixture。
+Project開発上の自然実行。
+対象本文・評価対象その他の自然実行。
+説明記述・事後再構成。
+これらを同じ証拠強度へ圧縮しない。
+これはTrigger Indexの新列ではなく、Regression Fixture側の証拠管理である。
+
+6欄Schema
+変更なし。
+今回の自然Regressionから新列追加の必要性は発生していない。
+
+未確定
+* I / IIの自然対象実行での再現。
+* 0-17の明示実行計装ログを伴う自然Regression。
+* E9の自然positive execution。
+* R6 / R8の自然本文fixture。
+* necessity-stage presenceのformal Schema axis化。
+* I/II正式属性化。
+* Trigger行一般単位。
+* 全モジュール一般化。
+
+次工程
+利用可能な自然履歴だけから証拠を水増ししない。
+次に既存資料だけで進めるなら、Trigger行一般単位の未確定をseed横断で圧力試験できる。
+自然対象fixtureが新たに得られた場合は、上記provenanceを保持してRegressionへ追加する。
+
+STATUS: CHECKPOINT_READY

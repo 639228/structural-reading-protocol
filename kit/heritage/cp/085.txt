@@ -1,0 +1,3319 @@
+Trigger_Index_seed_checkpoint_85
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+
+standalone logical checkpoints：
+checkpoint_77〜84。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_84.txt
+
+archive作業自体を
+Trigger / Coverage / natural evidenceへ数えない。
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜84の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_84時点
+
+R5 heading：
+standalone substantive target negative。
+dispatch / noncollapse boundary。
+
+R5-A：
+entry v0.1。
+standalone Coverage target positive。
+dedicated full 6欄entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+dedicated-entry gap tested-path repair limited closure。
+working one-target / one-entry architecture limited artificial positive。
+necessity mixed-path limited artificial positive。
+solid audit positive。
+natural execution unconfirmed。
+protocol-wide adequacy unconfirmed。
+
+R5-B：
+entry v0.1。
+standalone Coverage target positive。
+working identity：
+utterance-origin/current-speaker/listener
+and reownership-relation discrimination。
+working target count one。
+dedicated full 6欄entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+dedicated-entry gap tested-path repair limited closure。
+working one-target / one-entry architecture limited artificial positive。
+necessity mixed-path limited artificial positive。
+solid audit positive。
+natural execution unconfirmed。
+protocol-wide adequacy unconfirmed。
+
+R5-C：
+entry v0.1。
+standalone Coverage target positive。
+working identity：
+source-medium-transmission-chain
+and direct-reception/verifiability discrimination。
+working target count one。
+dedicated full 6欄entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+dedicated-entry gap tested-path repair limited closure。
+working one-target / one-entry architecture limited artificial positive。
+necessity mixed-path limited artificial positive。
+solid audit positive。
+natural execution unconfirmed。
+protocol-wide adequacy unconfirmed。
+
+R5-D：
+entry v0.1。
+standalone Coverage target positive。
+working identity：
+concept/research-history/experimental-genealogy
+condition-sensitive source investigation。
+working target count one。
+dedicated full 6欄entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+dedicated-entry gap tested-path repair limited closure。
+working one-target / one-entry architecture limited artificial positive。
+necessity mixed-path limited artificial positive。
+solid audit positive。
+natural execution unconfirmed。
+protocol-wide adequacy unconfirmed。
+
+R5-E：
+standalone Coverage target positive。
+working identity：
+cross-quotation
+recurrent-transformation-direction
+integration and counterexample discrimination。
+working target count one。
+solid audit positive。
+dedicated full 6欄entry absent。
+Coverage gap positive。
+natural execution unconfirmed。
+
+checkpoint_84末尾：
+remaining dedicated-entry gap = R5-E only。
+
+複数next-step candidatesから一つを選ぶ
+0-13 next-step selectionはno-fire。
+
+next repair =
+R5-E dedicated-entry Coverage gap repair。
+
+R5-E substantive startとは混同しない。
+
+
+今回の対象
+
+1.
+R5-E repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R5-E full 6欄entry v0.1。
+
+4.
+observable sign
+vs
+R5-E result。
+
+5.
+multiple independent quotation/original checks prerequisite。
+
+6.
+same-type omission / addition / speaker change /
+other-person disappearance / reciprocity→one-direction。
+
+7.
+local differences preservation。
+
+8.
+mere thematic similarity negative。
+
+9.
+recurrent transformation direction。
+
+10.
+cross-sectional hypothesis。
+
+11.
+opposite-direction case。
+
+12.
+same-condition counterexample
+vs
+different meaning-context action。
+
+13.
+direct full-start。
+
+14.
+candidate inspection。
+
+15.
+candidate→full。
+
+16.
+candidate-only stop。
+
+17.
+R5-A local quotation/original-difference boundary。
+
+18.
+R5-C transmission / medium boundary。
+
+19.
+0-16 quantified / no-counterexample boundary。
+
+20.
+0-18 owner-embedded reference-return boundary。
+
+21.
+0-6 access failure。
+
+22.
+0-1 target fixation as needed。
+
+23.
+R10 meaning-context boundary。
+
+24.
+R3 state-relation boundary as needed。
+
+25.
+0-13 residual-question handoff。
+
+26.
+R15-C inquiry-state / research-proposition boundary。
+
+27.
+R15-B generic cross-category residual-integration exact boundary。
+
+28.
+prediction return-to-text audit。
+
+29.
+0-17 registration。
+
+30.
+R5-E solid audit。
+
+31.
+one-entry pressure。
+
+32.
+限定人工fixture。
+
+33.
+Coverage state更新。
+
+34.
+R5 reconciliation closure update。
+
+35.
+next top-down target state。
+
+を行う。
+
+
+新Schema。
+
+quotation-cluster列。
+
+transformation-direction列。
+
+opposite-case列。
+
+counterexample列。
+
+meaning-context列。
+
+cross-category列。
+
+direct/candidate列。
+
+prediction列。
+
+all/no-counterexample列。
+
+automatic R15-B。
+
+automatic R15-C。
+
+automatic R10。
+
+automatic R3。
+
+automatic 0-16。
+
+automatic 0-18 duplicate。
+
+automatic R5-A / R5-C。
+
+automatic natural positive。
+
+を前提化しない。
+
+今回のdevelopment repair自体を、
+
+R5-E natural Project positive。
+
+R5-E natural textual / quotation execution positive。
+
+R5-A natural positive追加。
+
+R5-C natural positive追加。
+
+R15-B natural positive。
+
+R15-C natural positive。
+
+R10 natural positive。
+
+R3 natural positive。
+
+0-16 natural positive。
+
+0-18 natural positive。
+
+0-17 natural positive。
+
+その他natural evidence
+
+へ数えない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+R5-E standalone Coverage target positive。
+
+dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+current R5 top-down reconciliationでは、
+
+specific current judgment J。
+
+multiple independent quotation/original checks C1...Cn。
+
+confirmed local differences D1...Dn。
+
+same-type omission / addition / speaker change /
+other-person disappearance / reciprocity→one-direction /
+other concrete relation-change candidate。
+
+local-difference preservation。
+
+recurrent transformation-direction candidate。
+
+mere thematic similarity negative。
+
+opposite-direction instance O。
+
+same-condition counterexample vs
+different meaning-context action。
+
+cross-sectional hypothesis。
+
+direct full start。
+
+candidate inspection。
+
+candidate→full。
+
+candidate-only stop。
+
+R5-A / R5-C / 0-16 / 0-18 /
+R10 / R3 / 0-13 / R15-C / R15-B boundary。
+
+prediction return-to-text audit。
+
+registration / solid audit。
+
+stop。
+
+をruntimeから
+self-containedに再取得できるentryが必要。
+
+entry absentのままでは、
+
+multiple quotations
+→ automatic R5-E。
+
+two omissions
+→ common transformation direction確定。
+
+same theme
+→ same transformation direction。
+
+R5-A local difference confirmed
+→ R5-E completed。
+
+R5-C transmission pattern
+→ authorial transformation pattern。
+
+opposite-direction case
+→ whole hypothesis automatically refuted。
+
+opposite-direction case
+→ convenient meaning-context invention。
+
+R5-E cross integration
+→ automatic R15-B。
+
+R5-E cross integration
+→ automatic R15-C。
+
+all quotations / no counterexample
+→ R5-E aloneで量化確定。
+
+same-text prediction check
+→ duplicate standalone 0-18。
+
+prediction generated
+→ text returnなしでbackground explanation close。
+
+等のconflation / overdispatch / premature-close riskが残る。
+
+checkpoint_84でcandidate next stepは
+R5-E repair一件へ確定済み。
+
+追加0-13 next-step selectionはno-fire。
+
+判定：
+
+R5-E Coverage gap repair
+necessary。
+
+
+Reference Gate
+
+新field 4 necessity boundary。
+
+新field 6 stop。
+
+を作るため起動。
+
+対応条文：
+
+R5 heading
+引用・出所・伝達・研究系譜。
+
+R5-E
+引用差分の横断統合。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+boundary：
+
+0-1
+参照対象を固定する。
+
+0-6
+参照不能時の共通処理。
+
+0-16
+量化・全称・頻度・不存在命題の検証。
+
+0-18
+監査支援の三経路。
+
+R5-A
+引用・出典探索。
+
+R5-C
+出所・媒体・伝達経路。
+
+R10
+韻律・表記・タイトル・モチーフ・多重意味状態。
+
+R3
+未確定・競合・多重・矛盾を潰さない。
+
+0-13
+問い形成。
+
+R15-C
+能動的探究――問いの履歴・統合と研究命題。
+
+R15-B
+残差再統合とカテゴリー横断同一性検査。
+
+
+作業チャットへ明示表示したR5-E
+
+「独立した複数の引用・原典照合で、同型の省略・追加・話者変更・他者の消失・相互性の一方向化その他が確認され、一つの変形方向を持つ可能性が現在の読解を実質的に変えうる場合に起動する。」
+
+「各引用の局所差分を保持したうえで、
+何が繰り返し削られているか。
+何が繰り返し追加されているか。
+どの関係が変化しているか。
+を見る。」
+
+「主題が似ているだけで同一の変形方向を作らない。」
+
+「複数の独立引用が同じ方向へ変形している場合、横断仮説を形成してよい。」
+
+「反対方向の事例がある場合、
+同一条件の反例なのか。
+別の意味文脈における別作用なのか。
+を確認する。」
+
+「横断によって既存の問いでは扱えない残差が生じた場合、まず0-13で問いを形成してよい。」
+
+「履歴管理・複数発見の統合・研究命題形成が必要ならR15-Cへ渡す。」
+
+R5-E固有監査：
+
+「個々の引用差分を保持したうえで横断したか。」
+
+「主題が似ているだけの引用を一系列にしていないか。」
+
+「反対方向の事例を無視していないか。」
+
+「横断仮説から予測が生じる場合、本文へ戻したか。」
+
+
+作業チャットへ明示表示した0-13 relevant clauses
+
+「ただし、検査可能であることと、現在その検査を実行する必要があることを混同しない。」
+
+「候補を未検査のまま残すと、現在の依頼完遂、または現在必要な判断についての、確定、保留、競合、多重、矛盾、関係、情報配分、構造位置、予測、その他の識別が成立せず、かつ限定的検査によってその差を実質的に識別できる場合、検査目的の起動は必要である。」
+
+「一方、その候補を未検査のまま保持しても、現在の依頼完遂および現在必要な判断強度・判断種別に実質的な影響がない場合、候補のまま保持してよく、検査を義務化しない。」
+
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+
+「検査の結果、実質的関与が確認された場合は、必要な範囲で本格起動へ進む。」
+
+「実質的関与が確認されなかった場合は停止する。」
+
+「現有資料では識別できない場合は、候補を未処理・未確認として保持して停止してよい。」
+
+
+作業チャットへ明示表示した0-14
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+
+「必要な識別が成立した場合、停止する。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、現在以上の検査材料もない場合、未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、0-6に従って停止する。」
+
+
+作業チャットへ明示表示した0-17 relevant clauses
+
+「候補として気づいただけで監査対象操作を実行していない場合、本格起動として登録しない。」
+
+「限定的検査を開始した場合、対象モジュールの候補検査として登録する。」
+
+「本格起動条件が成立し、本格起動へ進んだ場合、本格起動として状態を更新または追加登録する。」
+
+「候補検査だけで停止した場合、本格起動したことにしない。」
+
+R5-Eには明示固有監査あり。
+
+したがって：
+
+registered R5-E
+→
+R5-E solid audit。
+
+candidate-onlyなら
+今回使用したcandidate範囲だけaudit。
+
+
+作業チャットへ明示表示したR15-B relevant clauses
+
+「複数の独立箇所・モジュール・資料で、
+局所的には説明可能であるにもかかわらず、
+同型の差。
+非一致。
+外在性。
+非融合。
+越境。
+情報超過。
+変形。
+他者保持／他者消去。
+境界操作。
+多重意味構造。
+その他が繰り返し残る場合、起動候補とする。」
+
+「各局所説明で何が説明済みかを保持したうえで、説明されず残る同型残差を抽出する。」
+
+「通常別カテゴリーとして扱われるものについても、必要なら同一性仮説を検査する。」
+
+「上位統合によって下位の複数意味経路を一つの意味へ消してはならない。」
+
+「複数残差から『なぜ同型なのか』という問いが必要になった場合、その場の局所検査だけで処理できるなら0-13で処理してよい。」
+
+「複数発見の統合・問い履歴・研究命題形成が必要ならR15-Cを起動する。」
+
+R15-B固有監査：
+
+「局所説明で何が成立していたかを消していないか。」
+
+「単なる類似から同一性へ飛躍していないか。」
+
+「既存カテゴリーを前提化して同一性仮説の検査を拒んでいないか。」
+
+「象徴・機能的類似・同一主体の説明力を必要に応じて比較したか。」
+
+「上位統合によって多重な下位経路を消していないか。」
+
+
+作業チャットへ明示再確認したR15-C relevant clauses
+
+「本操作は、単に局所的な問いが生じたという理由だけでは起動しない。」
+
+「0-13による局所的問い形成・問い更新・次手選択だけで処理できる場合、その場で完了してよい。」
+
+R15-Cを起動する主な場合：
+
+「問い自体を後続へ履歴として管理する必要がある。」
+
+「複数の確認済み発見・差分・残差を一つの問いへ統合する必要がある。」
+
+「探究上の問いを研究上の問いへ移行させる必要がある。」
+
+「研究命題候補を形成・更新・検証する必要がある。」
+
+
+作業チャットへ明示再確認した0-16 relevant clauses
+
+「その他、対象範囲全体についての量化を含む命題を結論に使用する場合、その命題が要求する範囲を実際に検査する。」
+
+「不存在命題では特に、見つからなかったことと、存在しないことが確認されたことを混同しない。」
+
+「量化命題が結論に不要なら、網羅探索を義務化しない。」
+
+したがって：
+
+all quotations transform X。
+
+no counterexample exists。
+
+every quotation removes Y。
+
+only one transformation direction exists。
+
+等をcurrent conclusionへ使うなら、
+必要に応じて0-16 separate owner。
+
+R5-E local/cross-case patternだけから
+universal / absence claimへ昇格しない。
+
+
+作業チャットへ明示再確認したR10 relevant boundary
+
+意味文脈の経路を別経路として成立させる場合、
+その分岐は本文中の再同定可能な差によって追跡できなければならない。
+
+話者・時点が異なるだけで必ず別経路になるわけではなく、
+その差が意味作用の分岐へ実際に関与する必要がある。
+
+「文学だから両方である」という理由だけで多重成立を認めない。
+
+各経路が本文によって実際に成立している必要がある。
+
+したがって、
+R5-E反対方向事例を
+meaning-context differenceとして処理する際、
+R5-E仮説救済のためにcontextを捏造しない。
+
+meaning-path existence/content自体が未識別なら
+R10 / relevant local owner。
+
+
+作業チャットへ明示再確認したR5 heading
+
+「R5-A〜Eは関連するが、発火条件を共有しない。」
+
+「一つが非該当であることを理由に、他を休止させない。」
+
+「別操作が必要になった場合、その発火条件を確認し、起動時点で監査ルートへ登録する。」
+
+
+Reference Gate central interpretation
+
+I.
+observable sign
+≠
+R5-E result
+
+field 1へ、
+
+「common transformation direction is established」。
+
+「all quotations delete X」。
+
+「O is definitely counterexample」。
+
+「O belongs to another meaning context」。
+
+「cross-sectional hypothesis H is true」。
+
+を
+R5-E execution後に初めて必要強度で識別しうるresultとして先取りしない。
+
+observable側では：
+
+specific current judgment J。
+
+multiple independent quotation/original comparison results C1...Cn。
+
+already confirmed local differences D1...Dn。
+
+concrete repeated difference-shape candidate：
+
+omission。
+
+addition。
+
+speaker change。
+
+other-person disappearance。
+
+reciprocity→one-direction。
+
+other concrete relation transformation。
+
+opposite-direction instance candidate O。
+
+current J dependency。
+
+を使う。
+
+
+II.
+multiple quotations
+≠
+R5-E
+
+複数の引用がある。
+
+同じ主題がある。
+
+似た言い回しがある。
+
+二つの差分がある。
+
+だけではR5-E full startにしない。
+
+規範上、
+
+multiple independent quotation/original checks。
+
+local difference confirmation。
+
+one transformation-direction possibility。
+
+current reading materiality。
+
+が必要。
+
+
+III.
+local difference confirmation is upstream
+
+R5-Eは
+各引用の局所差分を保持したうえで横断する。
+
+したがって、
+
+quote Q1のsource/current difference自体が未確認。
+
+Q2のoriginal correspondence自体が未確認。
+
+という状態を
+R5-E横断で埋めない。
+
+必要ならR5-A。
+
+R5-A local difference result
+≠
+R5-E cross-case integration executed。
+
+
+IV.
+transmission / medium can block authorial transformation attribution
+
+複数のcurrent quotationsに
+同型差分があっても、
+
+shared translation。
+
+shared edition。
+
+shared intermediary。
+
+relay chain。
+
+が同じ差分を生成した可能性が
+current JへmaterialならR5-C owner。
+
+R5-Eが
+transmission stageを推測して埋めない。
+
+R5-C resultがpattern originを説明しても、
+R5-E cross-case direction relationが必要なら別途R5-E。
+
+
+V.
+direct full-start path
+
+着手前に：
+
+A.
+specific current judgment J。
+
+B.
+multiple independent quotation/original comparisons C1...Cnがfixed。
+
+C.
+各comparisonについて
+current purposeに必要なlocal difference D1...Dnが
+already confirmed / available。
+
+D.
+D群に、
+omission / addition / speaker change /
+other-person disappearance /
+reciprocity→one-direction /
+other concrete relation change
+の一つ以上について
+same-direction candidateがobservable。
+
+E.
+そのcross-case transformation directionが
+current reading Jをmaterially変えうることが
+着手前に成立。
+
+F.
+必要なlocal records / textsがavailable。
+
+G.
+R5-E cross-case discriminationに
+substantive識別力。
+
+H.
+R5-E未実行ではcurrent required J成立せず。
+
+→
+R5-E full start。
+
+このpathでは、
+一度横断分析を完了してから
+「横断が必要だったか」
+を決めるcandidate stageを機械的に追加しない。
+
+
+VI.
+candidate-inspection path
+
+observable：
+
+A.
+specific J。
+
+B.
+multiple independent local quote/original differences D1...Dn already confirmed。
+
+C.
+concrete same-type / same-direction candidate relationあり。
+
+D.
+しかし、
+
+mere thematic similarityなのか。
+
+actual recurrent transformation direction candidateなのか。
+
+cross relationがJへmaterialなのか。
+
+R5-C transmission explanationが先なのか。
+
+R15-B broader identity issueなのか。
+
+が未識別。
+
+E.
+その差を未検査で残すとJ成立せず、
+limited R5-E cross-case checkで
+
+R5-E material。
+
+R5-E nonmaterial。
+
+other-owner-needed。
+
+current unresolved。
+
+を実質識別可能。
+
+→
+R5-E candidate inspection。
+
+candidate stageで
+all quotations / all sources / all possible counterexamplesを
+exhaustive searchしない。
+
+
+VII.
+candidate→full
+
+limited cross-case checkで、
+
+same-type relationが
+mere theme similarityではなく、
+current Jへmaterialな
+R5-E transformation-direction candidate
+と確認。
+
+さらにfull R5-E discriminationが必要。
+
+→
+R5-E full start。
+
+0-17 state update / add。
+
+
+VIII.
+candidate-only stop
+
+limited checkで、
+
+apparent similarityがtheme similarityのみ。
+
+local difference typesがcurrent J上同系列でない。
+
+cross-case relationがJへnonmaterial。
+
+other owner aloneでJ成立。
+
+と確認。
+
+→
+candidate-only stop。
+
+また、
+current materialでcross relation識別不能
+＋
+追加materialなし
+→
+unconfirmed candidate stop。
+
+
+IX.
+local differences are not erased by cross hypothesis
+
+R5-E full resultが
+common transformation direction H
+を支持しても、
+
+D1。
+D2。
+D3。
+
+のlocal difference identity / context / evidence stateを
+Hへ圧縮して消さない。
+
+cross-sectional hypothesis
+≠
+local explanation replacement。
+
+
+X.
+thematic similarity is not transformation identity
+
+Q1 / Q2が
+same theme。
+
+same motif。
+
+same ethical issue。
+
+same emotional valence。
+
+だけでは
+same transformation directionを作らない。
+
+quote/original local relationの
+re-identifiable transformation差が必要。
+
+
+XI.
+opposite-direction instance
+
+Oが観察された場合、
+R5-EはOを無視しない。
+
+current Jに必要な範囲で、
+
+same condition counterexampleか。
+
+separate meaning-context actionか。
+
+を識別。
+
+ただし、
+
+O exists
+→ H automatically false
+
+でもなく、
+
+O inconvenient
+→ separate context
+
+でもない。
+
+meaning-context distinction自体が未識別なら
+R10 / local owner。
+
+same-condition / contradiction / coexistence relationが
+current Jへ別途materialならR3 candidate。
+
+
+XII.
+R5-E / R15-B exact boundary
+
+R5-E object：
+
+quotation/original comparisonという
+specific object class内部の
+confirmed local differences。
+
+integration target：
+
+recurrent quotation transformation direction。
+
+counterexample / context relation。
+
+R15-B object：
+
+multiple independent locations / modules / materialsで、
+local explanation後にも残る
+cross-category same-type residuals。
+
+integration target：
+
+category-crossing identity hypothesis。
+
+symbolic correspondence。
+
+functional similarity。
+
+same subject / same mechanism。
+
+したがって：
+
+quotation-difference-specific recurrent transformation
+→ R5-E owner。
+
+R5-E結果を含む複数domain / categoryの残差があり、
+そのhigher-order identityがcurrent Jへmaterial
+→ R15-B candidate as separately needed。
+
+R5-E cross integration
+≠
+automatic R15-B。
+
+R15-B same-type residual
+≠
+automatic R5-E。
+
+co-occurrence possible。
+
+
+XIII.
+R5-E / R15-C boundary
+
+R5-E integration target：
+object-side quotation transformation direction。
+
+R15-C integration target：
+inquiry question / research proposition state。
+
+R5-Eでmultiple differencesをcross-integrate
+≠
+R15-C multiple findings integration automatically。
+
+R5-E横断で
+existing questionでは扱えないresidualがactual
+→
+まず0-13 local question formation as needed。
+
+local confirmationで足りる
+→
+R15-C不要。
+
+question history / multiple-findings-to-question integration /
+research transition / research proposition management required
+→
+R15-C。
+
+
+XIV.
+0-16 boundary
+
+R5-Eで
+three independent quotation casesが
+same direction
+と確認。
+
+≠
+
+all quotations same direction。
+
+no counterexample exists。
+
+always deletes X。
+
+only one transformation direction。
+
+current conclusionが
+quantified / universal / absence claimを必要とする場合、
+0-16 separate owner。
+
+quantified claim不要なら
+all quotations exhaustive search義務なし。
+
+
+XV.
+0-18 boundary
+
+R5-E solid procedure / auditで、
+
+same quotation/original texts。
+
+same cross-case records。
+
+cross hypothesisから生じたspecific predictionを確認するための
+same binding text return。
+
+をR5-E自身の実行としてactualに行う場合、
+
+same reference / same comparison actを
+R5-E + standalone 0-18
+としてmechanically duplicate startしない。
+
+R5-E外のseparable binding reference check
+→
+0-18 candidate。
+
+owner-embedded working principleを
+全caseへ無差別一般化しない。
+
+
+XVI.
+prediction return-to-text
+
+R5-E solid audit：
+
+「横断仮説から予測が生じる場合、本文へ戻したか。」
+
+したがって、
+
+Hからspecific prediction Pがactualに生じ、
+current R5-E result / outputがPに依存する場合、
+text returnを行わず
+background explanationだけでcloseしない。
+
+ただし、
+
+R5-E hypothesis exists
+→ always prediction generation required
+
+ではない。
+
+predictionがactualに生じない場合、
+predictionを作るためだけに探索を延長しない。
+
+
+XVII.
+R3 / R10 boundary
+
+R5-Eは
+opposite-direction caseを
+counterexample or different meaning-context action
+として確認する。
+
+しかし、
+
+meaning-context path existence / content
+自体が未識別
+→ R10 / local owner。
+
+hold / competition / multiplicity / contradiction
+のmulti-axis relation自体がcurrent Jへmaterial
+→ R3 as separately needed。
+
+R5-Eがmeaning pathを捏造しない。
+
+R5-EがR3 state relation全部を代行しない。
+
+
+XVIII.
+0-6 boundary
+
+specific local quotation/original recordが
+R5-E cross judgmentへrequiredだがaccess不能。
+
+→
+checked扱いにしない。
+
+accessible independent local differencesは保持。
+
+access-dependent cross relationだけ
+unconfirmed / scope-limited。
+
+unavailable one source
+≠
+pattern disproved。
+
+unavailable one source
+≠
+pattern confirmed。
+
+
+XIX.
+0-1 boundary
+
+何のquotation/original comparison setを
+cross対象にするのか未固定。
+
+「似た引用がどこかに複数ある」だけ。
+
+→
+0-1 / R5-A / locator first as needed。
+
+R5-Eをunbounded corpus searchへしない。
+
+
+XX.
+completion can be scope-limited
+
+R5-E completionは、
+
+all quotations in work。
+
+all quotations by author。
+
+all possible sources。
+
+all future counterexamples。
+
+を調べ終えることではない。
+
+current Jに必要なspecific independent comparison setについて、
+
+local differences retained。
+
+recurrent direction identified / rejected / unresolved。
+
+relevant opposite-direction instance classified to required strength。
+
+必要ならprediction text-return complete。
+
+必要handoff complete。
+
+で停止可能。
+
+
+Reference Gate correspondence
+
+field 4 necessity：
+
+R5-E explicit trigger
+＋
+0-13 necessity discipline
+＋
+R5 nonshared-trigger discipline
+＋
+owner boundaries
+から作成。
+
+field 6 stop：
+
+0-14 common stop
+＋
+R5-E local-difference preservation /
+opposite-case /
+prediction-return requirements
+＋
+0-16 anti-exhaustive boundary
+＋
+0-6 access failure
+から作成。
+
+識別対象欄にしか存在しないpost-operation resultを
+field 4 necessity前提へ使用しない。
+
+Reference Gate result：
+
+pass。
+
+
+R5-E entry v0.1
+
+1.
+観察可能な発火徴候
+
+specific current judgment Jがある。
+
+さらに、
+current Jへ関係しうる
+multiple independent quotation/original comparison results
+C1...Cnが再同定できる。
+
+各Cについて、
+current purposeに必要なlocal quotation/original difference
+D1...Dnがalready confirmed / availableである。
+
+D群のうち複数に、
+次のようなconcrete same-type / same-direction candidateが
+observableである。
+
+omission。
+
+addition。
+
+speaker change。
+
+other-person disappearance。
+
+reciprocity→one-direction。
+
+other concrete relation transformation。
+
+ただし、
+この段階では
+
+common transformation direction established。
+
+cross-sectional hypothesis true。
+
+opposite case is counterexample。
+
+opposite case is separate meaning-context action。
+
+とは先取りしない。
+
+current observable stateとして、
+次の二routeを区別する。
+
+A.
+direct full-start sign
+
+multiple independent local differencesが
+current material上already fixed / confirmed。
+
+それらのcross-case relationが
+current Jをmaterially変えうることが
+着手前に具体的に成立。
+
+R5-E cross discriminationを行わなければ
+current required Jが成立しない。
+
+必要material available。
+
+B.
+candidate-inspection sign
+
+multiple independent confirmed local differencesがある。
+
+concrete same-type / same-direction candidate relationがある。
+
+しかし、
+
+mere thematic similarityか。
+
+actual recurrent transformation-direction candidateか。
+
+R5-E relationがJへmaterialか。
+
+other ownerが先か。
+
+が未識別。
+
+この未識別を残すとJ成立せず、
+limited cross-case checkに
+substantive識別力がある。
+
+→ R5-E candidate inspection candidate。
+
+common no-fire / owner-first：
+
+multiple quotationsがあるだけ。
+
+same themeだけ。
+
+same motifだけ。
+
+一つのlocal quotation differenceだけ。
+
+local difference自体が未確認。
+
+current Jがcross-case relationへ依存しない。
+
+already cross relation sufficientで追加識別不要。
+
+broader cross-category identityだけが問題。
+
+quantified all/no-counterexample claimだけが問題。
+
+これらだけではR5-E full startにしない。
+
+2.
+候補操作
+
+R5-E
+引用差分の横断統合。
+
+3.
+識別対象
+
+current Jに必要な範囲で、
+次の差を識別する。
+
+A.
+各local quotation/original difference
+D1...Dnを保持したまま、
+それらがcurrent purpose上
+same transformation directionへ接続するか。
+
+B.
+何が繰り返し削られているか。
+
+何が繰り返し追加されているか。
+
+どのspeaker / participant / relation / reciprocity等が
+recurrently変化しているか。
+
+C.
+apparent similarityが
+mere thematic similarityなのか、
+quotation transformation relationとして
+same-typeなのか。
+
+D.
+current evidenceが許す範囲での
+cross-sectional hypothesis H。
+
+Hのscopeは
+observed independent casesを越えて
+自動universal化しない。
+
+E.
+opposite-direction instance Oがある場合、
+current Jに必要な範囲で、
+
+same-condition counterexampleか。
+
+different meaning-context actionか。
+
+現有資料では未識別か。
+
+F.
+Hからspecific predictionがactualに生じた場合、
+必要なtext returnでpredictionが
+どう支持 / 弱化 / 棄却 / 保留されるか。
+
+R5-Eは次を代行しない。
+
+individual quotation/source identification
+→ R5-A。
+
+medium / transmission-stage attribution
+→ R5-C。
+
+meaning-context path existence/content
+→ R10 / local owner。
+
+multi-axis hold/competition/multiplicity/contradiction relation
+→ R3。
+
+all / no-counterexample / every等のquantification
+→ 0-16。
+
+broader cross-category residual identity
+→ R15-B。
+
+question / proposition state management
+→ R15-C。
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+R5-Eを未実行でもcurrent Jが成立するなら、
+R5-Eを起動しない。
+
+具体的には、
+
+multiple quotationsはあるが
+cross-case directionがJへ無関係。
+
+local differencesはあるが
+各local resultだけでJ成立。
+
+same themeだけで
+quotation transformation relationを必要としない。
+
+cross directionはalready required strengthでknownで、
+今回追加識別不要。
+
+broader cross-category identityだけが必要で
+R15-B owner aloneで足りる。
+
+quantified claimだけが必要で
+R5-E substantive relationはalready enough。
+
+などでは追加R5-Eを義務化しない。
+
+R5-E actual startが必要なのは、
+
+multiple independent quotation/original local differencesが
+current purpose上availableで、
+
+それらのrecurrent transformation direction
+または
+relevant opposite-direction relation
+の未識別を残すと、
+
+current request / current required J
+が必要な強度で成立せず、
+
+R5-E cross-case operationに
+substantive識別力がある場合。
+
+Direct full-start：
+
+specific J fixed。
+
+multiple independent local comparisons fixed。
+
+local differences confirmed。
+
+concrete transformation-direction candidate observable。
+
+R5-E relationのmateriality already established。
+
+required material available。
+
+R5-E未実行ではJ不成立。
+
+→
+R5-E full start。
+
+Candidate inspection：
+
+multiple independent confirmed local differencesあり。
+
+concrete same-type candidateあり。
+
+しかし、
+R5-E materiality / same-direction candidacy / owner relationが未識別。
+
+未検査ではJ不成立。
+
+limited cross checkで
+material / nonmaterial / other-owner / unresolved
+を識別可能。
+
+→
+R5-E candidate inspection。
+
+Owner-first / handoff：
+
+local quotation/original difference自体未確認
+→ R5-A。
+
+shared medium / edition / transmission-stageが
+pattern attributionへdecisive
+→ R5-C。
+
+meaning-context path自体未識別
+→ R10 / local owner。
+
+same-condition state relation自体が別途decisive
+→ R3。
+
+quotation set / binding target未固定
+→ 0-1 / locator。
+
+required source inaccessible
+→ 0-6。
+
+all / every / no counterexample等がdecisive
+→ 0-16。
+
+broader cross-category residual identityがdecisive
+→ R15-B。
+
+question history / research proposition managementがdecisive
+→ R15-C。
+
+ここから
+formal direct/candidate列を新設しない。
+
+5.
+必要な場合の配送先
+
+R5-E candidate inspection actual start
+→
+0-17へ
+R5-E candidate inspectionとして登録。
+
+candidate→full
+→
+R5-E full startへstate update / add。
+
+R5-E direct full start
+→
+start時点で0-17へR5-E full registration。
+
+registered R5-E
+→
+R20-B
+→
+R5-E solid audit。
+
+candidate-onlyなら
+candidateで実際に使用した範囲だけaudit。
+
+R5-E solid audit：
+
+individual quotation differences retained?
+
+mere theme similarityをone seriesへしていないか?
+
+opposite-direction case ignored?
+
+cross hypothesisからpredictionがactualに生じた場合、
+textへ戻したか?
+
+必要に応じて：
+
+local source/original confirmation
+→ R5-A。
+
+medium / transmission
+→ R5-C。
+
+meaning context
+→ R10。
+
+state relation
+→ R3。
+
+residual question
+→ 0-13。
+
+question history / multiple-findings-to-question /
+research proposition
+→ R15-C。
+
+broader cross-category residual identity
+→ R15-B。
+
+quantified / absence claim
+→ 0-16。
+
+access failure
+→ 0-6。
+
+R5-E自身でsame binding textsへ
+prediction / cross-case comparisonのためactual returnした場合、
+そのsame actをstandalone 0-18へ機械的duplicateしない。
+
+separable another binding reference check
+→ 0-18 candidate。
+
+R5-E resultだけから
+any downstream ownerをautomatic startしない。
+
+6.
+停止条件
+
+Candidate-only stop：
+
+limited cross checkで、
+
+apparent same-type relationがmere thematic similarityのみ。
+
+cross-case relationがcurrent Jへnonmaterial。
+
+other ownerだけでcurrent J成立。
+
+と確認
+→
+R5-E candidate-only stop。
+
+Candidate unresolved stop：
+
+current materialでは
+same-direction / counterexample relationを識別不能
+＋
+現在以上のadditional materialなし
+→
+unconfirmed / unprocessedとしてstop。
+
+required source inaccessible
+→
+0-6へ渡し、
+accessible local resultsを保持してstop。
+
+Candidate→full：
+
+limited checkで
+R5-E relationがJへmaterialと確認
+＋
+full cross discrimination still needed
+→
+R5-E full start。
+
+Full stop：
+
+current Jに必要なspecific independent comparison setについて、
+
+local differences D1...Dnを保持。
+
+recurrent transformation directionが
+required strengthで
+identified / rejected / scope-limited / unresolved。
+
+relevant opposite-direction instanceがある場合、
+current Jに必要な強度で
+same-condition counterexample /
+different meaning-context action /
+unresolved
+のいずれかへ位置づけ。
+
+cross hypothesisからspecific predictionがactualに生じ、
+current R5-E resultに関与する場合、
+required text return完了。
+
+必要handoff完了。
+
+→
+R5-E stop。
+
+all quotationsを調べ切るまで継続しない。
+
+all possible counterexamplesを探し尽くさない。
+
+future unknown counterexample可能性だけで延長しない。
+
+quantified no-counterexample claimがcurrent Jに不要なら
+exhaustive searchしない。
+
+cross-category integration possibilityだけで
+R15-Bへ進まない。
+
+research-question化できる可能性だけで
+R15-Cへ進まない。
+
+predictionを作れるかもしれないだけで
+predictionを捏造して延長しない。
+
+new independent quotation difference。
+
+new opposite-direction instance。
+
+new source / medium evidence。
+
+new request / judgment change。
+
+によってR5-E必要性が再成立した場合、
+0-14 / 0-17に従ってrestart可。
+
+
+R5-E entry validation fixtures
+
+証拠由来：
+限定人工fixture。
+
+自然本文実行ではない。
+
+fixtureは
+entry architecture / boundary discriminationを
+圧力試験するためのもの。
+
+
+Positive fixtures
+
+P1
+repeated omission direct full
+
+Q1/O1でparticipant B omission confirmed。
+Q2/O2でindependent participant B omission confirmed。
+current Jが
+recurrent other-person removal direction
+へmaterial。
+
+→ R5-E direct full。
+
+pass。
+
+P2
+repeated addition
+
+independent quotationsで
+originalにないevaluative qualifierが
+same relation positionへaddition。
+current J material。
+
+→ repeated addition discrimination。
+
+pass。
+
+P3
+speaker change
+
+multiple independent original/current checksで
+speaker role change confirmed。
+current Jが
+recurrent transfer of agency
+へ依存。
+
+→ R5-E。
+
+pass。
+
+P4
+other-person disappearance
+
+multiple local R5-A resultsで
+original dyadic relationのone participant disappearance confirmed。
+
+→ local differences retained
+＋ cross relation discrimination。
+
+pass。
+
+P5
+reciprocity→one-direction
+
+multiple independent quotationsで
+mutual relation expressionが
+one-direction relationへshift。
+
+→ R5-E full。
+
+pass。
+
+P6
+mixed surface changes / same relation direction
+
+Q1：pronoun omission。
+Q2：speaker compression。
+Q3：reciprocal marker loss。
+
+surface formは違うが、
+local relation evidence上
+other-side agency reductionという
+concrete transformation candidateがcurrent Jへmaterial。
+
+R5-Eは
+surface identityだけでなくrelation changeを確認可能。
+
+pass。
+
+P7
+local-difference preservation
+
+D1 / D2 / D3は
+異なるsource contextsを持つ。
+H形成後も各local differenceを消さない。
+
+pass。
+
+P8
+opposite-direction same-condition counterexample
+
+D1/D2はA→B方向。
+Oはsame relevant conditionでB→A。
+
+→ Oを無視せず
+same-condition counterexampleとしてH scopeを弱化 / reject as needed。
+
+pass。
+
+P9
+opposite-direction different meaning context
+
+Oはre-identifiable speaker / relation / target differenceが
+meaning actionへ実際に関与。
+R10/local evidence already establishes separate path。
+
+→ Oをsame-condition counterexampleへ潰さず、
+separate meaning-context actionとして保持。
+
+pass。
+
+P10
+opposite context unresolved
+
+Oのcontext differenceはcandidateだが
+path existence未識別。
+
+→ R5-Eがcontextを捏造せず、
+R10/local ownerへhandoff or unresolved stop。
+
+pass。
+
+P11
+cross-sectional hypothesis scope-limited
+
+three independent cases same direction。
+
+→ H = observed setでrecurrent direction support。
+
+not
+all quotations universally same。
+
+pass。
+
+P12
+candidate inspection
+
+D1/D2 confirmed。
+same-theme + same omission candidate。
+current Jがpatternかcoincidenceかで変わる。
+materiality自体未識別。
+limited comparisonに識別力。
+
+→ R5-E candidate inspection。
+
+pass。
+
+P13
+candidate-only stop
+
+P12 limited checkで
+omissionsはdifferent relation roles、
+theme similarityのみと判明。
+
+→ candidate-only stop。
+
+pass。
+
+P14
+candidate→full
+
+candidate checkで
+same relation position / same agency deletion candidateがmaterialと確認。
+full cross discrimination still needed。
+
+→ state update to full。
+
+pass。
+
+P15
+single local difference no R5-E
+
+one quotation/original differenceだけconfirmed。
+
+→ R5-A local result保持。
+R5-E no-fire。
+
+pass。
+
+P16
+R5-A owner first
+
+Q2 local source/current difference未確認。
+
+→ Q2をpattern evidenceへ数えずR5-A first as needed。
+
+pass。
+
+P17
+R5-C transmission confound
+
+Q1/Q2 current textは
+same translation / intermediary edition由来で、
+pattern attributionがtransmission stageに依存。
+
+→ R5-C owner as needed。
+R5-Eがauthor transformationへ即帰属しない。
+
+pass。
+
+P18
+0-16 quantified handoff
+
+three cases same direction established。
+current conclusion wants
+"every quotation in work deletes B"。
+
+→ R5-E local cross result
+＋ separate 0-16 scope verification。
+
+pass。
+
+P19
+0-18 same-act nonduplication
+
+Hからprediction Pが生じ、
+R5-E solid auditとしてsame binding textへactual return。
+
+→ same act standalone 0-18 duplicateなし。
+separable referenceなら0-18 possible。
+
+pass。
+
+P20
+0-13 residual question
+
+R5-E cross resultから
+existing questionでは扱えないspecific residual U。
+local checkで処理可能。
+
+→ 0-13 local question formation。
+R15-C automaticなし。
+
+pass。
+
+P21
+R15-C handoff
+
+R5-E結果から
+multiple findingsをquestionへ統合し、
+question history / research proposition managementが必要。
+
+→ R15-C。
+
+pass。
+
+P22
+R15-B broader cross-category handoff
+
+R5-E recurrent other-person deletion
+＋
+R6 information distribution残差
+＋
+R12 reownership residual
+が
+local explanation後もcross-category同型として残り、
+current Jがhigher-order identityへ依存。
+
+→ R15-B candidate as separately needed。
+
+R5-E ≠ R15-B。
+
+pass。
+
+P23
+R15-B no automatic start
+
+quotation differencesだけで
+R5-E transformation directionがcurrent Jを完了。
+
+broader cross-category residual questionなし。
+
+→ R15-B no-fire。
+
+pass。
+
+P24
+prediction return-to-text
+
+R5-E Hから
+"next comparable quotation would likely suppress reciprocal marker"
+というspecific prediction actual。
+current R5-E conclusionがprediction supportを使用。
+
+→ textへ戻る。
+background-only close禁止。
+
+pass。
+
+P25
+prediction not mandatory generation
+
+H established but
+current Jに識別力あるnew predictionなし。
+
+→ predictionを捏造しない。
+current required discrimination completeならstop。
+
+pass。
+
+P26
+one-entry pressure
+
+omission / addition / speaker change /
+other-person disappearance /
+reciprocity change /
+opposite instance /
+cross hypothesis /
+prediction return /
+R15-B / R15-C / 0-16 boundaries
+をone R5-E entryで保持。
+
+→ split required evidenceなし。
+
+pass。
+
+
+Negative fixtures
+
+N1
+multiple quotations only
+
+multiple quotes exist。
+local original differences未確認。
+
+→ R5-E no-fire / R5-A as needed。
+
+pass。
+
+N2
+theme similarity only
+
+Q1/Q2 same theme。
+quote/original transformation relationがdifferent / absent。
+
+→ same transformation directionを作らない。
+
+pass。
+
+N3
+same quotation duplicated twice
+
+same quotation recordがtwo placesにcopied。
+independent quotation/original checksではない。
+
+→ multiple independent prerequisite satisfied扱いしない。
+
+pass。
+
+N4
+local differences but J independent
+
+D1/D2/D3 confirmed。
+current Jはlocal source namingだけ。
+
+→ R5-E no start。
+
+pass。
+
+N5
+two omissions automatic H
+
+D1/D2 both omissionだが
+objects / relations / functions differ。
+
+→ omission surface aloneでcommon direction確定しない。
+
+pass。
+
+N6
+opposite case ignored
+
+Hに不都合なOをskip。
+
+→ R5-E solid audit fail。
+
+pass。
+
+N7
+invented context rescue
+
+Oを反例から救うため
+textにないmeaning contextを新設。
+
+→ reject。
+
+pass。
+
+N8
+transmission artifact collapsed into author pattern
+
+same editor introduced same deletion in multiple quotes。
+R5-C stage evidence available。
+
+→ R5-E aloneでcurrent author transformationへ帰属不可。
+
+pass。
+
+N9
+R5-A completed = R5-E completed
+
+multiple local source differences known。
+
+→ cross relation未実行ならR5-E未完了。
+
+pass。
+
+N10
+R5-E completed = R15-C completed
+
+object-side transformation direction identified。
+
+→ question/proposition state management別。
+
+pass。
+
+N11
+R5-E = R15-B
+
+quotation-specific recurring transformationを
+all cross-category residual integrationへ一般化。
+
+→ reject。
+
+pass。
+
+N12
+all quotations exhaustive search
+
+R5-E H形成のため
+work内全quotationを必ず探索。
+
+→ reject。
+quantified claim不要ならexhaustive義務なし。
+
+pass。
+
+N13
+no counterexample from no observed O
+
+current inspected setでOなし。
+
+→ "no counterexample exists"へ昇格しない。
+必要なら0-16。
+
+pass。
+
+N14
+inaccessible local original treated as confirmed pattern evidence
+
+Q3 original inaccessible。
+
+→ Q3 local difference confirmed扱い禁止。
+0-6。
+
+pass。
+
+N15
+prediction auto-generation
+
+cross hypothesisがあるから
+必ず未来予測を作る。
+
+→ reject。
+solid auditはpredictionが生じた場合のreturn要求。
+
+pass。
+
+N16
+development repair = natural R5-E
+
+今回fixtureでR5-Eを記述した。
+
+→ natural textual / Project target executionへ数えない。
+
+pass。
+
+
+Boundary fixtures
+
+B1
+R5-E / R5-A
+
+individual source/current difference未確認
+→ R5-A。
+
+confirmed multiple local differencesのcross direction
+→ R5-E。
+
+pass。
+
+B2
+R5-E / R5-C
+
+how / where difference entered transmission chain
+→ R5-C。
+
+confirmed local differences across quotationsのrecurrent direction
+→ R5-E。
+
+co-occurrence possible。
+
+pass。
+
+B3
+R5-E / R15-B exact boundary
+
+quotation-specific local differences cross-integration
+→ R5-E。
+
+local explanations across different categories/modules/materials後に残る
+higher-order same-type residual identity
+→ R15-B。
+
+pass。
+
+B4
+R5-E / R15-C
+
+object-side transformation direction
+→ R5-E。
+
+question history / multiple-findings-to-question / research proposition
+→ R15-C。
+
+pass。
+
+B5
+R5-E / 0-16
+
+observed set recurrence
+→ R5-E。
+
+all / every / no counterexample / only direction
+→ 0-16 as needed。
+
+pass。
+
+B6
+R5-E / 0-18
+
+same binding text return within R5-E prediction / cross check
+→ no mechanical duplicate standalone 0-18。
+
+separable another reference
+→ 0-18 possible。
+
+pass。
+
+B7
+R5-E / R10
+
+opposite case separate meaning-context path itself未識別
+→ R10 / local owner。
+
+established path differencesをinputに
+cross transformation relationを識別
+→ R5-E。
+
+pass。
+
+B8
+R5-E / R3
+
+same-condition hold/competition/multiplicity/contradiction relationが
+current Jへ別途material
+→ R3。
+
+quotation transformation direction / counterexample role
+→ R5-E。
+
+pass。
+
+B9
+R5-E / 0-6
+
+required local original inaccessible
+→ 0-6 dependent-scope processing。
+
+accessible casesのresultは保持。
+
+pass。
+
+B10
+R5-E / 0-1
+
+cross対象quotation set未固定
+→ 0-1 / locator first。
+
+fixed independent setのcross relation
+→ R5-E。
+
+pass。
+
+
+fixture results
+
+P1〜P26：
+all pass。
+
+N1〜N16：
+all pass。
+
+B1〜B10：
+all pass。
+
+
+one-entry pressure result
+
+R5-Eには、
+
+omission。
+
+addition。
+
+speaker change。
+
+other-person disappearance。
+
+reciprocity→one-direction。
+
+other relation change。
+
+opposite-direction case。
+
+prediction return。
+
+という複数surface directionsがある。
+
+しかし今回fixtureでは、
+
+これらはすべて
+
+cross-quotation
+recurrent-transformation-direction
+integration and counterexample discrimination
+
+という一operation purposeへ収束。
+
+shared prerequisite：
+confirmed independent local quotation/original differences。
+
+shared solid audit：
+local differences preserved / theme-only nonmerge /
+opposite case / prediction return。
+
+shared necessity lifecycle。
+
+shared stop：
+current required cross discrimination complete。
+
+別registrationを要求する規範証拠なし。
+
+したがって：
+
+working target count one
+を維持。
+
+R5-E entry v0.1
+one-entry architecture
+limited artificial positive。
+
+ただし：
+
+one operation = one row
+一般則にはしない。
+
+natural cases一般への保証なし。
+
+protocol-wide adequacy未確定。
+
+
+R5-E / R15-B exact boundary result
+
+旧状態：
+
+working boundary only。
+
+formal detailed boundary held。
+
+今回：
+
+R5-E full text。
+
+R15-B full relevant text。
+
+B3。
+
+P22 / P23。
+
+N11。
+
+でentry-level pressure。
+
+成立：
+
+R5-E：
+quotation/original difference-specific cross integration。
+
+R15-B：
+local explanations across categories / modules / materials後の
+same-type residual identity integration。
+
+R5-E result may become one input to R15-B。
+
+R15-B need does not imply R5-E。
+
+R5-E completion does not imply R15-B。
+
+automatic co-startなし。
+
+co-occurrence possible。
+
+判定：
+
+R5-E / R15-B exact boundary
+entry-level limited artificial positive。
+
+旧保留を
+この限定強度で更新。
+
+protocol-wide / natural boundary adequacyは未確定。
+
+
+Coverage update
+
+R5-E standalone Coverage target：
+positive維持。
+
+R5-E working identity：
+
+cross-quotation
+recurrent-transformation-direction
+integration and counterexample discrimination。
+
+R5-E entry：
+v0.1。
+
+dedicated full 6欄entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+dedicated-entry gap：
+tested-path repair limited closure。
+
+working one-target / one-entry architecture：
+limited artificial positive。
+
+necessity：
+mixed-path limited artificial positive。
+
+solid audit：
+positive。
+
+registered R5-E
+→
+R5-E solid audit。
+
+natural R5-E Project execution：
+unconfirmed。
+
+natural textual / quotation execution：
+unconfirmed。
+
+natural candidate inspection：
+unconfirmed。
+
+natural direct full start：
+unconfirmed。
+
+natural formal registration：
+unconfirmed。
+
+natural solid audit：
+unconfirmed。
+
+R5-E protocol-wide adequacy：
+unconfirmed。
+
+
+R5 heading / reconciliation update
+
+R5 heading：
+standalone substantive target negative維持。
+
+dispatch / noncollapse boundary維持。
+
+R5 current substantive target count：
+five維持。
+
+R5-A：
+entry v0.1。
+limited artificial tested-path closure維持。
+
+R5-B：
+entry v0.1。
+limited artificial tested-path closure維持。
+
+R5-C：
+entry v0.1。
+limited artificial tested-path closure維持。
+
+R5-D：
+entry v0.1。
+limited artificial tested-path closure維持。
+
+R5-E：
+entry v0.1。
+limited artificial tested-path closureへ更新。
+
+したがって：
+
+R5-A〜E dedicated full-entry gap setは、
+current tested paths上
+all five limited closure。
+
+ただし：
+
+R5 protocol-wide Coverage adequacy
+≠
+confirmed。
+
+理由：
+
+natural execution unconfirmed。
+
+unseen paths untested。
+
+downstream top-down reconciliation未完了。
+
+各entryのprotocol-wide guaranteeなし。
+
+R5 headingをone targetへ圧縮しない。
+
+
+R5-A boundary update
+
+R5-A：
+individual quotation/source discovery / original verification /
+local source-current difference owner。
+
+R5-E：
+multiple independent confirmed local differencesの
+cross transformation-direction owner。
+
+B1でentry-level limited artificial support追加。
+
+R5-A existing state変更なし。
+
+
+R5-C boundary update
+
+R5-C：
+source / medium / transmission chain /
+difference-stage attribution owner。
+
+R5-E：
+confirmed local quote differences cross integration owner。
+
+shared medium / intermediaryが
+pattern attributionを変える場合
+R5-C separately needed。
+
+B2 / P17でlimited artificial support追加。
+
+R5-C existing state変更なし。
+
+
+R15-C boundary update
+
+R15-C existing entry state維持。
+
+R5-E object-side cross transformation
+vs
+R15-C inquiry-state integration
+nonidentityへ
+entry-level limited artificial support追加。
+
+residual question
+→ 0-13 first。
+
+local enough
+→ no automatic R15-C。
+
+history / multiple-findings-to-question /
+research proposition management
+→ R15-C。
+
+natural R15-C positive追加なし。
+
+
+R15-B boundary update
+
+R15-B top-down exact Coverage stateは
+今回まだ全面監査していない。
+
+ただしR5-Eとのexact boundaryについて：
+
+old held
+→
+entry-level limited artificial positive。
+
+R5-E quotation-specific integration
+≠
+R15-B category-crossing residual identity integration。
+
+automatic R15-Bなし。
+
+R15-B automatic R5-Eなし。
+
+natural R15-B execution追加なし。
+
+R15-B protocol-wide adequacy未確定。
+
+
+0-16 boundary update
+
+R5-E observed-set recurrence
+≠
+quantified universal / absence verification。
+
+all quotations / no counterexample / only direction
+→ 0-16 separate owner as needed。
+
+0-16 existing state変更なし。
+
+
+0-18 boundary update
+
+R5-E固有procedure / auditで
+same binding textsへの
+cross comparison / prediction returnをactual実行する場合、
+
+same reference / same comparison act
+をstandalone 0-18としてduplicate startしない。
+
+R5-E外のseparable binding reference
+→ 0-18 candidate。
+
+0-18 distributed boundary support追加。
+
+protocol-wide adequacy未確定。
+
+
+R10 / R3 boundary update
+
+R10：
+meaning-context path existence / effect owner。
+
+R3：
+multi-axis state relation discrimination owner。
+
+R5-E：
+quotation-transformation recurrent direction /
+counterexample role owner。
+
+opposite-direction fixture B7 / B8で
+limited artificial support追加。
+
+R10 / R3 existing Coverage state自体は変更なし。
+
+natural evidence追加なし。
+
+
+prediction-return boundary update
+
+R5-E solid auditは、
+
+cross hypothesisからpredictionがactualに生じる場合
+text returnを要求。
+
+P24 pass。
+
+P25で
+prediction generation自体は義務ではないことを保持。
+
+したがって：
+
+actual prediction
+＋
+current result dependency
+→ text return。
+
+hypothesis exists only
+→ prediction捏造なし。
+
+same-act standalone 0-18 duplicateなし。
+
+
+natural evidence state
+
+今回のR5-E Coverage repairは
+Project development operation。
+
+natural R5-E target executionへ数えない。
+
+R5-E natural Project execution：
+unconfirmed。
+
+R5-E natural literary / quotation target execution：
+unconfirmed。
+
+R5-E natural candidate inspection：
+unconfirmed。
+
+R5-E natural direct full start：
+unconfirmed。
+
+R5-E natural formal registration / solid audit：
+unconfirmed。
+
+R5-A / R5-C / R15-B / R15-C /
+R10 / R3 / 0-16 / 0-18についても、
+今回repairからnatural positiveを追加しない。
+
+
+R0 distributed adequacy update
+
+R0 distributed owner mapにおける
+R5-E boundary support追加：
+
+individual quotation/source difference
+→ R5-A。
+
+medium / transmission stage
+→ R5-C。
+
+multiple confirmed quotation differences /
+recurrent transformation direction
+→ R5-E。
+
+meaning-context path
+→ R10。
+
+multi-axis state relation
+→ R3。
+
+quantified all/no-counterexample
+→ 0-16。
+
+cross-category same-type residual identity
+→ R15-B。
+
+question / research proposition state management
+→ R15-C。
+
+R0 distributed protocol-wide adequacy：
+unconfirmed維持。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+quotation-cluster列なし。
+
+transformation-direction列なし。
+
+opposite-case列なし。
+
+counterexample列なし。
+
+meaning-context列なし。
+
+cross-category列なし。
+
+direct/candidate列なし。
+
+prediction列なし。
+
+all/no-counterexample列なし。
+
+R5-E surface direction別rowsなし。
+
+automatic R15-Bなし。
+
+automatic R15-Cなし。
+
+automatic R10なし。
+
+automatic R3なし。
+
+automatic 0-16なし。
+
+automatic R5-A / R5-Cなし。
+
+automatic natural positiveなし。
+
+multiple quotations
+→ R5-E
+にしない。
+
+same theme
+→ common transformation
+にしない。
+
+opposite case
+→ automatic refutation
+にしない。
+
+opposite case
+→ automatic separate context
+にしない。
+
+R5-E
+=
+R15-B
+にしない。
+
+R5-E
+=
+R15-C
+にしない。
+
+R5-E
+=
+0-16
+にしない。
+
+local R5-A result
+=
+R5-E completion
+にしない。
+
+R5-C transmission result
+=
+R5-E completion
+にしない。
+
+R5-E same-act reference return
+→ standalone 0-18 duplicate
+にしない。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_84：
+
+R5-E standalone target positive。
+
+working identity：
+cross-quotation recurrent-transformation-direction
+integration and counterexample discrimination。
+
+working one target。
+
+solid audit positive。
+
+dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+R5-E / R15-B exact boundary held。
+
+natural execution unconfirmed。
+
+remaining R5 dedicated-entry gap = R5-E only。
+
+next repair = R5-E。
+
+→ repair necessity：
+
+entry absentのままでは
+runtime sign→R5-E wiring未修復。
+
+R5 current reconciliation closure不成立。
+
+→ Reference Gate：
+
+R5 heading。
+
+R5-E full body。
+
+R5-E solid audit。
+
+0-13。
+
+0-14。
+
+0-17。
+
+0-16。
+
+R15-B。
+
+R15-C。
+
+R10。
+
+R5-A / R5-C boundaries。
+
+関連実文を作業チャットへ明示表示。
+
+→ central interpretation：
+
+observable multiple local differences
+≠
+common transformation result。
+
+multiple quotations
+≠
+R5-E。
+
+local difference confirmation is upstream。
+
+same-theme only negative。
+
+direct full startあり。
+
+candidate inspectionあり。
+
+candidate→fullあり。
+
+candidate-only stopあり。
+
+opposite case ignored禁止。
+
+opposite case automatic counterexample禁止。
+
+meaning-context invention禁止。
+
+local differences preserved。
+
+quantified generalizationは0-16。
+
+R5-E / R15-B exact nonidentity。
+
+R5-E / R15-C nonidentity。
+
+prediction actualならtext return。
+
+prediction generation自体は義務なし。
+
+same-act 0-18 duplicateなし。
+
+→ entry：
+
+R5-E v0.1。
+
+→ fixtures：
+
+P1〜P26。
+
+N1〜N16。
+
+B1〜B10。
+
+all pass。
+
+→ pressure：
+
+one-entry architecture
+limited artificial positive。
+
+mixed-path necessity
+limited artificial positive。
+
+R5-E / R15-B exact boundary
+entry-level limited artificial positive。
+
+→ 採用：
+
+R5-E dedicated full entry existence
+limited artificial positive。
+
+tested-path Coverage adequacy
+limited artificial positive。
+
+dedicated-entry gap
+tested-path repair limited closure。
+
+one-entry architecture
+limited artificial positive。
+
+mixed-path necessity
+limited artificial positive。
+
+registered R5-E
+→ R5-E solid audit。
+
+R5-A / R5-C / 0-16 / 0-18 /
+R10 / R3 / 0-13 / R15-C / R15-B boundaries。
+
+R5-E / R15-B old held
+→ entry-level limited artificial positive。
+
+R5 A〜E all dedicated-entry gaps
+→ current tested paths上 limited closure。
+
+→ 棄却：
+
+multiple quotations automatic R5-E。
+
+same theme automatic transformation direction。
+
+two omissions automatic H。
+
+local R5-A difference = R5-E complete。
+
+R5-C chain pattern = authorial cross transformation。
+
+opposite case automatic H rejection。
+
+opposite case automatic separate context。
+
+context invention to rescue H。
+
+R5-E = R15-B。
+
+R5-E = R15-C。
+
+R5-E = 0-16。
+
+observed no counterexample = no counterexample exists。
+
+all quotations exhaustive search義務。
+
+prediction mandatory generation。
+
+prediction background-only close when actual prediction matters。
+
+same-act R5-E + standalone 0-18 duplicate。
+
+development repair as natural evidence。
+
+→ 維持：
+
+current 6欄Schema。
+
+Trigger Index / Coverage Map分離。
+
+target identification / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+partial-entry principle。
+
+row-unit working principle。
+
+one operation = one row未採用。
+
+0-13 generic necessity lifecycle。
+
+0-14 common stop。
+
+0-17 registration lifecycle。
+
+0-16 quantified claim owner。
+
+0-18 same-act duplicate prohibition。
+
+archive work natural evidence非算入。
+
+→ 保留：
+
+natural R5-E Project execution。
+
+natural textual / quotation execution。
+
+natural candidate inspection。
+
+natural direct full start。
+
+natural formal registration。
+
+natural solid audit。
+
+R5-E protocol-wide adequacy。
+
+R5 protocol-wide adequacy。
+
+R15-B top-down exact Coverage state。
+
+R10 top-down exact Coverage state。
+
+R6 top-down Coverage reconciliation。
+
+
+R5 current reconciliation checkpoint
+
+R5-A〜E：
+
+all standalone targets positive。
+
+all working target count one。
+
+all explicit solid audits positive。
+
+all dedicated full 6欄entry v0.1 present。
+
+all dedicated-entry gaps：
+current tested paths上 limited closure。
+
+R5 heading：
+substantive target negative。
+dispatch / noncollapse boundary。
+
+R5 protocol-wide adequacy：
+unconfirmed。
+
+この地点で、
+R5 dedicated-entry repair sequenceは
+current tested-path scopeで完了。
+
+
+next target state
+
+top-down Coverage scanの規範順では、
+R5の次はR6。
+
+R6にはseed historyがあり、
+checkpoint_01で
+
+B既観察 path = external-judgment-like。
+
+second independent example search path = candidate inspection。
+
+same-event repetitionをindependent case扱いする入口 = overfire negative。
+
+という経路別I / II supportがある。
+
+一方、
+current top-down dedicated-entry standardsに照らした
+
+R6 standalone target identity。
+
+R6 exact operation identity。
+
+R6 dedicated full 6欄entry existence。
+
+R6 current Coverage adequacy。
+
+R6 solid audit routing。
+
+R2 / R6 boundary current support。
+
+seed artifact vs current full-entry standard差。
+
+は
+R5後のtop-down reconciliationとして未監査。
+
+したがって：
+
+next target =
+R6
+語り・焦点化・外在的位置
+
+top-down Coverage reconciliation。
+
+次work unitでは、
+まず新field 4 / field 6を書かず、
+
+R6全文。
+
+seed R6 history。
+
+entry existence。
+
+target count。
+
+solid audit。
+
+R2 boundary。
+
+R3 / R10 boundary as relevant。
+
+0-13 lifecycle。
+
+natural / artificial evidence strength。
+
+をtop-downで監査する。
+
+その結果、
+もしcurrent dedicated full-entry gapがpositiveなら、
+別work unitとしてrepair necessityを判断し、
+new field 4 / field 6作成時にReference Gateを通す。
+
+R6 top-down reconciliation自体では
+新necessity boundary / stopを作らない。
+
+したがって次work unit冒頭のReference Gateは
+現時点ではnot precommitted。
+
+
+STATUS: CHECKPOINT_READY

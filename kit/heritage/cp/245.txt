@@ -1,0 +1,148 @@
+Trigger_Index_seed_checkpoint_245
+
+ROLE
+Logical checkpoint only.
+Do NOT add standalone.
+Byte-preserve inside checkpoint_archive_ultravolume_001_245.txt.
+
+================================================================
+1. WORK-UNIT START / SUCCESSOR REFRESH PERSISTENCE CLOSURE
+================================================================
+
+Current attached Project inventory authority:
+25 / 25, free0.
+
+Direct current rediscovery / exact identity confirmed for:
+- Project_Source_History_Superarchive_v0.8.txt
+- Coverage_Map_candidate_v0.3.txt
+- Materialization_Source_Manifest_v0.3.txt
+- Artifact_Retrieval_Index_candidate_v1.4.txt
+- Cross_Artifact_Consistency_Audit_v0.15.txt
+- checkpoint_archive_ultravolume_001_244.txt
+
+Current inventory authority confirms the five History-v0.8 input sources are not standalone current members.
+Therefore checkpoint244 persistence boundary is satisfied.
+
+Adopt as Project-persisted at original tested strength:
+PASS_R17_NATURAL_EVIDENCE_STATE_PROJECTION_COMPLETE_REFRESH_LOCAL
+artifact-projection / retrieval-consistency strength only.
+LOCAL records validation location, not current persistence-pending status.
+
+Preferred lookup remains PREFERRED_CURRENT_LOOKUP_V1.3_PROJECTION_REFRESH_PROMOTED_STABLE until separate promotion audit persistence closes.
+
+================================================================
+2. CAPACITY REPAIR FOR SEPARATE SOURCE-SELECTION AUDIT
+================================================================
+
+Created locally:
+Project_Source_History_Superarchive_v0.9.txt
+bytes=632152
+sha256=0b98333bf325d1620d31a8f0395a337daffb8e797987b4cefb6539d0c9b41e65
+
+Physical-only exact-byte 2->1 carrier over:
+- Project_Source_History_Superarchive_v0.8.txt
+- Natural_Evidence_State_Projection_Refresh_Necessity_Audit_v0.1.txt
+
+Both logical payloads recover exactly once at original bytes/SHA.
+Semantic retirement: none.
+Provenance retirement: none.
+
+Capacity effect:
+25 / 25 -> remove 2 + add History v0.9 = 24 / 25, free1.
+The slot is reserved exactly for the separate discovery/source-selection audit.
+
+================================================================
+3. LOCAL DISCOVERY / SOURCE-SELECTION AUDIT
+================================================================
+
+Created locally:
+Project_Source_R17_Natural_Evidence_Projection_Refresh_Discovery_Audit_v0.1.txt
+bytes=12174
+sha256=5b90bdc46fe8a04bc9c31be6b131546dc316eac1796acddff2e662d93ecbf60e
+
+Result:
+44 / 44 PASS.
+
+Local result:
+PASS_PROJECT_SOURCE_R17_NATURAL_EVIDENCE_PROJECTION_REFRESH_DISCOVERY
+
+Local promotion candidate:
+PREFERRED_CURRENT_LOOKUP_V1.4_PROJECTION_REFRESH_PROMOTED_PENDING_PROJECT_PERSISTENCE
+
+Discrimination:
+- v0.3 / v1.4 successor set is Project-persisted and carries the complete current R17 natural-state projection.
+- v0.2 / v1.3 predecessor set remains historically correct but underprojects the later Project-persisted R17 evidence.
+- successor ownership is therefore locally justified for current projection/retrieval roles.
+- predecessor physical presence does not grant owner precedence and does not authorize retirement.
+
+Current semantic owners unchanged:
+- Trigger v0.1
+- Regression v1.2 / 1,875 RF
+- Integration v0.11
+
+Natural evidence boundary unchanged:
+- 0-15 one live no-start purpose-separation only; standalone natural execution unconfirmed.
+- 0-17 two bounded monitored Project events; general natural adequacy unconfirmed.
+- R17 one bounded direct-full ledger/persistence event; general adequacy unconfirmed.
+- R18 one direct-full execution only plus later no-start purpose separation.
+- 0-7 / 0-9 unchanged.
+- natural literary / research / serial-literary / whole-protocol execution unconfirmed.
+- protocol-wide adequacy unconfirmed.
+
+Reference Gate: not used.
+No field4/6 creation or rewrite.
+No new Trigger row.
+No new Coverage target.
+No new runtime operation.
+No Schema change.
+No full 1,875 semantic replay.
+Current concrete runtime Coverage gap: none discovered.
+
+================================================================
+4. PROJECT TRANSACTION / PERSISTENCE BOUNDARY
+================================================================
+
+Starting current state: 25 / 25, free0.
+
+History class:
+REMOVE standalone exactly:
+- Project_Source_History_Superarchive_v0.8.txt
+- Natural_Evidence_State_Projection_Refresh_Necessity_Audit_v0.1.txt
+ADD:
+- Project_Source_History_Superarchive_v0.9.txt
+net -1 -> 24 / 25, free1.
+
+Discovery class:
+ADD:
+- Project_Source_R17_Natural_Evidence_Projection_Refresh_Discovery_Audit_v0.1.txt
+24 / 25 -> 25 / 25, free0.
+
+Checkpoint class:
+REMOVE checkpoint_archive_ultravolume_001_244.txt.
+ADD checkpoint_archive_ultravolume_001_245.txt.
+net0.
+
+Do NOT add checkpoint245 standalone.
+
+Expected persisted state if transaction lands exactly:
+25 / 25, free0.
+
+History v0.9 and discovery audit are LOCAL / PROJECT PERSISTENCE PENDING until subsequent current attached Project inventory rediscovery.
+
+================================================================
+5. NEXT WORK UNIT
+================================================================
+
+1. Treat current attached Project inventory as membership authority.
+2. Verify History v0.9 + discovery audit + archive001-245 current/exact.
+3. Verify History v0.8 and Natural_Evidence_State_Projection_Refresh_Necessity_Audit_v0.1 are absent as standalone current members.
+4. Verify successor v0.3/v1.4 set remains directly current/exact.
+5. Verify actual physical state expected 25 / 25, free0.
+6. If all pass, adopt PASS_PROJECT_SOURCE_R17_NATURAL_EVIDENCE_PROJECTION_REFRESH_DISCOVERY as Project-persisted at bounded Project-source discovery/source-selection/artifact-projection strength.
+7. Then adopt PREFERRED_CURRENT_LOOKUP_V1.4_PROJECTION_REFRESH_PROMOTED at the same bounded strength.
+8. Do not infer PROMOTED_STABLE yet; stability is a separate judgment if materially needed.
+9. Do not auto-retire or auto-consolidate the v0.2/v1.3 predecessor set merely because v1.4 promotion closes.
+10. Do not refresh Regression, rewrite Trigger, full-replay 1,875, or use Reference Gate absent a concrete defect.
+11. After promotion persistence closure, inspect explicit current sources for the next concrete discriminative need under 0-13; free capacity does not authorize work by itself.
+
+STATUS: CHECKPOINT_245_LOCAL_SAVED

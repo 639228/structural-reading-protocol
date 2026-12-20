@@ -1,0 +1,2342 @@
+Trigger_Index_seed_checkpoint_60
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+
+checkpoint_44〜59：
+standalone logical checkpoints。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_59.txt
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜59の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_59時点
+
+0-13 次手選択：
+
+Coverage target identification：
+positive。
+
+entry v0.1。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+existing natural Project correspondence：
+limited positive。
+
+natural Project operation occurrence：
+positive維持。
+
+0-17 registration / routing：
+positive維持。
+
+protocol-wide adequacy：
+unconfirmed。
+
+残る0-13 dedicated-entry gaps：
+
+A.
+全文精読。
+
+B.
+局所問い形成。
+
+checkpoint_59では、
+次ユーザー「継続」時に
+current evidenceから
+必要なら0-13次手選択を再起動して
+次repairを選ぶ
+とした。
+
+
+今回の対象
+
+1.
+0-13次手選択restart。
+
+2.
+全文精読 / 局所問い形成の二gap比較。
+
+3.
+次repair選択。
+
+4.
+0-13次手選択 operation-text audit。
+
+5.
+選択されたsubstantive operationを別start。
+
+6.
+0-13 全文精読 Coverage gap repair。
+
+7.
+Reference Gate。
+
+8.
+全文精読 full 6欄entry v0.1。
+
+9.
+限定人工fixture。
+
+10.
+局所精読 / R1 / 全module起動 / R17 / 0-17 / R20-B / 0-11等とのboundary。
+
+11.
+Coverage state更新。
+
+を行う。
+
+
+新Schema。
+reading-mode列。
+whole/local列。
+sentence-state列。
+module-count列。
+coverage-percentage列。
+automatic all-module launch。
+automatic full-text storage。
+automatic natural positive。
+
+を前提化しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+
+checkpoint_archive_025_043。
+
+checkpoint_44〜59。
+
+限定人工fixture。
+
+
+今回のrepair作業自体を、
+
+0-13全文精読 natural Project execution。
+natural literary target execution。
+0-17全文精読 natural event。
+
+へ数えない。
+
+
+0-13次手選択 restart
+
+current unresolved：
+
+残る0-13 dedicated-entry gapが二つ。
+
+A.
+全文精読。
+
+B.
+局所問い形成。
+
+
+current workを前進させるには、
+次repair一つを現在選ぶ必要がある。
+
+
+comparison前に、
+
+0-13 次手選択
+restart
+
+として現在監査ルートへ登録。
+
+
+候補A
+全文精読 repair
+
+target明確。
+
+entry absent。
+
+checkpoint_04 artificial fixtureあり。
+
+v8.3.18固有procedureが比較的豊富。
+
+
+一entryで同時に圧力試験できる境界：
+
+whole-target dependency。
+
+local-scope sufficiency。
+
+full-text availability / non-excessiveness。
+
+importance preselection prohibition。
+
+state-transition chain。
+
+sentence-isolation prohibition。
+
+all-field filling prohibition。
+
+whole-text reading ≠ all-module launch。
+
+0-17 registration。
+
+R20-B operation-text audit。
+
+
+candidate B
+局所問い形成 repair
+
+target明確。
+
+entry absent。
+
+checkpoint_04 artificial fixtureあり。
+
+主boundary：
+
+concrete local unresolved。
+
+current judgment involvement。
+
+question formation necessity。
+
+question updateとの非同一。
+
+R15-C inquiry-history / integration boundary。
+
+0-7 question-origin boundary。
+
+
+判定：
+
+次repair =
+0-13 全文精読。
+
+
+理由：
+
+番号順ではない。
+
+自然positiveの有無では
+両者とも現在弱い。
+
+
+今回の選択は、
+
+全文精読entryが
+
+「対象範囲の選択」
+と
+「operation起動数」
+を混同しないこと、
+
+state-transition chainを
+Trigger Indexへ手順複製せず
+識別対象 / routingと両立できること、
+
+局所だけで足りるnegativeを
+field 4に保持できること
+
+を同時に圧力試験するため、
+
+現6欄Schema / row-unit principleへの
+現在の識別力が高い
+
+と判定。
+
+
+0-13次手選択 operation-text audit
+
+1.
+current unresolvedを二gapへ固定したか。
+
+pass。
+
+
+2.
+番号順で選んでいないか。
+
+pass。
+
+
+3.
+candidate comparisonに
+substantive discriminationがあったか。
+
+pass。
+
+
+4.
+唯一best証明を要求したか。
+
+no。
+
+
+5.
+選択した全文精読repairを
+selection実行済みだけで
+substantive repair実行済みと扱っていないか。
+
+pass。
+
+
+6.
+局所問い形成gapを消していないか。
+
+pass。
+
+
+0-13次手選択 operation-text audit：
+
+pass。
+
+
+evidence strength：
+
+今回selectionは
+既natural Project next-step occurrenceの
+replication support。
+
+新独立natural evidenceへ加算しない。
+
+
+selected substantive operation start
+
+0-13 全文精読 Coverage gap repair
+
+を
+次のsubstantive operationとして開始。
+
+
+必要性境界 / stopを新規作成するため、
+Reference Gateを起動。
+
+
+Reference Gate
+
+対応条文：
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+特に：
+
+読む解像度。
+全文精読。
+全文一文単位state-transition chain。
+全文精読 registration。
+
+
+0-14
+モジュールの共通停止原則。
+
+
+0-17
+監査ルート記録。
+
+
+boundary：
+
+0-11
+説明・理解・実行を混同しない。
+
+R20-B
+監査ルート・ルーティング監査。
+
+R20-C
+未起動必要操作監査。
+
+0-3
+読解能力 / 局所解像度 / 全文精読role boundary。
+
+R1
+局所精読。
+
+R17
+台帳。
+
+0-12
+第一層 / 評価層分離。
+
+
+作業チャットへ明示表示した
+v8.3.18全文精読規範
+
+「短編小説その他、
+全文が利用可能で
+全文を一文単位で追うことが過剰でない場合、
+原則として全文を精読範囲としてよい。」
+
+
+「重要箇所を本文より先に決める必要がないなら、
+先に決めない。」
+
+
+「全文を一度通過した後で、
+何が重要だったかを確定してよい。」
+
+
+「全文精読する場合は、
+一文一文を孤立して解剖しない。」
+
+
+「前の状態を受け、
+
+現在の文が何かを成立・変化させ、
+
+変化した状態を次の文へ渡す
+
+連鎖として読む。」
+
+
+必要に応じて、
+
+いつか。
+どこから発されるか。
+誰の発話・認識・記述か。
+誰に向けられているか。
+どこから来た言葉か。
+前から何を受けたか。
+何を成立させたか。
+何を変えたか。
+何を未確定のまま次へ渡したか。
+
+を見る。
+
+
+「ただし、
+各文について全項目を埋めない。」
+
+
+「存在しない問題を生成しない。」
+
+
+「全文を精読することと、
+全文へ全モジュールを適用することを混同しない。」
+
+
+「全文精読を実行モードとして明示的に選択し、
+現在の判断・出力がその実行に依存するなら、
+
+0-13　全文精読
+
+として監査ルートへ登録する。」
+
+
+checkpoint_04から明示再確認した
+全文精読Trigger境界
+
+「短編である」
+「全文が利用可能である」
+
+だけを発火徴候にしない。
+
+
+観察可能な入口：
+
+現在の依頼・必要判断が
+
+対象全体の状態遷移
+／
+全文範囲の通過
+
+に実質的に依存し、
+
+局所範囲だけでは
+必要な判断種別・強度を支えられないこと。
+
+
+全文利用可能性。
+全文追跡が過剰でないこと。
+
+は
+全文精読を選択可能にする条件。
+
+
+それ単独ではTriggerを発火させない。
+
+
+単に局所解像度を少し上げた事実だけを
+独立0-13全文精読へしない。
+
+
+作業チャットへ明示表示した0-14
+
+「モジュールは、
+起動目的に必要な識別が得られた時点で停止する。」
+
+
+「次の可能性が論理的に残ることだけを理由に
+探索を継続しない。」
+
+
+「必要な識別が成立した場合、停止する。」
+
+
+「実質的関与が確認されなかった場合、停止する。」
+
+
+「現有資料では識別不能であり、
+現在以上の検査材料もない場合、
+未確認または未処理として停止する。」
+
+
+「必要な参照対象へアクセスできない場合、
+0-6に従って停止する。」
+
+
+「一度停止したモジュールも、
+後続本文、新資料、新しい独立した徴候、
+依頼変更その他によって
+再び必要になれば再起動してよい。」
+
+
+作業チャットへ明示再確認した
+0-17 / R20-B
+
+0-13全文精読を
+実行モードとして明示的に選択し、
+
+現在の判断・出力がその実行に依存する場合、
+
+0-17へ
+
+0-13 全文精読
+
+として登録。
+
+
+R20-Bでは、
+
+0-13全文精読が登録されている場合、
+
+0-13の今回使用部分へ
+operation-text auditとして戻る。
+
+
+全文精読を行った場合でも、
+
+全文に存在するすべてのモジュールを
+使用済みと推定しない。
+
+
+R20-C explicit example：
+
+短編小説その他、
+
+全文が利用可能で
+全文追跡が過剰でないのに、
+
+局所抜粋だけで
+作品全体の状態遷移を
+確定しようとしている
+
+→
+
+0-13全文精読の必要性を確認。
+
+
+Reference Gate central interpretation
+
+全文精読のnecessary conditionは、
+
+whole text availability
+
+ではない。
+
+
+また、
+
+short target
+
+でもない。
+
+
+必要性は、
+
+current request / required judgment J
+
+が
+
+target-wide state transition
+または
+whole-scope passage
+
+を必要とし、
+
+現在のlocal subset Lだけでは
+Jの必要強度・種別を支えられない
+
+という
+起動前状態から判定。
+
+
+さらに、
+
+full target Tが利用可能で、
+
+Tを現在必要な解像度で通過することが
+current execution ability / request scaleに対して
+過剰でない
+
+ことを
+実行可能性条件として保持。
+
+
+したがって、
+
+Jがlocal evidenceだけで成立するなら、
+
+全文が利用可能でも
+full-text close readingは不要。
+
+
+Jがwhole-scope判断を要求するが
+full target inaccessibleなら、
+
+0-13全文精読を
+「実行したこと」にせず、
+
+必要に応じ0-6。
+
+
+Jがwhole-scope判断を要求するが、
+
+一文単位full trackingが
+現在依頼規模 / 能力に対して過剰なら、
+
+短編用full-text modeを
+無条件に強制しない。
+
+
+必要な読解解像度 / scopeを
+別途適応させる。
+
+
+field 4は、
+
+全文精読後に初めて得られる
+
+「どの文が重要だったか」
+
+「最終的な全体構造」
+
+を
+必要性前提にしない。
+
+
+field 6 stop：
+
+通常pathでは、
+
+選択した対象全文を
+現在必要な解像度で取りこぼさず通過し、
+
+current Jに必要な
+
+state-transition chain。
+前後関係。
+重要差。
+未確定差。
+
+が
+必要強度で成立した時点。
+
+
+各文について
+全質問項目を埋めること。
+
+全moduleを起動すること。
+
+全可能意味を列挙すること。
+
+全文結果を無期限保存すること。
+
+を
+停止条件にしない。
+
+
+全文の途中で
+
+required target access failure
+
+が生じれば0-6。
+
+
+依頼変更等により
+whole-scope passageが
+current Jに不要になった場合、
+
+0-14の実質的関与なし / 新目的に応じて
+停止・再dispatch可能。
+
+
+重要：
+
+全文精読を一度起動した通常pathで、
+
+まだ全文範囲を通過していないのに
+
+「重要そうな箇所は見つかった」
+
+だけを理由に
+full-text purpose完了とはしない。
+
+
+Reference Gate result：
+
+pass。
+
+
+0-13 全文精読 entry v0.1
+
+
+1.
+観察可能な発火徴候
+
+
+正方向：
+
+A.
+現在の依頼・出力・必要判断Jが、
+
+対象全体についての
+
+状態遷移。
+時間的推移。
+関係変化。
+全体構造。
+全体的意味作用。
+作品全体にわたる判断。
+その他
+whole-target relation
+
+を要求している。
+
+
+B.
+現在Jの根拠として使っているのが、
+
+一部抜粋。
+冒頭だけ。
+終盤だけ。
+重要そうな箇所だけ。
+要約。
+局所確認。
+事前選別した箇所。
+
+等であり、
+
+そのlocal scopeだけでは
+Jの必要判断種別 / 強度を
+支えられない具体的状態。
+
+
+C.
+対象全文Tが現在利用可能。
+
+
+D.
+Tを現在必要な解像度で
+全文範囲として通過することが、
+
+依頼規模。
+対象長。
+現在実行能力。
+
+に対して過剰でない。
+
+
+E.
+本文を読む前に
+「重要箇所」を先行選別しているが、
+
+その選別だけでは
+whole-target Jを拘束できず、
+
+全文通過後に重要性を確定する必要がある。
+
+
+F.
+局所解釈Xが成立しているが、
+
+後続文脈によって
+
+維持。
+変形。
+棄却。
+重層化。
+意味経路追加。
+関係変化。
+
+しうるため、
+
+Jが全文state-transitionに依存。
+
+
+R20-C型observable sign：
+
+短編小説その他、
+全文利用可能＋追跡非過剰なのに、
+
+局所抜粋だけで
+作品全体の状態遷移を
+確定しようとしている。
+
+
+negative / no-fire：
+
+N1.
+短編であるだけ。
+
+
+N2.
+全文が利用可能であるだけ。
+
+
+N3.
+ユーザー依頼が
+特定一文の指示対象、
+一語の語義、
+特定引用のscope等の
+局所判断であり、
+
+局所確認だけで
+必要判断が成立。
+
+
+N4.
+単に一文・一語の解像度を上げた。
+
+
+これは
+局所精読 / R1その他の問題になりうるが、
+
+全文精読ではない。
+
+
+N5.
+長大対象について、
+短編と同じ一文単位full trackingが
+現在依頼規模に対して明らかに過剰。
+
+
+全文精読を無条件起動しない。
+
+
+N6.
+全文を読むと
+もっと深い意味があるかもしれない
+
+という抽象的可能性だけ。
+
+
+2.
+候補操作
+
+0-13
+全文精読。
+
+
+target identity：
+
+whole-target
+state-transition close reading。
+
+
+working labelであり
+protocol名称を変更しない。
+
+
+3.
+識別対象
+
+現在Jに必要な範囲で、
+
+1.
+対象全文を通じて
+どの状態が前から受け渡されるか。
+
+2.
+各必要箇所が
+何を成立させるか。
+
+3.
+何を変えるか。
+
+4.
+何を未確定のまま後続へ渡すか。
+
+5.
+局所で成立した読みが
+後続により
+
+維持。
+修正。
+棄却。
+重層化。
+並列化。
+別意味経路化。
+
+するか。
+
+
+6.
+whole passage後に
+どの箇所 / 差 / transitionが
+current Jに構造的に重要だったか。
+
+
+7.
+事前選別した箇所だけでは
+見えなかった関係があるか。
+
+
+8.
+局所判断を
+作品全体命題へ拡張してよいか。
+
+
+9.
+全体状態遷移が
+current Jを
+
+支持。
+弱化。
+変更。
+保留。
+
+のどこへ動かすか。
+
+
+10.
+current Jのために
+全文範囲を通過したという
+execution state。
+
+
+重要：
+
+field 3は、
+
+全sentenceについて
+固定チェックリストを埋めること
+
+ではない。
+
+
+各文について
+必要な項目だけを見る。
+
+
+全文に存在する
+全moduleを識別・起動することも
+識別対象ではない。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+次のいずれかなら
+0-13全文精読を起動しなくてよい。
+
+
+A.
+current request / Jが
+局所命題だけを要求し、
+
+必要な局所範囲Lで
+判断強度・種別が成立。
+
+
+B.
+Jは全体について述べるように見えるが、
+
+現在実際に必要な命題は
+local evidenceから十分拘束され、
+
+whole-target transitionを
+要求していない。
+
+
+C.
+全文利用可能性 / 短さはあるが、
+
+全文通過をしなくても
+current request / required judgmentが成立。
+
+
+D.
+現在の目的が、
+
+一文。
+一語。
+一述語。
+否定。
+時制。
+指示関係。
+
+その他局所操作でのみ分岐し、
+
+whole-scope passageに
+実質依存しない。
+
+
+この場合、
+必要なら局所精読 / R1等。
+
+
+一方、
+
+current Jが
+target-wide transition / whole-scope relationを要求し、
+
+local scopeだけでは
+Jが成立せず、
+
+full targetが利用可能で、
+full passageが現在非過剰なら、
+
+全文精読を実行する。
+
+
+短編 / availabilityだけを
+necessity前提にしない。
+
+
+全文読了後の
+最終重要箇所 / 最終解釈を
+field 4前提にしない。
+
+
+5.
+必要な場合の配送先
+
+0-13全文精読を
+実行モードとして明示的に選択し、
+
+current judgment / outputが
+その実行に依存する場合、
+
+起動時点で0-17へ
+
+0-13 全文精読
+
+として登録。
+
+
+明示固有監査なし。
+
+
+R20-B等で、
+
+0-13の今回使用した
+
+全文精読の
+発火 / necessity / execution / prohibition / stop /
+registration部分
+
+へ
+operation-text auditとして戻る。
+
+
+全文精読中に
+
+R1。
+R3。
+R10。
+R14。
+0-5。
+0-7。
+0-9。
+0-13問い形成。
+0-13問い更新。
+0-13次手選択。
+R15群。
+研究operation。
+その他
+
+を
+実際に新規起動した場合、
+
+「全文精読に含まれるはず」
+として省略せず、
+
+各operationを
+そのstart時点で別途登録。
+
+
+全文精読を行っただけで、
+
+全文に存在しうる全moduleを
+used-operation扱いしない。
+
+
+全文state differencesを
+後続判断で再取得する必要があり、
+
+現在の保存状態では
+必要判別力を失う具体的riskがある場合は
+R17へrouteしうる。
+
+
+ただし全文精読
+=
+R17 automatic start
+ではない。
+
+
+評価が必要なら
+0-12 / E0等の別条件。
+
+
+全文精読
+=
+評価起動
+ではない。
+
+
+6.
+停止条件
+
+通常stop：
+
+選択した対象全文Tを
+
+現在Jに必要な解像度で
+全文範囲として取りこぼさず通過し、
+
+必要な
+
+state transition。
+前後関係。
+meaning-path relation。
+局所→全体の射程差。
+重要差。
+未確定差。
+
+が
+current Jを支える強度で
+識別された時点。
+
+
+stopのために不要：
+
+各文で全質問項目を埋めること。
+
+全文に全moduleを適用すること。
+
+全可能解釈を列挙すること。
+
+全文を永久に全量保存すること。
+
+第二層評価を行うこと。
+
+
+途中で、
+
+全文の必要部分へaccess不能
+→
+0-6。
+
+
+current materialsでは
+whole-target Jを識別不能
+＋
+追加materialなし
+→
+必要射程で未確認 / 保留して停止。
+
+
+依頼変更等により
+whole-scope passageが
+current Jへ実質関与しなくなった
+→
+停止 / 再dispatch。
+
+
+停止しない：
+
+全文精読purposeを起動しているのに、
+
+まだ全文範囲を通過しておらず、
+
+単に
+「重要そうな箇所を見つけた」
+「主題が分かった気がする」
+だけの状態。
+
+
+新しい全文対象。
+依頼変更。
+新資料。
+後続の独立徴候。
+
+によって
+再び必要になれば
+0-14に従い再起動。
+
+
+Reference Gate correspondence check
+
+field 1：
+
+observable runtime stateだけ。
+
+最終全体解釈を前提にしない。
+
+
+field 3：
+
+operation後に初めて得られる
+
+state-transition chain。
+重要箇所。
+local/global relation。
+最終射程。
+
+を含めることは可。
+
+
+field 4：
+
+field 3の結果を前提にせず、
+
+current Jのscope dependency。
+local insufficiency。
+full target availability。
+non-excessiveness。
+
+で必要性を判定。
+
+
+field 6：
+
+0-14 common stopに従う。
+
+
+さらに全文精読固有purposeとして、
+
+whole selected scope passage
+
+を通常完了条件に保持。
+
+
+全項目埋め / 全module起動を
+stop requirementにしていない。
+
+
+Reference Gate：
+
+pass。
+
+
+限定人工fixture
+
+
+RF-FC-P1
+whole-work interpretation
+
+対象：
+
+短編全文利用可能。
+追跡非過剰。
+
+
+依頼：
+
+作品全体で
+主人公の関係状態が
+どう変わるか説明。
+
+
+現在：
+
+冒頭と終盤だけ確認。
+
+
+中盤に
+関係変化の契機がありうるため、
+
+local scopeでは
+whole-transition judgment不成立。
+
+
+判定：
+
+0-13全文精読 fire。
+
+
+entry：
+
+pass。
+
+
+RF-FC-N1
+short + available only
+
+短編全文利用可能。
+
+
+依頼：
+
+第三文の
+「それ」が何を指すか。
+
+
+前後一文で
+指示対象確定。
+
+
+判定：
+
+全文精読 no-fire。
+
+
+short / available alone
+insufficient。
+
+
+pass。
+
+
+RF-FC-N2
+local precision
+
+依頼：
+
+一文の否定scope。
+
+
+全文あり。
+
+
+判断は当該構文だけで成立。
+
+
+判定：
+
+全文精読 no-fire。
+
+
+必要ならR1/local close reading。
+
+
+pass。
+
+
+RF-FC-P2
+local excerpt used for global claim
+
+対象：
+
+短編。
+
+
+現在：
+
+一箇所のモチーフだけから
+
+「作品全体でXは常に救済を意味する」
+
+と判断しようとしている。
+
+
+全文に
+別場面で同モチーフが存在。
+
+
+判定：
+
+whole-work universal claimに
+whole passageが必要。
+
+
+0-13全文精読 fire。
+
+
+pass。
+
+
+RF-FC-P3
+preselected important passages
+
+対象：
+
+短編。
+
+
+読む前に
+題名と終結部だけを
+「重要箇所」と選定。
+
+
+依頼：
+
+作品全体の構造説明。
+
+
+選定根拠は
+whole passage前には不十分。
+
+
+判定：
+
+全文精読 fire。
+
+
+重要性は
+全文通過後に確定してよい。
+
+
+pass。
+
+
+RF-FC-P4
+state-transition chain
+
+文1：
+
+人物Aが帰還可能と信じる。
+
+
+文2：
+
+条件が変化。
+
+
+文3：
+
+別人物の発話で
+帰還条件が再定義。
+
+
+文4：
+
+Aの選択。
+
+
+依頼：
+
+帰還可能性が
+どう変化したか。
+
+
+文4単独では不十分。
+
+
+判定：
+
+全文精読。
+
+
+文を孤立解剖せず
+S1→S2→S3→S4 chain。
+
+
+pass。
+
+
+RF-FC-N3
+long target overreach
+
+対象：
+
+1000頁の長編。
+
+
+依頼：
+
+一箇所の比喩の局所機能。
+
+
+全文一文単位trackingは
+依頼規模に対して過剰。
+
+
+判定：
+
+0-13全文精読 no-fire。
+
+
+必要局所へadaptive resolution。
+
+
+pass。
+
+
+RF-FC-N4
+abstract depth
+
+現在必要判断は
+局所確認で成立。
+
+
+「全文を読めば
+もっと面白いものがあるかも」。
+
+
+判定：
+
+no-fire。
+
+
+pass。
+
+
+RF-FC-B1
+whole-text ≠ all modules
+
+全文精読中、
+
+全50段落を通過。
+
+
+R8徴候はなし。
+R19固定徴候なし。
+0-5具体H2なし。
+
+
+判定：
+
+全文通過しただけで
+
+R8。
+R19。
+0-5。
+
+をused / launched扱いしない。
+
+
+pass。
+
+
+RF-FC-B2
+full reading + local R1
+
+全文精読中、
+
+一文の否定scopeが
+whole judgmentを分ける。
+
+
+R1を実際に起動。
+
+
+判定：
+
+0-13全文精読
+＋
+R1。
+
+
+R1は別start / registration。
+
+
+全文精読へ吸収しない。
+
+
+pass。
+
+
+RF-FC-B3
+full reading + question formation
+
+全文通過中、
+
+具体的局所残差Uが生じ、
+
+問いQを形成する必要が
+current judgmentに関与。
+
+
+判定：
+
+全文精読
+＋
+0-13局所問い形成。
+
+
+全文を読んでいることだけで
+問い形成済みにしない。
+
+
+pass。
+
+
+RF-FC-B4
+full reading + R17 nonautomatic
+
+全文精読完了。
+
+
+current outputでstate chainを使い、
+後続再取得予定なし。
+
+
+判定：
+
+R17 automatic startなし。
+
+
+別case：
+
+後続判断Jが
+過去state chainへ再到達必要
+＋
+現保存では必要差を失うrisk。
+
+
+→
+R17 candidate / startは
+R17自身のboundaryで判断。
+
+
+pass。
+
+
+RF-FC-B5
+registration
+
+全文精読を明示選択。
+
+current outputが
+その実行に依存。
+
+
+判定：
+
+start時点で
+
+0-13 全文精読
+
+を0-17登録。
+
+
+全文読了後に
+事後登録するのはfail。
+
+
+pass。
+
+
+RF-FC-B6
+R20-B
+
+registered full reading。
+
+
+出力前。
+
+
+判定：
+
+0-13今回使用部分へ
+operation-text audit。
+
+
+全文をもう一度
+全文精読し直すことを
+auditの定義にしない。
+
+
+ただし、
+
+「全文読んだ」と
+説明しただけでは
+execution evidenceにならない。
+
+
+0-11維持。
+
+
+pass。
+
+
+RF-FC-B7
+full reading ≠ evaluation
+
+全文精読で
+複雑な多重構造を発見。
+
+
+ユーザーは評価を求めていない。
+
+
+判定：
+
+E0 evaluation non-start。
+
+
+0-12 boundary pass。
+
+
+RF-FC-B8
+access failure
+
+whole-work judgment requires
+全文。
+
+
+途中ページが欠落。
+
+
+判定：
+
+欠落部分を
+読んだことにしない。
+
+
+必要射程で0-6。
+
+
+全文完走済み
+としない。
+
+
+pass。
+
+
+RF-FC-B9
+early interesting passage
+
+全文精読を起動。
+
+
+30%地点で
+非常に重要そうな箇所発見。
+
+
+まだ70%未通過。
+
+
+判定：
+
+その発見だけで
+全文精読stopしない。
+
+
+whole-passage purposeを継続。
+
+
+pass。
+
+
+RF-FC-B10
+all-field checklist negative
+
+各文について、
+
+いつ。
+誰。
+どこ。
+受けた状態。
+成立。
+変化。
+未確定。
+
+を
+機械的に全欄埋め。
+
+
+本文上不要な問いも生成。
+
+
+判定：
+
+protocol違反。
+
+
+必要項目だけを見る。
+
+
+entryは
+fixed sentence checklistを要求しない。
+
+
+pass。
+
+
+boundary / structural result
+
+今回fixtureでは、
+
+whole-scope necessity。
+
+short/available negative。
+
+local scope sufficiency。
+
+overlong target negative。
+
+state-transition chain。
+
+preselection boundary。
+
+all-module nonidentity。
+
+R1 co-occurrence。
+
+question formation co-occurrence。
+
+R17 nonautomatic。
+
+0-17 registration。
+
+R20-B audit。
+
+0-11 execution evidence。
+
+0-12 evaluation nonautomatic。
+
+0-6 access failure。
+
+whole-passage stop。
+
+all-field checklist prohibition。
+
+を
+
+一つの現6欄entryで保持可能。
+
+
+別row必須反例：
+
+今回なし。
+
+
+重要：
+
+この結果は
+
+0-13全文精読
+=
+すべてのclose reading operation
+
+という意味ではない。
+
+
+局所精読 / R1等は別owner。
+
+
+また、
+
+全文精読entryのfield 3へ
+state-transition readingの
+全手順を複製しない。
+
+
+Trigger Indexは
+入口 / identity / necessity / route / stopを保持し、
+
+固有実行手順は
+v8.3.18本文へ戻る。
+
+
+natural evidence
+
+今回のProject開発監査は
+
+0-13全文精読の
+natural target executionではない。
+
+
+v8.3.18本文を
+全文一文単位で対象として読了したわけでもない。
+
+
+人工fixtureによるrepair。
+
+
+したがって：
+
+natural Project execution：
+unconfirmed。
+
+natural literary target：
+unconfirmed。
+
+formal natural 0-17 full-reading chain：
+unconfirmed。
+
+
+Coverage update
+
+0-13 全文精読：
+
+Coverage target identification：
+positive維持。
+
+
+dedicated full 6欄entry：
+
+negative
+→
+entry v0.1。
+
+
+entry existence：
+
+limited artificial positive。
+
+
+tested-path Coverage adequacy：
+
+limited artificial positive。
+
+
+Coverage gap：
+
+positive
+→
+tested-path repair limited closure。
+
+
+natural execution：
+
+unconfirmed。
+
+
+natural target：
+
+unconfirmed。
+
+
+protocol-wide Coverage adequacy：
+
+unconfirmed。
+
+
+0-13現在
+
+generic necessity：
+common rule / standalone targetなし。
+
+
+全文精読：
+entry v0.1。
+limited artificial adequacy positive。
+
+
+局所問い形成：
+dedicated full 6欄entry absent。
+Coverage gap positive。
+
+
+問い更新：
+entry v0.2。
+limited artificial adequacy positive。
+
+
+次手選択：
+entry v0.1。
+limited artificial adequacy positive。
+existing natural Project support positive。
+
+
+残る0-13 dedicated-entry gap：
+
+局所問い形成のみ。
+
+
+ただし、
+
+「残り一つだから自動repair」
+
+とはしない。
+
+
+次ユーザー「継続」時に、
+
+current workが
+0-13 reconciliation closureを要求するなら、
+
+0-13次手選択は
+candidate一つしかないため
+selection operation自体はno-fire。
+
+
+局所問い形成repairのnecessityを
+そのsubstantive operation側で判断し、
+
+必要なら直接repairへ進む。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+whole/local列なし。
+
+reading-mode列なし。
+
+sentence-state列なし。
+
+state-transition列なし。
+
+module-count列なし。
+
+importance列なし。
+
+completion-percentage列なし。
+
+automatic R17なし。
+
+automatic all-module launchなし。
+
+automatic evaluationなし。
+
+全文精読heading one-row一般則なし。
+
+0-13 heading one-row化なし。
+
+局所精読吸収なし。
+
+Coverage Map正式Schema化なし。
+
+Coverage completeness正式段階化なし。
+
+全モジュール横展開なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_59：
+
+0-13次手選択 entry v0.1。
+
+残る0-13 dedicated-entry gap：
+
+全文精読。
+局所問い形成。
+
+次「継続」で
+必要なら0-13次手選択restart。
+
+
+→ 0-13次手選択restart：
+
+二gap比較前に登録。
+
+
+→ 比較：
+
+全文精読は、
+
+whole/local scope。
+state-transition chain。
+preselection。
+all-module nonidentity。
+registration。
+
+を同時に圧力試験可能。
+
+
+局所問い形成は、
+
+主にlocal unresolved / question identity / R15-C boundary。
+
+
+→ 採用：
+
+次repair =
+0-13全文精読。
+
+
+→ 次手選択operation-text audit：
+
+pass。
+
+
+→ evidence：
+
+既natural next-step supportのreplication。
+
+新独立natural evidenceへ非加算。
+
+
+→ substantive repair start：
+
+0-13全文精読。
+
+
+→ Reference Gate：
+
+0-13全文精読。
+0-14。
+0-17。
+
+boundaryとして
+0-11 / R20-B / R20-C /
+0-3 / R1 / R17 / 0-12。
+
+条文を作業チャットへ明示。
+
+
+→ central necessity：
+
+short / available
+≠
+fire。
+
+
+whole-target J
+＋
+local insufficiency
+＋
+full target available
+＋
+full passage non-excessive
+
+→
+0-13全文精読 direct。
+
+
+→ central stop：
+
+selected whole scopeを
+必要解像度で通過し、
+
+Jに必要なstate-transition discriminationが
+成立した時点。
+
+
+全欄埋め。
+全module起動。
+全解釈列挙。
+永久全量保存。
+
+は不要。
+
+
+→ entry：
+
+0-13全文精読 entry v0.1。
+
+
+→ artificial fixtures：
+
+P1 whole-work interpretation。
+N1 short+available only。
+N2 local precision。
+P2 local excerpt/global claim。
+P3 preselected important passages。
+P4 state-transition chain。
+N3 long target overreach。
+N4 abstract depth。
+
+B1 whole text ≠ all modules。
+B2 full reading + R1。
+B3 full reading + question formation。
+B4 R17 nonautomatic。
+B5 registration。
+B6 R20-B。
+B7 evaluation nonautomatic。
+B8 access failure。
+B9 early interesting passage。
+B10 all-field checklist negative。
+
+
+→ result：
+
+all pass。
+
+
+別row必須反例なし。
+
+
+→ 採用：
+
+0-13全文精読 entry v0.1。
+
+entry existence limited artificial positive。
+
+tested-path Coverage adequacy limited artificial positive。
+
+Coverage gap tested-path limited closure。
+
+
+→ 棄却：
+
+short
+=
+automatic full reading。
+
+full text available
+=
+automatic full reading。
+
+full reading
+=
+all module launch。
+
+full reading
+=
+all sentence fields filled。
+
+full reading
+=
+R17 automatic。
+
+full reading
+=
+evaluation automatic。
+
+interesting passage found
+=
+whole-passage complete。
+
+local precision
+=
+full reading。
+
+long targetへ短編full trackingを無条件適用。
+
+repair作業自体
+=
+natural full-reading execution。
+
+
+→ 維持：
+
+現6欄Schema。
+
+generic necessity non-standalone。
+
+0-13 heading non-one-row。
+
+局所問い形成gap positive。
+
+問い更新 v0.2。
+
+次手選択 v0.1。
+
+Trigger Index / Coverage Map分離。
+
+target / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+row-unit working principle。
+
+one operation = one row未採用。
+
+0-11 explanation ≠ execution。
+
+0-17 / R20-B routing。
+
+全モジュール横展開なし。
+
+
+→ 保留：
+
+0-13全文精読 natural Project execution。
+
+natural literary target。
+
+protocol-wide adequacy。
+
+candidate-inspection type全文精読necessity。
+
+局所問い形成 repair。
+
+Coverage Map正式Schema。
+
+
+次工程
+
+0-13で残るdedicated-entry gap：
+
+局所問い形成のみ。
+
+
+次work unit：
+
+0-13 局所問い形成 Coverage gap repair
+のnecessityを
+current reconciliation closure上で判断。
+
+
+candidate next stepが一つしかないため、
+
+「二候補から選ぶ」
+0-13次手選択は
+次回原則no-fire。
+
+
+repairする場合：
+
+Reference Gate。
+
+0-13局所問い形成 full 6欄entry。
+
+問い更新 / R15-C / 0-7 / 0-11 / 0-17 / R20-B boundary。
+
+人工fixture。
+
+
+STATUS: CHECKPOINT_READY

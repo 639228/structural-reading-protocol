@@ -1,0 +1,824 @@
+{
+  "parents": {
+    "Materialization": {
+      "name": "Materialization_Source_Manifest_v0.9.txt",
+      "size": 50940,
+      "sha256": "8139b28e1392903a4f4c84be15d8380863be7d480b3000e6e8d29a17ec32de37"
+    },
+    "archive": {
+      "name": "checkpoint_archive_ultravolume_001_362.txt",
+      "size": 9379781,
+      "sha256": "3cb5cea6bbbc845565abb95be917abb8eb5e15854b45cd3561ac439ba93ad1ec"
+    },
+    "Coverage": {
+      "name": "Coverage_Map_candidate_v0.9.txt",
+      "size": 39848,
+      "sha256": "bd35974a35735b2f2fbc1b6e07235d0670f3595b092356b90dca22938d982d86"
+    },
+    "Artifact": {
+      "name": "Artifact_Retrieval_Index_candidate_v1.10.txt",
+      "size": 267167,
+      "sha256": "761bba15ebdc787c4bb12640ce56b5f164338e3c43bc03ffa783d1f688528f80"
+    },
+    "v22": {
+      "name": "構造的読解プロトコル v8.3.22.txt",
+      "sha256": "39e64fd30cd73b71af8a6f2bb203ffcc602377e6ded634b28959e1f281e35444",
+      "size": 236679
+    },
+    "trigger_v04": {
+      "name": "Trigger_Index_candidate_v0.4.txt",
+      "sha256": "4f460fb4a58614c1c6eb45627250efadad10abce0328ee4c2891a2a533ef3d63",
+      "size": 804230
+    }
+  },
+  "parts": {
+    "row38": {
+      "asset": "trigger_v04",
+      "lines_1based_halfopen": [
+        24478,
+        24756
+      ],
+      "bytes_0based_halfopen": [
+        473947,
+        483085
+      ],
+      "size": 9138,
+      "sha256": "d79c9d355db8349f3b3f89d6a29f5963fee8ae02d33662d0a8515ae46e0e8b53"
+    },
+    "payload38": {
+      "asset": "trigger_v04",
+      "lines_1based_halfopen": [
+        24481,
+        24754
+      ],
+      "bytes_0based_halfopen": [
+        474122,
+        483063
+      ],
+      "size": 8941,
+      "sha256": "0dd252617b0a72a471bcc6f6c9d3a4a9a50ec21c568ce8ddfc8637ac29002ff3"
+    },
+    "retrieval38": {
+      "asset": "Artifact",
+      "lines_1based_halfopen": [
+        451,
+        461
+      ],
+      "bytes_0based_halfopen": [
+        41922,
+        43020
+      ],
+      "size": 1098,
+      "sha256": "9ea6c49c31dca474d5ef5234770be94d059a86c3fe62b5fcabff786d68f56083"
+    },
+    "coverage_locator": {
+      "asset": "Artifact",
+      "lines_1based_halfopen": [
+        753,
+        754
+      ],
+      "bytes_0based_halfopen": [
+        68839,
+        68893
+      ],
+      "size": 54,
+      "sha256": "d150d551f8bf81d09ba6394fd44b24557b5cf27a456ff696c69e23c583102ae0"
+    },
+    "manifest38": {
+      "asset": "Materialization",
+      "lines_1based_halfopen": [
+        453,
+        464
+      ],
+      "bytes_0based_halfopen": [
+        26333,
+        27243
+      ],
+      "size": 910,
+      "sha256": "78e873d3e854ae88ccf4566d9452f6f62f5702323c41f65eab59bc1a115ab0b5"
+    },
+    "coverage38": {
+      "asset": "Coverage",
+      "lines_1based_halfopen": [
+        381,
+        391
+      ],
+      "bytes_0based_halfopen": [
+        19743,
+        20411
+      ],
+      "size": 668,
+      "sha256": "5ba1c349bee9cbce0b032cc326617e8fc67677213166e78056556399b9667c1e"
+    },
+    "cp20_f3": {
+      "asset": "archive",
+      "lines_1based_halfopen": [
+        12345,
+        12365
+      ],
+      "bytes_0based_halfopen": [
+        557660,
+        558494
+      ],
+      "size": 834,
+      "sha256": "a72ba3039f61173ff81b644b24927acd8602147bb5ba86868dbc3c814b2d89a1"
+    },
+    "cp21_application": {
+      "asset": "archive",
+      "lines_1based_halfopen": [
+        13222,
+        13254
+      ],
+      "bytes_0based_halfopen": [
+        582956,
+        583890
+      ],
+      "size": 934,
+      "sha256": "db042425549b7c1f1b6a7992bd7453a05671083986c1f82c8d6e9c0676f7aa22"
+    },
+    "cp110_confirm": {
+      "asset": "archive",
+      "lines_1based_halfopen": [
+        199029,
+        199055
+      ],
+      "bytes_0based_halfopen": [
+        3846169,
+        3846827
+      ],
+      "size": 658,
+      "sha256": "beddf1a01d72512cd56131ce6bc526f96e9aaeed3db0f478553862cf9af641f2"
+    },
+    "routing": {
+      "asset": "v22",
+      "lines_1based_halfopen": [
+        5794,
+        5831
+      ],
+      "bytes_0based_halfopen": [
+        163486,
+        165220
+      ],
+      "size": 1734,
+      "sha256": "6924adcf851c26aec47ff39e078e4e75e34e6d0f205e96d40021542d813c4805"
+    },
+    "missed": {
+      "asset": "v22",
+      "lines_1based_halfopen": [
+        5832,
+        5921
+      ],
+      "bytes_0based_halfopen": [
+        165221,
+        168358
+      ],
+      "size": 3137,
+      "sha256": "f92831235ec93c5587bd324df6a319b3ab836113c98ebcfe3e8576ddba783c71"
+    },
+    "field1": {
+      "asset": "trigger_v04",
+      "lines_1based_halfopen": [
+        24481,
+        24556
+      ],
+      "bytes_0based_halfopen": [
+        474122,
+        476386
+      ],
+      "size": 2264,
+      "sha256": "5e69afad41e7ef0b31e3103da56e728d37fe453ecf968b1d76baf027e170842b",
+      "origin": {
+        "asset": "archive",
+        "lines_1based_halfopen": [
+          13111,
+          13186
+        ],
+        "bytes_0based_halfopen": [
+          579586,
+          581850
+        ],
+        "size": 2264,
+        "sha256": "5e69afad41e7ef0b31e3103da56e728d37fe453ecf968b1d76baf027e170842b"
+      },
+      "checkpoint": 21
+    },
+    "field2": {
+      "asset": "trigger_v04",
+      "lines_1based_halfopen": [
+        24556,
+        24560
+      ],
+      "bytes_0based_halfopen": [
+        476386,
+        476418
+      ],
+      "size": 32,
+      "sha256": "e4b54ae520e90b527337793e2080564a4b81a3aae80c6213944587513a717dfd",
+      "origin": {
+        "asset": "archive",
+        "lines_1based_halfopen": [
+          12341,
+          12345
+        ],
+        "bytes_0based_halfopen": [
+          557628,
+          557660
+        ],
+        "size": 32,
+        "sha256": "e4b54ae520e90b527337793e2080564a4b81a3aae80c6213944587513a717dfd"
+      },
+      "checkpoint": 20
+    },
+    "field3": {
+      "asset": "trigger_v04",
+      "lines_1based_halfopen": [
+        24560,
+        24592
+      ],
+      "bytes_0based_halfopen": [
+        476418,
+        477477
+      ],
+      "size": 1059,
+      "sha256": "1a2b178960f56666fde5f3549b390d2fd7d174edf16d11aea57ce4f9765dc588",
+      "origin": {
+        "asset": "archive",
+        "lines_1based_halfopen": [
+          13190,
+          13222
+        ],
+        "bytes_0based_halfopen": [
+          581897,
+          582956
+        ],
+        "size": 1059,
+        "sha256": "1a2b178960f56666fde5f3549b390d2fd7d174edf16d11aea57ce4f9765dc588"
+      },
+      "checkpoint": 21
+    },
+    "field4": {
+      "asset": "trigger_v04",
+      "lines_1based_halfopen": [
+        24592,
+        24650
+      ],
+      "bytes_0based_halfopen": [
+        477477,
+        479488
+      ],
+      "size": 2011,
+      "sha256": "310bfa708ed6121bb16812ff1053e5c50a46f2729eab15ce59b68bb33e13b617",
+      "origin": {
+        "asset": "archive",
+        "lines_1based_halfopen": [
+          12365,
+          12423
+        ],
+        "bytes_0based_halfopen": [
+          558494,
+          560505
+        ],
+        "size": 2011,
+        "sha256": "310bfa708ed6121bb16812ff1053e5c50a46f2729eab15ce59b68bb33e13b617"
+      },
+      "checkpoint": 20
+    },
+    "field5": {
+      "asset": "trigger_v04",
+      "lines_1based_halfopen": [
+        24650,
+        24681
+      ],
+      "bytes_0based_halfopen": [
+        479488,
+        480629
+      ],
+      "size": 1141,
+      "sha256": "a90ee6a93b72f7fd4d4a397cc40417ce3282a3cf7316585d22b6639b77353152",
+      "origin": {
+        "asset": "archive",
+        "lines_1based_halfopen": [
+          12423,
+          12454
+        ],
+        "bytes_0based_halfopen": [
+          560505,
+          561646
+        ],
+        "size": 1141,
+        "sha256": "a90ee6a93b72f7fd4d4a397cc40417ce3282a3cf7316585d22b6639b77353152"
+      },
+      "checkpoint": 20
+    },
+    "field6": {
+      "asset": "trigger_v04",
+      "lines_1based_halfopen": [
+        24681,
+        24726
+      ],
+      "bytes_0based_halfopen": [
+        480629,
+        482301
+      ],
+      "size": 1672,
+      "sha256": "5db185929c106d6af6fdc7d238bc2994f6d6c4ad7d433bbb61da0c2d45754212",
+      "origin": {
+        "asset": "archive",
+        "lines_1based_halfopen": [
+          12454,
+          12499
+        ],
+        "bytes_0based_halfopen": [
+          561646,
+          563318
+        ],
+        "size": 1672,
+        "sha256": "5db185929c106d6af6fdc7d238bc2994f6d6c4ad7d433bbb61da0c2d45754212"
+      },
+      "checkpoint": 20
+    },
+    "reference_gate_note": {
+      "asset": "trigger_v04",
+      "lines_1based_halfopen": [
+        24726,
+        24754
+      ],
+      "bytes_0based_halfopen": [
+        482301,
+        483064
+      ],
+      "size": 763,
+      "sha256": "8138cf1e412310e477eb3df5bb4f87e7eb2662bdba20ede843d6f9a6cc3be597",
+      "origin": {
+        "asset": "archive",
+        "lines_1based_halfopen": [
+          12499,
+          12527
+        ],
+        "bytes_0based_halfopen": [
+          563318,
+          564081
+        ],
+        "size": 763,
+        "sha256": "8138cf1e412310e477eb3df5bb4f87e7eb2662bdba20ede843d6f9a6cc3be597"
+      },
+      "checkpoint": 20
+    },
+    "0-6": {
+      "asset": "v22",
+      "lines_1based_halfopen": [
+        1326,
+        1362
+      ],
+      "bytes_0based_halfopen": [
+        42235,
+        42979
+      ],
+      "size": 744,
+      "sha256": "88c7e77eaad49a7d00f3654eb20c2d438e212b9f9eaa0c3906fe00d66d598a4d",
+      "constraint": "必要な原資料・過去記録に手が届かないとき、当該出所を要する命題だけを限定する。未観測・不存在・破壊確認を分ける。",
+      "quotes": [
+        {
+          "line": 1328,
+          "text": "必要な検索、原典、過去本文、引用元、外部資料その他へアクセスできない場合、確認したことにしてはならない。"
+        },
+        {
+          "line": 1340,
+          "text": "同時に、現在利用できる資料だけで成立する独立した読解・推定・確定・探究・評価まで一緒に弱めてはならない。"
+        },
+        {
+          "line": 1358,
+          "text": "確認不能と不存在を混同しない。"
+        }
+      ]
+    },
+    "0-8": {
+      "asset": "v22",
+      "lines_1based_halfopen": [
+        1424,
+        1454
+      ],
+      "bytes_0based_halfopen": [
+        44510,
+        45377
+      ],
+      "size": 867,
+      "sha256": "5484dd65ee605545d39d1ba237157138ec0fda6f7b361b339042001a2ed12bc0",
+      "constraint": "現在の本文主張には本文を開く。記録自身が一次資料となるのは、その時点の認識を記録したという命題についてである。",
+      "quotes": [
+        {
+          "line": 1426,
+          "text": "要約を本文の代わりにしない。"
+        },
+        {
+          "line": 1428,
+          "text": "台帳を本文の代わりにしない。"
+        },
+        {
+          "line": 1442,
+          "text": "ただし、補助物の姿で現れたものが、その情報について実際の一次資料である場合がある。"
+        }
+      ]
+    },
+    "0-9": {
+      "asset": "v22",
+      "lines_1based_halfopen": [
+        1454,
+        1568
+      ],
+      "bytes_0based_halfopen": [
+        45377,
+        48151
+      ],
+      "size": 2774,
+      "sha256": "c60947534c027948c4716895f2401dcc91b457beb9081922e3f506ccab707dc7",
+      "constraint": "後発資料で T1 の問い・予測・確度を置換しない。取得時点、成立時点、今行った再構成を区別する。",
+      "quotes": [
+        {
+          "line": 1456,
+          "text": "後から得た状態S2によって、以前の状態S1を「最初からS2だった」ことにしてはならない。"
+        },
+        {
+          "line": 1460,
+          "text": "S1 → S2"
+        }
+      ]
+    },
+    "0-10": {
+      "asset": "v22",
+      "lines_1based_halfopen": [
+        1568,
+        1648
+      ],
+      "bytes_0based_halfopen": [
+        48151,
+        49570
+      ],
+      "size": 1419,
+      "sha256": "a3275dab8cdd018e1e3bde15df4e68b506386efcdfe858828f03ff949432e102",
+      "constraint": "保存圧縮は原資料・旧状態へ戻せることが条件。検査圧縮は削除・置換で失う作用を調べる別目的。保留・競合・多重・矛盾を独立に検査する。",
+      "quotes": [
+        {
+          "line": 1570,
+          "text": "保存のための圧縮と、検査のための圧縮を混同しない。"
+        },
+        {
+          "line": 1572,
+          "text": "保存のための圧縮は、本文・履歴へ戻る経路を保持するために行う。"
+        },
+        {
+          "line": 1574,
+          "text": "圧縮したものから必要な原資料・旧状態へ戻れないなら、索引として失敗している。"
+        },
+        {
+          "line": 1600,
+          "text": "保留・競合・多重・矛盾の複数軸が併存していた場合、それらを一つの総合ラベルへ圧縮して状態差を失ってはならない。"
+        },
+        {
+          "line": 1602,
+          "text": "検査のための圧縮は、"
+        }
+      ]
+    },
+    "0-13": {
+      "asset": "v22",
+      "lines_1based_halfopen": [
+        1824,
+        2270
+      ],
+      "bytes_0based_halfopen": [
+        57698,
+        70482
+      ],
+      "size": 12784,
+      "sha256": "d7077d83662f18ba353f827491b7ba0d78463d4a74eeeba21e7fcfc55569bc6f",
+      "constraint": "気づきには固有債務が生じない。実際の候補検査から登録し、その時点の判別力に見合う最小解像度で扱う。局所的な問い更新は別操作。",
+      "quotes": [
+        {
+          "line": 1826,
+          "text": "あるモジュールを本格起動する条件がまだ成立していなくても、初読で局所的特徴が注意を引いた場合、それを起動候補として保持してよい。"
+        },
+        {
+          "line": 1852,
+          "text": "候補検知だけを行い、まだ固有操作を実行していない場合、それだけを本格起動として監査ルートへ登録しない。"
+        },
+        {
+          "line": 1854,
+          "text": "候補について限定的検査を実際に開始した時点で、0-17に従い候補検査として監査ルートへ登録する。"
+        }
+      ]
+    },
+    "0-14": {
+      "asset": "v22",
+      "lines_1based_halfopen": [
+        2270,
+        2310
+      ],
+      "bytes_0based_halfopen": [
+        70482,
+        72280
+      ],
+      "size": 1798,
+      "sha256": "c96856743d1acb777314138bf0903295527bd163328a124b8ef92962a508cca6",
+      "constraint": "十分・不要・追加材料なし・参照不能で停止する。停止した登録済み操作の配送義務は閉包まで残る。",
+      "quotes": [
+        {
+          "line": 2272,
+          "text": "モジュールは、起動目的に必要な識別が得られた時点で停止する。"
+        },
+        {
+          "line": 2290,
+          "text": "現有資料では識別不能であり、現在以上の検査材料もない場合、未確認または未処理として停止する。"
+        },
+        {
+          "line": 2292,
+          "text": "必要な参照対象へアクセスできない場合、0-6に従って停止する。"
+        },
+        {
+          "line": 2294,
+          "text": "一度停止したモジュールも、後続本文、新資料、新しい独立した徴候、依頼変更その他によって再び必要になれば再起動してよい。"
+        },
+        {
+          "line": 2306,
+          "text": "停止した登録済み操作を、現在の監査単位の出力前監査が完了する前に監査ルートから消去してはならない。"
+        }
+      ]
+    },
+    "0-15": {
+      "asset": "v22",
+      "lines_1based_halfopen": [
+        2310,
+        2350
+      ],
+      "bytes_0based_halfopen": [
+        72280,
+        74227
+      ],
+      "size": 1947,
+      "sha256": "b77cf01e672525d9e80b1243f0ea3eeed54d7a6dc3396da0e652dbba0ab0c238",
+      "constraint": "対象・認識、実行、仕様の保持主体を分ける。規則の再参照と実際の受領を確認し、台帳に運搬義務を加えない。",
+      "quotes": [
+        {
+          "line": 2322,
+          "text": "これらを混同しない。"
+        },
+        {
+          "line": 2324,
+          "text": "R17の読解台帳は主として対象状態・認識状態を運搬する。"
+        },
+        {
+          "line": 2326,
+          "text": "0-17の監査ルートは現在の監査単位における実行状態から監査先を識別する。"
+        },
+        {
+          "line": 2346,
+          "text": "読解台帳、監査ルート、プロトコル運搬ブロックを一つに潰してはならない。"
+        }
+      ]
+    },
+    "0-17": {
+      "asset": "v22",
+      "lines_1based_halfopen": [
+        2452,
+        3030
+      ],
+      "bytes_0based_halfopen": [
+        76843,
+        94908
+      ],
+      "size": 18065,
+      "sha256": "17650e79574daa6180ad553e988ead3dafc6dc496c139b484cb75d29e1ac7b9c",
+      "constraint": "起動・登録を一体に扱い、出力前にR17固有監査へ配送する。候補の保持、実開始、登録、停止、受領、閉包の各実績を照合する。",
+      "quotes": [
+        {
+          "line": 2456,
+          "text": "今回実際に起動した監査対象操作について、出力前にどの監査先へ戻る必要があるかを識別するための一時的な実行記録"
+        },
+        {
+          "line": 2466,
+          "text": "監査先"
+        },
+        {
+          "line": 2470,
+          "text": "監査先には二種類ある。"
+        },
+        {
+          "line": 2472,
+          "text": "1　明示固有監査"
+        }
+      ]
+    },
+    "0-19": {
+      "asset": "v22",
+      "lines_1based_halfopen": [
+        3306,
+        3327
+      ],
+      "bytes_0based_halfopen": [
+        101002,
+        102310
+      ],
+      "size": 1308,
+      "sha256": "c33da28539b5b196232c16221a9ebea652c47b80e305cfbe3c68af7fd4da69a9",
+      "constraint": "保存必要性・有効性を J、時点、必要差、利用可能な経路の関係として決める。独立の監査ルートを増設しない。",
+      "quotes": [
+        {
+          "line": 3310,
+          "text": "ある意味・状態・判断・操作の必要性・有効性・識別力その他が関係によって成立している場合、その成立条件となる関係を失ってはならない。"
+        },
+        {
+          "line": 3318,
+          "text": "検査の射程は、現在必要な判断に実質的に関与する関係によって決定する。"
+        },
+        {
+          "line": 3320,
+          "text": "ただし、根拠のない関係を捏造してはならない。抽象的な関係可能性だけを理由に検査を起動し、または検査射程を拡張してはならない。"
+        },
+        {
+          "line": 3326,
+          "text": "本節は共通原則であり、新しい固定チェックリストまたは独立した監査ルート登録義務を設けるものではない。"
+        }
+      ]
+    },
+    "R4": {
+      "asset": "v22",
+      "lines_1based_halfopen": [
+        3643,
+        3667
+      ],
+      "bytes_0based_halfopen": [
+        109671,
+        110366
+      ],
+      "size": 695,
+      "sha256": "708f77d4fb81d553cf71bb5131420c53cf1903c5dd6ca542719a9c387b068ade",
+      "constraint": "重要な過去本文照合は版と窓を固定し本文へ戻る。単なる索引の解決やread呼出しから独立R4実行を推定しない。",
+      "quotes": [
+        {
+          "line": 3645,
+          "text": "新しい回が来た時、過去を記憶だけで扱わない。"
+        },
+        {
+          "line": 3647,
+          "text": "必要な箇所へ実際に戻る。"
+        },
+        {
+          "line": 3655,
+          "text": "固有監査"
+        },
+        {
+          "line": 3663,
+          "text": "更新対象と無関係な過去本文まで義務的に再読していないか。"
+        }
+      ]
+    },
+    "R15-C": {
+      "asset": "v22",
+      "lines_1based_halfopen": [
+        4796,
+        4998
+      ],
+      "bytes_0based_halfopen": [
+        136983,
+        142502
+      ],
+      "size": 5519,
+      "sha256": "151d6e528eb9aa9dafb9a58ca30cda3eaaf0f1c9147cd9f8e1639c51a3ad1b06",
+      "constraint": "問いの履歴管理・統合・研究命題化には別の必要性がある。既存の問いの根拠を参照可能にするだけで起動しない。",
+      "quotes": [
+        {
+          "line": 4800,
+          "text": "本操作は、単に局所的な問いが生じたという理由だけでは起動しない。"
+        },
+        {
+          "line": 4802,
+          "text": "0-13による局所的問い形成・問い更新・次手選択だけで処理できる場合、その場で完了してよい。"
+        },
+        {
+          "line": 4806,
+          "text": "問い自体を後続へ履歴として管理する必要がある。"
+        }
+      ]
+    },
+    "R17": {
+      "asset": "v22",
+      "lines_1based_halfopen": [
+        5020,
+        5342
+      ],
+      "bytes_0based_halfopen": [
+        143403,
+        150920
+      ],
+      "size": 7517,
+      "sha256": "447b034d8f092c6cbcb058230b40701d534ae453384a45e3975c39152f7adc88",
+      "constraint": "索引の目的、必要時限定、対象・認識・実行・仕様の分離、圧縮と容量限界、固有監査の根拠。",
+      "quotes": [
+        {
+          "line": 5022,
+          "text": "台帳は本文ではない。"
+        },
+        {
+          "line": 5024,
+          "text": "本文へ戻るための索引である。"
+        },
+        {
+          "line": 5026,
+          "text": "必要な場合だけ使う。"
+        },
+        {
+          "line": 5122,
+          "text": "対象状態・認識状態・実行状態・仕様状態を一つの台帳へ無差別に混ぜない。"
+        },
+        {
+          "line": 5124,
+          "text": "全文精読を行った場合でも、全文の逐文分析結果を無期限に全量保存することを義務化しない。"
+        },
+        {
+          "line": 5126,
+          "text": "後続判断に必要な状態差・参照位置・意味経路・更新契機へ戻れるように保存する。"
+        },
+        {
+          "line": 5190,
+          "text": "同一状態が継続しているだけなら、すべてを逐次列挙する必要はない。"
+        },
+        {
+          "line": 5308,
+          "text": "保持不能になった情報に依存する命題を、履歴が完全に残っている場合と同じ強さで維持してはならない。"
+        },
+        {
+          "line": 5310,
+          "text": "同時に、現在確認可能な資料だけで独立に成立する判断まで一緒に弱めてはならない。"
+        }
+      ]
+    },
+    "R18": {
+      "asset": "v22",
+      "lines_1based_halfopen": [
+        5342,
+        5422
+      ],
+      "bytes_0based_halfopen": [
+        150920,
+        153103
+      ],
+      "size": 2183,
+      "sha256": "89960f2186d13a4afce4f301c77555487834bc7b277a1ae4ff5f9542eb220efb",
+      "constraint": "更新は S1→E→S2 の所有者が行う。保存側は旧認識・新経路・成立時点・射程の差を保ち、保証喪失を更新の確度低下に写さない。",
+      "quotes": [
+        {
+          "line": 5344,
+          "text": "新しい本文によって過去の読みが変わった場合、0-9に従って履歴を保存する。"
+        },
+        {
+          "line": 5346,
+          "text": "重要な更新では更新対象の過去本文を実際に読み直す。"
+        },
+        {
+          "line": 5358,
+          "text": "を必要に応じて区別する。"
+        },
+        {
+          "line": 5360,
+          "text": "保留・競合・多重・矛盾を排他的な状態遷移先として扱わない。"
+        }
+      ]
+    }
+  },
+  "live": [
+    "row38",
+    "payload38",
+    "field1",
+    "field2",
+    "field3",
+    "field4",
+    "field5",
+    "field6",
+    "R17",
+    "0-19",
+    "0-14",
+    "0-17",
+    "routing",
+    "0-6",
+    "0-9",
+    "0-10",
+    "0-15"
+  ],
+  "provenance": [
+    "cp20_f3",
+    "cp21_application",
+    "cp110_confirm"
+  ],
+  "edition_chain": {
+    "Artifact_Retrieval_Index_candidate_v1.12.json": "533230ee2a10316cb2de791ea185daeb01b6a1a8cc4b4e4ca38536f0cfce39de",
+    "Coverage_Map_candidate_v0.11.json": "23adba2be813ebc650126377c006189deae9d0acb92d4d2682174d99c3d74ad7",
+    "Materialization_Source_Manifest_v0.11.json": "272eb91b4fd6784ffe508e61c116967d1d0283e0ebc3a2b0fe8fc9db0d4b2696",
+    "Trigger_Index_candidate_v0.4.txt": "4f460fb4a58614c1c6eb45627250efadad10abce0328ee4c2891a2a533ef3d63"
+  },
+  "historical_provenance_only": [
+    "Materialization",
+    "Coverage",
+    "Artifact",
+    "archive"
+  ]
+}

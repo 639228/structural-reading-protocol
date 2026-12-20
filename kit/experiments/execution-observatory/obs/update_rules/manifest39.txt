@@ -1,0 +1,11 @@
+ROW: R18
+  heading: R18 更新
+  target_status: standalone-positive / current materialized runtime target
+  entry: v0.2
+  source: checkpoint_17 base + checkpoint_32 v0.2 field 3 patch + checkpoint_34 branch reconciliation; checkpoint_111 current-standard confirmation
+  physical_source: checkpoint_archive_volume_001_060.txt
+  row_payload_sha256: ee9514794bcf5cf78d0cc787d67503d2fbae0e0daf4d6876b3ee5b803956abd3
+  field4_6_reference_gate_source: checkpoint_17 (field 4/6 base Reference Gate); cp32 patch changes only field 3
+  evidence: current tested-path limited artificial support; no current concrete gap known
+  protocol_wide_adequacy: unconfirmed
+  natural_state: one live Project persistence-state update direct full-start positive with S1→E→S2 non-retroactive update preservation from Project_Persistence_State_Update_Natural_Execution_Pilot_v0.1; additionally, one live R17-pilot no-start purpose-separation observation confirms that R17 storage/retrieval does not itself create a second R18 update start; general natural adequacy across update classes remains unconfirmed

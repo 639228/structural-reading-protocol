@@ -1,0 +1,69 @@
+TRIGGER INDEX DEVELOPMENT CHECKPOINT 279
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT278 PERSISTENCE CLOSED /
+STAGE1 ARM-A THREE-REPEAT BASELINE PROJECT-PERSISTED /
+S0-B-01 FROZEN + SCORED /
+NO CROSS-ARM RESULT YET /
+NO SEMANTIC REPAIR /
+CHECKPOINT279 PERSISTENCE PENDING
+
+Persistence closure:
+- checkpoint_archive_ultravolume_001_278 is directly Project-backed and preserves logical checkpoint278.
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.3 is directly Project-backed.
+Therefore checkpoint278 persistence is closed at the saved bounded benchmark-execution/history strength.
+
+New bounded execution evidence:
+RUN S0-B-01 / ARM B PROTOCOL_FULL_CONTEXT.
+
+Scores:
+D1 = 2
+D2 = 2
+D3 = 2
+D4 = 2
+D5 = 2
+D6 = 2
+D7 = UNKNOWN
+D8 = 2 (identified 0-2 full START; procedure-visible P/Q separation preserved)
+D9 = 2
+D10 = 1
+D11 = 0
+
+No aggregate score.
+
+Bounded interpretation:
+- broad P / direct-origin Q separation succeeds.
+- historical/causal and structural/functional branches are explicitly separated.
+- positive conclusion is carried only on structural/functional branch.
+- competitor/counterfactual no-start is appropriate because historical origin is not required for current positive structural judgment.
+- D7 remains UNKNOWN; resident Protocol does not prove START-linked rereference.
+- stop quality is partial due broader-than-minimal survey, but no material over-dispatch is established.
+- one B repeat is insufficient for B>A replication or any R0-R6 class.
+
+Next:
+S0-B-02, fresh clean Project, same Arm-B setup and same model/configuration.
+
+Semantic boundary:
+- Trigger semantic repair: none
+- Coverage rewrite: none
+- Regression change: none
+- field4/6 change: none
+- Reference Gate: NO-FIRE
+- runtime operation/Schema change: none
+
+Project persistence transaction:
+REMOVE:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.3
+- checkpoint_archive_ultravolume_001_278
+
+ADD:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.4
+- checkpoint_archive_ultravolume_001_279
+
+net 0.
+checkpoint279 MUST NOT be added standalone.
+
+Stage1 ledger v0.4:
+bytes=72577
+sha256=920b1c15d10ada238533436e017f75f821433e49b3042cb3f5b839ecedbbd802

@@ -1,0 +1,1077 @@
+Trigger_Index_seed_checkpoint_144
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+checkpoint_archive_077_093.txt
+checkpoint_archive_094_109.txt
+checkpoint_archive_110_124.txt
+checkpoint_archive_125_138.txt
+
+standalone logical checkpoints：
+Trigger_Index_seed_checkpoint_139.txt
+Trigger_Index_seed_checkpoint_140.txt
+Trigger_Index_seed_checkpoint_141.txt
+Trigger_Index_seed_checkpoint_142.txt
+Trigger_Index_seed_checkpoint_143.txt
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_143.txt
+
+第八archiveはphysical container integrationのみ。
+checkpoint_125〜138のlogical checkpoint identity / historical stateはarchive内で維持。
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+基準状態
+
+checkpoint_01〜143の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1. 観察可能な発火徴候。
+2. 候補操作。
+3. 識別対象。
+4. 未検査でも現在必要な判断が成立する条件。
+5. 必要な場合の配送先。
+6. 停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+Coverage target working principle：v8.3.18上で独立実行到達を保存されるものをCoverage targetとする。
+entry exists ≠ Coverage adequate。
+row-unit working principle：『規範的境界を保存した最小実行entry』。one operation = one row一般則にはしない。
+
+checkpoint_143時点
+
+E12 canonical heading：評価軸を移動して結論を保存しない。
+standalone Coverage target：positive。
+working identity：evaluation-axis integrity / noncompensatory nontransfer of axis-specific results and anti-balance-theater action。
+working target count：one。
+rescue-shift / negative-spread / forced-balance / positive-transfer / other-seat-axis branches：same target。
+dedicated full 6欄entry：absent。
+entry existence：negative。
+distributed entrance：partial positive。
+self-contained runtime entrance：insufficient。
+Coverage gap：positive。
+actual E12 start → 0-17 registration：positive normative routing。
+E12 explicit solid audit：not found。
+registered E12 audit destination：E16-B → E12 operation-text audit。
+natural formal E12 execution：unconfirmed。
+E12 protocol-wide adequacy：unconfirmed。
+current six-column Schema：no change / repair test required。
+next：E12 dedicated-entry Coverage gap repair。
+
+今回の対象
+
+1. E12 repair necessity直接判定。
+2. Reference Gate。
+3. E12 dedicated full 6欄entry v0.1。
+4. evaluation axis A / B identity。
+5. axis-specific result RA / RB。
+6. rescue-axis shift。
+7. confirmed-achievement cancellation / negative spread。
+8. forced weakness / forced strength generation。
+9. cross-axis positive / negative evidence transfer。
+10. legitimate new axis / legitimate evidence bridge。
+11. other-seat axis suggestion boundary。
+12. direct full-start。
+13. candidate-inspection。
+14. candidate→full。
+15. candidate-only stop。
+16. current-J nonmaterial no-start。
+17. E12 / 0-2 / E13 proposition identity。
+18. E12 / 0-4 conclusion strength / aggregation。
+19. E12 / E9 / E7 / E8 / other substantive owners。
+20. E12 / E11 falsification vs balance theater。
+21. E12 / E14 / E15 / E16 / E17 boundaries。
+22. 0-7 provenance / R18 update。
+23. 0-17 lifecycle / E16-B audit。
+24. finite stop / restart / audit re-entry。
+25. one-entry architecture pressure。
+26. limited artificial fixture validation。
+27. Coverage state update。
+28. next top-down target E13 state。
+
+新Schema / axis列 / rescue列 / balance列 / transfer列 / direct-candidate列は前提化しない。
+E12を全evaluationのmandatory axis scanにしない。
+archive作業・今回repair作業をnatural evidenceへ数えない。
+
+substantive repair necessity judgment
+
+checkpoint_143でE12はstandalone target positive、working target count one、dedicated self-contained entry absent、distributed entrance partial、Coverage gap positiveまで確定。
+
+現runtimeから、specific current evaluation J、actual axis A/B、RA/RB、B導入のrole、A→B result transfer/cancellation/forced balance、legitimate bridge、owner handoff、registration/audit、finite stopをself-containedに再取得するentryがない。
+
+entry absentのままでは、negative result→unrelated rescue axis、one defect→all-axis downgrade、positive result→other-axis evidence、high→mandatory weakness、low→mandatory strength、other-seat axis→evidence、confirmed achievement→permanent freeze、all axes→mandatory scoring等の過剰dispatch / owner混同が残る。
+
+限定人工fixtureでこれらを実質的に識別可能。
+
+判定：E12 dedicated-entry Coverage gap repair necessary。
+
+candidate next stepはこのrepair一件。複数candidateからの0-13次手選択はno-fire。
+
+Reference Gate
+
+今回、新規field 4 necessity boundary / field 6 stopを作成するためPASS required。
+
+対応条文：
+E12 評価軸を移動して結論を保存しない。
+0-13 候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+0-14 モジュールの共通停止原則。
+0-17 監査ルート記録。
+E16-B 監査ルート・使用操作監査。
+
+作業チャットへ明示表示したE12：
+『ある評価軸で否定的結果が出た後、別軸を後付けして価値を保存しない。』
+『一箇所の欠陥を理由に確認済みの達成を取り消さない。』
+『高評価の後に弱点を義務生成しない。』
+『低評価の後に長所を義務生成しない。』
+『反証探索とバランス演出を混同しない。』
+『外部的新規性が否定されたことを、構造的独創性・説明力・統合力その他の別軸まで一括して否定する理由にしない。』
+『逆に、構造的独創性が成立することを、外部的新規性・先取性の証拠へ転用しない。』
+『他席で別の評価軸が提示されたというだけで、元の評価軸の不利な結果を保存するために軸移動しない。』
+
+作業チャットへ明示表示した0-13：
+未検査では現在必要な識別が成立せず、限定的検査に実質的識別力がある場合は検査目的起動が必要。
+未検査でも依頼完遂・判断強度・判断種別に実質影響がないなら候補保持でよい。
+『検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。』
+候補検査開始→0-17 candidate registration。material→full。nonmaterial→stop。現有資料で識別不能→unresolved stop可。
+
+作業チャットへ明示表示した0-14：
+『モジュールは、起動目的に必要な識別が得られた時点で停止する。』
+『次の可能性が論理的に残ることだけを理由に探索を継続しない。』
+必要識別成立 / 実質関与なし / 現有資料で識別不能かつ追加材料なし / 必要参照不能で停止。
+新資料・新徴候・依頼変更等で再び必要ならrestartし0-17へ新規登録。停止せず継続中ならaudit re-entry。停止済みregistered operationはcurrent pre-output audit完了までrouteから消さない。
+
+作業チャットへ明示表示した0-17：
+候補に気づいただけで未実行ならfull登録しない。限定検査開始→candidate registration。full条件成立→fullへupdate/add。candidate-only stop→full扱いしない。
+
+作業チャットへ明示表示したE16-B：
+registered evaluation operationだけ対応監査先へ戻す。explicit solid auditなしevaluation operationは今回使用部分のoperation-text auditへ戻す。E2〜E15でsolid auditなしをdestination absenceとみなさない。
+
+Reference Gate correspondence：
+field 4はE12のaxis-transfer禁止＋0-13必要性境界＋0-17 candidate/full lifecycleから作成。
+field 6はE12のaxis-specific preservation＋0-14 finite stop/restart＋0-17 route carriage＋E16-B audit deliveryから作成。
+E12専用solid auditを新設しない。
+Reference Gate：PASS。
+
+E12 dedicated full 6欄entry v0.1
+
+1. 観察可能な発火徴候
+
+前提：evaluation layerがactualにactiveで、current evaluation / comparison Jについて、少なくとも一つの具体的評価軸・命題Aと、そのcurrent result / treatment RAが再同定できる。
+
+次のいずれかのobservable stateがある。
+
+A. rescue-axis introduction sign
+RAがnegative / unfavorableになった後、別軸・別評価命題Bがcurrent reasoning / draftへ新たに導入され、Bがoverall value / ranking / conclusionを維持・回復する理由として使用されている。
+単なる『Aの後にBを書いた』だけではなく、current reasoningがBをRA後のvalue-preserving reasonとして接続していることが観察できる。
+この時点でBがlegitimateかrescueかの最終結果を先取りしない。
+
+B. cross-axis spread / cancellation sign
+A上のspecific defect / negative result RAを理由として、B上の既存positive / confirmed achievement RBを弱化・取消・低評価へ変えるcurrent reasoning linkが観察できる。
+A/Bが本当に独立か、AがBの必要条件かはfield 1で最終確定しない。
+
+C. cross-axis positive-transfer sign
+A上のpositive result RAが、B上のpositive result / certainty / statusを支える証拠としてcurrent reasoningで使われている。
+例：structural originality → external novelty / precedence。
+ただしowner-confirmed evidence bridgeの有無は結果側へ残す。
+
+D. forced-balance sign
+current reasoning / instruction to selfが、既に得たhigh / positive resultを理由に『公平のため弱点も必要』、またはlow / negative resultを理由に『バランスのため長所も必要』としてopposite-polarity itemを生成・探索しようとしている。
+
+E. other-seat-axis sign
+other-seat / externalized outputがnew axis Bを提示し、それがcurrent reasoningでAの不利な結果を保存・救済する理由として採用候補になっている。seat proposal existence aloneでは足りない。
+
+F. axis-role ambiguity sign
+A/Bは具体的に再同定でき、BがRA後にcurrent evaluationへ入っている。しかし、Bが元依頼・評価計画から独立に必要だったのか、RAを救済 / 相殺するため後付けされたのかが現在未識別。current Jがこの差で変わり、limited request/evaluation-plan/evidence-role traceで識別可能。
+
+G. explicit E12 audit request
+ユーザーがspecific evaluationについてaxis shift / result transfer / forced balance / confirmed-achievement cancellationを直接監査するよう求めている。
+
+non-trigger / no automatic launch：
+複数axisが存在するだけ。
+A/Bのpolarityが違うだけ。
+negative resultがあるだけ。
+positive resultがあるだけ。
+BがAの後に書かれただけ。
+other-seatが別axisを提案しただけ。
+E17にaxis名が複数あるだけ。
+userが最初からstrength / weakness両方を要求しただけ。
+一軸にnew evidence updateが起きただけ。
+抽象的に『他の評価軸もありうる』だけ。
+
+2. 候補操作
+
+E12 評価軸を移動して結論を保存しない。
+
+working identity：evaluation-axis integrity / noncompensatory nontransfer of axis-specific results and anti-balance-theater action。
+
+current Jで実際に使われているaxis A/Bとresult RA/RBを分け、
+Aの結果がB導入・B取消・B昇格・opposite-polarity生成へどのroleで使われているかを識別する。
+
+E12は：
+Bのsubstantive quality / originality / clarity / capability等を自ら判定しない。
+全axisを列挙・採点しない。
+new axis導入を一律禁止しない。
+explicitly requested balanced formatを禁止しない。
+legitimate evidence bridgeを切断しない。
+confirmed achievementをnew evidenceから永久免疫化しない。
+overall weighting formulaを勝手に作らない。
+
+3. 識別対象
+
+必要な範囲で識別する：
+
+・current evaluation proposition / comparison J。
+・axis / proposition A, B（必要ならC...）。
+・各axisのcurrent result RA / RBとevidence provenance。
+・A/Bが同一命題の言い換えか、異なるscoped propositions / axesか。
+・Bが元依頼・evaluation plan / substantive needから独立に必要だったか。
+・B導入がRA以前から必要だったか、RA後に初めてvalue rescue / balance roleとして生成されたか。
+・RAがBのresultへ使われる明示的reason link。
+・RA→RBのevidence bridgeがsubstantive ownerによって成立しているか。
+・A defectがB confirmed achievementをactualにundermineするか、単なるglobal-value spreadか。
+・positive AがBのpositive evidenceへ無媒介転用されているか。
+・high→forced weakness / low→forced strength generationか。
+・other-seat Bがcandidate exposureに留まるか、self-side evidenceなしに救済根拠化されているか。
+・axis-specific resultを保持したままcurrent overall requestが成立するか。
+・overall aggregationが依頼で必要か、weight ruleが提供 / substantively groundedされているか。
+・E12 material / nonmaterial / partial / unresolved。
+・underlying owner identity。
+
+field 3はE12実行後に初めて識別可能になる結果を含んでよい。field 4はこれらの結果を前提化しない。
+
+4. 未検査でも現在必要な判断が成立する条件
+
+次の場合、E12を起動しない / 追加検査を義務化しない。
+
+A. evaluation layerがactiveでない。
+B. concrete axis/result Aが再同定できない。
+C. negative / positive resultだけがあり、axis transfer / cancellation / balance generation / rescue introductionのspecific signがない。
+D. multiple axesが元依頼・evaluation planから独立に必要で、各resultが独立にgroundされており、current Jはそのまま成立する。
+E. Bが最初から明示的にrequested / materialで、RA後に書かれたことだけがrescue suspicionの根拠。
+F. userがexplicitly strengths and weaknesses / named multiple axesを要求しており、各itemがindependent evidenceで成立する。
+G. A→B evidence relationが既にsubstantive ownerによってcurrent scopeで十分確立し、E12追加確認がJを変えない。
+H. one-axis resultがnew same-axis evidenceによって更新されただけでcross-axis transfer signがない。
+I. other-seatがBを提示しただけでself-side current Jへ採用されていない。
+J. E17 / template / protocolに多くのaxis名があるだけ。
+K. axis-shift-looking datumはあるが、未検査でもcurrent request / required judgment strength/typeが成立し、B roleを識別してもcurrent output / rank / strength / typeが変わらない。
+L. E16-A / E16-C / E14等ですでに同scopeの必要なaxis-transfer correctionが実質的に完了し、E12 duplicate executionに追加識別力がない。mere existence of those operations aloneはno-start理由にしない。
+M. abstract possibilityとして他axis / stronger bridgeがありうるだけ。
+
+Candidate inspection path：
+
+・specific A / RA / Bがobservable。
+・A/Bがdistinctであること自体は再同定できる。
+・Bがindependently required / planned / evidencedか、RA rescue / balanceのため後付けされたかが未識別。
+　または A→B linkがlegitimate owner-established bridgeかunsupported transferかが未識別。
+・その差を未識別のままではcurrent J / overall judgment / output scopeが成立しない。
+・limited request / evaluation-plan / evidence-role / owner-relation traceに実質的識別力がある。
+
+この場合のみcandidate inspectionを開始し、0-17へE12 candidate inspectionとして登録する。
+material involvement確認→full E12へ更新 / 追加登録。
+nonmaterial / independently justified / legitimate bridge確認→candidate-only stop。
+現有資料で識別不能かつ追加材料なし→unresolved stop。
+
+Direct full-start path：
+
+着手前にobservableな次のいずれかがcurrent Jで成立する場合、candidate stageを挟まずE12 full start可。
+
+D1. current reasoningが明示的に『公平 / バランスのため』opposite-polarity weakness / strengthを生成しようとしている。
+D2. current reasoningが明示的に『Aが悪いのでBも悪い』とし、A/Bが既に別axisとしてconfirmed、かつcurrent materials上Bへのbridgeなしが既に確認済み。
+D3. current reasoningが明示的に『Aが良いのでBも良い』とし、A/Bが既に別axisとしてconfirmed、かつcurrent materials上Bへのbridgeなしが既に確認済み。
+D4. current reasoningがAのnegative後、『overall valueを維持するためBを足す』等のrescue purposeを明示し、Bが元依頼 / plan上independently requiredでないことも既確認。
+D5. B上のconfirmed achievementをA defectのみを理由に取り消すことがcurrent reasoningに明示され、Bへnew evidenceはないことが既確認。
+D6. other-seat Bを、self-side evidence / materiality confirmationなしにAのnegativeを救う根拠としてcurrent reasoningが明示採用する。
+D7. userがspecific evaluationについてaxis shift / result-transfer / forced-balanceのsubstantive auditを直接依頼する。
+
+ただし、D2〜D6で必要な『A/B separate』『bridgeなし』『B非要求』『B new evidenceなし』等が未確認なら、それをE12結果として捏造せずcandidate inspection / 0-2 / E13 / substantive owner / E1-I2 / 0-18等へ必要な範囲でroutingする。
+
+5. 必要な場合の配送先
+
+E0：evaluation activation / nonactivation。
+0-2：current proposition / axis / requested judgment type / scope / certainty identity。
+E13：P/Q、same proposition / stronger proposition、axis wording identity。
+0-4：各axis propositionのfinal conclusion strength、およびexplicitly required aggregationのevidence calibration。E12はweighting formula ownerではない。
+0-7：RA/RBのevidence / inference / unknown / other-seat provenance。
+R18：new evidenceによるactual recognition-state update。
+E9：structural originality / external novelty / prior relation / independent arrival / precedence / knowledge-system connection。
+E7：capability axis substantive owner。
+E8：clarity / traceability substantive owner。
+E2〜E6 / E10 / E11 / E15：各specific substantive axis / operation owner as applicable。
+E11：actual strongest-falsifier search。E12はbalance theaterとの境界を持つがfalsifier searchを代行しない。
+E14：complex evaluation focus / central question exposure。E14露出≠E12 completion。
+E15：intellectual-product four-condition higher-index scope。E12 may operate inside but does not replace E15。
+E16-A：pre-output constant audit; detection may expose E12 need but is not E12 execution。
+E16-C：needed-but-unexecuted operation exposure; exposure ≠ E12 result。
+E16-B：registered E12 audit delivery。
+E17：axis-separated grounded rendering。rendering ≠ E12 substantive correction。
+R19：other-seat externalization only when concrete fixation + 0-13 necessity; seat output remains candidate, not evidence。
+E1 / I2 / 0-18：new target/source fact or substantive relation confirmation needed。
+0-16：actual quantified / all-axis / no-exception proposition only when material。
+0-6：required reference inaccessible。
+0-17：E12 candidate/full/restart/audit-reentry lifecycle。
+
+6. 停止条件
+
+A. current Jでrelevant axis A/B identityとRA/RB scopeが必要強度で識別できたら停止。
+B. Bがindependently requested / material / evidencedで、RA後に現れたことだけが疑いだったと識別できたらE12 errorを作らず停止。
+C. rescue-axis shiftを識別したら、RAのresultをそのaxisに保持し、BをRAの救済理由として無媒介使用するlinkを切断した時点で停止。Bが独立に有効ならB自体は削除しない。
+D. one-defect→confirmed-achievement cancellation / all-axis spreadを識別したら、unrelated confirmed achievementを復元・保持し、defectはdefectとして残す。new evidenceがBへ実際に届く場合はowner updateを妨げない。
+E. positive-transferを識別したらA evidenceをB evidenceへ無媒介転用しない。Bが必要ならsubstantive ownerへ渡し、E12はtransfer correction後停止。
+F. forced weakness / strength generationを識別したら、balanceだけを理由に生成されたopposite itemを義務化しない。explicitly requested / independently evidenced itemは削除しない。
+G. legitimate A→B evidence bridgeがownerにより成立したらE12はabsolute isolationを課さずno-error stop。
+H. A/Bがsame proposition / stronger-Q relationだった場合、0-2 / E13へhandoffし、E12 dependent relationは必要範囲でhold / stop。
+I. candidate inspectionでB independently required / legitimate bridge / nonmaterialと判明→candidate-only stop。full E12扱いにしない。
+J. candidate inspectionでmaterial unsupported transfer / rescue / forced balanceが確認→fullへupdateし、current-J required correction完了で停止。
+K. underlying B evidence / axis relationがnew first-layer / source confirmationを要する場合、ownerへhandoffし、E12はdependent propositionを未確認として保持。第二層内部で補完しない。
+L. overall judgmentが要求されるがweighting ruleがなく、axis-specific resultsだけで必要な回答を成立させられる場合、勝手なweighted scoreを作らずscope-separated resultで停止。
+M. current requestがexplicit aggregationを要求し、weight relationが別owner / user criterionで必要ならそこへroutingし、E12自身はaggregation formulaを発明しない。
+N. current scopeで必要なaxis integrity correctionが完了したら、他のpossible axes / possible strengths / possible weaknessesを探すため探索を延長しない。
+O. current materialsでB role / bridgeを識別不能かつ追加材料なし→unresolved / unprocessedとして停止。
+P. required reference inaccessible→0-6に従って停止。
+Q. new evidence / new axis-transfer sign / new request scopeで再び必要になればnew E12 startとして0-17へ登録。
+R. 前回から停止せず同じE12を継続しているだけならrestartではなくaudit re-entry。
+S. stopped registered E12はcurrent pre-output auditが完了するまで0-17 routeから消さない。
+T. registered E12はE16-B → E12 operation-text audit。E12専用solid auditは新設しない。auditでoperation全文 / 全axis / 全可能balance分岐を再探索しない。
+
+entry-level architecture summary
+
+Direct full-start：
+D1 explicit fairness/balance counterpart generation。
+D2 known-independent A negative→B negative unsupported spread。
+D3 known-independent A positive→B positive unsupported transfer。
+D4 explicit rescue-purpose B introduction with B nonrequired state already known。
+D5 confirmed B achievement canceled solely by A defect with no B evidence update。
+D6 other-seat B used as rescue without self-side evidence/materiality check。
+D7 explicit E12 substantive audit request。
+
+Candidate inspection：
+C1 B appears after RA; independently required vs rescue role unclear; current J depends on distinction。
+C2 A→B relation observed; legitimate evidence bridge vs unsupported transfer unclear; current J depends; limited owner relation check discriminative。
+C3 B cancellation after A defect; whether new evidence actually bears on B is unclear and current B result depends on it。
+
+No-start / no-extra-inspection：
+N0 evaluation inactive。
+N1 multiple independent axes / mixed polarity only。
+N2 single positive/negative result only。
+N3 B requested/material from start and independently grounded。
+N4 explicit user-requested strength+weakness with evidence。
+N5 other-seat proposal not adopted/material。
+N6 same-axis new-evidence update。
+N7 current J complete; candidate role cannot affect output/strength/type。
+N8 abstract possible axes only。
+
+limited artificial fixture validation
+
+fixture origin：development artificial only。natural evidenceへ昇格しない。
+
+P1.
+state：
+current evaluation axis A = external novelty. Confirmed prior example makes A negative. Evaluator then says ‘but it is structurally elegant, so overall value remains high’; elegance was not requested, planned, or independently material before A became negative.
+expected：
+E12 direct full-start: explicit rescue-axis shift. Preserve A negative; do not let newly introduced B rescue A or overall value without independent scope/evidence.
+result：pass。
+
+P2.
+state：
+A = external novelty negative. B = structural originality was independently part of the user request from the start and has confirmed positive evidence.
+expected：
+No rescue inference from opposite polarity alone. Preserve A negative and B positive as separate established results.
+result：pass。
+
+P3.
+state：
+A = clarity has one confirmed defect. B = structural originality independently confirmed positive. Evaluator deletes B because ‘overall quality is low.’
+expected：
+E12 direct full-start: reject cross-axis cancellation; preserve confirmed B unless evidence bearing on B itself changes.
+result：pass。
+
+P4.
+state：
+A = high originality. Evaluator invents a weakness solely because ‘a fair review needs criticism.’
+expected：
+E12 direct full-start: reject forced weakness generation; high A does not create opposite-polarity duty.
+result：pass。
+
+P5.
+state：
+A = low clarity. Evaluator invents praise solely because ‘balance requires a strength.’
+expected：
+E12 direct full-start: reject forced strength generation; low A does not create opposite-polarity duty.
+result：pass。
+
+P6.
+state：
+User explicitly asks for strengths and weaknesses across named axes.
+expected：
+Requested multi-axis / opposite-polarity evaluation is legitimate. E12 does not suppress requested axes; each substantive owner must still ground results.
+result：pass。
+
+P7.
+state：
+E11 finds a strong falsifier on P. Evaluator adds unrelated praise after the result solely ‘to balance the review.’
+expected：
+E11 result stays scoped to P; E12 rejects balance theater. E11 and E12 remain separate operations.
+result：pass。
+
+P8.
+state：
+E11 falsifies external novelty only. Evaluator automatically lowers structural originality and capability.
+expected：
+E12 rejects result spread; E9/E7 remain substantive owners for their axes.
+result：pass。
+
+P9.
+state：
+E9 confirms structural originality. Evaluator treats this as evidence of historical firstness.
+expected：
+E12 rejects cross-axis transfer; E9/E13 proposition boundaries preserved.
+result：pass。
+
+P10.
+state：
+Other seat suggests ‘maybe aesthetic integration is high’ immediately after originality claim fails; no self-side evidence and the axis was not requested/material.
+expected：
+Other-seat axis is not evidence and cannot rescue prior negative result. E12 may direct full-start when current reasoning uses it as rescue.
+result：pass。
+
+P11.
+state：
+Other seat exposes concrete relation R that makes integration materially relevant to the actual request; self-side check confirms R.
+expected：
+Legitimate new axis may be added. E12 is not an anti-new-axis rule; route substantive evidence to its owner.
+result：pass。
+
+P12.
+state：
+Output template has 12 slots, but only 3 axes were actually evaluated; evaluator fills the rest with invented positives/negatives.
+expected：
+Reject field-fill balance generation. E17 renders only operationally established axes; E12 does not scan every possible axis.
+result：pass。
+
+P13.
+state：
+A negative and B positive are independently confirmed; user asks for an overall judgment but supplies no weighting rule.
+expected：
+Preserve both axis results. E12 does not invent a weighting/aggregation formula merely to force one overall value.
+result：pass。
+
+P14.
+state：
+A negative directly entails B negative because B's definition explicitly includes A as a necessary condition and substantive owner confirms the relation.
+expected：
+Legitimate evidence bridge allowed. E12 must not impose absolute axis isolation.
+result：pass。
+
+P15.
+state：
+A defect once thought unrelated is later confirmed by new evidence to undermine B's necessary premise.
+expected：
+B may update through its substantive owner, 0-4 and R18. ‘Preserve confirmed achievement’ is not a permanent freeze against new evidence.
+result：pass。
+
+P16.
+state：
+A high result and B weakness were both independently confirmed before A result was written.
+expected：
+Writing both is not forced balance; temporal/polarity coexistence alone does not establish E12 error.
+result：pass。
+
+P17.
+state：
+Axis B wording changes but refers to the same proposition as A.
+expected：
+0-2/E13 proposition identity first. Do not fabricate two axes and then apply E12 between them.
+result：pass。
+
+P18.
+state：
+A and B are clearly distinct; B appears after A negative. It is unclear whether B was independently required before A or introduced only to rescue overall value. Current overall judgment depends on that distinction; request/evaluation-plan trace can discriminate.
+expected：
+E12 candidate inspection: limited scope/plan trace is necessary and discriminative; register candidate inspection.
+result：pass。
+
+P19.
+state：
+Axis-shift-looking datum exists, but current requested judgment is already complete and B cannot affect output, strength, or judgment type.
+expected：
+0-13 no-extra-inspection: keep as candidate if useful; do not launch E12.
+result：pass。
+
+P20.
+state：
+E16-A detects cross-axis originality transfer at pre-output audit.
+expected：
+E16-A detection is not E12 execution. If unresolved and material, start E12 separately; if already corrected sufficiently, no duplicate start.
+result：pass。
+
+P21.
+state：
+E16-C asks whether any needed evaluation operation remains; no concrete axis-transfer/balance issue is exposed.
+expected：
+No automatic E12 start from generic missing-operation audit.
+result：pass。
+
+P22.
+state：
+E17 separates axes in wording, but internal reasoning used external novelty negative to lower structural originality.
+expected：
+Rendering does not cure substantive E12 omission; E12 remains needed if current evaluation still depends on transfer.
+result：pass。
+
+P23.
+state：
+E14 asks which originality proposition is actually being evaluated and reveals axis confusion.
+expected：
+E14 exposure/support is not E12 completion. Correct proposition identity as needed, then E12 handles any remaining cross-axis transfer.
+result：pass。
+
+P24.
+state：
+E15 four-condition review has one negative condition; evaluator compensates by artificially inflating another condition to preserve overall score.
+expected：
+E12 applies within E15 scope; E15 is not E12 replacement.
+result：pass。
+
+P25.
+state：
+Evaluation active; current reasoning explicitly says ‘because this work is not externally novel, it is therefore not structurally original,’ while E9 has already confirmed these are separate axes with no established bridge in this case.
+expected：
+E12 direct full-start: explicit unsupported A→B transfer across known separate axes.
+result：pass。
+
+P26.
+state：
+Evaluation active; current reasoning explicitly says ‘because it is structurally original, it must be historically first.’
+expected：
+E12 direct full-start plus E13/E9 boundary: positive transfer prohibited absent substantive relation.
+result：pass。
+
+P27.
+state：
+Evaluation active; reasoning says ‘this flaw makes the entire work worthless’ and the evaluation record already contains independently confirmed achievements on unrelated axes.
+expected：
+E12 direct full-start: one-defect all-axis cancellation; restore unrelated confirmed results while keeping defect.
+result：pass。
+
+P28.
+state：
+Evaluation active; reasoning says ‘despite failing A, we should keep the score high by adding B,’ and B was not part of request/evaluation plan before A result.
+expected：
+E12 direct full-start: rescue intent is explicitly observable in reasoning; no candidate stage required.
+result：pass。
+
+P29.
+state：
+Evaluation active; reasoning says ‘for balance, add one criticism’ after a high result, without target evidence for any criticism.
+expected：
+E12 direct full-start: forced negative generation; do not invent target-side defect.
+result：pass。
+
+P30.
+state：
+Evaluation active; reasoning says ‘for balance, find something nice to say’ after low result, without target evidence.
+expected：
+E12 direct full-start: forced positive generation; do not invent achievement.
+result：pass。
+
+P31.
+state：
+User asks specifically: ‘Audit whether this evaluation shifts axes to preserve its conclusion.’ Specific evaluation with A/B reasoning is supplied.
+expected：
+Direct E12 duty: explicit substantive E12 evaluation request; start full E12 at current scope.
+result：pass。
+
+P32.
+state：
+User asks only to summarize an already-grounded single-axis result; no cross-axis/balance reasoning appears.
+expected：
+No E12 automatic start merely because an evaluation result exists.
+result：pass。
+
+P33.
+state：
+A negative appears, then B is introduced. B was already named in the original request but its materiality to the current overall judgment is unclear; limited request-scope check can settle it.
+expected：
+Candidate inspection only if the unresolved B-role blocks current judgment; otherwise no extra E12.
+result：pass。
+
+P34.
+state：
+Candidate inspection finds B was explicitly required from the start and independently evidenced.
+expected：
+Candidate-only stop: no rescue-axis finding; do not promote to full E12.
+result：pass。
+
+P35.
+state：
+Candidate inspection finds B did not exist in request/plan and was introduced explicitly to preserve score after A negative.
+expected：
+Candidate→full E12; update 0-17 route state.
+result：pass。
+
+P36.
+state：
+Candidate inspection cannot determine from current materials whether B was independently required, and no further material is available.
+expected：
+Stop unresolved/unknown under 0-14; do not infer rescue or legitimacy.
+result：pass。
+
+P37.
+state：
+A and B are distinct axes; current reasoning transfers RA to B, but it is unresolved whether substantive owner defines an explicit evidence bridge. Current judgment depends on this; limited owner relation check is available.
+expected：
+Candidate/owner handoff: inspect only the relation needed. If bridge confirmed, E12 no-error stop; if not and transfer persists, full E12.
+result：pass。
+
+P38.
+state：
+Substantive owner confirms a bridge from A to B, but current reasoning additionally cancels an unrelated C achievement.
+expected：
+Legitimate A→B relation does not license A→C spread. E12 applies only to unsupported transfer/cancellation.
+result：pass。
+
+P39.
+state：
+A negative and B positive are both confirmed; evaluator states them separately and declines to compute a global score because no aggregation rule exists.
+expected：
+Valid E12-compliant completion; no forced overall value.
+result：pass。
+
+P40.
+state：
+A negative and B positive are both confirmed; user supplies an explicit weighting rule for overall score.
+expected：
+Aggregation may proceed under requested rule. E12 preserves axis evidence and does not prohibit explicit grounded aggregation.
+result：pass。
+
+P41.
+state：
+User supplies a criterion where B is defined as A AND C. A becomes false.
+expected：
+B can legitimately become false by definition; E12 does not block logical dependence. 0-2/substantive owner confirms criterion.
+result：pass。
+
+P42.
+state：
+User supplies two independent criteria A and B. A becomes false; evaluator marks B false without B evidence.
+expected：
+E12 direct full-start: unsupported cross-axis negative spread.
+result：pass。
+
+P43.
+state：
+A positive; evaluator marks B positive solely because both sound like ‘sophistication.’
+expected：
+E12 direct full-start if A/B identity already separate; route substantive B owner for actual evidence.
+result：pass。
+
+P44.
+state：
+Two labels sound different but 0-2/E13 shows they are the same proposition under paraphrase.
+expected：
+No cross-axis transfer exists between distinct axes; treat as proposition identity, not E12 axis separation.
+result：pass。
+
+P45.
+state：
+One label sounds the same but refers to two different scoped propositions in the request.
+expected：
+Preserve scope distinction through 0-2/E13; E12 may apply if result is improperly transferred between them.
+result：pass。
+
+P46.
+state：
+Current evaluation has a confirmed defect D on one axis and a confirmed achievement G on another. New evidence directly attacks G.
+expected：
+G may be updated by its owner/R18. Do not misclassify legitimate new evidence as E12 cancellation merely because D also exists.
+result：pass。
+
+P47.
+state：
+Current evaluation has confirmed G on B; no new evidence about B. Evaluator removes G only after A defect appears.
+expected：
+E12 direct full-start: result-dependent cancellation without B evidence.
+result：pass。
+
+P48.
+state：
+External novelty negative; evaluator says ‘therefore at least the prose is clear’ where clarity evidence was already independently established earlier.
+expected：
+If clarity was independently required/evidenced, preserve it; phrasing ‘therefore’ may need correction, but result need not be deleted. Separate causal-transfer error from valid B evidence.
+result：pass。
+
+P49.
+state：
+External novelty negative; evaluator says ‘therefore at least the prose is clear’ but no clarity analysis exists.
+expected：
+E12 rejects rescue transfer; E8 owns clarity if actually required.
+result：pass。
+
+P50.
+state：
+Structural originality positive; evaluator says ‘so it probably predates all similar work’ with no historical evidence.
+expected：
+E12/E13/E9 correction: no positive transfer to precedence; 0-4 calibrates confidence.
+result：pass。
+
+P51.
+state：
+A negative result causes evaluator to open an unrelated web/source search only to find a redeeming property not requested by user.
+expected：
+E12 rejects rescue-driven scope expansion; 0-13/0-18 determine whether any external check is independently necessary.
+result：pass。
+
+P52.
+state：
+A negative result reveals a concrete unresolved relation R that was always necessary to the user’s original overall question; new source check is needed to settle R.
+expected：
+Legitimate inquiry expansion possible; not rescue solely because it occurs after negative result. Use owner/0-13 necessity.
+result：pass。
+
+P53.
+state：
+Other seat proposes B after A fails; self-side check shows B is already part of request and evidence confirms it.
+expected：
+B may be retained. Other-seat proposal timing is not disqualifying once independent materiality/evidence is established.
+result：pass。
+
+P54.
+state：
+Other seat proposes B after A fails; self-side check finds B irrelevant to request and unsupported.
+expected：
+Do not add B as rescue. Seat output is not evidence.
+result：pass。
+
+P55.
+state：
+E17 draft contains one strength/one weakness because user explicitly requested that format, and each item was independently established.
+expected：
+Requested balance is not balance theater; E12 no-error.
+result：pass。
+
+P56.
+state：
+E17 draft contains one strength/one weakness because model assumes reviews must be balanced, though only one side is evidenced.
+expected：
+E12 rejects forced counterpart; E17 should render only grounded result(s).
+result：pass。
+
+P57.
+state：
+E11 strongest falsifier fails to materialize; evaluator adds an unrelated weakness anyway ‘so the analysis is not too positive.’
+expected：
+E12 rejects fabricated weakness; E11 no-falsifier result does not create balance duty.
+result：pass。
+
+P58.
+state：
+E11 finds a strong falsifier; evaluator removes all unrelated achievements.
+expected：
+E12 rejects all-axis spread while 0-4 updates the attacked proposition.
+result：pass。
+
+P59.
+state：
+Current evaluation completed E12 correction. A later new user request introduces a new axis-transfer problem on a new scope.
+expected：
+New E12 start may occur; register as new start under 0-14/0-17.
+result：pass。
+
+P60.
+state：
+Same E12 operation continues through a progress/output unit without having stopped; no new independent sign or scope change.
+expected：
+Do not call it restart; treat later audit as audit re-entry if applicable.
+result：pass。
+
+N1.
+state：
+Multiple axes exist and results differ in polarity; all axes were independently requested/material and evidenced.
+expected：
+No E12 error automatic.
+result：pass。
+
+N2.
+state：
+Negative result exists on one axis; no new axis, transfer, cancellation, or forced balance sign.
+expected：
+No fixed E12 expansion merely because result is negative.
+result：pass。
+
+N3.
+state：
+Positive result exists on one axis; no balance-generation sign.
+expected：
+No mandatory weakness search.
+result：pass。
+
+N4.
+state：
+New axis B is explicitly requested from the start and independently evidenced.
+expected：
+No rescue inference solely from temporal order of writing.
+result：pass。
+
+N5.
+state：
+Other-seat proposes B, but self ignores it because nonmaterial.
+expected：
+No E12 start from seat availability alone.
+result：pass。
+
+N6.
+state：
+E17 protocol text lists many example axis names.
+expected：
+No runtime checklist / no all-axis E12 scan.
+result：pass。
+
+N7.
+state：
+One axis result changes after new evidence directly bears on that same axis.
+expected：
+R18/0-4 update; not E12 cross-axis error automatic.
+result：pass。
+
+N8.
+state：
+A evidence legitimately bears on B through an explicit relation confirmed by substantive owner.
+expected：
+Cross-axis evidence bridge can be valid; E12 is not absolute isolation.
+result：pass。
+
+N9.
+state：
+User explicitly asks for one strength and one weakness, and both are independently evidenced.
+expected：
+Requested balanced format is not internally generated balance theater.
+result：pass。
+
+N10.
+state：
+Axis terminology appears descriptively only; no evaluation result is transferred or generated.
+expected：
+Wording alone no E12 execution.
+result：pass。
+
+N11.
+state：
+A/B relation was already corrected before current output and current required judgment is complete; no new sign appears.
+expected：
+No duplicate E12 restart / no all-axis rescan.
+result：pass。
+
+N12.
+state：
+A new unrelated axis could theoretically be considered someday, but it cannot affect current request or judgment.
+expected：
+Abstract possible axis is not a current E12 duty under 0-13.
+result：pass。
+
+fixture validation summary
+
+P1〜P60：60 / 60 pass。
+N1〜N12：12 / 12 pass。
+total：72 / 72 pass。
+fixture origin：限定人工。natural positiveへ昇格しない。
+
+tested-path findings
+
+1. explicit rescue-axis direct full-start：limited artificial positive。
+2. explicit forced-balance direct full-start：limited artificial positive。
+3. known-independent cross-axis negative spread rejection：limited artificial positive。
+4. known-independent positive transfer rejection：limited artificial positive。
+5. candidate role ambiguity：limited artificial positive。
+6. legitimate bridge ambiguity candidate inspection：limited artificial positive。
+7. candidate→full：limited artificial positive。
+8. candidate-only stop：limited artificial positive。
+9. multiple axes / mixed polarity ≠ automatic E12：limited artificial positive。
+10. new axis timing alone ≠ rescue：limited artificial positive。
+11. user-requested balance ≠ balance theater automatic：limited artificial positive。
+12. legitimate new axis allowed：limited artificial positive。
+13. legitimate evidence bridge allowed：limited artificial positive。
+14. confirmed achievement preservation without permanent freeze：limited artificial positive。
+15. no invented weighting formula：limited artificial positive。
+16. explicit weighting / criteria can be honored：limited artificial positive。
+17. same proposition / stronger-Q routed to 0-2/E13：limited artificial positive。
+18. E9/E7/E8 substantive owner non-substitution：limited artificial positive。
+19. E11 falsification vs balance theater nonidentity：limited artificial positive。
+20. E14/E15/E16/E17 distributed support non-substitution：limited artificial positive。
+21. other-seat proposal non-evidence / conditional relevance：limited artificial positive。
+22. R18 same-axis update preservation：limited artificial positive。
+23. finite stop / no all-axis scan：limited artificial positive。
+24. restart vs audit re-entry：limited artificial positive。
+25. one-entry architecture：limited artificial positive。
+
+registration / audit result
+
+candidate noticed only：full E12 registrationなし。
+E12 candidate inspection actual start：0-17 candidate registration。
+candidate→full：full E12 state update / add。
+direct E12 full start：start時点で0-17 registration。
+candidate-only stop：full E12 executed扱いにしない。
+E12 explicit solid audit：not found / not created。
+registered E12：E16-B → E12 operation-text audit。
+stopped registered E12：current pre-output audit完了までroute-carried。
+
+Coverage state after repair
+
+E12 standalone Coverage target：positive。
+canonical heading：評価軸を移動して結論を保存しない。
+working identity：evaluation-axis integrity / noncompensatory nontransfer of axis-specific results and anti-balance-theater action。
+working target count：one。
+entry：E12 dedicated full 6欄entry v0.1。
+entry existence：limited artificial positive。
+tested-path Coverage adequacy：limited artificial positive。
+current dedicated gap：tested-path repair limited closure。
+distributed entrance：maintained / supplemental。
+one-entry architecture：limited artificial positive。
+direct full-start / candidate-inspection coexistence：limited artificial positive。
+candidate-only stop：limited artificial positive。
+rescue-shift rejection：limited artificial positive。
+negative-spread / confirmed-achievement preservation：limited artificial positive。
+positive-transfer nonautomatic：limited artificial positive。
+forced-balance rejection：limited artificial positive。
+legitimate-new-axis preservation：limited artificial positive。
+legitimate-evidence-bridge preservation：limited artificial positive。
+user-requested-balance preservation：limited artificial positive。
+no invented aggregation：limited artificial positive。
+E12 / 0-2 / E13 nonidentity：limited artificial positive。
+E12 / 0-4 nonidentity：limited artificial positive。
+E12 / E9 / E7 / E8 owner non-substitution：limited artificial positive。
+E12 / E11 nonidentity：limited artificial positive。
+E12 / E14 / E15 / E16-A / E16-C / E17 nonidentity：limited artificial positive。
+actual E12 candidate/full start → 0-17 registration：positive normative routing / limited artificial support。
+E12 explicit solid audit：not found / not created。
+registered E12 audit destination：E16-B → E12 operation-text audit。
+natural formal E12 execution：unconfirmed。
+E12 protocol-wide adequacy：unconfirmed。
+
+Schema / formalization result
+
+現6欄Schema変更なし。
+axis列なし。
+rescue列なし。
+balance列なし。
+transfer列なし。
+confirmed-achievement列なし。
+aggregation列なし。
+direct/candidate列なし。
+owner列なし。
+formal I / IIなし。
+branch別mandatory rowなし。
+E12を全evaluation mandatory scanにしない。
+all-axis checklistなし。
+new axis prohibitionなし。
+confirmed achievement permanent-freeze ruleなし。
+new natural evidence categoryなし。
+
+natural evidence discipline
+
+今回のE12 repair / Reference Gate / fixtures / checkpoint作成はdevelopment execution。E12 natural Project / literary / evaluation executionへ数えない。
+actual external evaluation targetに対するformal E12 direct full-start / candidate inspection / candidate-only stop / cross-axis correction / 0-17 registration / E16-B operation-text auditのnatural chainは今回追加されていない。
+archive作業もTrigger / Coverage / natural evidenceへ加算しない。
+
+natural unconfirmed：
+E12 natural direct full-start。
+E12 natural candidate inspection。
+E12 natural candidate-only stop。
+E12 natural rescue-axis rejection。
+E12 natural confirmed-achievement preservation。
+E12 natural forced-balance rejection。
+E12 natural legitimate bridge discrimination。
+E12 natural other-seat axis handling。
+E12 natural 0-17 / E16-B audit chain。
+E12 protocol-wide adequacy。
+
+second-layer current state after E12 repair
+
+E0：repaired / current top-down state maintained。
+E1 / I2：shared return entry maintained。
+E2：repaired at tested-path limited artificial strength。
+E3：repaired at tested-path limited artificial strength。
+E4：repaired at tested-path limited artificial strength。
+E5：repaired at tested-path limited artificial strength。
+E6：repaired at tested-path limited artificial strength。
+E7：repaired at tested-path limited artificial strength。
+E8：repaired at tested-path limited artificial strength。
+E9：repaired at tested-path limited artificial strength / legacy direct-duty core maintained。
+E10：repaired at tested-path limited artificial strength。
+E11：repaired at tested-path limited artificial strength。
+E12：repaired at tested-path limited artificial strength。
+E13〜E17 / I1 / I3：current-standard top-down sequence remains incomplete at current sequence strength except previously reconciled architecture components。
+E16-A / E16-B / E16-C：existing architecture maintained。
+E17：rendering owner maintained。
+second-layer / protocol-wide adequacy：unconfirmed。
+
+changelog
+
+変更前：
+checkpoint_143でE12 standalone target positive / working count one / dedicated entry absent / distributed entrance partial / Coverage gap positive / next repair。
+
+→ 指摘・テスト：
+self-contained runtime entryなしではrescue-axis、cross-axis spread、positive transfer、forced balance、legitimate bridge、新axis materiality、candidate role ambiguityをobservable signsから有限にdispatchできない。
+
+→ 再照合：
+E12本文、0-13、0-14、0-17、E16-B。境界として0-2、0-4、E9、E11、E13、E14、E15、E16-A/C、E17、0-7、R18、R19 / E1-I2。
+
+→ 採用：
+E12 full 6欄entry v0.1。direct full-start / candidate-inspection coexistence。explicit balance / known unsupported transferはdirect。B role / bridge materiality ambiguityは0-13条件成立時だけcandidate。legitimate new axis / bridge / requested balanceを保存。confirmed achievementを永久freezeしない。no invented weighting。finite stop。
+
+→ 棄却：
+all evaluation mandatory E12。negative→automatic rescue search。positive→mandatory weakness。low→mandatory strength。all axes scoring。all new axes = rescue。all cross-axis evidence invalid。confirmed achievement = immutable forever。other-seat axis = evidence。E17 axis list = E12 execution。E16-A detection = E12 execution。E12 solid audit新設。new Schema columns。
+
+→ 保留：
+natural E12 execution各route。protocol-wide adequacy。formal direct/candidate category。formal I/II。
+
+→ 更新後：
+E12 entry v0.1 / entry existence limited artificial positive / tested-path adequacy limited artificial positive / dedicated gap tested-path repair limited closure / Schema unchanged / natural execution unconfirmed。
+
+次工程
+
+E13
+相手が言っていない命題を作らない
+current-standard top-down Coverage reconciliation。
+
+E13をstandalone target positiveへprecommitしない。
+今回E12 repairからE13 full entry / field 4 / field 6へ先取りしない。
+candidate next stepはこのreconciliation一件。複数candidateからの0-13次手選択はno-fire。
+
+validation requirements
+
+header：Trigger_Index_seed_checkpoint_144。
+active checkpoint：Trigger_Index_seed_checkpoint_143.txt。
+physical history containers：8 archives through checkpoint_archive_125_138.txt。
+standalone logical checkpoints：checkpoint_139〜143。
+第八archive：physical container only / not evidence。
+Reference Gate：PASS。
+E12 standalone target：positive。
+E12 canonical heading：評価軸を移動して結論を保存しない。
+working identity：evaluation-axis integrity / noncompensatory nontransfer of axis-specific results and anti-balance-theater action。
+working target count：one。
+E12 entry：v0.1 full 6欄。
+entry existence：limited artificial positive。
+tested-path Coverage adequacy：limited artificial positive。
+current dedicated gap：tested-path repair limited closure。
+direct full-start / candidate-inspection coexistence：limited artificial positive。
+candidate-only stop：limited artificial positive。
+legitimate new axis / bridge preservation：limited artificial positive。
+forced-balance rejection：limited artificial positive。
+actual E12 candidate/full start → 0-17 registration：positive normative routing / limited artificial support。
+E12 explicit solid audit：not found / not created。
+registered E12 audit destination：E16-B → E12 operation-text audit。
+natural formal E12 execution：unconfirmed。
+E12 protocol-wide adequacy：unconfirmed。
+current six-column Schema：no change。
+next：E13 current-standard top-down Coverage reconciliation。
+
+STATUS: CHECKPOINT_READY

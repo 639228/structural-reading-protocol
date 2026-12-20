@@ -1,0 +1,2261 @@
+{
+  "parent": "v0.10",
+  "use": "development only; prior evidence not promoted",
+  "mapping": {
+    "序": {
+      "source": {
+        "lines": [
+          1,
+          514
+        ],
+        "bytes": [
+          0,
+          17675
+        ],
+        "sha256": "1562349c774061890f4ebee1d61d8fc9a223fb417deae8631a5c4ff35e11ec5e"
+      },
+      "direct": [],
+      "distributed": "常時・可謬的確定と読者時間",
+      "parent_map_lines": []
+    },
+    "0": {
+      "source": {
+        "lines": [
+          514,
+          684
+        ],
+        "bytes": [
+          17675,
+          24384
+        ],
+        "sha256": "bbad0232568426b0d318e3b074dd4ac20db859c2229c5dd17c8a5f21ff62dd63"
+      },
+      "direct": [],
+      "distributed": "全操作と監査",
+      "parent_map_lines": []
+    },
+    "0-1": {
+      "source": {
+        "lines": [
+          684,
+          762
+        ],
+        "bytes": [
+          24384,
+          26295
+        ],
+        "sha256": "5273ed2a4759fcf36ca36343e9781d30888fd9516bbb66e4a80a43ad8e8b79ed"
+      },
+      "direct": [
+        1
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        11
+      ]
+    },
+    "0-2": {
+      "source": {
+        "lines": [
+          762,
+          936
+        ],
+        "bytes": [
+          26295,
+          30202
+        ],
+        "sha256": "b66c19da5f7dd9ab177eefebcf6f7a72ffa795c57199a3a0461312499bf9546f"
+      },
+      "direct": [
+        2
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        21
+      ]
+    },
+    "0-3": {
+      "source": {
+        "lines": [
+          936,
+          1070
+        ],
+        "bytes": [
+          30202,
+          34627
+        ],
+        "sha256": "319b3e2fd5aa38020f379fe842fcc5c4a226b9e5b356289ce6d46a1fbd6484eb"
+      },
+      "direct": [],
+      "distributed": "LLM解釈と外部実測・由来",
+      "parent_map_lines": [
+        622
+      ]
+    },
+    "0-4": {
+      "source": {
+        "lines": [
+          1070,
+          1196
+        ],
+        "bytes": [
+          34627,
+          38848
+        ],
+        "sha256": "cc650cfa97a48697a3199892fcf4ec47672a972ac3938f4bf8ff107eba758bc2"
+      },
+      "direct": [
+        3
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        31
+      ]
+    },
+    "0-5": {
+      "source": {
+        "lines": [
+          1196,
+          1326
+        ],
+        "bytes": [
+          38848,
+          42235
+        ],
+        "sha256": "5ab273f28c25d89a233f6e3943846e41381166b3b3a24c1c1ff60fc16eb746d5"
+      },
+      "direct": [
+        4
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        41
+      ]
+    },
+    "0-6": {
+      "source": {
+        "lines": [
+          1326,
+          1362
+        ],
+        "bytes": [
+          42235,
+          42979
+        ],
+        "sha256": "88c7e77eaad49a7d00f3654eb20c2d438e212b9f9eaa0c3906fe00d66d598a4d"
+      },
+      "direct": [
+        5
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        51
+      ]
+    },
+    "0-7": {
+      "source": {
+        "lines": [
+          1362,
+          1424
+        ],
+        "bytes": [
+          42979,
+          44510
+        ],
+        "sha256": "84cfbd837ce047c142b2025cdf51beb9415eaab73f1cfa27bb856861f2779f10"
+      },
+      "direct": [
+        6
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        61
+      ]
+    },
+    "0-8": {
+      "source": {
+        "lines": [
+          1424,
+          1454
+        ],
+        "bytes": [
+          44510,
+          45377
+        ],
+        "sha256": "5484dd65ee605545d39d1ba237157138ec0fda6f7b361b339042001a2ed12bc0"
+      },
+      "direct": [
+        7
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        71
+      ]
+    },
+    "0-9": {
+      "source": {
+        "lines": [
+          1454,
+          1568
+        ],
+        "bytes": [
+          45377,
+          48151
+        ],
+        "sha256": "c60947534c027948c4716895f2401dcc91b457beb9081922e3f506ccab707dc7"
+      },
+      "direct": [
+        8
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        81
+      ]
+    },
+    "0-10": {
+      "source": {
+        "lines": [
+          1568,
+          1648
+        ],
+        "bytes": [
+          48151,
+          49570
+        ],
+        "sha256": "a3275dab8cdd018e1e3bde15df4e68b506386efcdfe858828f03ff949432e102"
+      },
+      "direct": [],
+      "distributed": "保存と検査圧縮 38/48",
+      "parent_map_lines": [
+        631
+      ]
+    },
+    "0-11": {
+      "source": {
+        "lines": [
+          1648,
+          1754
+        ],
+        "bytes": [
+          49570,
+          56220
+        ],
+        "sha256": "f9e4abe218853f64e3b6410e6bd32173e0bcfd1dde31042916f99b0612911e91"
+      },
+      "direct": [],
+      "distributed": "証跡と実演 15/51",
+      "parent_map_lines": [
+        640
+      ]
+    },
+    "0-12": {
+      "source": {
+        "lines": [
+          1754,
+          1824
+        ],
+        "bytes": [
+          56220,
+          57698
+        ],
+        "sha256": "1278b37f159793ca66880bebf37b66a2c972179917407d0b324ab0931c58fcde"
+      },
+      "direct": [],
+      "distributed": "44/45/61 層間",
+      "parent_map_lines": [
+        649
+      ]
+    },
+    "0-13": {
+      "source": {
+        "lines": [
+          1824,
+          2270
+        ],
+        "bytes": [
+          57698,
+          70482
+        ],
+        "sha256": "d7077d83662f18ba353f827491b7ba0d78463d4a74eeeba21e7fcfc55569bc6f"
+      },
+      "direct": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        91,
+        101,
+        111,
+        121,
+        658
+      ]
+    },
+    "0-14": {
+      "source": {
+        "lines": [
+          2270,
+          2310
+        ],
+        "bytes": [
+          70482,
+          72280
+        ],
+        "sha256": "c96856743d1acb777314138bf0903295527bd163328a124b8ef92962a508cca6"
+      },
+      "direct": [],
+      "distributed": "各操作の停止",
+      "parent_map_lines": [
+        667
+      ]
+    },
+    "0-15": {
+      "source": {
+        "lines": [
+          2310,
+          2350
+        ],
+        "bytes": [
+          72280,
+          74227
+        ],
+        "sha256": "b77cf01e672525d9e80b1243f0ea3eeed54d7a6dc3396da0e652dbba0ab0c238"
+      },
+      "direct": [
+        13
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        131,
+        676
+      ]
+    },
+    "0-16": {
+      "source": {
+        "lines": [
+          2350,
+          2452
+        ],
+        "bytes": [
+          74227,
+          76843
+        ],
+        "sha256": "63d86fbd219b45d15577bfd31357adfc299d7197f04a73393d8653c8e02c7fc6"
+      },
+      "direct": [
+        14
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        141
+      ]
+    },
+    "0-17": {
+      "source": {
+        "lines": [
+          2452,
+          3030
+        ],
+        "bytes": [
+          76843,
+          94908
+        ],
+        "sha256": "17650e79574daa6180ad553e988ead3dafc6dc496c139b484cb75d29e1ac7b9c"
+      },
+      "direct": [
+        15
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        151
+      ]
+    },
+    "0-18": {
+      "source": {
+        "lines": [
+          3030,
+          3306
+        ],
+        "bytes": [
+          94908,
+          101002
+        ],
+        "sha256": "60ebc8c4429af7be4365193ee94d1bdfd95c11912834ee7f79db41b5c1b90580"
+      },
+      "direct": [
+        16
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        161,
+        685
+      ]
+    },
+    "0-19": {
+      "source": {
+        "lines": [
+          3306,
+          3332
+        ],
+        "bytes": [
+          101002,
+          102339
+        ],
+        "sha256": "b963cb60d6d7fb4702ea392b00d92b0977e60becc567b84f9eddd3095c9c99a2"
+      },
+      "direct": [],
+      "distributed": "全行の射程と再評価",
+      "parent_map_lines": [
+        694
+      ]
+    },
+    "R0": {
+      "source": {
+        "lines": [
+          3332,
+          3394
+        ],
+        "bytes": [
+          102339,
+          103892
+        ],
+        "sha256": "55f5fe0eefd6b82305cf79dc5734df117a8845803bc49715a1c513a3a7a568ec"
+      },
+      "direct": [],
+      "distributed": "第一層全体",
+      "parent_map_lines": [
+        703
+      ]
+    },
+    "R1": {
+      "source": {
+        "lines": [
+          3394,
+          3535
+        ],
+        "bytes": [
+          103892,
+          106658
+        ],
+        "sha256": "271de57843fc52c27adfb4c50c588d364f4ae62021c1920c5a57d9f00c6d751a"
+      },
+      "direct": [
+        17
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        171
+      ]
+    },
+    "R2": {
+      "source": {
+        "lines": [
+          3535,
+          3587
+        ],
+        "bytes": [
+          106658,
+          108135
+        ],
+        "sha256": "914a4c39e129bb8dd020a37a61623bb4ab99faff8c99eeb897e20412d7f7a4b1"
+      },
+      "direct": [
+        18
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        181
+      ]
+    },
+    "R3": {
+      "source": {
+        "lines": [
+          3587,
+          3643
+        ],
+        "bytes": [
+          108135,
+          109671
+        ],
+        "sha256": "812c37c22e89bd35c767f8e7dd03fd61acb76b2be20dfaf9c99a9e8c5e44ab3d"
+      },
+      "direct": [
+        19
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        191
+      ]
+    },
+    "R4": {
+      "source": {
+        "lines": [
+          3643,
+          3667
+        ],
+        "bytes": [
+          109671,
+          110366
+        ],
+        "sha256": "708f77d4fb81d553cf71bb5131420c53cf1903c5dd6ca542719a9c387b068ade"
+      },
+      "direct": [
+        20
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        201
+      ]
+    },
+    "R5": {
+      "source": {
+        "lines": [
+          3667,
+          3677
+        ],
+        "bytes": [
+          110366,
+          110680
+        ],
+        "sha256": "96a41bafd112810703c553371307e682f3a84d0c678fa398218ce9e60b1335a3"
+      },
+      "direct": [],
+      "distributed": "21–25",
+      "parent_map_lines": [
+        712
+      ]
+    },
+    "R5-A": {
+      "source": {
+        "lines": [
+          3677,
+          3849
+        ],
+        "bytes": [
+          110680,
+          114374
+        ],
+        "sha256": "b8809179bda443afff67b458e63c5107b1affbc92d35348959d9cac2d2c1d489"
+      },
+      "direct": [
+        21
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        211
+      ]
+    },
+    "R5-B": {
+      "source": {
+        "lines": [
+          3849,
+          3895
+        ],
+        "bytes": [
+          114374,
+          115042
+        ],
+        "sha256": "3e47be61d2ca425759eae4cf2841bdff1798f4dc82e691ce47f11c7288c38734"
+      },
+      "direct": [
+        22
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        221
+      ]
+    },
+    "R5-C": {
+      "source": {
+        "lines": [
+          3895,
+          3929
+        ],
+        "bytes": [
+          115042,
+          115991
+        ],
+        "sha256": "054400ff8f814cf75e3bbed01d8b2d54ecf6ca8e34b0fc33f0708399da7cea48"
+      },
+      "direct": [
+        23
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        231
+      ]
+    },
+    "R5-D": {
+      "source": {
+        "lines": [
+          3929,
+          3981
+        ],
+        "bytes": [
+          115991,
+          117470
+        ],
+        "sha256": "fe6142ae5e64c66aab305433be6116b9728c02269ad1f11bf7674b1d5b7e053e"
+      },
+      "direct": [
+        24
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        241
+      ]
+    },
+    "R5-E": {
+      "source": {
+        "lines": [
+          3981,
+          4023
+        ],
+        "bytes": [
+          117470,
+          118806
+        ],
+        "sha256": "6a782329c7321c98a1652df3bb2f1005141bf437c910933259f13b49e23d291f"
+      },
+      "direct": [
+        25
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        251
+      ]
+    },
+    "R6": {
+      "source": {
+        "lines": [
+          4023,
+          4073
+        ],
+        "bytes": [
+          118806,
+          120271
+        ],
+        "sha256": "8da9a01279685be5c5fe512a4f4500bbf6b54d8c8db2ce0327a64c6a420c35ff"
+      },
+      "direct": [
+        26
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        261
+      ]
+    },
+    "R7": {
+      "source": {
+        "lines": [
+          4073,
+          4119
+        ],
+        "bytes": [
+          120271,
+          121270
+        ],
+        "sha256": "18b84cda91850dc9ee652d02d6abcd1a18b82cdd0a59fb4eae024fb699ad0d82"
+      },
+      "direct": [
+        27
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        271
+      ]
+    },
+    "R8": {
+      "source": {
+        "lines": [
+          4119,
+          4147
+        ],
+        "bytes": [
+          121270,
+          122026
+        ],
+        "sha256": "c68d10d60a361b0126b0df36a9967d8810c28eb28fef953ae4af46a6552bd2c3"
+      },
+      "direct": [
+        28
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        281
+      ]
+    },
+    "R9": {
+      "source": {
+        "lines": [
+          4147,
+          4347
+        ],
+        "bytes": [
+          122026,
+          125767
+        ],
+        "sha256": "2832113a1b3153963c5a40b298f65f5b3ec67ab492d1cd6735a8c1be84606719"
+      },
+      "direct": [
+        29
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        291
+      ]
+    },
+    "R10": {
+      "source": {
+        "lines": [
+          4347,
+          4514
+        ],
+        "bytes": [
+          125767,
+          129416
+        ],
+        "sha256": "e73342970a95c17a61a8e6d5c0d67200db0c7d4c5732a686f77bba2ee306d4ed"
+      },
+      "direct": [
+        30
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        301
+      ]
+    },
+    "R11": {
+      "source": {
+        "lines": [
+          4514,
+          4548
+        ],
+        "bytes": [
+          129416,
+          130727
+        ],
+        "sha256": "14e658f9c73b89da9ce4298459be6ec920729923eeca1f87b1d175bec080c3d5"
+      },
+      "direct": [
+        31
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        311
+      ]
+    },
+    "R12": {
+      "source": {
+        "lines": [
+          4548,
+          4586
+        ],
+        "bytes": [
+          130727,
+          131527
+        ],
+        "sha256": "243f6494a442b7f5cf660e34c7f44a3dbcd28c10d98a712a1d2ffb7a11034476"
+      },
+      "direct": [
+        32
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        321
+      ]
+    },
+    "R13": {
+      "source": {
+        "lines": [
+          4586,
+          4624
+        ],
+        "bytes": [
+          131527,
+          132640
+        ],
+        "sha256": "0c2a1ee24952c55a7ebaf0c683aefcc075c162466b13317098c7d36f50c1be1f"
+      },
+      "direct": [
+        33
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        331
+      ]
+    },
+    "R14": {
+      "source": {
+        "lines": [
+          4624,
+          4660
+        ],
+        "bytes": [
+          132640,
+          133667
+        ],
+        "sha256": "8d30a42fb15e4772175b6ea9a876e51330d59b44e8faea26937209dc2426c4a9"
+      },
+      "direct": [
+        34
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        341
+      ]
+    },
+    "R15": {
+      "source": {
+        "lines": [
+          4660,
+          4662
+        ],
+        "bytes": [
+          133667,
+          133717
+        ],
+        "sha256": "cc9ae73998bf41b85e8beba34a79f3e38b3a29c1138ae8cf52ef5115e9784fc8"
+      },
+      "direct": [],
+      "distributed": "35–37",
+      "parent_map_lines": [
+        721
+      ]
+    },
+    "R15-A": {
+      "source": {
+        "lines": [
+          4662,
+          4720
+        ],
+        "bytes": [
+          133717,
+          135130
+        ],
+        "sha256": "3e5d728e47f16a2d7f5faef340db2d9a415a4402a773adb8e66f33c74a199c39"
+      },
+      "direct": [
+        35
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        351
+      ]
+    },
+    "R15-B": {
+      "source": {
+        "lines": [
+          4720,
+          4796
+        ],
+        "bytes": [
+          135130,
+          136983
+        ],
+        "sha256": "cd6154c3114fc5821e6cf9d31fc315935938fb7be0e80d4c6ba74748bd6e100f"
+      },
+      "direct": [
+        36
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        361
+      ]
+    },
+    "R15-C": {
+      "source": {
+        "lines": [
+          4796,
+          4998
+        ],
+        "bytes": [
+          136983,
+          142502
+        ],
+        "sha256": "151d6e528eb9aa9dafb9a58ca30cda3eaaf0f1c9147cd9f8e1639c51a3ad1b06"
+      },
+      "direct": [
+        37
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        371
+      ]
+    },
+    "R16": {
+      "source": {
+        "lines": [
+          4998,
+          5020
+        ],
+        "bytes": [
+          142502,
+          143403
+        ],
+        "sha256": "5e526b2348f7e3d450124ced7026b1e7e05d6f0bef5459c56897fe5feb224bb9"
+      },
+      "direct": [],
+      "distributed": "確定強度と停止 03/41",
+      "parent_map_lines": [
+        730
+      ]
+    },
+    "R17": {
+      "source": {
+        "lines": [
+          5020,
+          5342
+        ],
+        "bytes": [
+          143403,
+          150920
+        ],
+        "sha256": "447b034d8f092c6cbcb058230b40701d534ae453384a45e3975c39152f7adc88"
+      },
+      "direct": [
+        38
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        381
+      ]
+    },
+    "R18": {
+      "source": {
+        "lines": [
+          5342,
+          5422
+        ],
+        "bytes": [
+          150920,
+          153103
+        ],
+        "sha256": "89960f2186d13a4afce4f301c77555487834bc7b277a1ae4ff5f9542eb220efb"
+      },
+      "direct": [
+        39
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        391
+      ]
+    },
+    "R19": {
+      "source": {
+        "lines": [
+          5422,
+          5720
+        ],
+        "bytes": [
+          153103,
+          160843
+        ],
+        "sha256": "d9d58028a0c3bf04d607f3c46e8b83640a1c801eb1e06bcb4f01d6e1a026cafb"
+      },
+      "direct": [
+        40
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        401
+      ]
+    },
+    "R20": {
+      "source": {
+        "lines": [
+          5720,
+          5746
+        ],
+        "bytes": [
+          160843,
+          161738
+        ],
+        "sha256": "2cedd76f08d3a6903d6f383afb53b674c7a697efb8d1930548e6c375bd3a9fc7"
+      },
+      "direct": [],
+      "distributed": "41/42と配送",
+      "parent_map_lines": [
+        739
+      ]
+    },
+    "R20-A": {
+      "source": {
+        "lines": [
+          5746,
+          5794
+        ],
+        "bytes": [
+          161738,
+          163486
+        ],
+        "sha256": "6f7f8a81a0edc10759098d364b311748d99b2b8585f542c994db2d6b9bdcc622"
+      },
+      "direct": [
+        41
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        411
+      ]
+    },
+    "R20-B": {
+      "source": {
+        "lines": [
+          5794,
+          5832
+        ],
+        "bytes": [
+          163486,
+          165221
+        ],
+        "sha256": "15e393cf19c177375d339518b2ceb84bf7818170ac68e04bc5bef738882129b6"
+      },
+      "direct": [],
+      "distributed": "実登録から配送",
+      "parent_map_lines": [
+        748
+      ]
+    },
+    "R20-C": {
+      "source": {
+        "lines": [
+          5832,
+          5923
+        ],
+        "bytes": [
+          165221,
+          168363
+        ],
+        "sha256": "a9a94ca9aee1a7eca5eb025b2c2b0f83d321cb45a7934bdff63a7704d2ed223c"
+      },
+      "direct": [
+        42
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        421
+      ]
+    },
+    "R21": {
+      "source": {
+        "lines": [
+          5923,
+          6015
+        ],
+        "bytes": [
+          168363,
+          170558
+        ],
+        "sha256": "e7d4cc07200f653af81742f4d2d1bb6b4820483cd7ae163fd0c02aa87e8c1ac2"
+      },
+      "direct": [
+        43
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        431
+      ]
+    },
+    "評価層": {
+      "source": {
+        "lines": [
+          6015,
+          6031
+        ],
+        "bytes": [
+          170558,
+          171151
+        ],
+        "sha256": "2fe82bd5e143dc7f1c3b382dd3410d2cdf91415d6e78d27b00267ea382d9a382"
+      },
+      "direct": [],
+      "distributed": "44/61以降",
+      "parent_map_lines": []
+    },
+    "E0": {
+      "source": {
+        "lines": [
+          6031,
+          6049
+        ],
+        "bytes": [
+          171151,
+          171585
+        ],
+        "sha256": "aada6a131f62c8097103704f17ae3eb33e76d73af1588ec70c69e7971445fecf"
+      },
+      "direct": [
+        44
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        441
+      ]
+    },
+    "E1": {
+      "source": {
+        "lines": [
+          6049,
+          6061
+        ],
+        "bytes": [
+          171585,
+          172271
+        ],
+        "sha256": "3b8663e1c16e752e989235ff39f137c2638d471c41063850e719d60122b96b62"
+      },
+      "direct": [
+        45
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        451
+      ]
+    },
+    "E2": {
+      "source": {
+        "lines": [
+          6061,
+          6077
+        ],
+        "bytes": [
+          172271,
+          172922
+        ],
+        "sha256": "1a204287206d983f09d40ab387f303de5dcad2e63389f4b5114dd674748a7aa5"
+      },
+      "direct": [
+        46
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        461
+      ]
+    },
+    "E3": {
+      "source": {
+        "lines": [
+          6077,
+          6113
+        ],
+        "bytes": [
+          172922,
+          173575
+        ],
+        "sha256": "3c9a9a8b8529055079bdfe898987912c52a604acf1b9360912cbf74bc5dceab8"
+      },
+      "direct": [
+        47
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        471
+      ]
+    },
+    "E4": {
+      "source": {
+        "lines": [
+          6113,
+          6133
+        ],
+        "bytes": [
+          173575,
+          174247
+        ],
+        "sha256": "d8efd06ba36accbe8ec4b178cc9068ae8451cae002b0544ddc87f8a1fdf33c14"
+      },
+      "direct": [
+        48
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        481
+      ]
+    },
+    "E5": {
+      "source": {
+        "lines": [
+          6133,
+          6149
+        ],
+        "bytes": [
+          174247,
+          174583
+        ],
+        "sha256": "651204d0803085bd7a2bd53463a4fe4cd9d31a524cc8bd17a0ed3ce87db2070f"
+      },
+      "direct": [
+        49
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        491
+      ]
+    },
+    "E6": {
+      "source": {
+        "lines": [
+          6149,
+          6165
+        ],
+        "bytes": [
+          174583,
+          175310
+        ],
+        "sha256": "3ab680338ab025db9dd14483af2c6bc1609abd06f672840efea72b89b8a8c4d2"
+      },
+      "direct": [
+        50
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        501
+      ]
+    },
+    "E7": {
+      "source": {
+        "lines": [
+          6165,
+          6241
+        ],
+        "bytes": [
+          175310,
+          177857
+        ],
+        "sha256": "c6144fdfe298ccee25dbe18d88c224b0a2f766d4d0be6c92f2a93eb3a2a32269"
+      },
+      "direct": [
+        51
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        511
+      ]
+    },
+    "E8": {
+      "source": {
+        "lines": [
+          6241,
+          6253
+        ],
+        "bytes": [
+          177857,
+          178264
+        ],
+        "sha256": "c1d4c519dfc4c44aad14a67012a068c21a4524ae95376c24b1d184a6a1cc125f"
+      },
+      "direct": [
+        52
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        521
+      ]
+    },
+    "E9": {
+      "source": {
+        "lines": [
+          6253,
+          6507
+        ],
+        "bytes": [
+          178264,
+          185731
+        ],
+        "sha256": "860d0f18493c76d1bc7f42f8e1984c77101cb25874bf7ad37173a194867d1bce"
+      },
+      "direct": [
+        53
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        531
+      ]
+    },
+    "E10": {
+      "source": {
+        "lines": [
+          6507,
+          6529
+        ],
+        "bytes": [
+          185731,
+          186841
+        ],
+        "sha256": "5b57e77d7f8f69e37c1aff6fb40fcdc312b8388ceac0d6c611b29a0e87b53c1c"
+      },
+      "direct": [
+        54
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        541
+      ]
+    },
+    "E11": {
+      "source": {
+        "lines": [
+          6529,
+          6591
+        ],
+        "bytes": [
+          186841,
+          189135
+        ],
+        "sha256": "e5935b8da65621b9e77bdcf215f9f8532aae44cf80e503126a0e627b15331d89"
+      },
+      "direct": [
+        55
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        551
+      ]
+    },
+    "E12": {
+      "source": {
+        "lines": [
+          6591,
+          6611
+        ],
+        "bytes": [
+          189135,
+          189956
+        ],
+        "sha256": "d01239614058823ca066973e55d184592aa7e023f4b112733cd258c639daed1e"
+      },
+      "direct": [
+        56
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        561
+      ]
+    },
+    "E13": {
+      "source": {
+        "lines": [
+          6611,
+          6643
+        ],
+        "bytes": [
+          189956,
+          190717
+        ],
+        "sha256": "4309e144cf027259ba1e04ac1cf9620808003bd714d80bda993bf586cfdcaab6"
+      },
+      "direct": [],
+      "distributed": "02と評価中の命題照合",
+      "parent_map_lines": [
+        757
+      ]
+    },
+    "E14": {
+      "source": {
+        "lines": [
+          6643,
+          6705
+        ],
+        "bytes": [
+          190717,
+          192357
+        ],
+        "sha256": "02c149d21dbb61cf77daf7f4cc8161e778fd5bbb4ea8b253b38014585780f3fd"
+      },
+      "direct": [],
+      "distributed": "複雑な評価の焦点を戻す",
+      "parent_map_lines": [
+        766
+      ]
+    },
+    "E15": {
+      "source": {
+        "lines": [
+          6705,
+          6954
+        ],
+        "bytes": [
+          192357,
+          198872
+        ],
+        "sha256": "543f751fcc4b7fbd5d5a6034f91de57ee98109b3bdc2a59b51d1b72a2a6fd985"
+      },
+      "direct": [
+        57
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        571
+      ]
+    },
+    "E16": {
+      "source": {
+        "lines": [
+          6954,
+          6978
+        ],
+        "bytes": [
+          198872,
+          199726
+        ],
+        "sha256": "a13e6d320d610a89a8939870317726e87a91d3a681adc6337d32a50e0111a7f2"
+      },
+      "direct": [],
+      "distributed": "58/59と配送",
+      "parent_map_lines": [
+        775
+      ]
+    },
+    "E16-A": {
+      "source": {
+        "lines": [
+          6978,
+          7022
+        ],
+        "bytes": [
+          199726,
+          201440
+        ],
+        "sha256": "a9085555f519b29a7f0ebbd7e28a448148c08b44e34fa8729141b23f50d54696"
+      },
+      "direct": [
+        58
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        581
+      ]
+    },
+    "E16-B": {
+      "source": {
+        "lines": [
+          7022,
+          7060
+        ],
+        "bytes": [
+          201440,
+          202727
+        ],
+        "sha256": "f0d6551d7f354c45e3dfba5f826da8c2c9c27f023e5d4fae165d247d88776695"
+      },
+      "direct": [],
+      "distributed": "実登録から配送",
+      "parent_map_lines": [
+        784
+      ]
+    },
+    "E16-C": {
+      "source": {
+        "lines": [
+          7060,
+          7115
+        ],
+        "bytes": [
+          202727,
+          205048
+        ],
+        "sha256": "ef81119d65ef8e704b5e94a5d4faf75cb9d668c5b0941cb66f2e968ac0cd59dc"
+      },
+      "direct": [
+        59
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        591
+      ]
+    },
+    "E17": {
+      "source": {
+        "lines": [
+          7115,
+          7207
+        ],
+        "bytes": [
+          205048,
+          206703
+        ],
+        "sha256": "c50ee1a0ac9e341e024d3041a57bdb70bb0d20fa3d4a4a64ddf5d2323ac8e239"
+      },
+      "direct": [
+        60
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        601
+      ]
+    },
+    "I1": {
+      "source": {
+        "lines": [
+          7207,
+          7309
+        ],
+        "bytes": [
+          206703,
+          209111
+        ],
+        "sha256": "d6ce03941e169fe13956d7d7a4daebbeedeaf96b3e770b1c28107a964bb73024"
+      },
+      "direct": [
+        61
+      ],
+      "distributed": null,
+      "parent_map_lines": [
+        611
+      ]
+    },
+    "I2": {
+      "source": {
+        "lines": [
+          7309,
+          7355
+        ],
+        "bytes": [
+          209111,
+          210219
+        ],
+        "sha256": "f8042c58459bde15d81ecf7d07dda4848fcacd0247fb5db7f4068e09331c6328"
+      },
+      "direct": [],
+      "distributed": "45 E1と同じ帰還",
+      "parent_map_lines": []
+    },
+    "I3": {
+      "source": {
+        "lines": [
+          7355,
+          7401
+        ],
+        "bytes": [
+          210219,
+          211853
+        ],
+        "sha256": "edf26b22b3a0d62ae6e363e1d2d8b5325a2ca3cdff4a3a59d28d7df7fedb5f16"
+      },
+      "direct": [],
+      "distributed": "評価からの非遡及 08/39",
+      "parent_map_lines": [
+        793
+      ]
+    },
+    "共通出力": {
+      "source": {
+        "lines": [
+          7401,
+          7543
+        ],
+        "bytes": [
+          211853,
+          215936
+        ],
+        "sha256": "90bc3f58a5585aa0811a40eb34f86c993840315704cca3c3340d4b7422f67391"
+      },
+      "direct": [],
+      "distributed": "43/60",
+      "parent_map_lines": []
+    },
+    "最終核": {
+      "source": {
+        "lines": [
+          7543,
+          8196
+        ],
+        "bytes": [
+          215936,
+          236679
+        ],
+        "sha256": "05d02d0bd415a22cb412e701db3e52c2d4ae480b326f8c6c6d85cdfb10de4107"
+      },
+      "direct": [],
+      "distributed": "常時規則と直接義務の再確認",
+      "parent_map_lines": []
+    }
+  },
+  "review": [
+    {
+      "row": 1,
+      "owner": "0-1",
+      "candidate": [
+        19,
+        382
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 2,
+      "owner": "0-2",
+      "candidate": [
+        383,
+        874
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 3,
+      "owner": "0-4",
+      "candidate": [
+        875,
+        1560
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 4,
+      "owner": "0-5",
+      "candidate": [
+        1561,
+        2344
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 5,
+      "owner": "0-6",
+      "candidate": [
+        2345,
+        3087
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 6,
+      "owner": "0-7",
+      "candidate": [
+        3088,
+        3724
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 7,
+      "owner": "0-8",
+      "candidate": [
+        3725,
+        4580
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 8,
+      "owner": "0-9",
+      "candidate": [
+        4581,
+        5547
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 9,
+      "owner": "0-13",
+      "candidate": [
+        5548,
+        6088
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 10,
+      "owner": "0-13",
+      "candidate": [
+        6089,
+        6743
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 11,
+      "owner": "0-13",
+      "candidate": [
+        6744,
+        6872
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 12,
+      "owner": "0-13",
+      "candidate": [
+        6873,
+        7464
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 13,
+      "owner": "0-15",
+      "candidate": [
+        7465,
+        8268
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 14,
+      "owner": "0-16",
+      "candidate": [
+        8269,
+        8345
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 15,
+      "owner": "0-17",
+      "candidate": [
+        8346,
+        9341
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 16,
+      "owner": "0-18",
+      "candidate": [
+        9342,
+        10173
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 17,
+      "owner": "R1",
+      "candidate": [
+        10174,
+        10983
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 18,
+      "owner": "R2",
+      "candidate": [
+        10984,
+        11842
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 19,
+      "owner": "R3",
+      "candidate": [
+        11843,
+        12841
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 20,
+      "owner": "R4",
+      "candidate": [
+        12842,
+        13861
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 21,
+      "owner": "R5-A",
+      "candidate": [
+        13862,
+        14988
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 22,
+      "owner": "R5-B",
+      "candidate": [
+        14989,
+        15698
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 23,
+      "owner": "R5-C",
+      "candidate": [
+        15699,
+        16344
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 24,
+      "owner": "R5-D",
+      "candidate": [
+        16345,
+        17153
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 25,
+      "owner": "R5-E",
+      "candidate": [
+        17154,
+        17629
+      ],
+      "formal": "PENDING",
+      "change_lines": [
+        17181,
+        17183
+      ],
+      "gate": "R12_GATE_ja.md"
+    },
+    {
+      "row": 26,
+      "owner": "R6",
+      "candidate": [
+        17630,
+        18341
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 27,
+      "owner": "R7",
+      "candidate": [
+        18342,
+        19028
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 28,
+      "owner": "R8",
+      "candidate": [
+        19029,
+        19885
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 29,
+      "owner": "R9",
+      "candidate": [
+        19886,
+        21160
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 30,
+      "owner": "R10",
+      "candidate": [
+        21161,
+        21860
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 31,
+      "owner": "R11",
+      "candidate": [
+        21861,
+        22713
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 32,
+      "owner": "R12",
+      "candidate": [
+        22714,
+        23130
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 33,
+      "owner": "R13",
+      "candidate": [
+        23131,
+        23553
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 34,
+      "owner": "R14",
+      "candidate": [
+        23554,
+        23683
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 35,
+      "owner": "R15-A",
+      "candidate": [
+        23684,
+        23815
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 36,
+      "owner": "R15-B",
+      "candidate": [
+        23816,
+        24112
+      ],
+      "formal": "PENDING",
+      "change_lines": [
+        23826
+      ],
+      "gate": "R12_GATE_ja.md"
+    },
+    {
+      "row": 37,
+      "owner": "R15-C",
+      "candidate": [
+        24113,
+        24477
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 38,
+      "owner": "R17",
+      "candidate": [
+        24478,
+        24756
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 39,
+      "owner": "R18",
+      "candidate": [
+        24757,
+        24955
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 40,
+      "owner": "R19",
+      "candidate": [
+        24956,
+        25443
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 41,
+      "owner": "R20-A",
+      "candidate": [
+        25444,
+        25725
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 42,
+      "owner": "R20-C",
+      "candidate": [
+        25726,
+        26108
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 43,
+      "owner": "R21",
+      "candidate": [
+        26109,
+        26417
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 44,
+      "owner": "E0",
+      "candidate": [
+        26418,
+        26767
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 45,
+      "owner": "E1",
+      "candidate": [
+        26768,
+        27065
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 46,
+      "owner": "E2",
+      "candidate": [
+        27066,
+        27434
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 47,
+      "owner": "E3",
+      "candidate": [
+        27435,
+        28050
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 48,
+      "owner": "E4",
+      "candidate": [
+        28051,
+        28521
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 49,
+      "owner": "E5",
+      "candidate": [
+        28522,
+        29045
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 50,
+      "owner": "E6",
+      "candidate": [
+        29046,
+        29693
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 51,
+      "owner": "E7",
+      "candidate": [
+        29694,
+        30343
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 52,
+      "owner": "E8",
+      "candidate": [
+        30344,
+        30999
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 53,
+      "owner": "E9",
+      "candidate": [
+        31000,
+        31445
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 54,
+      "owner": "E10",
+      "candidate": [
+        31446,
+        31958
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 55,
+      "owner": "E11",
+      "candidate": [
+        31959,
+        32393
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 56,
+      "owner": "E12",
+      "candidate": [
+        32394,
+        32604
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 57,
+      "owner": "E15",
+      "candidate": [
+        32605,
+        33069
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 58,
+      "owner": "E16-A",
+      "candidate": [
+        33070,
+        33345
+      ],
+      "formal": "PENDING",
+      "change_lines": [
+        33110
+      ],
+      "gate": "R11継承。E16-Aの参照版のみ更新"
+    },
+    {
+      "row": 59,
+      "owner": "E16-C",
+      "candidate": [
+        33346,
+        33647
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 60,
+      "owner": "E17",
+      "candidate": [
+        33648,
+        34087
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    },
+    {
+      "row": 61,
+      "owner": "I1",
+      "candidate": [
+        34088,
+        34470
+      ],
+      "formal": "PENDING",
+      "change_lines": [],
+      "gate": "R11継承"
+    }
+  ],
+  "semantic_adequacy": "not certified",
+  "protocol": "39e64fd30cd73b71af8a6f2bb203ffcc602377e6ded634b28959e1f281e35444",
+  "trigger": "4f460fb4a58614c1c6eb45627250efadad10abce0328ee4c2891a2a533ef3d63",
+  "parent_map_lines_origin": "v0.9"
+}

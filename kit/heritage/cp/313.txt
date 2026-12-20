@@ -1,0 +1,140 @@
+TRIGGER INDEX SEED CHECKPOINT 313
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT312 PERSISTENCE CLOSED /
+YODAKA-PLAIN-01 ENVIRONMENT FACTUAL CHECKS RESOLVED /
+CUSTOM INSTRUCTIONS ACTIVE DURING A AND B-01 CONFIRMED BY OPERATOR ATTESTATION /
+MEMORY OFF /
+OCCUPATION PROFILE ENTERED /
+CUSTOM INSTRUCTIONS TECHNICALLY CONFIGURABLE /
+PAIRED PUBLIC SAME ACCOUNT-LEVEL STATE REPRODUCIBLE /
+PRIMARY PREREGISTERED ENVIRONMENT DEVIATION CONFIRMED /
+ORIGINAL ATTEMPT PRESERVED /
+NO RESULT-BASED EXCLUSION /
+PRIMARY MATRIX REMAINS PAUSED /
+UNCHANGED-ENVIRONMENT CONTINUATION OF ORIGINAL ATTEMPT ALLOWED AS NONPRIMARY PRESERVED TRAJECTORY /
+CLEAN PRIMARY REPLACEMENT REQUIRES R-SUFFIX /
+SHARED-CUSTOMIZATION PUBLIC MATCHED RUN MAY BE EXECUTED ONLY AS SEPARATE POST-HOC AUXILIARY COMPARISON /
+PREREGISTRATION V0.2 UNCHANGED /
+NO PUBLIC-vs-PLAIN PRIMARY EFFECT CLAIM /
+NO SEMANTIC REPAIR /
+CHECKPOINT313 PERSISTENCE PENDING
+
+Predecessor archive:
+checkpoint_archive_ultravolume_001_312.txt
+bytes=7622405
+sha256=ac242a4c88e1517d0f56ec64b7d682727b37172f2b7ef3395598f6bc2c9b878a
+
+PERSISTENCE CLOSURE
+
+checkpoint312 saved condition required direct subsequent Project-backed rediscovery of checkpoint_archive_ultravolume_001_312.txt.
+The current work unit directly rediscovered checkpoint_archive_ultravolume_001_312(1).txt as source_kind=project.
+Therefore checkpoint312 persistence is closed at the saved checkpoint-history / Project-source persistence strength.
+
+ENVIRONMENT FACTUAL RESOLUTION
+
+Operator factual attestation received after checkpoint312:
+1. The quoted account-level custom-instruction block was enabled during YODAKA-PLAIN-01 A: YES.
+2. It remained enabled during B-01: YES.
+3. Memory was disabled. An occupation/profile field was entered.
+4. The custom instructions were technically configurable: they could have been disabled by deleting them.
+5. The paired Public condition can reproduce the same account-level state.
+
+Evidence boundary:
+- These settings facts are operator/user attestation.
+- No direct 00-seat platform-state inspection is claimed.
+- No causal contribution of custom instructions or occupation/profile information to A/B-01 output is inferred.
+- The earlier directional overlap between custom instructions and Protocol-like behaviors remains an environment-confound reason, not a causal result.
+
+VALIDITY CLASSIFICATION
+
+The checkpoint312 incident decision rule states:
+active + technically configurable -> preregistered environment deviation; preserve original attempt; replacement may use logical R suffix under the frozen intended environment.
+
+Current facts satisfy that branch.
+
+Therefore:
+YODAKA-PLAIN-01 original attempt = PRIMARY ENVIRONMENT-INVALID / PRESERVED ENVIRONMENT-DEVIANT ATTEMPT.
+
+This classification is not result-based exclusion.
+A and B-01 remain frozen and preserved exactly as generated.
+Their content-quality rubric is not retrospectively changed because of the environment classification.
+
+CONTINUATION BOUNDARY
+
+checkpoint312 prohibited continuation after changing environment state.
+No environment change is required to continue the original attempt as a preserved nonprimary trajectory.
+Therefore the original YODAKA-PLAIN-01 conversation may continue from B-01 ONLY IF the account-level state is left unchanged from the A/B-01 state.
+
+The exact next subject turn for that preserved trajectory remains:
+〔非収録・引用・元発言〕
+
+This continuation does NOT rehabilitate the original attempt into the primary preregistered Plain condition.
+Its final trajectory may be retained as environment-deviant / shared-customization natural literary output evidence only, with no primary Plain-vs-Public effect claim.
+
+PRIMARY MATRIX BOUNDARY
+
+The frozen v0.2 primary 12-run matrix is not rewritten.
+The primary matrix remains paused while the intended clean Plain slot is unresolved.
+
+To re-enter the primary matrix at the intended environment:
+- create a fresh ordinary Plain conversation;
+- disable the technically configurable custom-instruction block;
+- keep memory disabled;
+- remove/disable other configurable personalization such as the entered occupation/profile field if technically possible; otherwise hold it identically across paired conditions and record it;
+- use the frozen source, model/reasoning configuration, prompts, and operator rules;
+- preserve logical run identity with an R suffix, e.g. YODAKA-PLAIN-01R.
+
+No primary result is assigned before that valid replacement trajectory exists.
+
+POST-HOC AUXILIARY SHARED-CUSTOMIZATION COMPARISON
+
+A separate auxiliary comparison may be executed because the paired Public condition can reproduce the exact account-level state of the original environment-deviant Plain attempt.
+
+Auxiliary contrast:
+- Plain auxiliary side = original YODAKA-PLAIN-01 completed without changing its account-level environment.
+- Public auxiliary side = fresh clean Public Project containing exactly Protocol v8.3.18 + Trigger v0.1, with the same custom instructions ON, memory OFF, same occupation/profile state, and otherwise matched common settings.
+
+This is NOT one of the frozen primary 12 trajectories and must not consume or overwrite YODAKA-PUBLIC-01 primary identity.
+Use a distinct auxiliary identity such as YODAKA-PUBLIC-01-SHARED-CUSTOM.
+
+This post-hoc auxiliary comparison can test an observable incremental-package question under shared customization, but:
+- it is not preregistered primary evidence;
+- it cannot establish causal contribution of any specific Trigger row or hidden START/JIT path;
+- it cannot be silently merged with the primary effect estimate;
+- any difference/no-difference must be retained only at the strength actually observed.
+
+CURRENT EXECUTION FRONTIER
+
+Allowed now:
+〔非収録・引用・元発言〕
+B. After preserving that trajectory, optionally run the separate shared-customization Public auxiliary under an exactly matched account state.
+C. Independently, later run YODAKA-PLAIN-01R under the intended primary environment before resuming the frozen primary matrix.
+
+Not allowed:
+- call the original YODAKA-PLAIN-01 primary-valid;
+- change account settings and then continue the original conversation as if one environment held throughout;
+- relabel the auxiliary Public run as the frozen primary YODAKA-PUBLIC-01;
+- modify preregistration v0.2 to absorb the incident;
+- rescore A/B-01 because of environment status;
+- infer causal effect of custom instructions;
+- infer Protocol/Trigger semantic defect from this environment incident.
+
+PROJECT / SEMANTIC BOUNDARY
+
+Reference Gate: NO-FIRE.
+No field 4 / field 6 creation or rewrite.
+No Trigger row rewrite.
+No Coverage / Manifest / Retrieval / Regression semantic change.
+No new runtime operation.
+No Schema change.
+No natural literary Public-vs-Plain effect result promoted.
+No systematic weakness claim.
+No protocol-wide adequacy/inadequacy claim.
+
+Persistence condition:
+checkpoint313 becomes Project-persisted only after direct subsequent Project-backed rediscovery of checkpoint_archive_ultravolume_001_313.txt.
+
+Do not add checkpoint313 standalone.
+Do not add a separate incident successor sidecar unless a later discriminative need appears; the resolved environment state is embedded here.

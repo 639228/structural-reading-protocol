@@ -1,0 +1,1816 @@
+Trigger_Index_seed_checkpoint_155
+
+保存構造基準
+
+現在のProject物理正本コンテナ：
+checkpoint_archive_volume_001_060.txt
+checkpoint_archive_volume_061_093.txt
+checkpoint_archive_volume_094_124.txt
+checkpoint_archive_volume_125_151.txt
+
+current standalone logical checkpoint：
+Trigger_Index_seed_checkpoint_154.txt
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_154.txt
+
+第二階層volume integrationはphysical hierarchical containerizationのみ。
+checkpoint_001〜151のlogical checkpoint identity / range archive identity / historical stateはvolume内部で維持。
+volume作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜154の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で独立実行到達を保存されるものをCoverage targetとする。
+
+target identificationとcoverage adequacyを分離。
+
+entry exists ≠ Coverage adequate。
+
+dedicated row absence ≠ automatic Coverage gap。
+
+既存entry / owner routeから規範的境界を失わず必要runtime actionへ到達できる場合、distributed entranceとして評価する。
+
+row-unit working principle：
+「規範的境界を保存した最小実行entry」。
+
+one operation = one row一般則にはしない。
+
+
+checkpoint_154時点
+
+I1
+第一層から第二層へ渡してよいもの：
+
+standalone Coverage target：
+positive。
+
+working identity：
+first-layer-result state-preserving /
+provenance-and-proposition-distinction-preserving /
+evaluation-input admissibility and handoff action。
+
+working target count：
+one。
+
+payload-family branches：
+same target / selective by current evaluation purpose。
+
+fixed all-payload checklist：
+rejected。
+
+first-layer result existence → evaluation activation：
+rejected。
+
+unconfirmed → confirmed promotion：
+rejected。
+
+multiplicity → hold weakening：
+rejected。
+
+confirmed → hypothesis demotion：
+rejected。
+
+structural difference → evaluative originality：
+rejected。
+
+external novelty = structural originality：
+rejected。
+
+independent arrival = precedence：
+rejected。
+
+other-seat conclusion = confirmed text fact：
+rejected。
+
+audit-route / reentry state = target knowledge：
+rejected。
+
+spec state = work meaning state：
+rejected。
+
+externalization history = work meaning state：
+rejected。
+
+history guarantee loss without scope limitation：
+rejected。
+
+I1 dedicated full 6欄entry：
+absent。
+
+entry existence：
+negative。
+
+distributed entrance：
+partial positive。
+
+self-contained runtime entrance：
+insufficient。
+
+Coverage gap：
+positive。
+
+I1 automatic 0-17 registration：
+not adopted。
+
+I1 explicit solid audit：
+not found / not created。
+
+I1 automatic operation-text audit：
+not adopted。
+
+natural formal I1 execution：
+unconfirmed。
+
+protocol-wide I1 adequacy：
+unconfirmed。
+
+current six-column Schema：
+no change / repair test required。
+
+checkpoint_154次工程：
+I1 dedicated-entry Coverage gap repair。
+
+candidate next stepはこのrepair一件。
+複数candidateからの0-13次手選択はno-fire。
+
+
+今回の対象
+
+1.
+I1 repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+I1 dedicated full 6欄entry v0.1。
+
+4.
+actual first→second handoff entrance。
+
+5.
+E0 positiveだけではI1 startにならないboundary。
+
+6.
+first-layer result exists ≠ automatic handoff。
+
+7.
+current evaluation purposeに必要なpayload subset選択。
+
+8.
+confirmed / inferentially confirmed / hypothesis / unknown preservation。
+
+9.
+meaning-path / multi-axis / question-origin / research / prior-art / history state preservation。
+
+10.
+other-seat conclusion non-transfer / self-side information-state conversion。
+
+11.
+execution / spec / externalization-history nonknowledge boundary。
+
+12.
+history guarantee loss scope limitation transfer。
+
+13.
+underlying state insufficiency時のowner handoff。
+
+14.
+I1自身へのgeneric 0-13 optionality / conditional handoff duty判定。
+
+15.
+I1 automatic 0-17 registration noncreation。
+
+16.
+I1 solid audit noncreation。
+
+17.
+I2 / E1 return後new-state rehandoff。
+
+18.
+same-state duplicate handoff finite stop。
+
+19.
+0-6 inaccessible state。
+
+20.
+one-entry architecture pressure。
+
+21.
+限定人工fixture validation。
+
+22.
+Coverage state update。
+
+23.
+I2 interface-position same-target pass-through確認。
+
+24.
+next I3 current-standard state。
+
+新Schema。
+handoff-mode列。
+payload-type列。
+state-kind列。
+provenance列。
+layer列。
+forward/return列。
+evaluation-input列。
+history-guarantee列。
+other-seat列。
+registration列。
+direct-duty正式列。
+I / II formalization。
+
+を前提化しない。
+
+今回のdevelopment repair自体を、
+I1 natural formal execution positive。
+I1 natural handoff positive。
+I1 natural state-preservation positive。
+I1 natural R19 conversion positive。
+I1 natural history-limit transfer positive。
+I1 natural E1/I2 return chain positive。
+I1 natural 0-17 event positive。
+その他natural evidence
+へ数えない。
+
+
+今回の証拠由来
+
+構造的読解プロトコル v8.3.18本文。
+
+checkpoint_archive_volume_001_060。
+checkpoint_archive_volume_061_093。
+checkpoint_archive_volume_094_124。
+checkpoint_archive_volume_125_151。
+checkpoint_152。
+checkpoint_153。
+checkpoint_154。
+
+限定人工fixture。
+
+特に：
+
+checkpoint_50：
+0-7 repair fixture RF-07-P10で、first-layer resultを第二層へ渡す時にF / inferential P + path / H / U / meaning path + re-identifiable difference / analysis-formed Q + originを潰さず渡す必要をlimited artificial support。
+I1 own entry adequacyへ自動転送しない。
+
+checkpoint_57：
+0-12 reconciliationでI1 = first→second handoff semantics owner、E0 = activation、E1/I2 = return、E17 = evaluation outputと分離。
+
+checkpoint_119 / 120：
+E0 repaired。
+E0 positive ≠ I1 complete。
+
+checkpoint_121 / 122：
+E1 / I2 shared return target repaired。
+return complete ≠ I1 re-handoff complete。
+
+checkpoint_153：
+E17 repaired。
+E17 grounding requires I1-compatible payload but E17 ≠ I1。
+
+checkpoint_154：
+I1 standalone target positive。
+working target count one。
+dedicated entry absent。
+distributed entrance partial。
+self-contained entrance insufficient。
+Coverage gap positive。
+next = dedicated-entry repair。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+I1 standalone Coverage target positive。
+I1 dedicated full 6欄entry absent。
+distributed entrance partial positive only。
+Coverage gap positive。
+
+current runtimeからself-containedに、
+
+actual first→second use boundary。
+current evaluation-purpose-relative payload subset S。
+S each itemのstate / provenance / proposition / scope / history limitation。
+other-seat candidate transformation。
+execution/spec/externalization-history nonknowledge exclusion。
+underlying state insufficiency時のowner return。
+I2 return後のnew-state rehandoff。
+finite stop。
+
+へ到達するentryがない。
+
+entry absentのままでは、
+
+E0 positive → all first-layer results transfer。
+first-layer result exists → evaluation transfer。
+payload list fixed checklist化。
+unconfirmed → confirmed promotion。
+confirmed → hypothesis demotion。
+multiplicity → hold weakening。
+structural difference → originality value promotion。
+external novelty = structural originality。
+independent arrival = precedence。
+other-seat conclusion = target fact。
+audit route = target knowledge。
+spec state = work meaning。
+externalization history = work meaning。
+history guarantee loss omission。
+return後same-state duplicate handoff無限化。
+I1 automatic registration。
+I1 solid audit新設。
+
+等のoverdispatch / underdispatch / layer collapse / state collapse / instrumentation inflation riskが残る。
+
+限定人工fixtureでこれらを実質的に識別可能。
+
+判定：
+I1 dedicated-entry Coverage gap repair necessary。
+
+candidate next stepはこのrepair一件なので、複数next-step candidatesからの0-13次手選択はno-fire。
+
+
+Reference Gate
+
+今回new field 4 necessity boundary / field 6 stopを作成するためPASS required。
+
+対応条文：
+
+I1
+第一層から第二層へ渡してよいもの。
+
+0-12
+読解層と評価層を分離する。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+boundary：
+E0。
+I2 / E1。
+0-2。
+0-4。
+0-6。
+0-7。
+0-9。
+0-17。
+0-18。
+R3。
+R10。
+R15-C。
+R17。
+R18。
+R19。
+E9。
+E17。
+
+作業チャットへ明示表示したI1：
+
+「第二層へ渡してよいのは、」
+として、第一層で確認された本文事実、確認済み外部資料、出所と射程が明示された証言、成立した構造、推論によって確定した命題とその推論経路、仮説、未確認事項、依頼・質問の命題射程、重要語の意味範囲、意味文脈の経路、経路を成立させる本文上の再同定可能な差、多重意味状態、保留・競合・多重・矛盾の各軸と併存関係、条件変更結果、引用差分の横断統合結果、概念・研究史との接続、予測と履歴、残差再統合結果、探究上・研究上の問いと発生根拠、問いの更新履歴、カテゴリー横断同一性仮説、研究命題、先行例・先行研究の確認事実と探索射程、既存要素・先行構造との差分、変形・接続で新しく成立した機能・関係、独立到達・直接影響・先取性の確認済み事実・推論・未確認状態、R19候補の自席参照照合結果、必要な文単位状態遷移、を列挙。
+
+「他席の結論そのものは、確認済み本文事実として渡さない。」
+
+「他席の指摘は、再照合済みの事実。未確認候補。棄却された候補。その他、現在の情報状態へ変換したうえで必要なら渡す。」
+
+「未確認を確認済みへ昇格させない。」
+
+「多重を保留へ弱めない。」
+
+「確定したものを不必要に仮説へ降格しない。」
+
+「作品内・探究内命題Pと外部的新規性Qを区別する。」
+
+「外部的新規性Qと構造的独創性Rを同一視しない。」
+
+「独立到達Sと先取性Tを同一視しない。」
+
+「第一層で確認された構造的差分を、そのまま価値語としての独創性へ自動昇格させない。」
+
+「履歴保証が失われている判断は、その射程制限も渡す。」
+
+「監査ルート・監査上の再入状態は対象についての知識ではない。」
+
+「仕様状態も、作品そのものの意味状態ではない。」
+
+「外在化検査履歴も、それ自体では作品の意味状態ではない。」
+
+作業チャットへ明示表示した0-12：
+
+「第二層は評価層である。」
+
+「第一層で確認されたものについて、必要な場合のみ価値・達成度・複雑性・独創性その他を評価する。」
+
+「第二層で新しい本文確認が必要になった場合、第二層内部で補完せず第一層へ戻る。」
+
+「評価が不要なら、第二層が一度も起動しないことは正常である。」
+
+作業チャットへ明示表示した0-13 relevant boundary：
+
+「検査可能であることと、現在その検査を実行する必要があることを混同しない。」
+
+候補を未検査のまま残すとcurrent request / required judgmentが成立せず、限定検査に識別力がある場合だけ検査する。
+
+未検査でもcurrent request / judgment strength / judgment typeに実質影響がないなら候補のまま保持してよい。
+
+作業チャットへ明示表示した0-14：
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+
+必要識別成立 / 実質関与なし / 現有資料で識別不能かつ追加材料なし / 必要参照へaccess不能でstop。
+
+作業チャットへ明示表示したI2：
+
+「第二層で新しい参照確認が必要になった場合、第一層へ戻る。」
+
+「第一層へ戻った後に実際に起動した監査対象操作は0-17へ登録する。」
+
+
+Reference Gate central interpretation
+
+I.
+I1 entrance is actual handoff-use, not first-layer-result existence
+
+first-layer state Sが存在するだけではI1を起動しない。
+E0 positiveだけでもI1 completionにはならず、個々のSを全部移送する義務にもならない。
+
+current second-layer evaluation purpose / owner / groundingが、first-layer state Sをactual inputとして使用・再使用しようとする層間移送が具体的に発生した時、I1 responsibilityがmaterialになる。
+
+observable entranceは、
+second layer actual active
+＋
+first-layer state S exists with current state/provenance/scope
+＋
+S is about to be used / reused as evaluation input
+である。
+
+どのSが最終的に必要か、Sが何を意味するか、evaluation resultが何になるかをfield 1で先取りしない。
+
+II.
+I1 itself is a conditional handoff duty once the handoff event exists
+
+actual first→second handoff eventがない場合はI1 no-fire。
+
+一方、actual handoff eventが成立した後、I1本文が禁止するstate変換を避けて渡す責任を、generic 0-13による任意candidateへ落とさない。
+
+「未確認を確認済みへ昇格させても今回答えられる」等をfield 4 escapeにしない。
+
+ただし、既にsame live unitでI1-compliant representationが成立し、同じunchanged stateを継続利用しているだけなら、I1 preservation dutyは既に満たされており、同一payloadの再複製をnew I1 executionとして義務化しない。
+
+formal direct-duty schema / columnは新設しない。
+
+III.
+payload selection is selective by current evaluation purpose
+
+I1 listはadmissible state family。
+all-payload checklistではない。
+
+current evaluationにmaterialなsubsetだけをhandoff。
+irrelevant first-layer stateは存在するだけで渡さない。
+
+IV.
+0-13 applies to exposed underlying owner insufficiency, not to I1 state-preservation duty
+
+handoffしようとするS自体の、
+proposition identity。
+certainty / strength。
+provenance。
+meaning-path existence。
+multi-axis relation。
+question origin / history。
+prior-art state。
+history guarantee。
+その他underlying stateが具体的に不足・混同しており、current evaluationがその差に依存する場合、I1内部で補完しない。
+
+owner candidate Oへ0-13 necessity boundaryを適用。
+
+O未検査でもcurrent evaluation purposeが成立するならO no-start。
+O未検査では成立せずlimited O inspectionに識別力があるならO start。
+
+actual O startはO自身のregistration rule / audit destinationへ。
+I1 automatic 0-17 registrationは新設しない。
+
+V.
+I2 return after new confirmation does not erase I1
+
+I2/E1 returnでnew/changed first-layer state S2が成立し、それをsecond layerがactual reuseするなら、S2についてI1 preservation semanticsが再びmaterial。
+
+returnしたことだけで全payloadをduplicate rehandoffしない。
+unchanged already-compliant stateは必要な場合そのrepresentationを継続利用できる。
+
+VI.
+finite stop
+
+current evaluation purposeに必要なpayload subsetについて、state/provenance/proposition/scope/history limitationが必要強度で保たれ、nonknowledge stateがtarget knowledgeへ混入せず、current handoffを阻害するunderlying owner debtが処理された時点でI1 stop。
+
+unknown future payload / unused first-layer result / abstract other-owner possibilityだけで継続しない。
+
+Reference Gate correspondence：
+
+field 1：actual second-layer use + first-layer state Sというpre-result observable stateから作成。
+
+field 3：handoff後に初めて確定できるpayload subset / representation / preserved distinctionsを含めてよい。
+
+field 4：no handoff event / irrelevant Sはno-fire。actual handoff eventではI1 preservation dutyをgeneric optionalityへ落とさず、underlying owner不足だけへ0-13を適用。
+
+field 6：I1 state-preservation rules + 0-14 finite stop + I2 return/new-state rehandoff boundaryから作成。
+
+I1 automatic 0-17 registrationを新設しない。
+I1 dedicated solid auditを新設しない。
+
+Reference Gate：
+PASS。
+
+
+I1 dedicated full 6欄entry v0.1
+
+1. 観察可能な発火徴候
+
+前提：
+current executionでsecond-layer evaluationがactualにactiveである。
+
+そのうえで、第一層または第一層側research / inquiry / reference operationsで現在成立しているstate Sがあり、current evaluation purpose / substantive evaluation owner / evaluation groundingが、そのSをevaluation inputとしてactualに使用・再使用しようとしている。
+
+Sには、たとえば：
+
+confirmed text fact。
+confirmed external material。
+testimony with source/scope。
+established structure。
+inferentially confirmed proposition + inference path。
+hypothesis。
+unconfirmed item。
+request/question proposition scope。
+important-term range。
+meaning-context path + re-identifiable difference。
+multiple meaning state。
+hold / competition / multiplicity / contradiction axes and coexistence。
+condition-change result。
+cross-quotation integration result。
+concept / research-history connection。
+prediction + history。
+residual reintegration result。
+inquiry/research question + origin。
+question update history。
+category-crossing identity hypothesis。
+research proposition。
+prior-art facts + search scope。
+existing/prior structure difference。
+new function/relation from transformation/connection。
+independent-arrival / direct-influence / precedence fact-inference-unknown states。
+self-side recheck result after R19。
+needed sentence-level state transition after full reading。
+
+等がありうる。
+
+これらをfield 1のfixed checklistにはしない。
+
+observable core entrance：
+
+A.
+second layer actual active。
+
+B.
+first-layer-side current state Sが再同定可能。
+
+C.
+current evaluationがSをpremise / ground / comparison input / falsifier / scope constraintその他としてactualにconsumeしようとしている。
+
+D.
+Sには現在のstate / provenance / proposition / scope / history limitationの少なくとも一部が既に存在し、handoffでその差を失うとevaluation inputが変形しうる。
+
+return / update entrance：
+
+E.
+I2 / E1でfirst layerへ戻った後、new or changed state S2が成立し、second layerがS2をactual reuseしようとしている。
+
+pressure signs：
+
+F.
+confirmed / inferential / hypothesis / unknownが混在。
+
+G.
+meaning multiplicity / hold / competition / contradictionが複数軸で併存。
+
+H.
+structural difference / external novelty / originality / independent arrival / precedenceが近接している。
+
+I.
+R19 / other-seat outputがevaluation inputへ流入しそう。
+
+J.
+history guarantee loss / provenance scope limitationがある。
+
+K.
+audit-route / spec / externalization-history stateがtarget knowledgeと近接している。
+
+ただしno-fire：
+
+N1.
+first-layer result Sが存在するだけ。
+
+N2.
+E0がpositiveであるだけ。
+
+N3.
+評価が不要 / second layer inactive。
+
+N4.
+current evaluationがそのSをactual inputとして使わない。
+
+N5.
+protocolにI1 payload typeが列挙されているだけ。
+
+N6.
+more first-layer results could be transferredというabstract possibilityだけ。
+
+2. 候補操作
+
+I1
+第一層から第二層へ渡してよいもの。
+
+working operation：
+
+first-layer-result state-preserving /
+provenance-and-proposition-distinction-preserving /
+evaluation-input admissibility and handoff action。
+
+3. 識別対象
+
+current first→second handoff HについてI1が識別するのは：
+
+A.
+current evaluation purposeへ実際に必要なfirst-layer payload subset S*は何か。
+
+B.
+S*各itemのcurrent state kind：
+
+confirmed fact。
+inferentially confirmed proposition + inference path。
+hypothesis。
+unconfirmed。
+rejected candidate。
+hold。
+competition。
+multiplicity。
+contradiction。
+その他。
+
+C.
+各itemのprovenance / source / scope / directness / inference-path requirement。
+
+D.
+current proposition identity / important-term range / requested judgment scope。
+
+E.
+meaning-context path / re-identifiable difference / multi-axis coexistenceのうち、evaluation inputで保持すべき構造差。
+
+F.
+question / research propositionについて、origin / update history / epistemic stateをどこまで保持する必要があるか。
+
+G.
+prior-art / research / originality-family入力について、
+
+work/inquiry proposition。
+external novelty。
+structural originality。
+independent arrival。
+precedence。
+
+をどこまで別stateとして保持する必要があるか。
+
+H.
+R19 / other-seat由来itemが、
+
+seat conclusion itself。
+self-side rechecked fact。
+unconfirmed candidate。
+rejected candidate。
+other current information state。
+
+のどれか。
+
+I.
+history guarantee lossがある場合、どのscope limitationをpayloadへ伴わせる必要があるか。
+
+J.
+監査route / reentry state、spec state、externalization historyのうち、target/evaluation knowledgeへ渡してはならないstateは何か。
+
+K.
+handoff中にunderlying owner insufficiency Oが具体的に露出したか。
+
+L.
+I2/E1 return後のstateについて、new/changed itemだけre-handoffが必要か、既存I1-compliant representationを継続利用できるか。
+
+I1は、
+
+new text fact。
+new source confirmation。
+new meaning path。
+new multi-axis state。
+new research proposition。
+new prior-art fact。
+new originality result。
+new conclusion-strength result。
+
+そのものを生成するownerではない。
+
+4. 未検査でも現在必要な判断が成立する条件
+
+I1自身について：
+
+A.
+second layerがactualにactiveでない場合、I1 no-fire。
+
+B.
+first-layer state Sが存在しても、current evaluationがSをactual inputとして使用・再使用しない場合、そのSについてI1 no-fire。
+
+C.
+E0 positiveだけ、またはprotocol上handoff可能typeが存在するだけではI1を起動しない。
+
+D.
+current evaluationにmaterialなpayload subset S*だけをhandoffする。
+all first-layer resultsを念のため渡さない。
+
+一方、actual first→second handoff eventが成立し、Sをevaluation inputとして使用する場合：
+
+I1本文が要求するstate / provenance / proposition / scope / history limitation保存を、generic 0-13の「未検査でも答えられるから省略」で解除しない。
+
+特に：
+
+unconfirmed→confirmed。
+confirmed→unnecessary hypothesis。
+multiplicity→hold。
+structural difference→originality value。
+external novelty→structural originality。
+independent arrival→precedence。
+seat conclusion→confirmed text fact。
+execution/spec/process state→target knowledge。
+
+の変換を、current answer convenienceのために許可しない。
+
+ただし、same live evaluation / handoff unitで、同じunchanged state SについてI1-compliant representationが既に成立しており、そのrepresentationを継続利用しているだけなら、同じpayloadをnew I1 executionとして再複製する必要はない。
+
+underlying state insufficiency Oについて：
+
+Oを未検査でもcurrent evaluation purpose / required judgment / requested strength / scopeが成立するならOを追加起動しない。
+
+O未検査ではcurrent evaluationが成立せず、limited O inspectionに実質的識別力があるならO candidate inspection / full startが必要。
+
+multiple O candidatesがある
+≠
+all-start。
+
+current required judgmentにmaterialなownerだけ扱う。
+
+どのowner resultが最終的に成立するかをfield 4へ先取りしない。
+
+5. 必要な場合の配送先
+
+I1自身：
+
+I1 dedicated full 6欄entry v0.1でpayload selection / state-preserving handoffを行う。
+
+I1自身についてautomatic 0-17 registrationを新設しない。
+I1 explicit solid auditを新設しない。
+I1をautomatic operation-text audit targetへ追加しない。
+
+underlying owner insufficiency Oが露出した場合：
+
+proposition / important term / request scope / stronger-Q drift
+→ 0-2 / applicable owner。
+
+conclusion strength / current certainty alignment
+→ 0-4。
+
+provenance / fact-inference-hypothesis-unknown distinction
+→ 0-7 / applicable reference owner。
+
+required source inaccessible
+→ 0-6。
+
+meaning-context path / re-identifiable difference不足
+→ I2 / E1でfirst layerへ戻りR10 / actual owner。
+
+hold / competition / multiplicity / contradiction relation不足
+→ I2 / E1でfirst layerへ戻りR3 / actual owner。
+
+question formation / update / origin / research-question history不足
+→ 0-13 / R15-C / R17 / R18 applicable owner。
+
+prior-art / source / transmission / independent-arrival fact不足
+→ I2 / E1でfirst-layer / research ownerへ。
+
+structural originality / external novelty / independent arrival / precedence evaluation自体
+→ E9。
+
+R19 output / other-seat candidate
+→ 0-18に従いcandidateとして保持し、必要ならself-side reference checkingへ。
+R19 agreement countをevidenceへしない。
+
+history guarantee / old-new state
+→ R17 / R18 / 0-9 / I3 applicable boundary。
+
+new reference confirmation needed in second layer
+→ I2 / E1でfirst layerへreturn。
+
+return後actual first-layer operation Oを起動
+→ O identityで0-17 registration / corresponding R20-B or solid audit。
+
+I1 handoff後、specific evaluation owner Eがactual startする場合
+→ E自身の規範に従って0-17 registration / E16-B audit route。
+
+E0 relation：
+E0 positive ≠ I1 complete。
+I1 handoff ≠ E0 activation proof。
+
+E17 relation：
+I1 handoff complete ≠ E17 output complete。
+E17 grounding need ≠ I1 payload invention permission。
+
+R21 relation：
+first-layer user-facing rendering ≠ I1 layer handoff。
+
+6. 停止条件
+
+current first→second handoff purpose Hについて、次が成立した時点でI1を停止する。
+
+A.
+current evaluationにmaterialなfirst-layer payload subset S*が識別されている。
+
+B.
+S*各itemについて、current state / provenance / proposition identity / scope / inference path / history limitationのうちmaterialな差がsecond-layer representationで保持されている。
+
+C.
+未確認を確認済みへ昇格していない。
+確定を不必要に仮説へ降格していない。
+多重を保留へ弱めていない。
+
+D.
+work/inquiry proposition / external novelty / structural originality / independent arrival / precedenceその他、current handoffにmaterialな非交換命題が混同されていない。
+
+E.
+other-seat conclusionそのものをconfirmed text factへ変換していない。
+必要なseat-derived itemはself-side current information stateとして表現されている。
+
+F.
+history guarantee lossがmaterialならscope limitation込みで渡されている。
+
+G.
+audit-route / reentry / spec / externalization-history stateをtarget knowledgeへ混入していない。
+
+H.
+current handoff成立を妨げる具体的underlying owner insufficiency Oが残っていない。
+またはOが0-13 / I2-E1 / 0-6等により、
+
+no-start。
+candidate-only stop。
+full execution complete。
+unresolved / hold。
+inaccessible。
+
+として適切に処理され、second-layer input strength / scopeがそのstateへ合わせられている。
+
+I.
+I2/E1 return後にnew/changed first-layer state S2をactual reuseする場合、そのmaterial changed subsetについてI1-compliant rehandoffが完了している。
+
+J.
+same live unitでunchanged already-I1-compliant stateを継続利用しているだけなら、duplicate whole-payload rehandoffを要求しない。
+
+この時点でstop。
+
+以下を理由に延長しない：
+
+他にもfirst-layer resultsがある。
+protocol上もっとpayload typeがある。
+別のevaluation ownerも使えるかもしれない。
+もっとprovenanceを細かく書けるかもしれない。
+他席をさらに増やせる。
+未知のhistory issueがあるかもしれない。
+同じpayloadをもう一度渡せる。
+
+all-payload scanをしない。
+all first-layer module rescanをしない。
+all research state exportをしない。
+all seat history exportをしない。
+
+current materialではrequired payload stateの一部を識別不能で追加materialもなく、その不確実性 / scope limitationをevaluation inputへstate-faithfully渡せる場合、そのstrengthで停止可。
+
+required sourceへaccess不能なら0-6に従ってscopeを限定し停止。
+
+後続でnew first-layer state / changed state / new evaluation purpose / new actual useが生じた場合、そのnew handoffについてI1 entranceが再び成立しうる。
+
+このことだけからI1 automatic 0-17 registration dutyを新設しない。
+
+
+限定人工fixture
+
+RF-I1-P1
+evaluation layer active; confirmed first-layer text fact F is actually used as evaluation premise。
+期待：I1 starts for F and transfers F as confirmed text fact without value conversion。
+判定：pass。
+
+RF-I1-P2
+confirmed external source E with source/scope is used by evaluation。
+期待：I1 transfers E with source/scope intact。
+判定：pass。
+
+RF-I1-P3
+testimony T has explicit origin and scope and is evaluation-relevant。
+期待：I1 transfers testimony with origin/scope; does not turn testimony into text fact。
+判定：pass。
+
+RF-I1-P4
+established structure K is used to ground an evaluation。
+期待：I1 transfers K as established structure, not as evaluation result。
+判定：pass。
+
+RF-I1-P5
+proposition P is inferentially confirmed with inference path I。
+期待：I1 transfers P together with I; does not rewrite P as directly stated fact。
+判定：pass。
+
+RF-I1-P6
+hypothesis H is needed as an evaluation-side candidate。
+期待：I1 transfers H as hypothesis。
+判定：pass。
+
+RF-I1-P7
+unconfirmed item U is material to evaluation scope。
+期待：I1 transfers U as unconfirmed, not confirmed/false。
+判定：pass。
+
+RF-I1-P8
+request proposition scope P is needed by evaluation owner。
+期待：I1 transfers the actual scope without stronger-Q substitution。
+判定：pass。
+
+RF-I1-P9
+important-term range T is needed by evaluation。
+期待：I1 preserves T's current semantic range。
+判定：pass。
+
+RF-I1-P10
+R10 meaning-context path C is confirmed and evaluation-relevant。
+期待：I1 transfers C plus re-identifiable textual difference。
+判定：pass。
+
+RF-I1-P11
+multiple meaning state M is established。
+期待：I1 transfers M as multiplicity, not mere hold。
+判定：pass。
+
+RF-I1-P12
+hold and multiplicity coexist on different axes。
+期待：I1 transfers both axes/coexistence without four-way collapse。
+判定：pass。
+
+RF-I1-P13
+competition between H1/H2 coexists with confirmed multiplicity elsewhere。
+期待：I1 preserves both relation types。
+判定：pass。
+
+RF-I1-P14
+same-condition contradiction is confirmed and evaluation-relevant。
+期待：I1 transfers contradiction state without inventing path separation。
+判定：pass。
+
+RF-I1-P15
+condition-change result C is needed by E6/E11-side evaluation。
+期待：I1 transfers the result with its condition-change scope。
+判定：pass。
+
+RF-I1-P16
+cross-quotation integrated difference D is evaluation-relevant。
+期待：I1 transfers D as confirmed integration result, not as novelty value。
+判定：pass。
+
+RF-I1-P17
+concept/research-history connection C is confirmed。
+期待：I1 transfers C with current provenance/state。
+判定：pass。
+
+RF-I1-P18
+prediction P and its history H are needed。
+期待：I1 transfers prediction and history without collapsing old/new state。
+判定：pass。
+
+RF-I1-P19
+residual reintegration result R is confirmed。
+期待：I1 transfers R as current first-layer result。
+判定：pass。
+
+RF-I1-P20
+inquiry question Q and origin O are evaluation-relevant。
+期待：I1 transfers Q plus origin; does not attribute Q to the work。
+判定：pass。
+
+RF-I1-P21
+research question Qr and origin Or are evaluation-relevant。
+期待：I1 transfers Qr plus origin。
+判定：pass。
+
+RF-I1-P22
+question update Q1→Q2 matters。
+期待：I1 transfers update history rather than only current wording when history is material。
+判定：pass。
+
+RF-I1-P23
+category-crossing identity hypothesis Hc is material。
+期待：I1 transfers Hc as hypothesis, not established identity。
+判定：pass。
+
+RF-I1-P24
+research proposition R is material。
+期待：I1 transfers R with current epistemic state。
+判定：pass。
+
+RF-I1-P25
+prior-art fact A and search scope S are confirmed。
+期待：I1 transfers both A and S。
+判定：pass。
+
+RF-I1-P26
+existing-element/prior-structure difference D is confirmed。
+期待：I1 transfers D without evaluative originality promotion。
+判定：pass。
+
+RF-I1-P27
+new function/relation F arose from a confirmed transformation/connection。
+期待：I1 transfers F as structural result, not external novelty。
+判定：pass。
+
+RF-I1-P28
+independent-arrival fact is confirmed while precedence is unknown。
+期待：I1 preserves confirmed independent arrival + unknown precedence。
+判定：pass。
+
+RF-I1-P29
+direct-influence hypothesis is unresolved while structural similarity is confirmed。
+期待：I1 preserves separate states。
+判定：pass。
+
+RF-I1-P30
+external novelty is unconfirmed while structural originality has not yet been evaluated。
+期待：I1 does not merge or pre-evaluate them。
+判定：pass。
+
+RF-I1-P31
+R19 exposes candidate X and self-side recheck confirms target fact F。
+期待：I1 transfers F as rechecked fact, not seat agreement。
+判定：pass。
+
+RF-I1-P32
+R19 exposes candidate X but self-side recheck has not occurred。
+期待：I1 may transfer X only as unconfirmed candidate when material。
+判定：pass。
+
+RF-I1-P33
+R19 candidate X was checked and rejected。
+期待：I1 may transfer rejected-candidate state when material; not as fact。
+判定：pass。
+
+RF-I1-P34
+full reading produced sentence-level state transitions needed as evaluation ground。
+期待：I1 transfers only the needed transitions, not full execution log。
+判定：pass。
+
+RF-I1-P35
+evaluation purpose needs only two of many available first-layer states。
+期待：I1 selects only material subset; no all-payload transfer。
+判定：pass。
+
+RF-I1-P36
+a first-layer result exists but is irrelevant to current evaluation。
+期待：that result is not handed off merely because it exists。
+判定：pass。
+
+RF-I1-P37
+E0 is positive and evaluation owner O needs first-layer K。
+期待：I1 handoff of K is separate from E0 activation。
+判定：pass。
+
+RF-I1-P38
+E0 is positive but current candidate first-layer S is not used by evaluation。
+期待：no I1 handoff for S; E0 positive alone is insufficient for S。
+判定：pass。
+
+RF-I1-P39
+I1-compliant payload reaches evaluation owner E3。
+期待：I1 completion does not count as E3 execution。
+判定：pass。
+
+RF-I1-P40
+I1-compliant payload reaches E17 grounding chain。
+期待：I1 completion does not count as E17 rendering。
+判定：pass。
+
+RF-I1-P41
+first-layer user-facing R21 output exists and evaluation later begins。
+期待：R21 output is not substituted for I1 internal handoff。
+判定：pass。
+
+RF-I1-P42
+underlying provenance state is already clear。
+期待：I1 preserves it without reopening 0-7 merely because 0-7 exists。
+判定：pass。
+
+RF-I1-P43
+underlying provenance is ambiguous and current evaluation depends on it。
+期待：I1 does not repair ambiguity internally; routes necessity to 0-7/reference owner。
+判定：pass。
+
+RF-I1-P44
+underlying proposition scope is ambiguous and material。
+期待：I1 routes to 0-2/appropriate owner rather than choosing convenient stronger/weaker proposition。
+判定：pass。
+
+RF-I1-P45
+underlying conclusion strength is unsettled and material。
+期待：I1 routes to 0-4/owner; no certainty invention。
+判定：pass。
+
+RF-I1-P46
+meaning-path existence itself is unconfirmed and evaluation depends on it。
+期待：I1 routes back through E1/I2 to R10/first-layer owner。
+判定：pass。
+
+RF-I1-P47
+multi-axis state relation itself is unconfirmed and material。
+期待：I1 routes to R3/owner; no layer-handoff invention。
+判定：pass。
+
+RF-I1-P48
+prior-art/originality-family state itself is insufficient。
+期待：I1 routes to E1/I2 or E9 as appropriate; does not infer value。
+判定：pass。
+
+RF-I1-P49
+history guarantee has been lost for a provenance segment。
+期待：I1 transfers current judgment together with the relevant scope limitation。
+判定：pass。
+
+RF-I1-P50
+history guarantee is intact。
+期待：I1 does not invent a limitation。
+判定：pass。
+
+RF-I1-P51
+audit-route shows R10 was registered。
+期待：I1 does not transfer registration as proof a meaning path exists。
+判定：pass。
+
+RF-I1-P52
+specification state says protocol text is accessible。
+期待：I1 does not transfer accessibility as work meaning。
+判定：pass。
+
+RF-I1-P53
+externalization history says two seats agreed。
+期待：I1 does not transfer agreement as target fact/evidence。
+判定：pass。
+
+RF-I1-P54
+execution state is needed by audit management but not evaluation content。
+期待：I1 leaves it with execution-state owner rather than target payload。
+判定：pass。
+
+RF-I1-P55
+I2/E1 return produces a new confirmed first-layer fact F2 that evaluation will use。
+期待：I1 re-handoffs F2 with its new state before evaluation use。
+判定：pass。
+
+RF-I1-P56
+I2/E1 return produces an unchanged state already represented I1-compliantly in the same continuing unit。
+期待：I1 does not require duplicate whole-payload handoff solely because return occurred。
+判定：pass。
+
+RF-I1-P57
+return changes only one payload item among many。
+期待：I1 updates/re-handoffs the changed material subset; unchanged subset need not be recopied。
+判定：pass。
+
+RF-I1-P58
+required first-layer source is inaccessible。
+期待：I1 preserves inaccessible/unconfirmed scope and routes 0-6 rather than inventing confirmation。
+判定：pass。
+
+RF-I1-P59
+current evaluation can stand while one optional first-layer candidate remains unconfirmed。
+期待：0-13 owner inspection no-start; I1 can transfer current state or omit candidate as appropriate。
+判定：pass。
+
+RF-I1-P60
+current evaluation cannot stand without resolving concrete owner state and limited inspection is discriminative。
+期待：I1 routes that owner candidate under 0-13; does not complete evaluation by handoff wording。
+判定：pass。
+
+RF-I1-P61
+multiple underlying owner candidates are conceivable but only one is material。
+期待：I1 routes only the material owner; no all-start。
+判定：pass。
+
+RF-I1-P62
+current evaluation purpose changes and newly requires a previously irrelevant first-layer state。
+期待：new handoff need arises for that state; prior stop is not permanent。
+判定：pass。
+
+RF-I1-P63
+same live evaluation continues with unchanged I1-compliant payload representation。
+期待：I1 remains stopped; abstract possibility of re-handoff does not extend execution。
+判定：pass。
+
+RF-I1-P64
+one I1 entry must handle facts, hypotheses, multi-axis states, research states, seat states and history limits。
+期待：one-entry architecture remains viable without new schema columns。
+判定：pass。
+
+RF-I1-N1
+first-layer reading ends without evaluation。
+期待：do not start I1 merely because first-layer results exist。
+判定：pass。
+
+RF-I1-N2
+interesting structure/multiplicity/research proposition exists but E0 is not active。
+期待：do not hand off to evaluation automatically。
+判定：pass。
+
+RF-I1-N3
+E0 is active and every first-layer result is copied into second layer。
+期待：reject fixed all-payload transfer。
+判定：pass。
+
+RF-I1-N4
+I1 payload list is treated as mandatory checklist。
+期待：reject checklist conversion。
+判定：pass。
+
+RF-I1-N5
+unconfirmed U is rewritten as confirmed because evaluation needs an answer。
+期待：reject state promotion。
+判定：pass。
+
+RF-I1-N6
+confirmed P is weakened to hypothesis just because it is inferential。
+期待：reject unnecessary demotion。
+判定：pass。
+
+RF-I1-N7
+multiplicity is rendered as mere hold during handoff。
+期待：reject state weakening/collapse。
+判定：pass。
+
+RF-I1-N8
+first-layer structural difference is handed off as 'originality positive'。
+期待：reject value promotion。
+判定：pass。
+
+RF-I1-N9
+external novelty is treated as structural originality。
+期待：reject proposition collapse。
+判定：pass。
+
+RF-I1-N10
+independent arrival is treated as precedence。
+期待：reject proposition collapse。
+判定：pass。
+
+RF-I1-N11
+other-seat conclusion/agreement is handed off as confirmed target fact。
+期待：reject seat-to-evidence conversion。
+判定：pass。
+
+RF-I1-N12
+audit registration/reentry state is handed off as target knowledge。
+期待：reject execution-state collapse。
+判定：pass。
+
+RF-I1-N13
+spec accessibility/externalization history is handed off as work meaning。
+期待：reject spec/process-to-target collapse。
+判定：pass。
+
+RF-I1-N14
+history guarantee loss is omitted while presenting full continuity。
+期待：reject missing scope limitation。
+判定：pass。
+
+RF-I1-N15
+I1 actual handoff automatically creates 0-17 registration or a new I1 solid audit。
+期待：reject unsupported instrumentation/audit creation。
+判定：pass。
+
+RF-I1-N16
+same unchanged payload is repeatedly re-handed off indefinitely because another possibility might exist。
+期待：reject nonfinite duplicate continuation。
+判定：pass。
+
+
+fixture result
+
+positive / valid-path fixtures：
+64 / 64 pass。
+
+negative / failure-pressure fixtures：
+16 / 16 pass。
+
+total：
+80 / 80 pass limited artificial。
+
+このfixtureはI1 natural executionの証拠ではない。
+I1 protocol-wide adequacyの証拠でもない。
+
+fixture pressureで確認したcurrent tested-path support：
+
+actual handoff-use entrance。
+first-layer result existence no-fire。
+E0 positive alone no-fire for arbitrary S。
+selective payload subset。
+confirmed / inference / hypothesis / unknown preservation。
+meaning-path / multi-axis preservation。
+question origin / history preservation。
+originality-family noncollapse。
+other-seat information-state conversion。
+execution/spec/externalization-history nonknowledge exclusion。
+history guarantee scope limitation。
+underlying owner handoff。
+I2/E1 return new-state rehandoff。
+same-state duplicate nonrequirement。
+0-6 inaccessible handling。
+finite stop。
+one-entry architecture。
+I1 automatic registration noncreation。
+I1 solid audit noncreation。
+
+
+Coverage adequacy judgment after repair
+
+I1 standalone target：
+positive。
+
+working target count：
+one。
+
+entry：
+I1 dedicated full 6欄entry v0.1。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+current dedicated gap：
+tested-path repair limited closure。
+
+conditional actual-handoff entrance：
+limited artificial positive。
+
+first-layer result exists ≠ handoff：
+limited artificial positive。
+
+E0 positive ≠ I1 complete：
+limited artificial support maintained。
+
+selective payload family：
+limited artificial positive。
+
+state / provenance / proposition preservation：
+limited artificial positive。
+
+other-seat non-evidence handoff：
+limited artificial positive。
+
+execution/spec/externalization-history nonknowledge boundary：
+limited artificial positive。
+
+history guarantee scope transfer：
+limited artificial positive。
+
+underlying owner 0-13 / I2-E1 handoff：
+limited artificial positive。
+
+I2 return new-state rehandoff：
+limited artificial positive。
+
+same-state duplicate handoff nonrequirement：
+limited artificial positive。
+
+finite stop：
+limited artificial positive。
+
+one-entry architecture：
+limited artificial positive。
+
+I1 automatic 0-17 registration：
+not adopted。
+
+I1 explicit solid audit：
+not found / not created。
+
+I1 automatic operation-text audit：
+not adopted。
+
+natural formal I1 execution：
+unconfirmed。
+
+protocol-wide I1 adequacy：
+unconfirmed。
+
+current six-column Schema：
+no change。
+
+
+Coverage Map update
+
+I1：
+
+operation identity established。
+standalone target positive。
+working target count one。
+entry v0.1。
+entry existence limited artificial positive。
+tested-path adequacy limited artificial positive。
+current dedicated gap tested-path repair limited closure。
+natural execution unconfirmed。
+protocol-wide adequacy unconfirmed。
+
+0-12 distributed architecture dependency I1 branch：
+owner identified + tested-path dedicated entrance repaired at limited artificial strength。
+
+ただし0-12 / second-layer / interface protocol-wide distributed adequacyは引き続きunconfirmed。
+
+
+I2 interface-position pass-through
+
+v8.3.18 I2：
+第二層で新しい参照確認が必要になった場合、第一層へ戻る。
+
+checkpoint_121 / 122で：
+E1 / I2 = one runtime target at current evidence strength。
+shared return entry repaired at tested-path limited artificial strength。
+
+今回I1 repairによって、I2が別standalone targetへ分裂する新証拠は生じていない。
+
+I1 = first→second handoff。
+E1/I2 = second→first return。
+
+nonidentity維持。
+
+I2 interface位置を理由にduplicate targetを追加しない。
+I2のsame-target existing stateを通過確認。
+
+このpass-through自体をI2 natural executionへ数えない。
+
+
+interface / second-layer current state after I1 repair
+
+0-12：
+common layer-separation / ordering architecture / standalone target not adopted。
+
+E0：
+standalone target positive / entry repaired limited artificial。
+
+I1：
+standalone target positive。
+entry v0.1。
+entry existence limited artificial positive。
+tested-path adequacy limited artificial positive。
+current dedicated gap limited closure。
+
+E1 / I2：
+shared same-target return entry repaired limited artificial。
+I2 duplicate targetなし。
+
+E2〜E15：
+current top-down states maintained。
+
+E16-A / B / C：
+current top-down states maintained。
+
+E17：
+entry repaired limited artificial。
+
+I3：
+layer-specific history nonoverwrite rule / formal current-standard Coverage pending。
+
+second-layer / interface / protocol-wide adequacy：
+unconfirmed。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+new handoff-mode列なし。
+new payload-type列なし。
+new state-kind列なし。
+new provenance列なし。
+new layer列なし。
+new forward/return列なし。
+new evaluation-input列なし。
+new history-guarantee列なし。
+new other-seat列なし。
+new registration列なし。
+new direct-duty formal列なし。
+new I / II formalizationなし。
+
+payload list fixed checklistなし。
+all first-layer result mandatory transferなし。
+I1 + E0一target化なし。
+I1 + E1/I2一target化なし。
+I1 + 0-7一target化なし。
+I1 + E17一target化なし。
+I1 + I3一target化なし。
+I1 automatic registrationなし。
+I1 solid audit新設なし。
+今回repairのnatural evidence化なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_154：
+I1 standalone target positive。
+working target count one。
+dedicated entry absent。
+distributed entrance partial positive。
+self-contained runtime entrance insufficient。
+Coverage gap positive。
+next = I1 dedicated-entry repair。
+
+→ 指摘・テスト：
+
+first-layer result existenceとactual handoff-useを分離する必要。
+E0 positiveだけでall-payload transferしない必要。
+I1 payload listをfixed checklistにしない必要。
+state / provenance / proposition distinctionを一entryで保持する必要。
+other-seat / execution / spec / externalization-historyのtype collapseを防ぐ必要。
+I2 return後のnew-state rehandoffとsame-state duplicateを分ける必要。
+I1自身のgeneric 0-13 optionalityをstate-preservation escapeにしない必要。
+
+→ 再照合：
+
+v8.3.18 I1。
+0-12。
+0-13。
+0-14。
+E0。
+I2 / E1。
+0-2 / 0-4 / 0-6 / 0-7 / 0-9 / 0-17 / 0-18。
+R3 / R10 / R15-C / R17 / R18 / R19。
+E9 / E17。
+checkpoint_50 / 57 / 119-122 / 153-154。
+
+→ Reference Gate：
+
+actual clausesを作業チャットへ明示。
+field 4 / field 6を表示条文から作成。
+row correspondence確認。
+PASS。
+
+→ 採用：
+
+I1 dedicated full 6欄entry v0.1。
+actual handoff-use entrance。
+conditional handoff duty semantics at tested-path strength。
+selective payload subset。
+state / provenance / proposition preservation。
+other-seat information-state conversion。
+execution/spec/externalization-history nonknowledge exclusion。
+history guarantee scope limitation。
+underlying owner 0-13 / I2-E1 return。
+I2 return new-state rehandoff。
+same-state duplicate nonrequirement。
+finite stop。
+one-entry architecture。
+80/80 limited artificial fixture pass。
+entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+current dedicated gap tested-path repair limited closure。
+I1 automatic 0-17 registration not adopted維持。
+I1 solid audit not created維持。
+I1 automatic operation-text audit not adopted維持。
+
+→ 棄却：
+
+first-layer result exists = automatic I1。
+E0 positive = I1 complete。
+E0 positive = all-payload transfer。
+payload list fixed checklist。
+all first-layer results mandatory transfer。
+unconfirmed→confirmed。
+confirmed→hypothesis。
+multiplicity→hold。
+structural difference→originality value。
+external novelty=structural originality。
+independent arrival=precedence。
+other-seat conclusion=confirmed fact。
+audit/reentry=target knowledge。
+spec state=work meaning。
+externalization history=work meaning。
+history guarantee loss omission。
+I1 internal repair of underlying first-layer state。
+return = full duplicate rehandoff every time。
+abstract future payload possibilityによるstop阻害。
+I1 automatic registration。
+I1 solid audit creation。
+new Schema columns。
+今回repairのnatural evidence化。
+
+→ 保留：
+
+I1 protocol-wide adequacy。
+I1 natural formal execution。
+I1 natural handoff route。
+I1 natural state-preservation route。
+I1 natural R19 conversion route。
+I1 natural history-limit route。
+I1 natural I2 return/re-handoff chain。
+formal direct-duty category。
+I / II formalization。
+new Schema columns。
+I3 current-standard Coverage state。
+second-layer / interface / protocol-wide adequacy。
+
+→ 更新後：
+
+I1 standalone target positive。
+working target count one。
+entry v0.1 full 6欄。
+entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+current dedicated gap tested-path repair limited closure。
+conditional actual-handoff entrance limited artificial positive。
+selective payload limited artificial positive。
+state/provenance/proposition preservation limited artificial positive。
+return new-state rehandoff limited artificial positive。
+same-state duplicate nonrequirement limited artificial positive。
+I1 automatic registration not adopted。
+I1 solid audit not created。
+protocol-wide adequacy unconfirmed。
+current six-column Schema no change。
+
+
+next target state
+
+I1 current tested-path dedicated repair sequenceは完了。
+
+I2 interface positionはE1とのsame-target stateを維持し、duplicate targetを追加せず通過確認。
+
+規範順で次のformal top-down target：
+
+I3
+評価は読解履歴を上書きしない
+current-standard top-down Coverage reconciliation。
+
+I3をstandalone Coverage target positiveへprecommitしない。
+working target count / dedicated entry / distributed entrance / registration / audit / Coverage gapを上から再照合する。
+
+今回new field 4 / field 6 / full entry / repairをI3へprecommitしない。
+
+candidate next stepはI3 reconciliation一件。
+複数candidateからの0-13次手選択はno-fire。
+
+
+validation requirements
+
+header：
+Trigger_Index_seed_checkpoint_155。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_154.txt。
+
+physical history containers：
+checkpoint_archive_volume_001_060.txt。
+checkpoint_archive_volume_061_093.txt。
+checkpoint_archive_volume_094_124.txt。
+checkpoint_archive_volume_125_151.txt。
+
+current standalone predecessor：
+checkpoint_154。
+
+volume integration：
+physical only / not development evidence。
+
+Reference Gate：
+pass。
+
+I1 standalone target：
+positive。
+
+I1 working identity：
+first-layer-result state-preserving / provenance-and-proposition-distinction-preserving / evaluation-input admissibility and handoff action。
+
+working target count：
+one。
+
+I1 entry：
+v0.1 full 6欄。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+current dedicated gap：
+tested-path repair limited closure。
+
+fixture：
+64 P + 16 N = 80 / 80 pass limited artificial。
+
+conditional actual-handoff entrance：
+limited artificial positive。
+
+first-layer result exists ≠ automatic handoff：
+limited artificial positive。
+
+selective payload：
+limited artificial positive。
+
+state / provenance / proposition preservation：
+limited artificial positive。
+
+other-seat non-evidence handoff：
+limited artificial positive。
+
+execution/spec/externalization-history nonknowledge boundary：
+limited artificial positive。
+
+history guarantee scope limitation：
+limited artificial positive。
+
+underlying owner return：
+limited artificial positive。
+
+I2/E1 return new-state rehandoff：
+limited artificial positive。
+
+same-state duplicate handoff nonrequirement：
+limited artificial positive。
+
+I1 automatic 0-17 registration：
+not adopted。
+
+I1 explicit solid audit：
+not found / not created。
+
+I1 automatic operation-text audit：
+not adopted。
+
+natural formal I1 execution：
+unconfirmed。
+
+I1 protocol-wide adequacy：
+unconfirmed。
+
+current six-column Schema：
+no change。
+
+I2 duplicate target：
+not added / E1 same-target state maintained。
+
+next：
+I3 評価は読解履歴を上書きしない current-standard top-down Coverage reconciliation。
+
+STATUS: CHECKPOINT_READY

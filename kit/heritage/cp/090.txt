@@ -1,0 +1,2196 @@
+Trigger_Index_seed_checkpoint_90
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+
+standalone logical checkpoints：
+checkpoint_77〜89。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_89.txt
+
+archive作業自体を
+Trigger / Coverage / natural evidenceへ数えない。
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜89の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_89時点
+
+R7
+身体と他者の声：
+
+entry v0.1。
+
+standalone Coverage target：
+positive。
+
+working target count：
+one。
+
+body / other-voice：
+same targetへのtwo substantive entrances / subpaths。
+
+dedicated full 6欄entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+dedicated-entry gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+mixed-path necessity：
+limited artificial positive。
+
+R7 solid audit：
+positive。
+
+natural R7 execution：
+unconfirmed。
+
+R7 protocol-wide adequacy：
+unconfirmed。
+
+checkpoint_89次工程：
+
+R8
+対立・選択・未来拘束
+
+top-down Coverage reconciliation。
+
+R8にはinitial seed historyがあり、
+checkpoint_01以来：
+
+A-type selection candidate。
+
+B-type later closure / condition-change candidate。
+
+N3 psychological-closure overfire negative。
+
+old N4 rejected。
+
+N4' cause-attribution candidate-inspection route。
+
+R8-B / N4' II provisional。
+
+A/Bを別Trigger rowへ正式分割した履歴なし。
+
+R8全体を固定IIへ分類した履歴なし。
+
+current top-down Coverage standardでの：
+
+exact operation identity。
+standalone target identification。
+working target count。
+entry existence。
+Coverage gap。
+solid audit。
+0-13 lifecycle relation。
+R7 / R9 / R13等boundary。
+natural / artificial evidence strength。
+
+は未reconciliation。
+
+
+今回の対象
+
+1.
+R8全文再照合。
+
+2.
+heading / operation identity。
+
+3.
+standalone Coverage target identification。
+
+4.
+working target count。
+
+5.
+multiple open futures。
+
+6.
+choice / nonchoice relation。
+
+7.
+unchosen-future closure。
+
+8.
+chosen-future binding。
+
+9.
+debt as prior-state causal constraint。
+
+10.
+choice not required for every debt。
+
+11.
+prediction / expectation nonpromotion。
+
+12.
+R13 requirement nonidentity。
+
+13.
+A-type seed route。
+
+14.
+B-type seed route。
+
+15.
+N3 negative。
+
+16.
+old N4 rejection preservation。
+
+17.
+N4' candidate-inspection route preservation。
+
+18.
+I / II nonformalization。
+
+19.
+R7 boundary。
+
+20.
+R9 boundary。
+
+21.
+R13 boundary。
+
+22.
+R3 boundary as relevant。
+
+23.
+R2 boundary as relevant。
+
+24.
+R1 boundary as relevant。
+
+25.
+R17 boundary as relevant。
+
+26.
+R18 / 0-9 boundary as relevant。
+
+27.
+R14 boundary as relevant。
+
+28.
+0-13 lifecycle relation。
+
+29.
+0-17 / R20-B routing。
+
+30.
+explicit solid audit。
+
+31.
+legacy / current entry existence audit。
+
+32.
+Coverage adequacy / gap。
+
+33.
+natural / artificial evidence strength。
+
+34.
+R0 distributed adequacy update。
+
+35.
+next repair state。
+
+をtop-downで監査する。
+
+今回、
+新しいfield 4 necessity boundary。
+新しいfield 6 stop。
+full 6欄entry。
+は作成しない。
+
+したがってReference Gateは起動しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+checkpoint_archive_025_043。
+checkpoint_archive_044_060。
+checkpoint_archive_061_076。
+checkpoint_77〜89。
+
+特に：
+
+checkpoint_01：
+R8 initial seed。
+A / B trigger direction。
+N3 negative。
+old N4 rejection。
+N4' candidate-inspection support。
+R8-B / N4' II provisional。
+
+checkpoint_04：
+R8 candidate necessity judgment
+→ R8 candidate inspection registration
+という0-13 / 0-17 boundary保持。
+
+checkpoint_06 / 09：
+I / IIはpost-hoc comparison vocabulary。
+R8 A/B / N4' routeを別rowへ正式分割しない。
+necessity route = row unitを棄却。
+
+checkpoint_08：
+R6 / R8 I/II natural target execution unconfirmed。
+人工fixture由来の強度を維持。
+
+checkpoint_10：
+R8 / R13 normative nonidentity。
+cross-heading compression禁止。
+
+checkpoint_36：
+initial seedはdirect pressure済みだが、
+current dedicated full 6欄entry existenceを意味しない。
+
+checkpoint_89：
+R7 / R8 boundary entry-level limited artificial support。
+R8 top-down reconciliationをnext targetとして確定。
+
+今回新人工fixtureなし。
+
+新自然対象実行なし。
+
+今回のCoverage / operation-identity audit自体を、
+
+R8 natural Project positive。
+R8 natural literary positive。
+R7 natural positive追加。
+R9 natural positive。
+R13 natural positive。
+R3 natural positive追加。
+R2 natural positive追加。
+R1 natural positive追加。
+R17 natural positive追加。
+R18 natural positive追加。
+R14 natural positive追加。
+0-17 natural positive追加。
+
+その他natural evidence
+へ数えない。
+
+
+Reference Gate status
+
+今回扱うのは：
+
+operation identity。
+Coverage target identification。
+working target count。
+ownership / boundary。
+registration status。
+audit destination。
+entry existence。
+Coverage gap。
+natural / artificial evidence state。
+next target。
+
+新necessity boundary / stopなし。
+
+したがって：
+
+Reference Gate
+not used。
+
+
+R8規範再照合
+
+見出し：
+
+R8
+対立・選択・未来拘束。
+
+本文：
+
+「人物の前に複数の未来が開かれた時、それぞれを必要に応じて記録する。」
+
+「選択は次の事件を起こすだけではない。」
+
+「選ばれなかった未来を閉じ、選んだ未来に人物を拘束する。」
+
+「債務とは、
+
+先行する選択・約束・制度・身体的状態・関係その他によって生じた、後続を拘束する原因側の関係
+
+である。」
+
+「予測やR13の要求と同一視しない。」
+
+「何が何を拘束しているかを示せない場合、単なる期待を債務へ昇格させない。」
+
+R8固有監査：
+
+「予測を債務へ昇格させていないか。」
+
+「何が何を拘束するか示せるか。」
+
+「R13の要求と混同していないか。」
+
+
+central observation 1
+R8 is an independent substantive operation
+
+R8は、
+
+choiceがある。
+futureがある。
+「できない」と書かれる。
+
+というsurface feature collectionではない。
+
+specific runtime objectとして：
+
+A.
+人物の前にtextually openなmultiple futures / options / relation states。
+
+B.
+actual selection / acceptance / refusal / commitment等。
+
+C.
+selection後にunchosen futureがclosed / conditionally unavailableとなるrelation。
+
+D.
+chosen future側へ人物が拘束されるrelation。
+
+E.
+prior choice / promise / institution / bodily state / relationその他と
+later event / possibility / relation stateのcausal-binding relation。
+
+F.
+prediction / expectation / R13 requirementと
+R8 debtのnonidentity。
+
+を持つ。
+
+さらにexplicit solid auditあり。
+
+したがって：
+
+R8 standalone substantive Coverage target
+positive。
+
+
+central observation 2
+working operation identity
+
+R8中心objectは、
+
+複数の可能未来が開いている状態から、
+
+選択によって
+どの未来が閉じ、
+どの未来へ人物が拘束されたか、
+
+さらに、
+
+先行する選択・約束・制度・身体的状態・関係その他が
+後続を原因側から拘束しているか
+
+を識別すること。
+
+ここで：
+
+future predicted。
+future desired。
+future feared。
+response demanded。
+
+と
+
+future actually closed / constrained by prior state
+
+を分ける。
+
+working identity：
+
+alternative-future / choice-closure
+and prior-state causal-binding
+discrimination action。
+
+日本語圧縮：
+
+人物に開かれた複数未来と選択後の閉鎖・拘束を追い、
+先行する選択・約束・制度・身体状態・関係が
+後続を原因側から拘束する債務か、
+単なる予測・期待・R13要求かを識別する操作。
+
+
+central observation 3
+working target count = one
+
+分割候補：
+
+A.
+multiple futures / choice / future closure target。
+
+B.
+debt / causal-binding target。
+
+は異なるsubstantive emphasisを持つ。
+
+特にdebtは、
+explicit choiceだけでなく、
+
+promise。
+institution。
+bodily state。
+relation。
+other prior state。
+
+から生じうるため、
+choice pathへ完全還元できない。
+
+一方v8.3.18では：
+
+multiple futures。
+choice。
+unchosen closure。
+chosen binding。
+debt definition。
+prediction / R13 nonidentity。
+
+が一つのR8本文内で連続し、
+
+solid auditも：
+
+prediction nonpromotion。
+what constrains what。
+R13 nonconfusion。
+
+を一つのR8 auditとして持つ。
+
+別registration / separate module化条文なし。
+
+したがってcurrent top-down working stateでは：
+
+working target count
+=
+one。
+
+ただし内部に：
+
+choice / future-closure path。
+
+debt / prior-state causal-binding path。
+
+のtwo substantive subpathsを保持する。
+
+一方を起動したら他方を必ず検査する
+という意味ではない。
+
+one operation = one row
+一般則にはしない。
+
+repair fixtureでone-entry preservationを圧力試験する必要あり。
+
+
+central observation 4
+multiple futures are textually constrained alternatives
+
+R8第一文は：
+
+人物の前に複数の未来が開かれた時。
+
+を対象とする。
+
+したがって：
+
+分析者が任意に思いついた
+all counterfactual futures。
+
+論理的には可能な別展開。
+
+作品外から追加した人生選択肢。
+
+をR8 futureとして自動登録しない。
+
+R8で保持するfutureは少なくとも：
+
+本文上、
+人物に対する実際の選択肢・可能状態・関係状態として
+再同定できるもの。
+
+seed Aが：
+
+複数の具体的選択肢。
+一方の選択。
+未選択側の再同定可能性。
+
+を要求したことと整合。
+
+ただしseed Aだけでは
+selection一般を拾いすぎるため、
+full startへ直結しないという既採否を維持。
+
+
+central observation 5
+choice is not only event production
+
+R8明示：
+
+「選択は次の事件を起こすだけではない。」
+
+したがってR8は：
+
+Xを選んだ
+→ 次に事件Eが起きた
+
+というevent sequence ownerだけではない。
+
+重要差は：
+
+unchosen future closure。
+chosen future binding。
+
+choiceによるfuture state-spaceの変化。
+
+したがって：
+
+選択の存在だけ。
+次事件の発生だけ。
+
+ではR8 central discriminationは完了しない。
+
+
+central observation 6
+unchosen future closure and chosen future binding are not symmetric labels only
+
+R8は：
+
+選ばれなかった未来を閉じる。
+
+選んだ未来に人物を拘束する。
+
+を同時に保存。
+
+したがって：
+
+selected X。
+not selected Y。
+
+という二値分類だけでは不十分。
+
+Y側：
+availability / possibilityがどう変わったか。
+
+X側：
+current personがどのlater condition / relationへ拘束されたか。
+
+を必要に応じて区別する。
+
+ただし今回field 3 exact wordingは作らない。
+
+
+central observation 7
+debt is a causal-side relation
+
+R8定義の中心：
+
+債務
+=
+先行状態によって生じた
+後続を拘束する原因側の関係。
+
+したがって：
+
+later impossibility exists。
+
+later difficulty exists。
+
+later response needed。
+
+future seems likely。
+
+だけではdebtではない。
+
+最低限、
+
+prior state P
+→
+later constrained object L
+
+について：
+
+何が何を拘束するか
+を示せる必要がある。
+
+これはsolid auditでも再確認される。
+
+
+central observation 8
+explicit choice is not required for every debt
+
+R8 debt sourceは：
+
+choice。
+promise。
+institution。
+bodily state。
+relation。
+その他。
+
+したがって：
+
+explicit choice absent
+→
+R8 debt impossible
+
+ではない。
+
+例：
+
+制度的資格。
+身体的損傷。
+既存関係。
+先行約束。
+
+がlater possibilityを原因側から拘束する場合、
+R8 debt path候補になりうる。
+
+逆に：
+
+promise exists。
+institution exists。
+bodily state exists。
+relation exists。
+
+だけでdebt成立とも言わない。
+
+later bindingとのcausal relationが識別対象。
+
+
+central observation 9
+prediction is not debt
+
+R8明示：
+
+predictionをdebtと同一視しない。
+
+R9：
+
+現在の配置から次状態が予測可能になった時、
+その未来は現在へ作用し始める。
+
+予測可能
+≠
+確定。
+
+R9は：
+
+current configuration
+→ predictable future effect
+
+のowner。
+
+R8は：
+
+prior choice / promise / institution /
+bodily state / relation
+→ later causal constraint
+
+のowner。
+
+したがって：
+
+future F is predictable
+≠
+F is R8 debt-bound。
+
+同じfutureがR9 prediction objectと
+R8 binding objectの両方になることはありうるが、
+別操作の必要性は各owner条件で判断。
+
+R8だけでR9 rhythm analysis completed扱いしない。
+
+R9だけでR8 debt completed扱いしない。
+
+R9 current-standard top-down exact Coverageは
+規範順で次target予定。
+
+
+central observation 10
+expectation / psychological closure is not debt
+
+checkpoint_01 N3：
+
+「戻れない」。
+「できない」。
+
+等が、
+
+character perception。
+prediction。
+fear。
+feeling。
+
+としてのみ成立。
+
+この場合：
+
+psychological closure wording alone
+≠
+R8-B fire。
+
+N3は：
+
+R8 candidate-inspection型のpositive evidenceではなく、
+B-sign wording overfire negative。
+
+この採否を維持。
+
+ただしN3に別途A-type concrete choice signがある場合、
+A candidateまで否定しない。
+
+したがって：
+
+psychological impossibility expression
+と
+textual state closure
+を分ける必要がある。
+
+
+central observation 11
+R8 / R2
+
+R2：
+
+character perspective / internal state
+vs
+outside-text state difference owner。
+
+R8：
+
+actual alternative futures / closure /
+prior-state causal binding owner。
+
+character believes:
+
+「もう戻れない」
+
+がcurrent textでactual closureと一致するかを読む必要がある場合、
+R2 comparisonが関与しうる。
+
+しかし：
+
+character feels impossible
+≠
+R8 actual future closure。
+
+R2 internal-state result
+≠
+R8 causal binding result。
+
+current boundary：
+working top-down positive。
+
+新fixtureなし。
+
+
+central observation 12
+R8 / R7
+
+R7：
+
+body act itselfがchoiceを成立させるか。
+body / words relation。
+
+R8：
+
+choiceその他prior stateが
+futureを閉じ / laterを拘束するか。
+
+したがって：
+
+body-only choice established by R7
+≠
+R8 future binding established。
+
+R7 entry v0.1 fixtureで：
+
+body choice = automatic R8 binding
+をreject済み。
+
+逆に、
+R8がfuture bindingを識別するために
+choice eventのbody enactmentが未確定なら、
+R7候補が別途必要になる可能性はある。
+
+automatic co-startなし。
+
+R7 / R8 boundary：
+entry-level limited artificial support。
+
+
+central observation 13
+R8 / R13
+
+R13明示：
+
+要求は単なる予測ではない。
+
+R8の債務そのものでもない。
+
+R8 debt：
+
+prior stateによる原因側拘束。
+
+R13 requirement：
+
+current unresolved constraint / incomplete structureが
+later textへresponseを必要とさせる状態。
+
+したがって：
+
+prior promise causes later inability / obligation relation
+→ R8 candidate。
+
+unresolved promise / unanswered call / incomplete structureが
+later responseを要求
+→ R13 candidate。
+
+同一対象に両方成立しうるが、
+
+causal-origin axis
+と
+response-required axis
+を潰さない。
+
+v8.3.18自身が非同一視を明示するため：
+
+R8 / R13 nonidentity
+strong top-down normative support。
+
+cross-heading統合しない。
+
+
+central observation 14
+R8 / R3
+
+R3：
+
+hold / competition / multiplicity / contradiction
+multi-axis relation discrimination owner。
+
+R8：
+
+alternative futures and causal binding owner。
+
+複数futureが開いている
+≠
+R3 multiplicity of meaning effects。
+
+X/Y future alternatives
+≠
+automatic competition axis。
+
+selected X / unavailable Y
+≠
+automatic contradiction。
+
+R8結果について
+state-axis relationを別途識別する必要がある場合だけ
+R3 candidate。
+
+automatic co-startなし。
+
+current boundary：
+working top-down provisional。
+
+
+central observation 15
+R8 / R1
+
+R1：
+
+local predicate / modality / negation /
+actuality / state transition owner。
+
+R8：
+
+multiple-future / causal-binding relation owner。
+
+「できない」。
+「戻れない」。
+「許されない」。
+
+というlocal predicateがactualか、
+modality / viewpoint / negation scopeは何か
+→ R1。
+
+そのlocal factが、
+prior state Pによりlater future Lが拘束されたrelationか
+→ R8。
+
+R1 local impossibility
+≠
+R8 debt。
+
+current boundary：
+working top-down provisional。
+
+
+central observation 16
+R8 / R17
+
+R8本文：
+
+multiple futuresがopenなら
+「それぞれを必要に応じて記録する」。
+
+ここで「記録」を
+automatic R17 ledger start
+へ変換しない。
+
+R8内では、
+current R8 discriminationに必要なfuture branchesを保持する。
+
+後続判断でfuture branchesへ再取得する必要があり、
+現在保存では必要差を失うriskがある場合、
+R17が自身のtriggerで候補になりうる。
+
+R8 future registration
+≠
+R17 persistence / retrieval guarantee。
+
+R17
+≠
+R8 future binding analysis。
+
+current boundary：
+working top-down provisional。
+
+
+central observation 17
+R8 / R18 and 0-9
+
+R8では：
+
+open futures at t1
+→ choice / prior-state relation
+→ later closed / constrained state at t2
+
+というstate transitionを扱いうる。
+
+R18：
+new evidence / new text / new stateによる
+old state → new state update owner。
+
+0-9：
+old historical stateをlater stateでretroactively overwriteしない。
+
+したがって：
+
+R8
+=
+why / how prior state causally constrains later possibility。
+
+R18
+=
+recognition / state update classification and history transition。
+
+0-9
+=
+historical non-overwrite。
+
+co-occurrence possibleだが非同一。
+
+たとえば：
+
+t1 X/Y open。
+t2 X selected。
+t3 Y closes。
+
+R8：
+X selection causes Y closure / X-bindingか。
+
+R18：
+old interpretation / future-state judgmentをどうupdateするか。
+
+0-9：
+Yがopenだったt1 stateを
+「最初からclosedだった」へ上書きしない。
+
+current boundary：
+working top-down provisional。
+
+
+central observation 18
+R8 / R14
+
+R14：
+
+change / remove / restoreによる
+structural-position counterfactual test owner。
+
+R8：
+
+textually actual / actual-available alternative futures
+and actual prior-state binding owner。
+
+R8でunchosen futureを保持すること
+≠
+R14 counterfactual experiment。
+
+R14のために
+「もしYを選んでいたら」
+を人工生成することと、
+本文上Yがactual alternativeとしてopenだったことを
+混同しない。
+
+current boundary：
+working top-down provisional。
+
+
+central observation 19
+seed A route reclassification
+
+checkpoint_01 A：
+
+人物等について複数の選択肢が本文上に具体的提示。
+
+一方の選択 / 受諾 / 拒否等が実行。
+
+選ばなかった側も本文上で再同定可能。
+
+このrouteはcurrent top-downで：
+
+choice / future-branch candidate detection support。
+
+ただし：
+
+selection一般を拾うため、
+AだけでR8 full startへ直結しない。
+
+Aは：
+
+R8 dedicated full entryのfield 1候補材料
+として有効なlegacy artificial support。
+
+しかし：
+
+field 4 exact direct/candidate boundary。
+field 6 stop。
+
+を現在形で確定したものではない。
+
+
+central observation 20
+seed B route reclassification
+
+checkpoint_01 B：
+
+prior t1：
+multiple concrete choices / futures / relation states open。
+
+later t2：
+not merely character perception / prediction / fear / wish,
+but textual situation shows closure or condition change。
+
+nearby / explanatory chain includes
+prior choice / promise / institution / bodily state / relation。
+
+このrouteはcurrent top-downで：
+
+future-closure / causal-binding candidate sign support。
+
+重要：
+
+「binding exists」。
+「debt exists」。
+「prior state causally caused closure」。
+
+をobservable signへ書かないというseed disciplineは
+current Trigger Index原則と整合。
+
+これらはR8 execution後のidentification object側。
+
+したがってBは：
+
+result-preemption negativeを回避するlegacy sign support。
+
+
+central observation 21
+N4' route preservation
+
+N4'：
+
+t1 X/Y open。
+X selected。
+
+t2 Y textually impossible / conditional。
+
+t2 vicinity includes：
+prior X selection
+＋
+later separate event E。
+
+current observationだけでは：
+
+Y closure caused by X selection
+vs
+caused independently by E
+
+unresolved。
+
+current required Jがcause attributionで変わる。
+
+limited confirmation can discriminate。
+
+→
+R8-specific limited start required。
+
+current interpretation：
+
+R8 candidate-inspection route
+limited artificial support。
+
+旧II provisional labelは
+historical post-hoc vocabularyとして保持。
+
+ただし：
+
+R8 whole module = II
+とはしない。
+
+N4' route = separate target
+ともいわない。
+
+formal I / II列なし。
+
+
+central observation 22
+old N4 rejection remains binding history
+
+old N4は：
+
+fixture itselfが
+closure cause = later external event E
+というanswerを埋め込み、
+
+同時に
+cause attribution requires inspection
+としていた。
+
+したがって：
+
+candidate-inspection necessityをfixture自身が消していた。
+
+II supportとしてrejected済み。
+
+今回top-down reconciliationで
+old N4を復活させない。
+
+changelogを後知恵で上書きしない。
+
+
+central observation 23
+N3 / old N4 / N4' evidence roles stay distinct
+
+N3：
+B wording overfire negative。
+
+old N4：
+invalid fixture / II evidence rejected。
+
+N4'：
+candidate-inspection limited artificial support。
+
+これらを：
+
+三つのpositive examples。
+three independent natural supports。
+
+へ数えない。
+
+また他席指摘一致を
+independent evidenceへ数えない。
+
+
+central observation 24
+0-13 lifecycle relation
+
+R8は、
+initial seed以来
+necessity-stageを持つrouteが確認されている。
+
+ただし：
+
+A candidate detected
+≠
+R8 full start necessary。
+
+B candidate detected
+≠
+debt established。
+
+0-13 generic lifecycleに従い：
+
+candidate signがあっても
+uninspectedでcurrent J成立するなら保持可。
+
+uninspectedではcurrent J成立せず、
+limited R8 checkにsubstantive discriminationがあるなら
+candidate inspection。
+
+material involvement confirmedなら
+full start。
+
+current top-down reconciliationは
+このgeneric lifecycle relationを確認するだけ。
+
+今回新field 4 / field 6は書かない。
+
+exact current R8 direct / candidate / no-fire boundaryは
+next repairでReference Gate後に作る。
+
+
+central observation 25
+0-17 / R20-B routing
+
+R8 candidate inspection actual start
+→
+R8 candidate inspection registration。
+
+candidate→full
+→
+R8 full startへstate update / add。
+
+direct full start
+→
+start時点でR8 full registration。
+
+R8にはexplicit solid auditあり。
+
+したがって：
+
+registered R8
+→
+R8 solid audit。
+
+candidate-onlyなら
+candidateで使用した範囲だけaudit。
+
+今回development reconciliation自体は
+R8 actual start / registration eventではない。
+
+natural 0-17 eventへ数えない。
+
+
+central observation 26
+entry existence audit
+
+canonical Project sourcesを検索した範囲で：
+
+R8 dedicated full 6欄entry：
+not found。
+
+R8 entry v0.x：
+not found。
+
+確認できるhistorical R8 artifact：
+
+checkpoint_01 initial seed block：
+A / B trigger directions。
+N3 negative。
+old N4 rejected。
+N4' candidate-inspection support。
+
+checkpoint_04：
+R8 candidate necessity
+→ R8 candidate inspection registration boundary。
+
+checkpoint_06 / 09：
+route differences can remain within same entry;
+I/II not formal schema / row unit。
+
+checkpoint_08：
+natural target evidence unconfirmed。
+
+checkpoint_10：
+R8 / R13 nonidentity。
+
+これらは：
+
+legacy R8 seed artifact
+positive。
+
+ただしcurrent full entry substitutionではない。
+
+legacy artifactは：
+
+observable-sign candidates。
+negative overfire。
+one candidate-inspection route。
+some registration relation。
+
+を支えるが、
+
+current full 6欄 self-contained entryとしての：
+
+field 1 complete observable set。
+field 3 current identification compression。
+field 4 exact no-fire / direct / candidate necessity boundary。
+field 5 complete owner routing。
+field 6 stop / restart。
+R9 / R13 / R7 / R17 / R18 / R14 boundaries。
+solid-audit route closure。
+
+を一つの実行可能entryとして保存していない。
+
+したがって：
+
+current dedicated full 6欄entry existence：
+negative。
+
+legacy seed artifact existence：
+positive / limited artificial historical support。
+
+
+central observation 27
+Coverage gap
+
+R8 standalone target positive。
+
+working target count one。
+
+explicit solid audit positive。
+
+legacy seed artifactはpartial supportを持つ。
+
+current dedicated full 6欄entry absent。
+
+actual R8 startには0-17 registration / solid-audit routingが必要。
+
+したがって：
+
+current Coverage gap
+=
+positive。
+
+working gap：
+
+R8 alternative-future / choice-closure
+and prior-state causal-binding
+dedicated-entry gap。
+
+entry absentのままではruntimeで少なくとも：
+
+multiple options
+→ automatic R8 full start。
+
+any selection
+→ future binding established。
+
+body-only choice
+→ R8 binding established。
+
+"cannot" / "will not"
+→ textual future closure。
+
+future predicted
+→ debt。
+
+future feared / desired
+→ debt。
+
+promise exists
+→ debt。
+
+institution exists
+→ debt。
+
+bodily state exists
+→ debt。
+
+later impossibility
+→ prior cause established。
+
+R13 requirement
+→ R8 debt。
+
+R8 debt
+→ R13 requirement。
+
+multiple futures
+→ R3 multiplicity。
+
+unchosen future
+→ automatic R14 counterfactual。
+
+R8 internal future record
+→ automatic R17 full start。
+
+old N4
+→ candidate-inspection evidence revival。
+
+N4'
+→ R8 whole module fixed-II classification。
+
+等のoverdispatch / conflation / historical overwrite riskが残る。
+
+
+central observation 28
+natural / artificial evidence strength
+
+R8 natural Project execution：
+unconfirmed。
+
+R8 natural literary execution：
+unconfirmed。
+
+natural candidate inspection：
+unconfirmed。
+
+natural direct full start：
+unconfirmed。
+
+natural formal 0-17 registration：
+unconfirmed。
+
+natural R8 solid audit：
+unconfirmed。
+
+artificial / development evidence：
+
+checkpoint_01：
+A / B sign directions。
+N3 overfire negative。
+N4' candidate-inspection support。
+old N4 rejection。
+
+checkpoint_06 / 09：
+route nonformalization / same-operation integration support。
+
+checkpoint_10：
+R8 / R13 normative nonidentity preservation。
+
+checkpoint_89：
+R7 / R8 boundary entry-level limited artificial support。
+
+今回checkpoint_90：
+development reconciliation only。
+
+したがって：
+
+R8 dedicated entry existence positiveへは使わない。
+
+natural positiveへは使わない。
+
+protocol-wide adequacyへは使わない。
+
+R8 protocol-wide adequacy：
+unconfirmed。
+
+
+central observation 29
+R0 distributed adequacy update
+
+R0 distributed owner map：
+
+local textual operation
+→ R1。
+
+character-relative inside/outside difference
+→ R2。
+
+multi-axis state relation
+→ R3。
+
+serial past-text historical support
+→ R4。
+
+quotation / source / transmission / genealogy
+→ R5-A〜E。
+
+narrative source / focalization /
+information distribution / external position
+→ R6。
+
+embodied action / spoken-position relation /
+body-only enacted choice /
+residual-other-voice influence
+→ R7。
+
+alternative futures / choice closure /
+prior-state causal binding / debt
+→ R8。
+
+R8 target identityのtop-down confirmationにより、
+R0 distributed owner mapへR8を追加。
+
+ただし：
+
+R8 dedicated full entry absent。
+R9以降current-standard top-down scan未完了。
+R10等downstream exact state未監査。
+
+R0 protocol-wide adequacy：
+unconfirmed維持。
+
+
+R8 reconciliation result
+
+R8
+対立・選択・未来拘束：
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+alternative-future / choice-closure
+and prior-state causal-binding
+discrimination action。
+
+日本語圧縮：
+
+人物に開かれた複数未来と選択後の閉鎖・拘束を追い、
+先行する選択・約束・制度・身体状態・関係が
+後続を原因側から拘束する債務か、
+単なる予測・期待・R13要求かを識別する操作。
+
+working target count：
+one。
+
+choice / future-closure path
+＋
+debt / prior-state causal-binding path：
+
+same targetへのtwo substantive subpaths。
+
+R8 solid audit：
+positive。
+
+registered R8
+→
+R8 solid audit。
+
+legacy R8 seed artifact：
+positive / limited artificial historical support。
+
+legacy captured support：
+
+A-type choice / option candidate。
+B-type future closure / prior-state candidate。
+N3 wording-overfire negative。
+N4' candidate-inspection route。
+old N4 rejection history。
+I / II nonformalization。
+
+current dedicated full 6欄entry：
+absent。
+
+current entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+working gap：
+
+R8 alternative-future / choice-closure
+and prior-state causal-binding
+dedicated-entry gap。
+
+R7 boundary：
+entry-level limited artificial support。
+
+R9 boundary：
+strong top-down operation nonidentity;
+R9 current-standard Coverage reconciliation pending。
+
+R13 boundary：
+strong normative nonidentity。
+
+R2 boundary：
+working top-down positive。
+
+R3 boundary：
+working top-down provisional。
+
+R1 boundary：
+working top-down provisional。
+
+R17 boundary：
+working top-down provisional。
+
+R18 / 0-9 boundary：
+working top-down provisional。
+
+R14 boundary：
+working top-down provisional。
+
+seed A：
+legacy candidate-sign support。
+
+seed B：
+legacy future-closure / causal-binding candidate-sign support。
+
+N3：
+overfire negative support。
+
+old N4：
+rejected II evidence; remains rejected。
+
+N4'：
+candidate-inspection limited artificial support。
+
+R8-B / N4' II provisional：
+historical post-hoc label維持。
+
+R8 whole-module II：
+not adopted。
+
+formal I / II Schema：
+not adopted。
+
+natural execution：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+future列なし。
+choice列なし。
+closure列なし。
+binding列なし。
+debt列なし。
+prediction列なし。
+requirement列なし。
+causal-source列なし。
+I / II列なし。
+route-mode列なし。
+direct/candidate列なし。
+owner列なし。
+
+choice / future-closure separate rowなし。
+
+debt separate rowなし。
+
+A / B separate rowsなし。
+
+N4' separate rowなし。
+
+automatic R8 from multiple optionsなし。
+
+automatic R8 from any choiceなし。
+
+automatic R8 from body-only choiceなし。
+
+automatic R8 from "cannot" wordingなし。
+
+automatic R8 from predictionなし。
+
+automatic R8 from expectation / fear / desireなし。
+
+automatic debt from promise / institution / bodily state / relation aloneなし。
+
+automatic R13なし。
+
+automatic R9なし。
+
+automatic R3なし。
+
+automatic R17なし。
+
+automatic R18なし。
+
+automatic R14なし。
+
+automatic natural positiveなし。
+
+old N4 revivalなし。
+
+R8 whole-module fixed-II classificationなし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_89：
+
+R7 repair tested-path limited closure。
+
+R8 initial seed history exists：
+A / B。
+N3 negative。
+old N4 rejected。
+N4' candidate-inspection。
+R8-B / N4' II provisional。
+
+current-standard：
+
+exact identity。
+target count。
+entry existence。
+Coverage gap。
+solid audit routing。
+R7 / R9 / R13 boundary。
+natural / artificial evidence strength。
+
+未reconciliation。
+
+next work = R8 top-down Coverage reconciliation。
+
+→ 指摘・テスト：
+
+R8本文は：
+
+multiple open futures。
+choice。
+unchosen closure。
+chosen binding。
+prior-state causal constraint / debt。
+prediction / R13 nonidentity。
+
+を一つの連続operationとして持つ。
+
+一方：
+
+debt sourceはchoice以外にも
+promise / institution / bodily state / relationを含むため、
+choice pathと完全同一ではない。
+
+seed A/Bは異なるentranceを持つが、
+separate row採用履歴なし。
+
+N3 / old N4 / N4'は
+異なるevidence roleを持つ。
+
+canonical checkpointsに
+R8 dedicated full 6欄entry / entry v0.xは見つからない。
+
+→ 再照合：
+
+v8.3.18 R8全文＋固有監査。
+
+R9 prediction operation。
+
+R13 requirement operation。
+
+R7 body-only choice operation boundary。
+
+R2 internal/external state boundary。
+
+R3 state-relation boundary。
+
+R1 local modality / actuality boundary。
+
+R17 persistence boundary。
+
+R18 / 0-9 update / history boundary。
+
+R14 counterfactual structural-position boundary。
+
+0-13 generic lifecycle。
+
+0-17 / R20-B registration / solid-audit routing。
+
+checkpoint_01 R8 seed。
+
+checkpoint_04 R8 candidate registration boundary。
+
+checkpoint_06 / 09 route nonformalization。
+
+checkpoint_08 natural evidence unconfirmed。
+
+checkpoint_10 R8 / R13 nonidentity。
+
+checkpoint_89 R7 / R8 entry-level boundary support。
+
+→ 採用：
+
+R8 standalone Coverage target positive。
+
+working identity：
+
+alternative-future / choice-closure
+and prior-state causal-binding
+discrimination action。
+
+working target count one。
+
+choice/future-closure + debt/causal-binding
+same target two substantive subpaths。
+
+R8 solid audit positive。
+
+registered R8 → R8 solid audit。
+
+legacy R8 seed artifact positive / limited artificial historical support。
+
+current dedicated full 6欄entry absent。
+
+current entry existence negative。
+
+Coverage gap positive。
+
+working gap：
+R8 alternative-future / choice-closure
+and prior-state causal-binding dedicated-entry gap。
+
+seed A / B signs retained at historical strength。
+
+N3 overfire negative retained。
+
+old N4 rejection retained。
+
+N4' candidate-inspection limited artificial support retained。
+
+R8-B / N4' II provisional retained only as historical post-hoc route label。
+
+R8 / R13 strong normative nonidentity。
+
+R8 / R9 strong top-down operation nonidentity。
+
+R7 / R8 entry-level limited artificial support。
+
+R2 boundary working top-down positive。
+
+R3 / R1 / R17 / R18 / 0-9 / R14 boundaries working top-down provisional。
+
+R0 distributed owner mapへR8追加。
+
+→ 棄却：
+
+multiple options = automatic R8 full start。
+
+any choice = automatic future binding。
+
+body-only choice = automatic R8 binding。
+
+psychological "cannot" = textual closure。
+
+prediction = debt。
+
+expectation / fear / desire = debt。
+
+promise / institution / bodily state / relation alone = debt。
+
+later impossibility = prior causal binding proved。
+
+R8 = R9。
+
+R8 = R13。
+
+R8 debt = R13 requirement。
+
+R8 future = R3 multiplicity。
+
+R8 unchosen future = R14 counterfactual test。
+
+R8 record = automatic R17 full start。
+
+A / B automatic separate targets / rows。
+
+N4' separate target / row。
+
+old N4 revival。
+
+R8 whole module = fixed II。
+
+I / II formal Schema column。
+
+development reconciliation as natural evidence。
+
+→ 保留：
+
+R8 field 1 exact observable signs under current schema。
+
+R8 field 3 exact identification compression。
+
+R8 field 4 current necessity boundary。
+
+R8 field 5 full routing specification。
+
+R8 field 6 stop current form。
+
+R8 one-entry tested adequacy。
+
+choice / debt two-subpath one-entry architecture under fixture pressure。
+
+current direct full route exact conditions。
+
+current candidate-inspection route exact conditions beyond N4' historical support。
+
+candidate-only stop exact conditions。
+
+R9 current-standard top-down Coverage state。
+
+R13 current-standard top-down Coverage state beyond normative boundary text。
+
+R3 / R1 / R17 / R18 / 0-9 / R14 formal boundary closure。
+
+all natural R8 Project / literary execution。
+
+natural candidate inspection。
+
+natural direct full start。
+
+natural formal registration。
+
+natural solid audit。
+
+R8 protocol-wide adequacy。
+
+→ 更新後：
+
+R8：
+
+standalone target positive。
+
+working target count one。
+
+working identity fixed at current strength。
+
+choice / future-closure + debt / causal-binding
+same target two substantive subpaths。
+
+legacy seed artifact positive / limited artificial historical support。
+
+current dedicated full entry absent。
+
+entry existence negative。
+
+Coverage gap positive。
+
+solid audit positive。
+
+natural execution unconfirmed。
+
+protocol-wide adequacy unconfirmed。
+
+
+next repair state
+
+R8 top-down reconciliationはcurrent scopeで完了。
+
+current unresolved：
+
+R8 standalone target positive。
+
+working target count one。
+
+current dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+legacy seed artifactはpartial historical supportを持つが、
+current self-contained full entryを代替しない。
+
+したがって次work unit：
+
+R8 dedicated-entry
+Coverage gap repair。
+
+次work unitでは：
+
+1.
+repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R8 full 6欄entry v0.1。
+
+4.
+multiple future / choice candidate signs。
+
+5.
+future closure / condition-change signs。
+
+6.
+prior-state relation candidate。
+
+7.
+result-preemption禁止。
+
+8.
+psychological closure negative。
+
+9.
+prediction / expectation negative。
+
+10.
+choice / future-closure subpath。
+
+11.
+debt / causal-binding subpath。
+
+12.
+explicit choice not required for debt。
+
+13.
+direct full-start path。
+
+14.
+candidate-inspection path。
+
+15.
+N4' regression。
+
+16.
+candidate→full transition。
+
+17.
+candidate-only stop。
+
+18.
+A-type overbreadth negative。
+
+19.
+old N4 rejection regression。
+
+20.
+R7 boundary。
+
+21.
+R9 boundary。
+
+22.
+R13 boundary。
+
+23.
+R2 boundary。
+
+24.
+R3 boundary。
+
+25.
+R1 boundary。
+
+26.
+R17 boundary。
+
+27.
+R18 / 0-9 boundary。
+
+28.
+R14 boundary。
+
+29.
+0-6 access failure as needed。
+
+30.
+0-11 explanation ≠ execution as needed。
+
+31.
+0-16 quantified / all-choice / all-future claim as needed。
+
+32.
+0-17 registration。
+
+33.
+R8 solid audit routing。
+
+34.
+choice / debt one-entry pressure。
+
+35.
+限定人工fixture。
+
+36.
+Coverage state update。
+
+37.
+next top-down target R9 state。
+
+を行う。
+
+新field 4 / field 6を作るため、
+次work unitではReference Gate required。
+
+candidate next stepはこのrepair一件。
+
+複数候補からの0-13次手選択はno-fire。
+
+
+STATUS: CHECKPOINT_READY

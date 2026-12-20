@@ -1,0 +1,380 @@
+Trigger_Index_seed_checkpoint_66
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+
+standalone logical checkpoints：
+checkpoint_61〜65。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_65.txt
+
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+基準状態
+
+checkpoint_01〜65の既採否を維持する。
+規範仕様：構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+1. 観察可能な発火徴候。
+2. 候補操作。
+3. 識別対象。
+4. 未検査でも現在必要な判断が成立する条件。
+5. 必要な場合の配送先。
+6. 停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+Coverage target working principle：v8.3.18上で独立実行到達を保存されるものをCoverage targetとする。
+target identificationとcoverage adequacyを分離。
+entry exists ≠ Coverage adequate。
+partial entryは捕捉routeで有効でも、規範上保存すべき別runtime差を落とせばCoverage不十分になりうる。
+row-unit working principle：「規範的境界を保存した最小実行entry」。
+one operation = one rowは一般則にしない。
+
+checkpoint_65時点
+
+0-16：
+Coverage target identification = positive。
+operation identity = independent quantified-proposition scope verification action。
+seed v0.2 core validity positive。
+seed-level entrance existence positive。
+self-contained full 6欄entry not found。
+entry state partial positive。
+Coverage adequacy partial / insufficient。
+Coverage gap positive。
+working gap description = partial-entry / self-contained-full-entry gap。
+natural Project target instantiation / operation occurrence / necessity-stageなし = positive 1件 existing。
+0-17 registration obligation / solid audit destination = explicit normative positive。
+natural formal registration chain / natural solid audit = unconfirmed。
+protocol-wide adequacy = unconfirmed。
+
+今回の対象
+
+0-16 partial-entry Coverage gap repair。
+既存seed v0.2を破棄せず、成立済み核心を保持したままfull 6欄entryへ修復する。
+
+今回のdevelopment repair自体を0-16 / 0-17 / 0-4 / 0-6 / 0-11 / R17のnatural positiveへ数えない。
+
+substantive repair necessity judgment
+
+0-16は独立Coverage target positiveで、固有Trigger / nonfire / necessity-stageなし / 0-2 actual-P boundary / 0-17 registration / solid audit routingはseed v0.2に保存済み。
+しかしscope fixation、search sufficiency、variation-sensitive inspection、absence distinction、sufficient absence confirmation、scope non-expansion、stopがself-contained 6欄entryから再取得できない。
+したがってcurrent top-down Coverage closureにはrepairが必要。
+候補next step一件のため0-13次手選択はno-fire。
+
+Reference Gate
+
+新field 4のself-contained記述と新field 6 stopを作るため起動。
+対応条文：0-16 / 0-13 / 0-14 / 0-17。
+boundary：0-2 / 0-4 / 0-6 / 0-11、必要に応じR17。
+
+作業チャットへ明示表示した0-16：
+
+「『すべて』『常に』『一度もない』『唯一』『最初』『最後』『三度目』『例外なく』『この作品ではXは存在しない』『Xは必ずYとして現れる』その他、対象範囲全体についての量化を含む命題を結論に使用する場合、その命題が要求する範囲を実際に検査する。」
+
+「まず対象範囲を固定する。」
+
+「文字列検索だけで十分な場合は用いてよい。」
+
+「表記揺れ。同義表現。代名詞化。言い換え。翻訳差。図像。非言語的反復。同一機能を担う別表現。が命題射程に関与する場合、単純文字列検索だけで網羅確認したことにしてはならない。」
+
+「不存在命題では特に、見つからなかったことと、存在しないことが確認されたことを混同しない。」
+
+「必要な範囲を十分検索・照合した結果として不存在が拘束された場合は、永久に『未確認』へ留めない。」
+
+「量化命題が結論に不要なら、網羅探索を義務化しない。」
+
+「0-16を実際に起動した場合、0-17に従って監査ルートへ登録する。」
+
+「第一層・第二層のどちらで起動された場合も、0-16自身の固有監査へ直接配送する。」
+
+0-16固有監査は、量化対象範囲、必要範囲未検査で全称等を使っていないか、表記揺れ等が関与するのにsimple stringだけで網羅確認としていないか、not found / confirmed absence、十分拘束後のpermanent-unconfirmed、量化不要時のoversearch、local/global scope、solid audit deliveryを確認する。
+
+作業チャットへ明示表示した0-2：
+
+「現在答えるべき命題Pが明示されている、または文脈上確定できる場合、その実際の語と射程を保ったままPを固定する。」
+
+「より強い命題Q。より弱い命題Q。典型的な類似命題Q。自分が扱いやすい命題Q。が生じても、QはPではない。PとQを交換してはならない。」
+
+作業チャットへ明示表示した0-13：
+
+「その候補を未検査のまま保持しても、現在の依頼完遂および現在必要な判断強度・判断種別に実質的な影響がない場合、候補のまま保持してよく、検査を義務化しない。」
+
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+
+作業チャットへ明示表示した0-14：
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+「実質的関与が確認されなかった場合、停止する。」
+「現有資料では識別不能であり、現在以上の検査材料もない場合、未確認または未処理として停止する。」
+「必要な参照対象へアクセスできない場合、0-6に従って停止する。」
+
+作業チャットへ明示表示した0-6：
+
+「必要な検索、原典、過去本文、引用元、外部資料その他へアクセスできない場合、確認したことにしてはならない。」
+「その参照を必要とする判断だけを、未確認。保留。射程限定。とする。」
+「確認不能と不存在を混同しない。」
+
+作業チャットへ明示表示した0-11：
+
+「規則を説明できることは、規則を実行できることの証拠ではない。」
+「検索の必要性を説明しただけでは検索したことにならない。」
+
+作業チャットへ明示表示した0-17：
+
+「特に0-16を起動した場合、0-16 量化検証として登録し、0-16の固有監査へ配送する。」
+
+0-4 boundary：
+0-16はquantification range inspectionのowner。
+0-4はinspection resultを含むevidence stateからfinal conclusion strengthを置くowner。
+0-16本文自身も、必要範囲の検索・照合で不存在が拘束された場合、単なる訂正可能性だけで永久未確認へ留めない。
+
+Reference Gate central interpretation
+
+1. 固有Trigger
+quantified proposition Pqをcurrent conclusion / answer / evaluation / research proposition / development conclusion等で実際に使用すること。
+source内に量化語がある、量化命題を説明する、将来使うかもしれない、だけではactual launchにしない。
+user request自体がPqへの回答を要求し、current answerでPqを採否・保留するためrange verificationが必要ならTriggerを成立させうる。
+
+2. Trigger成立後 necessity-stageなし
+seed v0.2を維持。
+Pqをcurrent conclusionに実際に使用する固有Trigger成立後、Pqが要求するnecessary range inspectionを「未検査でもPqを使ってよいか」という独立optional stageへ戻さない。
+量化命題をcurrent conclusionに使用しない状態はfield 1 nonfire。
+inspection回避のためPqをweak/local Qへ交換しない。
+
+3. scope fixation
+Pqが要求するscope Sはoperation result側で具体化してよい。
+Trigger側でfinal S / count unit / variant coverageを先取りしない。
+
+4. inspection method
+simple string searchがPqの対象単位を必要範囲で直接捕捉する場合は使ってよい。
+variant / synonym / pronoun / paraphrase / translation / image / nonverbal recurrence / functional equivalentがPq射程へ入るならexact-string zero hitだけでcompletionにしない。
+always semantic searchへ一般化しない。
+
+5. quantification formとstop非対称
+universal：一反例でall refutedならearly stop可。
+frequency exact count：必要rangeでcount識別。
+ordinal：first / last / third成立・不成立に必要なpreceding/following/counting range。
+unique：二件目でunique refutedならearly stop。unique supportには必要scopeで他instance不存在を確認。
+absence：一件存在でabsence refutedならearly stop。absence supportにはscope / instance / methodに適合した必要範囲確認。
+full-scope inspectionを常にstop requirementにしない。
+
+6. not found ≠ absence confirmed
+zero exact-string hitが十分なのはPq自体がexact-string absence等の場合。
+semantic / functional / variant-inclusive absenceならzero literal hitだけでは不足。
+
+7. sufficient absence evidence
+必要範囲を十分検索・照合してabsenceが拘束されたらpermanent unconfirmedへ弱めない。
+ただし永久固定ではなく、新資料 / 別版 / scope change等でrestart可能。
+final certainty wordingは必要なら0-4。
+
+8. local scope ≠ global scope
+local Pqを勝手にglobalへ拡張しない。
+global Pqをinspection回避のためlocal Qへ弱めない。
+
+9. access failure
+required source / scope segment Xへaccess不能なら未検査範囲を確認済み / absenceにしない。
+0-6へhandoff。
+available rangeで成立したlocal resultとunverified rangeを分ける。
+
+10. explanation ≠ inspection
+「全件確認すべき」と説明しただけでは0-16 executionにならない。
+
+11. registration / audit
+0-16 actual launch時、0-17へ「0-16 量化検証」として同時登録。
+第一層 / 第二層どちらでも0-16固有監査へ直接配送。
+
+Reference Gate result：pass。
+
+0-16 entry v0.3
+
+既存seed v0.2の成立済み核心を保持し、self-contained 6欄entryへ拡張する。v0.2をinvalidとして棄却しない。
+
+1. 観察可能な発火徴候
+
+正方向：
+A. current task / draft / conclusion / evaluation / research judgment / development judgment等に、対象範囲について量化を含む具体的命題Pqがcurrent conclusion objectとして再同定できる。
+B. Pqを採用・棄却・保留・使用するため、Pqが要求するscopeのactual verification resultがcurrent judgmentを拘束する。
+C. current draftが局所例・一部例・一件の検索・zero hit・記憶・summaryからrange-wide conclusionへ進もうとしている。この時点で結論の真偽は先取りしない。
+D. frequency / ordinal / unique / absence等で、current conclusionが何件あるか、何番目か、他instanceがないか、instanceが存在しないかをrange-relativeに要求。
+E. user request / evaluation criterion / research proposition自体が全件・唯一・最初・不存在等をcurrent answerで判断することを要求し、range verificationがまだ成立していない。
+F. existing search resultがあるが、exact stringだけで足りるかvariant / paraphrase / nontextual instance等まで必要かがPq verification上実質的に問題になる。
+
+negative / nonfire：
+N1. sourceに量化語が出るだけでcurrent conclusionとして使用しない。
+N2. 量化命題の例を説明しているだけ。
+N3. userが「例を3つ」で、answerも三例提示だけ。range-wide frequency claimを使わない。
+N4. current conclusionがlocal nonquantified propositionだけ。
+N5. 「もっと探せば全称を言えるかも」というabstract possibility。
+N6. future taskで使うかもしれないだけ。
+
+2. 候補操作
+
+0-16 量化・全称・頻度・不存在命題の検証。
+working identity：quantified-proposition scope verification。
+protocol名称を変更しない。
+
+3. 識別対象
+
+current Pqについて必要範囲で：
+A. Pqが何を量化しているか。
+B. Pqが要求するscope S。
+C. 必要なら一instanceとして数える対象単位 / 同一性条件。
+D. exact string searchだけで十分か、variant / synonym / pronoun / paraphrase / translation / image / nonverbal / functional equivalent等を含むinspectionが必要か。
+E. actual inspected range。
+F. Pqについてsupporting verificationが必要強度で成立したか、counterexample等でrefutedか、current materialではunresolvedか。
+G. absence pathではnot foundかabsence sufficiently constrainedか。
+H. local/current-to-date/specific-version resultをglobalへ拡張していないか。
+I. final conclusion strengthに0-4等が別途必要か。
+
+0-16はactual Pqを別命題へ交換しない。final certainty wordingを0-4の代わりに決めない。access failure impact scopeを0-6の代わりに処理しない。
+
+4. 未検査でも現在必要な判断が成立する条件
+
+0-16固有Trigger、すなわちquantified proposition Pqをcurrent conclusionに実際に使用することが成立した経路では、Pqが要求するnecessary range inspectionについて独立した「未検査でもPqを使用してよい」という保持段階を置かない。
+量化命題をcurrent conclusionに使用していない状態はfield 4 resolutionではなくfield 1 nonfire。
+0-2上のactual Pqをinspection回避のためweak/local/easy Qへ交換しない。
+依頼変更・参照対象訂正・0-2上の独立命題同定修正によりactual proposition自体が本当にPqでなくなった場合は別だが、その変更を0-16が作り出さない。
+necessity-stageなしをformal Schema列 / direct-duty category / I-II属性へしない。
+
+5. 必要な場合の配送先
+
+0-16 actual launchと同時に0-17へ「0-16 量化検証」として登録。
+第一層 / 第二層どちらでも0-16固有監査へ直接配送。
+Pq / scope identity未固定 → 0-2。
+range verification resultからfinal strength付与・更新 → 0-4。
+required source / range access failure → 0-6。
+actual search / inspection evidence → 0-11 common discipline。
+verification stateを後続再取得可能に保存する別目的 → R17を別途判断。
+0-16登録を他operation登録の代替にしない。
+
+6. 停止条件
+
+A. Pq支持に必要なscope Sについて、instance criterionと必要search / inspection modeに適合したrange verificationが今回必要強度まで成立 → stop。
+B. Pq反証に十分なcounterexample / second instance / earlier instance / present instance / count mismatch等が確認され、current quantified claimのsupport/refutation差がそれ以上のinspectionで変わらない → early stop。
+C. absence Pqについて必要scope / instance / methodに適合した十分なsearch / comparisonが成立し、absenceが必要強度に拘束 → stop。訂正可能性だけで無限延長しない。
+D. current materialでは必要rangeを必要強度まで識別できず、追加materialもない → unverified / limitedとして0-14に従いstop。
+E. required source / range Xへaccess不能 → X未検査を確認済み / absenceへ変換せず0-6へhandoffし、X依存verificationは未完了 / 射程限定としてstop。
+F. actual propositionが独立した依頼変更 / source correction / 0-2修正で量化Pqでなくなり0-16が実質関与しなくなった → inspection回避でないことを保持してstop。
+
+stop requirementにしない：protocol全文の量化命題全部探索、対象全文の無関係な全読解、Pq射程外variant探索、future correction possibility全消去、0-4 final certainty完了、R17保存完了、future edition等の先回り検査。
+new scope / edition / material / Pq / request changeで新need成立ならrestart可能。
+
+Reference Gate correspondence：pass。
+
+限定人工fixture
+
+RF-016-P1 universal support：有限S全件inspect、all X成立 → positive / stop。
+RF-016-P2 universal early refutation：一反例 → all refuted / early stop。
+RF-016-P3 frequency exact count：literal 2hit + variant 1instance → 3回。literal-onlyで終了しない。
+RF-016-P4 ordinal third：current以前に2instance → current third。後半全部不要。
+RF-016-P5 first：earlier instance一件 → first refuted / early stop。
+RF-016-P6 unique refutation：second Y instance → unique refuted / early stop。
+RF-016-P7 unique support：必要scopeでX以外Yなし → support / stop。
+RF-016-P8 absence exact-string sufficient：Pqがliteral token absence、版全文exact search 0 → absence constrained。
+RF-016-P9 absence variation-sensitive：謝罪行為absence、literal謝罪0でも言い換え/非言語が射程 → exact-zero insufficient。
+RF-016-P10 absence refutation：X一件actual confirm → absence refuted / early stop。
+RF-016-P11 sufficient absence：scope/version/variantを必要範囲確認し0 → permanent-unconfirmedにしない。
+RF-016-N1 quantifier mention only → nonfire。
+RF-016-N2 source quantifier but our task is quotation explanation only → nonfire。
+RF-016-N3 examples only → 3例要求 ≠ frequency claim。
+RF-016-N4 local scope → chapter-only absenceをglobalへ拡張しない。
+RF-016-B1 0-2 weak-Q evasion → Pqを「some」へ弱めてinspection回避不可。
+RF-016-B2 0-4 boundary → range result後final strengthは0-4。
+RF-016-B3 0-6 access failure → 5冊中1冊unavailableならglobal absence confirmedにしない。available4冊resultは保持。
+RF-016-B4 0-17 / solid audit → start-time registration、0-16固有監査へ直接配送。
+RF-016-B5 0-11 → 「全例確認すべき」説明 ≠ actual inspection。
+RF-016-B6 exact-string Pqならsynonym oversearch不要。
+RF-016-B7 motif Pqならliteral 1hitだけでunique positiveにしない。
+RF-016-B8 counting unit identity：3箇所 ≠ 3回語られる、必要ならinstance criterionを識別。別owner substantive identityが必要ならhandoff。
+RF-016-B9 new edition → old verification完了後new scopeでrestart。
+RF-016-B10 no automatic R17。
+
+全fixture pass。
+
+one-entry / multi-entry pressure result
+
+universal / frequency / ordinal / unique / absenceは、field 1=current quantified Pq、field 3=Pq/S/instance/method/support-refutation-unresolved、field 4=solid Trigger後necessity-stageなし、field 5=0-17/solid audit、field 6=necessary discriminationでstop、という同一execution identityへ収納可能。
+absence固有not-found distinction、ordinal/frequencyのcounting range、uniqueのsecond-instance refutationは同一entry内のform-specific discrimination。
+別Coverage target証拠なし。別row必須counterexampleなし。
+0-16 one-entry architecture = limited artificial positive。
+one operation = one row一般則へ昇格しない。
+
+自然証拠
+
+既存checkpoint_08 RF-NAT-01のみ維持。
+natural Project operation occurrence / target instantiation / necessity-stageなし = positive 1件 existing。
+今回repair / artificial fixtureをnatural positive追加しない。
+natural literary/external、frequency、ordinal、unique、absence、variation-sensitive、early-refutation、start-time 0-17 chain、solid audit execution = unconfirmed。
+
+Coverage update
+
+0-16 target positive維持。
+operation identity維持。
+seed v0.2 core positive維持。
+entry = v0.3（v0.2 coreを保持したself-contained full 6欄repair）。
+self-contained full entry existence：negative → limited artificial positive。
+entry state：partial positive → full-entry limited artificial positive。
+tested-path Coverage adequacy：partial/insufficient → limited artificial positive。
+Coverage gap：partial-entry positive → tested-path repair limited closure。
+one-entry architecture：limited artificial positive。
+natural Project positive 1件 existing。
+0-17 registration / solid audit explicit normative positive。
+natural formal registration / solid audit = unconfirmed。
+protocol-wide adequacy = unconfirmed。
+
+interaction updates
+
+0-2 / 0-16：Pq scope preservation vs verificationをlimited artificial再確認。0-2 entry変更なし。
+0-4 / 0-16：absence constrained result vs final strengthをlimited artificial再確認。0-4 entry変更なし。
+0-6 / 0-16：access failureとavailable-range result分離をlimited artificial再確認。0-6 entry変更なし。
+0-11 / 0-16：explanation vs actual inspectionをlimited artificial再確認。0-11 standalone identity変更なし。
+0-17 / 0-16：explicit normative chain + artificial fixture positive。natural chain unconfirmed。0-17 seed変更なし。
+R17 / 0-16：preservation nonautomaticをlimited artificial再確認。R17 entry変更なし。
+
+Schema / formalization
+
+現6欄Schema変更なし。
+quantifier/scope/search/absence/count/ordinal/necessity-stage列なし。
+I-II formalizationなし。
+direct-duty正式類型なし。
+0-16 multiple target / multiple row化なし。
+seed v0.2棄却なし。v0.1前段境界復活なし。
+automatic R17 / 0-4 / 0-6なし。
+0-2 / 0-4 / 0-6 / 0-11 / R17吸収なし。
+Coverage Map正式Schema化なし。
+formal gap category新設なし。
+Coverage completeness正式段階化なし。
+one operation = one row一般化なし。
+全モジュール横展開なし。
+
+changelog
+
+変更前：checkpoint_65では0-16 target positive、seed v0.2 core valid、entry partial、full 6欄entry absent、Coverage partial/insufficient、partial-entry gap positive。
+
+→ repair necessity：current top-down Coverage closureにself-contained repair必要。
+
+→ Reference Gate：0-16 / 0-13 / 0-14 / 0-17 / 0-2 / 0-4 / 0-6 / 0-11を作業チャットへ明示表示・再照合。
+
+→ 採用：0-16 entry v0.3。full-entry limited artificial positive。tested-path Coverage limited artificial positive。partial-entry gap tested-path limited closure。one-entry architecture limited artificial positive。
+
+→ 棄却：seed v0.2全破棄、量化語出現だけで0-16、source量化引用だけで0-16、examples requestをfrequency claim化、weak-Q inspection回避、always full-text、always semantic、always exact-string、zero hit=absence、absence永久未確認、反例後も全range検査、0-16によるfinal certainty代行、access failure=absence、automatic R17、説明=inspection、量化種別ごとのautomatic separate row、repair自体のnatural positive化。
+
+→ 維持：seed v0.2 core、necessity-stageなし、natural Project positive 1件、explicit 0-17 registration、0-16 solid audit、0-2 actual P、0-14 common stop、0-4 strength、0-6 failure owner、0-11 evidence discipline、R17 nonautomatic、現6欄Schema、Trigger/Coverage分離、entry exists ≠ Coverage adequate、partial-entry principle、row-unit working principle、one operation = one row未採用、全モジュール横展開なし。
+
+→ 保留：natural literary/external、natural frequency/ordinal/unique/absence/variation-sensitive/early-refutation、natural start-time 0-17 chain、natural solid audit、0-16 protocol-wide Coverage adequacy、Coverage Map正式Schema。
+
+次工程
+
+top-down Coverage scanへ戻る。
+次target：0-17 監査ルート記録 top-down Coverage reconciliation。
+0-17にはseed v0.2とcheckpoint_29〜35のnatural Project instrumentation supportがあるため、entryを最初から作り直さず、まずtarget identification、seed保存実体、self-contained full 6欄entry existence、start/restart/derived/candidate→full/audit reentry/route carryover、same-audit-unit duplicate、stop後route retention、solid audit/operation-text audit routing、audit closure、retrospective correction、natural evidence、partial-entry gapをreconcileする。
+新necessity boundary / stopを変更しない限りReference Gateなし。
+
+STATUS: CHECKPOINT_READY

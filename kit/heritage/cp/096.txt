@@ -1,0 +1,2035 @@
+Trigger_Index_seed_checkpoint_96
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+checkpoint_archive_077_093.txt
+
+standalone logical checkpoints：
+Trigger_Index_seed_checkpoint_94.txt
+Trigger_Index_seed_checkpoint_95.txt
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_95.txt
+
+第五archiveはphysical container integrationのみ。
+checkpoint_77〜93のlogical checkpoint identity / historical stateはarchive内で維持。
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜95の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_95時点
+
+R10
+韻律・表記・タイトル・モチーフ・多重意味状態：
+
+entry v0.1。
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+formal-textual-execution / motif-context-path
+and layered-meaning discrimination action。
+
+working target count：
+one。
+
+same target substantive subpaths：
+
+formal / typographic / phonological execution。
+
+motif / meaning-context / layered meaning。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+dedicated-entry gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+mixed-path necessity：
+entry-level limited artificial positive。
+
+R10 solid audit：
+positive。
+
+registered R10
+→
+R10 solid audit。
+
+natural R10 execution：
+unconfirmed。
+
+R10 protocol-wide adequacy：
+unconfirmed。
+
+checkpoint_95次工程：
+
+R11
+理論と具体的作動検査
+
+top-down Coverage reconciliation。
+
+checkpoint_95でcandidate next stepは
+このreconciliation一件へ確定済み。
+
+複数next-step candidatesからの
+0-13次手選択はno-fire。
+
+
+今回の対象
+
+1.
+R11全文再照合。
+
+2.
+heading / operation identity。
+
+3.
+standalone Coverage target identification。
+
+4.
+working target count。
+
+5.
+theory candidate
+vs
+actual theory use。
+
+6.
+weak initial theoretical connection sign。
+
+7.
+apply vs not-apply discriminative test。
+
+8.
+text demands theory
+vs
+text transformed into theory-shaped problem。
+
+9.
+full use only when text requires it。
+
+10.
+theoretical substructure / original source relation。
+
+11.
+original speaker wording
+vs
+current operational summary。
+
+12.
+theory integration
+vs
+meaning-path compression。
+
+13.
+0-13 new-question handoff。
+
+14.
+R15-C local-question / history-integration-research-proposition boundary。
+
+15.
+R5-D original-definition / concept / experiment / research-history genealogy boundary。
+
+16.
+R5-A quotation / wording-source correspondence boundary as needed。
+
+17.
+R5-C medium / transmission boundary as needed。
+
+18.
+R10 meaning-path existence / content boundary。
+
+19.
+R3 state-axis relation boundary as relevant。
+
+20.
+0-7 provenance / information-state boundary as relevant。
+
+21.
+0-18 owner-embedded reference-return boundary as relevant。
+
+22.
+0-13 lifecycle relation。
+
+23.
+0-17 / R20-B routing。
+
+24.
+R11 explicit solid audit。
+
+25.
+legacy row-unit artifact status。
+
+26.
+current dedicated full 6欄entry existence。
+
+27.
+Coverage adequacy / gap。
+
+28.
+natural / artificial evidence strength。
+
+29.
+R0 distributed adequacy update。
+
+30.
+next repair state。
+
+をtop-downで監査する。
+
+今回、
+新しいfield 4 necessity boundary。
+新しいfield 6 stop。
+full 6欄entry。
+は作成しない。
+
+したがってReference Gateは起動しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+checkpoint_archive_025_043。
+checkpoint_archive_044_060。
+checkpoint_archive_061_076。
+checkpoint_archive_077_093。
+checkpoint_94。
+checkpoint_95。
+
+特に：
+
+checkpoint_10：
+R11について、
+
+弱い理論候補
+→ 採用前検査
+
+本文が理論を要求
+→ 本格使用
+
+という実行状態差を
+同一R11 entry内部で保持可能であるという
+限定row-unit falsification support。
+
+これはcurrent dedicated full 6欄entryではない。
+
+checkpoint_80 / 84：
+R5-D / R11 nonidentity。
+
+R11
+=
+theory application discrimination。
+
+R5-D
+=
+concept / original definition / experiment condition /
+research-history genealogy investigation。
+
+checkpoint_84 R5-D entry-level fixtureで、
+R11 theory-application testから
+original meaning確認が必要になればR5-Dへ渡しうるが、
+R11 execution = R5-D executionではないことを
+limited artificial support。
+
+checkpoint_95：
+R10 dedicated-entry repair limited closure後、
+R11をcurrent top-down next targetとして確定。
+
+今回新人工fixtureなし。
+
+新自然対象本文実行なし。
+
+今回のCoverage / operation-identity audit自体を、
+
+R11 natural Project positive。
+R11 natural literary positive。
+R5-D natural positive追加。
+R5-A natural positive追加。
+R5-C natural positive追加。
+R10 natural positive追加。
+R3 natural positive追加。
+R15-C natural positive追加。
+0-13 natural positive追加。
+0-17 natural positive追加。
+0-18 natural positive追加。
+
+その他natural evidence
+へ数えない。
+
+
+Reference Gate status
+
+今回扱うのは：
+
+operation identity。
+Coverage target identification。
+working target count。
+owner / boundary。
+registration status。
+audit destination。
+entry existence。
+Coverage gap。
+natural evidence state。
+next target。
+
+新necessity boundary / stopなし。
+
+したがって：
+
+Reference Gate
+not used。
+
+
+R11規範再照合
+
+見出し：
+
+R11
+理論と具体的作動検査。
+
+本文：
+
+「理論は本文が要求した場合だけ本格使用する。」
+
+「理論的接続を疑う弱い初期徴候は候補として保持してよい。」
+
+「理論候補を適用した場合と適用しない場合で、現在の本文理解に識別可能な差が出るかを検査できるなら、採用前の検査目的で起動してよい。」
+
+「本文を理論向けの問題へ変形した結果として理論が必要になっていないかを確認する。」
+
+「理論的下部構造がある場合、可能なら原典へ行く。」
+
+「原話者の実際の語と、現在の操作的整理を混同しない。」
+
+「理論によって複数の意味経路を一つの概念へ圧縮したこと自体を説明成功としない。」
+
+「理論から新しい問いが生じた場合、まず0-13で扱う。」
+
+「局所的確認で解消するならR15-Cは不要である。」
+
+「履歴管理・統合・研究命題形成が必要ならR15-Cへ進む。」
+
+R11固有監査：
+
+「本文が理論を要求したのか、理論向けに本文を変形したのか。」
+
+「理論を採用した場合としない場合の識別可能な差を確認したか。」
+
+「原話者の語と現在の整理を混同していないか。」
+
+「理論による統合のため複数意味経路を消していないか。」
+
+
+central observation 1
+R11 is an independent substantive operation
+
+R11は、
+
+理論名が出てくる。
+概念語がある。
+既知の理論で説明できそう。
+外部理論を知っている。
+
+というtheory availability / association collectionではない。
+
+specific runtime objectとして：
+
+A.
+本文に対するspecific theory candidate Tを
+applyする場合 / しない場合で、
+current text understandingに
+識別可能な差が生じるか。
+
+B.
+弱いtheoretical connection candidateを、
+採用前の検査対象として扱うか。
+
+C.
+本文自体がTの本格使用を要求しているのか、
+分析者が本文をT向けの問題へ変形した結果として
+Tが必要に見えているだけなのか。
+
+D.
+Tを本格使用する場合も、
+原話者のactual wording / concept relationと
+current operational summaryを混同しないこと。
+
+E.
+Tによる統合が、
+本文上の複数meaning pathsを
+一つのconceptへ圧縮しただけになっていないか。
+
+F.
+Tからnew questionが生じた後、
+R11内部で問い管理を無限継続せず
+0-13 / 必要ならR15-Cへ渡すこと。
+
+を持つ。
+
+explicit solid auditもある。
+
+したがって：
+
+R11 standalone substantive Coverage target
+positive。
+
+
+central observation 2
+working operation identity
+
+R11の中心は、
+
+specific theory candidate Tを
+本文理解のinstrumentとして採用する必要があるかを、
+
+apply / not applyで生じる
+識別可能な本文理解差、
+
+text-demanded theory use
+vs
+analysis-imposed theory problem、
+
+original wording / operational summary provenance、
+
+meaning-path preservation
+
+を壊さず判定・使用すること。
+
+working identity：
+
+theory-application / adoption-discrimination
+and text-deformation-control action。
+
+日本語圧縮：
+
+理論候補を適用する場合としない場合で本文理解に識別可能な差が出るかを検査し、
+本文が理論を要求する場合だけ本格使用し、
+理論のための本文変形・原話者の語との混同・複数意味経路の圧縮を避けながら
+理論を解釈器具として扱う操作。
+
+
+central observation 3
+working target count = one
+
+分割候補：
+
+A.
+weak theory candidate / pre-adoption inspection target。
+
+B.
+text-demanded full theory use target。
+
+C.
+original-source / provenance target。
+
+D.
+meaning-path-preservation target。
+
+を別targetへ分ける案。
+
+しかし：
+
+v8.3.18は、
+
+weak initial sign。
+apply vs not apply test。
+text demand / text deformation。
+original source / wording distinction。
+meaning-path noncompression。
+question handoff。
+
+を一つのR11本文に置き、
+
+solid auditも、
+
+text-demand vs deformation。
+apply / not-apply discrimination。
+original wording provenance。
+meaning-path preservation。
+
+を同一R11 auditとして統合する。
+
+さらにcheckpoint_10では、
+
+weak theory candidate
+→ adoption-before inspection
+
+と
+
+text demands theory
+→ full use
+
+という実行状態差を
+同一entryへ保持できることを
+限定falsificationで確認済み。
+
+Cのoriginal-source relationは、
+R11のtheory-use validityを支えるembedded source/provenance pathであり、
+original definition / research genealogy自体を調査するR5-Dとは非同一。
+
+Dも、
+R11理論適用がmeaning pathsを消していないかという
+R11固有のnoncollapse requirementであり、
+meaning-path contentを生成するR10とは非同一。
+
+したがってcurrent top-down working stateでは：
+
+working target count
+=
+one。
+
+同一target内に少なくとも：
+
+candidate adoption-test route。
+
+text-demanded full-use route。
+
+source / operational-summary provenance support。
+
+meaning-path noncompression support。
+
+を保持する。
+
+ただし：
+
+one operation = one row
+一般則にはしない。
+
+repair fixtureでcurrent 6欄一entryに
+必要差を保存できるかは別途圧力試験する。
+
+
+central observation 4
+theory availability is not a trigger result
+
+理論Tを知っている。
+
+本文とTが似て見える。
+
+専門概念が一語出る。
+
+既存批評がTを使っている。
+
+という状態だけでは、
+
+本文がTを要求する。
+
+Tがcurrent Jへ有効。
+
+Tを使うと理解が改善する。
+
+とはならない。
+
+R11は：
+
+weak initial signをcandidate保持可
+
+としつつ、
+
+full useは
+text demands theory
+の場合だけとする。
+
+したがって：
+
+theory candidate observed
+≠
+R11 full-use result。
+
+また：
+
+theory candidate observed
+≠
+R11 full start always necessary。
+
+exact necessity boundaryはrepair時field 4でReference Gate後に書く。
+
+
+central observation 5
+R11 explicitly preserves a candidate-inspection route
+
+R11は明示的に：
+
+「理論候補を適用した場合と適用しない場合で、現在の本文理解に識別可能な差が出るかを検査できるなら、採用前の検査目的で起動してよい。」
+
+とする。
+
+したがって、
+
+weak theoretical sign
+→ immediate full theory adoption
+
+ではない。
+
+少なくとも規範上、
+
+specific theory candidate T。
+
+current text scope / judgment J。
+
+Tをapply / not applyした場合のdifferenceを
+限定比較できる状態。
+
+があり、
+
+その差がcurrent Jへmaterialかを
+採用前に見るcandidate-inspection route
+が存在する。
+
+checkpoint_10 row-unit artifactも、
+
+weak theory candidate
+→ pre-adoption inspection
+
+をR11同一entry内routeとして保持した。
+
+ただし：
+
+formal I / II分類。
+route-mode列。
+R11 whole module candidate-only classification。
+
+は採用しない。
+
+
+central observation 6
+full theory use is text-demanded, not theory-driven
+
+R11 central condition：
+
+「理論は本文が要求した場合だけ本格使用する。」
+
+したがって本格使用は：
+
+Tが有名。
+
+Tが説明力ありそう。
+
+作品ジャンルでTが典型的。
+
+研究史上Tがよく使われる。
+
+分析者がTに関心を持つ。
+
+という外部理由だけでは成立しない。
+
+current text / current J側から、
+Tを使用しないと保持できない／識別できない具体的差があるか、
+またはapply / not-apply comparisonの結果、
+T使用が本文理解へ実質的な識別差を与えることが必要。
+
+ただしexact full-start boundaryは
+repair時Reference Gate後にfield 4へ書く。
+
+
+central observation 7
+text-to-theory deformation is an R11 owner boundary
+
+R11は：
+
+「本文を理論向けの問題へ変形した結果として理論が必要になっていないかを確認する。」
+
+とする。
+
+したがって：
+
+本文のactual question / relation / structure
+を先に保持せず、
+
+Tが扱える典型問題へtextを変換し、
+
+変換後problemがTを必要とする
+
+という循環はR11 failure。
+
+R11は、
+
+theory fit
+ではなく、
+
+text-demanded discriminative use
+を要求する。
+
+ここで：
+
+text transformed into theory-shaped problem
+
+という失敗を検出できること自体が
+R11固有のsubstantive function。
+
+一般的な0-1対象固定へ全吸収しない。
+
+一方、actual question / target text自体が未固定なら
+0-1 common constraintが先行しうる。
+
+
+central observation 8
+original source relation is supporting provenance, not genealogy ownership
+
+R11：
+
+「理論的下部構造がある場合、可能なら原典へ行く。」
+
+「原話者の実際の語と、現在の操作的整理を混同しない。」
+
+したがって、
+R11 theory useでは：
+
+original speaker wording / concept relation。
+
+current analyst operational organization。
+
+を区別する必要がある。
+
+しかし：
+
+R11 central question
+=
+Tを本文理解へどう適用するか、
+採用の有無が何を変えるか。
+
+R5-D central question
+=
+T / concept / experimentの
+original definition / condition / research genealogyは何か。
+
+したがって：
+
+R11 source-return discipline
+≠
+R5-D genealogy operation。
+
+R11実行中、
+原話者のactual wording / original concept conditionが未確認で、
+その差がcurrent R11 judgmentを変えるなら
+R5-D candidate/full needが生じうる。
+
+逆に、
+R5-Dがoriginal meaningを確認しただけでは
+R11 theory applicationを実行したことにならない。
+
+checkpoint_84 entry-level fixture support維持。
+
+
+central observation 9
+R11 / R5-A / R5-C boundary
+
+R5-A：
+
+quotation / wording source correspondence。
+
+どこからのquoteか。
+original wordingとcurrent wordingのdifference。
+
+R5-C：
+
+source / medium / transmission chain。
+translation / edition / relay / direct reception。
+
+R11：
+
+theory application to current text。
+apply vs not apply discrimination。
+text demand vs theory imposition。
+
+したがって：
+
+R11でoriginal theorist wordingへ戻る
+=
+automatic R5-A / R5-C
+ではない。
+
+current Jが：
+
+specific quotation / wording correspondence
+に依存
+→ R5-A candidate。
+
+which medium / version / relay stage produced difference
+に依存
+→ R5-C candidate。
+
+original definition / research genealogy
+に依存
+→ R5-D candidate。
+
+R11はこれらsource operationsを
+自身へ吸収しない。
+
+source operation resultをinputにして
+R11 theory applicationへ戻ることは可能。
+
+
+central observation 10
+R11 / R10 boundary
+
+R11固有監査：
+
+「理論による統合のため複数意味経路を消していないか。」
+
+R10：
+
+meaning-path existence。
+textual re-identifiable branch。
+path-specific effect。
+meaning component addition / layering / replacement。
+
+R11：
+
+既に本文上ある／R10等で識別されたmeaning pathsを、
+theory Tを使うために
+一つのconceptへ圧縮していないか。
+
+したがって：
+
+R11 meaning-path compression guard
+≠
+R10 meaning-path content generation。
+
+meaning paths自体が未識別で、
+T適用の成否がそのpath contentに依存するなら
+R10 candidateが先行しうる。
+
+R10でmultiple pathsが成立した結果、
+current theory Tがそれを保持できるかがmaterialなら
+R11へ戻る。
+
+逆に：
+
+R10 multiple paths established
+≠
+automatic R11 theory need。
+
+理論candidate / use needが別途必要。
+
+
+central observation 11
+R11 / R3 boundary
+
+R3：
+
+hold / competition / multiplicity / contradiction
+state-axis relation。
+
+R11：
+
+theory Tがmultiple meaning paths / statesを
+一概念へ圧縮していないかを
+理論使用妥当性として確認。
+
+したがって：
+
+R11が
+「Tは二つの意味経路を一つにしてしまう」
+と識別したこと
+≠
+R3 state-axis relation completed。
+
+current Jが：
+
+pathsのcontent
+→ R10。
+
+state-axis relation
+→ R3。
+
+theory applicationのnoncollapse validity
+→ R11。
+
+co-occurrence可能だがautomatic co-startなし。
+
+
+central observation 12
+R11 / 0-13 boundary
+
+R11本文：
+
+「理論から新しい問いが生じた場合、まず0-13で扱う。」
+
+したがって：
+
+Tを適用した結果、
+concrete unresolved / difference / residualが生じた
+
+→
+R11がその問いを背景説明として抱え続けるのではなく、
+まず0-13の
+局所問い形成 / 問い更新 / 次手選択
+の該当operationへ。
+
+R11 theory result
+≠
+question management completion。
+
+また：
+
+new question exists
+≠
+automatic R15-C。
+
+
+central observation 13
+R11 / R15-C boundary
+
+R11明示：
+
+「局所的確認で解消するならR15-Cは不要である。」
+
+「履歴管理・統合・研究命題形成が必要ならR15-Cへ進む。」
+
+したがって：
+
+R11 resultからnew question Qが出る。
+
+Qを一回のlocal confirmationで処理可能。
+→ 0-13 / local ownerで完了。
+R15-C no-fire。
+
+Q自体を後続へ履歴管理する必要。
+複数findingsをQへ統合する必要。
+research question transition。
+research proposition formation / update / verification。
+
+→ R15-C candidate/full as needed。
+
+R11 theory use
+≠
+R15-C inquiry-state management。
+
+R15-C research question exists
+≠
+R11 theory application executed。
+
+
+central observation 14
+R11 / 0-7 boundary
+
+R11は：
+
+原話者のactual wording
+vs
+current operational summary
+を混同しない。
+
+0-7は：
+
+confirmed external fact。
+quote / testimony。
+inference。
+hypothesis。
+unconfirmed information。
+meaning-path state。
+
+等のprovenance / information-state separation owner。
+
+したがって：
+
+R11 theory-use validityの中で
+source wording vs operational summaryを保持することは
+R11固有discipline。
+
+その情報状態を広くprovenance managementする必要が別途ある場合は0-7。
+
+R11が：
+
+current summary = original speaker's own wording
+
+へ遡及変換しない。
+
+0-7 result
+≠
+R11 theory application result。
+
+
+central observation 15
+R11 / 0-18 owner-embedded reference-return boundary
+
+R11が
+「可能なら原典へ行く」
+という固有procedureの一部として、
+current theory applicationを拘束するsame original sourceへactual returnする場合、
+
+そのsame reference / same comparison actを
+standalone 0-18としてduplicate startしない
+というcurrent distributed boundary principleと整合する。
+
+一方、
+
+R11固有procedureとは別に、
+current judgmentを拘束する別referenceとの照合が必要なら
+0-18 candidateになりうる。
+
+これはR11のsource-returnを
+0-18へ全部吸収する意味ではない。
+
+R11 current top-down reconciliation自体では
+0-18のformal stateを変更しない。
+
+
+central observation 16
+R11 registration and solid audit
+
+R11にはexplicit solid auditあり。
+
+0-13 generic lifecycleにより：
+
+R11 candidate inspection actual start
+→
+0-17 candidate registration。
+
+R11 full start
+→
+0-17 full registration。
+
+candidate→full
+→
+route state update / add。
+
+registered R11
+→
+R20-B
+→
+R11 explicit solid audit。
+
+candidate-onlyなら、
+apply / not-apply discriminative test等
+今回実際に使用したcandidate scopeだけaudit。
+
+full useなら、
+current theory T / current text scope / actual source relation / meaning-path preservationのうち
+今回使用した範囲を固有監査。
+
+solid auditを
+all theories / all possible conceptsのfixed checklistへしない。
+
+今回top-down reconciliationでは
+actual R11 candidate/full startを行っていないため、
+new 0-17 eventは作らない。
+
+
+central observation 17
+legacy R11 artifact status
+
+checkpoint_10に：
+
+R11：
+弱い理論候補→採用前検査／本文が理論を要求→本格使用、
+という実行状態差を同一R11 entry内に保持可能。
+
+というlimited falsification artifactがある。
+
+このartifactは：
+
+candidate route。
+full-use route。
+one-entry feasibility。
+
+についてlimited development supportを与える。
+
+しかし：
+
+full 6欄本文。
+field 1 exact observable signs。
+field 3 compressed identification object。
+field 4 current necessity boundary。
+field 5 complete routing。
+field 6 stop / restart。
+source / R5-D / R10 / R15-C boundary。
+solid-audit scope。
+
+をself-containedに保存するcurrent-standard dedicated entryではない。
+
+したがって：
+
+legacy R11 row-unit artifact：
+positive / limited development support。
+
+legacy full dedicated entry：
+negative。
+
+
+central observation 18
+current entry existence
+
+canonical Project sourcesを検索。
+
+current-standard dedicated full 6欄R11 entry：
+not found。
+
+legacy full 6欄R11 entry：
+not found。
+
+existing artifacts：
+
+checkpoint_10 row-unit limited falsification。
+
+R5-D entry / fixture内のR11 boundary references。
+
+0-3 distributed theory→R11 routing references。
+
+R10 / meaning-path noncollapse normative proximity。
+
+これらは：
+
+R11 target existence。
+R11 candidate/full route distinction。
+R11 / R5-D boundary。
+
+のsupportにはなる。
+
+しかし：
+
+R11 observable runtime entry。
+R11 necessity / stop。
+R11 full routing。
+R11 source / theory-deformation / meaning-path noncompression integration。
+
+をcurrent-standard self-contained 6欄entryとして再取得できない。
+
+したがって：
+
+current dedicated full 6欄entry existence
+=
+negative。
+
+
+central observation 19
+Coverage gap
+
+R11 standalone substantive Coverage target：
+positive。
+
+working target count：
+one。
+
+explicit solid audit：
+positive。
+
+legacy row-unit feasibility support：
+positive / limited development。
+
+R5-D / R11 nonidentity support：
+entry-level limited artificial positive。
+
+しかしdedicated full 6欄entry absent。
+
+したがって：
+
+R11 Coverage gap
+positive。
+
+working gap：
+
+R11 theory-application / adoption-discrimination
+and text-deformation-control
+
+dedicated-entry gap。
+
+entry exists ≠ adequacy
+principle維持。
+
+repair後もtested-path adequacyを別判定する。
+
+
+central observation 20
+natural / artificial evidence strength
+
+natural R11 Project execution：
+unconfirmed。
+
+natural R11 literary / textual theory application：
+unconfirmed。
+
+natural candidate theory-inspection route：
+unconfirmed。
+
+natural direct full-use route：
+unconfirmed。
+
+natural text-demand vs deformation discrimination：
+unconfirmed。
+
+natural original-source return within R11：
+unconfirmed。
+
+natural formal 0-17 registration：
+unconfirmed。
+
+natural R11 solid audit：
+unconfirmed。
+
+existing support：
+
+checkpoint_10：
+row-unit limited falsification。
+weak-candidate / full-use same-entry feasibility。
+limited development support。
+
+checkpoint_80 / 84：
+R5-D / R11 top-down nonidentity development support。
+
+checkpoint_84 R5-D entry fixture：
+R11 application vs R5-D genealogy boundary
+full-entry-level limited artificial support。
+
+checkpoint_95：
+R11 next-target selection only。
+R10 repair自体をR11 evidenceへ転送しない。
+
+今回checkpoint_96：
+development top-down reconciliation only。
+
+したがって：
+
+R11 dedicated entry existence positiveへは使わない。
+
+natural positiveへは使わない。
+
+protocol-wide adequacyへは使わない。
+
+R11 protocol-wide adequacy：
+unconfirmed。
+
+
+R11 solid audit state
+
+R11 explicit solid audit：
+positive。
+
+registered R11
+→
+R11 solid audit。
+
+solid audit scope：
+
+text demanded theory
+vs
+theory-shaped text deformation。
+
+apply vs not-apply discriminative difference。
+
+original speaker wording
+vs
+current operational summary。
+
+theory integration
+vs
+meaning-path erasure。
+
+candidate-only startなら
+candidate-used scopeのみ。
+
+full startなら
+current T / current text / used support範囲。
+
+all theoriesへ機械的に適用しない。
+
+
+R5-D downstream boundary update
+
+R5-D state自体は変更しない。
+
+R5-D：
+entry v0.1。
+limited artificial tested-path closure維持。
+
+今回R11 top-down reconciliationにより：
+
+theory application discrimination
+→ R11。
+
+original definition / experiment condition / research-history genealogy
+→ R5-D。
+
+のnonidentityをtop-down側から再確認。
+
+checkpoint_84 entry-level artificial supportと整合。
+
+R11 resultからR5-D needが露出しうる。
+
+R5-D resultをR11 inputにできる。
+
+automatic co-start / completionなし。
+
+natural evidence追加なし。
+
+
+R10 downstream boundary update
+
+R10 state自体は変更しない。
+
+R10：
+entry v0.1。
+limited artificial tested-path closure維持。
+
+meaning-path existence / content / update
+→ R10。
+
+theory applicationがmeaning pathsを圧縮するか
+→ R11。
+
+R11がpathを生成しない。
+
+R10 paths established
+→ automatic R11なし。
+
+今回boundaryはtop-down working positive。
+entry-to-entry tested supportはR11 repair後の課題。
+
+natural evidence追加なし。
+
+
+R15-C downstream boundary update
+
+R15-C existing state維持。
+
+R11 explicit handoff：
+
+theoryからnew question
+→ まず0-13。
+
+local confirmationで解消
+→ R15-C不要。
+
+question history / multiple-findings integration /
+research proposition formation needed
+→ R15-C。
+
+R11 = R15-Cではない。
+
+R11 theory candidate
+→ automatic research questionなし。
+
+R15-C research question
+→ automatic theory applicationなし。
+
+natural evidence追加なし。
+
+
+R3 downstream boundary update
+
+R3 existing entry state変更なし。
+
+R10 meaning paths / R3 state relation / R11 theory noncollapse
+のthree-owner relationをtop-downで保持。
+
+R11 theory integration failureを識別
+≠
+R3 multiplicity / contradiction state relation completed。
+
+R3 result
+≠
+R11 theory application validity completed。
+
+natural evidence追加なし。
+
+
+R0 distributed adequacy update
+
+R0 distributed owner map current state：
+
+local textual operation
+→ R1。
+
+character-relative inside/outside difference
+→ R2。
+
+multi-axis state relation
+→ R3。
+
+serial past-text historical support
+→ R4。
+
+quotation / source / transmission / genealogy
+→ R5-A〜E。
+
+narrative source / focalization /
+information distribution / external position
+→ R6。
+
+embodied action / spoken-position relation /
+body-only enacted choice /
+residual-other-voice influence
+→ R7。
+
+alternative futures / choice closure /
+prior-state causal binding / debt
+→ R8。
+
+predictable future / anticipation-state dynamics /
+present rhythmic effect
+→ R9。
+
+formal textual / phonological / typographic execution
+＋
+motif-context meaning-path / layered meaning discrimination
+→ R10。
+
+theory application / adoption discrimination /
+text-deformation control
+→ R11。
+
+R11 target identityをtop-down positive化。
+
+ただし：
+
+R11 dedicated full entry absent。
+R12以降current-standard top-down scan未完了。
+
+R0 protocol-wide adequacy：
+unconfirmed維持。
+
+
+R11 reconciliation result
+
+R11
+理論と具体的作動検査：
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+theory-application / adoption-discrimination
+and text-deformation-control action。
+
+日本語圧縮：
+
+理論候補を適用する場合としない場合で本文理解に識別可能な差が出るかを検査し、
+本文が理論を要求する場合だけ本格使用し、
+理論のための本文変形・原話者の語との混同・複数意味経路の圧縮を避けながら
+理論を解釈器具として扱う操作。
+
+working target count：
+one。
+
+same target runtime routes / support：
+
+weak theory candidate
+→ pre-adoption candidate inspection。
+
+text-demanded theory use
+→ full use route。
+
+original source / operational-summary provenance support。
+
+meaning-path noncompression support。
+
+R11 solid audit：
+positive。
+
+registered R11
+→
+R11 solid audit。
+
+legacy row-unit artifact：
+positive / limited development support。
+
+legacy full dedicated entry：
+negative。
+
+current dedicated full 6欄entry：
+absent。
+
+current entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+working gap：
+
+R11 theory-application / adoption-discrimination
+and text-deformation-control
+
+dedicated-entry gap。
+
+R5-D boundary：
+strong top-down nonidentity
+＋ entry-level limited artificial support。
+
+R5-A / R5-C boundary：
+working top-down positive。
+
+R10 boundary：
+working top-down positive。
+
+R3 boundary：
+working top-down positive。
+
+0-13 / R15-C handoff：
+strong normative positive。
+
+0-7 / 0-18 boundary：
+working top-down positive at current strength。
+
+natural R11 execution：
+unconfirmed。
+
+R11 protocol-wide adequacy：
+unconfirmed。
+
+
+Coverage Map update
+
+R11 target identification：
+
+unreconciled
+→
+positive。
+
+R11 working target count：
+
+unreconciled
+→
+one。
+
+R11 operation identity：
+
+partial boundary references only
+→
+top-down working identity established。
+
+R11 current dedicated entry existence：
+
+not previously reconciled
+→
+negative。
+
+R11 Coverage gap：
+
+not previously reconciled
+→
+positive。
+
+R11 solid audit：
+
+normative text存在
+→
+positive / routing destination confirmed。
+
+R11 natural evidence：
+
+unconfirmed維持。
+
+R11 protocol-wide adequacy：
+
+unconfirmed維持。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+新：
+
+theory列。
+concept列。
+apply/not-apply列。
+theory-demand列。
+text-deformation列。
+original-source列。
+original-speaker列。
+operational-summary列。
+meaning-path-preservation列。
+route-mode列。
+direct/candidate列。
+owner列。
+
+を追加しない。
+
+candidate-inspection row
+と
+full-theory-use row
+を自動分割しない。
+
+original-source supportを
+separate R11 rowへしない。
+
+meaning-path-preservationを
+separate R11 rowへしない。
+
+theory name exists
+→ automatic R11
+にしない。
+
+specialized concept exists
+→ automatic R11
+にしない。
+
+critic uses theory
+→ automatic R11
+にしない。
+
+weak theory candidate
+→ automatic full use
+にしない。
+
+apply / not-apply test possible
+→ current J無関係でもautomatic inspection
+にしない。
+
+textをtheory-shaped problemへ変形
+→ theory need established
+にしない。
+
+original source return
+→ automatic R5-A / R5-C / R5-D all-start
+にしない。
+
+R11
+=
+R5-D
+にしない。
+
+R11
+=
+R15-C
+にしない。
+
+R11
+=
+R10
+にしない。
+
+R11 theory compression issue
+→ automatic R3
+にしない。
+
+R10 multiple paths
+→ automatic R11
+にしない。
+
+R5-D original definition result
+→ automatic R11
+にしない。
+
+new theory-derived question
+→ automatic R15-C
+にしない。
+
+R11 source return
+→ automatic duplicate 0-18
+にしない。
+
+one operation = one row
+一般化なし。
+
+formal I / II classificationなし。
+
+natural positive新設なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_95：
+
+R10 repair tested-path limited closure。
+
+next target：
+R11 top-down Coverage reconciliation。
+
+R11 top-down exact state：
+unreconciled。
+
+既存support：
+
+checkpoint_10 row-unit limited falsification。
+
+R5-D / R11 nonidentity boundary support。
+
+R11 current dedicated full entry existence：
+未監査。
+
+R11 Coverage gap：
+未監査。
+
+→ 指摘・監査対象：
+
+theory availability vs necessity。
+
+weak candidate vs full use。
+
+apply vs not-apply discrimination。
+
+text-demand vs theory-shaped deformation。
+
+original speaker wording vs operational summary。
+
+source return vs R5-D / R5-A / R5-C。
+
+theory integration vs meaning-path compression。
+
+R10 / R3 owner boundaries。
+
+0-13 / R15-C handoff。
+
+legacy row-unit artifact vs current full entry existence。
+
+natural / artificial evidence strength。
+
+→ 再照合：
+
+v8.3.18 R11全文。
+R11 solid audit。
+0-13 lifecycle relation。
+0-17 / R20-B routing。
+R5-D full-entry boundary history。
+R5-A / R5-C boundary history。
+R10 current entry / normative meaning-path ownership。
+R3 current entry / state-axis ownership。
+R15-C current boundary history。
+0-7 provenance boundary。
+0-18 distributed reference-return boundary。
+checkpoint_10 row-unit artifact。
+checkpoint_95 next-work state。
+
+→ Reference Gate：
+
+not used。
+
+理由：
+新field 4 / field 6を作らず、
+既存normative boundary / Coverage stateのみreconcile。
+
+→ 採用：
+
+R11 standalone Coverage target positive。
+
+working identity：
+
+theory-application / adoption-discrimination
+and text-deformation-control action。
+
+working target count one。
+
+candidate adoption-test route。
+
+text-demanded full-use route。
+
+source / operational-summary provenance support。
+
+meaning-path noncompression support。
+
+R11 solid audit positive。
+
+registered R11
+→ R11 solid audit。
+
+legacy checkpoint_10 row-unit artifact
+limited development support。
+
+R5-D / R11 nonidentity。
+
+R5-A / R5-C boundary。
+
+R10 / R11 boundary。
+
+R3 / R11 boundary。
+
+R11 result new question
+→ 0-13 first。
+
+local confirmation
+→ R15-C unnecessary。
+
+history / integration / research proposition need
+→ R15-C。
+
+R11 dedicated full 6欄entry absent。
+
+R11 current entry existence negative。
+
+R11 Coverage gap positive。
+
+R0 owner mapへR11追加。
+
+→ 棄却：
+
+theory name automatic R11。
+
+specialized concept automatic R11。
+
+theory availability = necessity。
+
+weak candidate = full-use permission。
+
+text transformed for theory = text demands theory。
+
+apply / not-apply test possible = inspection obligation regardless current J。
+
+R11 = R5-D。
+
+R11 source return = all R5 source operations automatic。
+
+R5-D original meaning check = R11 application completion。
+
+R10 meaning paths = R11 automatically needed。
+
+R11 theory compression = R3 completed。
+
+R11 new question = R15-C automatic。
+
+checkpoint_10 row-unit artifact = current full entry existence。
+
+development reconciliation = natural R11 positive。
+
+→ 維持：
+
+current 6欄Schema。
+
+Trigger Index / Coverage Map分離。
+
+target identification / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+partial-entry principle。
+
+row-unit working principle。
+
+one operation = one row未採用。
+
+0-13 generic necessity lifecycle。
+
+0-14 common stop。
+
+0-17 registration lifecycle。
+
+0-18 same-act duplicate prohibition current working principle。
+
+archive work natural evidence非算入。
+
+→ 保留：
+
+R11 field 1 exact observable signs。
+
+R11 field 3 exact identification compression。
+
+R11 field 4 necessity boundary。
+
+R11 direct full-start exact route。
+
+R11 candidate-inspection exact route。
+
+R11 candidate→full transition exact conditions。
+
+R11 field 6 stop / restart。
+
+R11 one-entry tested adequacy。
+
+R11 source / R5-D / R5-A / R5-C exact entry-level boundary。
+
+R11 / R10 / R3 exact entry-level boundary。
+
+natural R11 Project execution。
+
+natural literary / theory-application execution。
+
+natural candidate inspection。
+
+natural direct full use。
+
+natural formal registration / solid audit。
+
+R11 protocol-wide adequacy。
+
+
+next repair state
+
+R11 standalone target positive。
+
+current dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+candidate next stepは一件：
+
+R11 dedicated-entry Coverage gap repair。
+
+複数next-step candidatesから一つを選ぶ
+0-13 next-step selectionはno-fire。
+
+判定：
+
+next repair =
+R11 dedicated-entry Coverage gap repair。
+
+この判定を
+R11 substantive theory application start
+と混同しない。
+
+
+next target
+
+R11
+理論と具体的作動検査
+
+dedicated-entry Coverage gap repair。
+
+repair necessityを
+current Coverage closure上で判断。
+
+new field 4 / field 6
+→ Reference Gate必須。
+
+最低限表示：
+
+R11全文。
+
+R11固有監査。
+
+0-13。
+
+0-14。
+
+0-17。
+
+R20-B。
+
+R5-D original definition / research genealogy boundary。
+
+R5-A quotation / wording-source boundary as relevant。
+
+R5-C medium / transmission boundary as relevant。
+
+R10 meaning-path content boundary。
+
+R3 state-axis boundary as relevant。
+
+0-7 provenance boundary as relevant。
+
+0-18 reference-return boundary as relevant。
+
+R15-C question-history / integration / research-proposition boundary。
+
+0-1 target / question fixation as needed。
+
+0-6 access failure as needed。
+
+pressure candidates：
+
+weak theory sign candidate-only hold。
+
+weak theory sign candidate inspection。
+
+apply vs not-apply discriminative comparison。
+
+nonmaterial comparison stop。
+
+text explicitly/materially demands theory direct full start。
+
+theory-name-only negative。
+
+specialized-term-only negative。
+
+theory-shaped text deformation negative。
+
+original speaker wording vs operational summary。
+
+R11→R5-D handoff when original meaning unresolved。
+
+R5-D result→R11 nonautomatic boundary。
+
+R5-A / R5-C source boundaries。
+
+meaning-path compression negative。
+
+R10 path-content owner。
+
+R3 state-axis owner。
+
+new local question→0-13。
+
+local resolution→R15-C no-fire。
+
+history / integration / research proposition→R15-C。
+
+source inaccessible→0-6。
+
+candidate→full。
+
+candidate-only stop。
+
+one-entry pressure across candidate/full/source/noncompression paths。
+
+natural evidenceは追加しない。
+
+
+STATUS: CHECKPOINT_READY

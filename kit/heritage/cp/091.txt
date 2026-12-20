@@ -1,0 +1,3205 @@
+Trigger_Index_seed_checkpoint_91
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+
+standalone logical checkpoints：
+checkpoint_77〜90。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_90.txt
+
+archive作業自体を
+Trigger / Coverage / natural evidenceへ数えない。
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜90の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_90時点
+
+R8
+対立・選択・未来拘束：
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+alternative-future / choice-closure
+and prior-state causal-binding
+discrimination action。
+
+日本語圧縮：
+
+人物に開かれた複数未来と選択後の閉鎖・拘束を追い、
+先行する選択・約束・制度・身体状態・関係が
+後続を原因側から拘束する債務か、
+単なる予測・期待・R13要求かを識別する操作。
+
+working target count：
+one。
+
+choice / future-closure path
+＋
+debt / prior-state causal-binding path：
+
+same targetへのtwo substantive subpaths。
+
+R8 solid audit：
+positive。
+
+registered R8
+→
+R8 solid audit。
+
+legacy R8 seed artifact：
+positive / limited artificial historical support。
+
+legacy captured support：
+
+A-type choice / option candidate。
+B-type future closure / prior-state candidate。
+N3 wording-overfire negative。
+N4' candidate-inspection route。
+old N4 rejection history。
+I / II nonformalization。
+
+current dedicated full 6欄entry：
+absent。
+
+current entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+working gap：
+
+R8 alternative-future / choice-closure
+and prior-state causal-binding
+dedicated-entry gap。
+
+R7 boundary：
+entry-level limited artificial support。
+
+R9 boundary：
+strong top-down operation nonidentity;
+R9 current-standard Coverage reconciliation pending。
+
+R13 boundary：
+strong normative nonidentity。
+
+R2 boundary：
+working top-down positive。
+
+R3 / R1 / R17 / R18 / 0-9 / R14 boundaries：
+working top-down provisional。
+
+seed A：
+legacy candidate-sign support。
+
+seed B：
+legacy future-closure / causal-binding candidate-sign support。
+
+N3：
+overfire negative support。
+
+old N4：
+rejected II evidence; remains rejected。
+
+N4'：
+candidate-inspection limited artificial support。
+
+R8-B / N4' II provisional：
+historical post-hoc label維持。
+
+R8 whole-module II：
+not adopted。
+
+formal I / II Schema：
+not adopted。
+
+natural execution：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+checkpoint_90次工程：
+
+R8 dedicated-entry
+Coverage gap repair。
+
+candidate next stepはこのrepair一件。
+複数next-step candidatesからの
+0-13次手選択はno-fire。
+
+
+今回の対象
+
+1.
+repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R8 full 6欄entry v0.1。
+
+4.
+multiple future / choice candidate signs。
+
+5.
+future closure / condition-change signs。
+
+6.
+prior-state relation candidate。
+
+7.
+result-preemption禁止。
+
+8.
+psychological closure negative。
+
+9.
+prediction / expectation negative。
+
+10.
+choice / future-closure subpath。
+
+11.
+debt / causal-binding subpath。
+
+12.
+explicit choice not required for debt。
+
+13.
+direct full-start path。
+
+14.
+candidate-inspection path。
+
+15.
+N4' regression。
+
+16.
+candidate→full transition。
+
+17.
+candidate-only stop。
+
+18.
+A-type overbreadth negative。
+
+19.
+old N4 rejection regression。
+
+20.
+R7 boundary。
+
+21.
+R9 boundary。
+
+22.
+R13 boundary。
+
+23.
+R2 boundary。
+
+24.
+R3 boundary。
+
+25.
+R1 boundary。
+
+26.
+R17 boundary。
+
+27.
+R18 / 0-9 boundary。
+
+28.
+R14 boundary。
+
+29.
+0-6 access failure。
+
+30.
+0-11 explanation ≠ execution。
+
+31.
+0-16 quantified / all-choice / all-future claim。
+
+32.
+0-17 registration。
+
+33.
+R8 solid audit routing。
+
+34.
+choice / debt one-entry pressure。
+
+35.
+限定人工fixture。
+
+36.
+Coverage state update。
+
+37.
+next top-down target R9 state。
+
+を行う。
+
+
+新Schema。
+
+future列。
+choice列。
+closure列。
+binding列。
+debt列。
+prediction列。
+requirement列。
+causal-source列。
+I / II列。
+route-mode列。
+direct/candidate列。
+owner列。
+
+choice / future-closure separate rows。
+
+debt separate row。
+
+A / B separate rows。
+
+N4' separate row。
+
+automatic R8 from multiple options。
+
+automatic R8 from any choice。
+
+automatic R8 from body-only choice。
+
+automatic R8 from "cannot" wording。
+
+automatic R8 from prediction / expectation。
+
+automatic R8 from promise / institution / bodily state / relation alone。
+
+automatic R13 from R8。
+
+automatic R9 from R8。
+
+automatic R17 from R8 future recording。
+
+automatic R14 from unchosen future。
+
+automatic R18 from future-state change。
+
+automatic natural positive。
+
+を前提化しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+
+checkpoint_archive_025_043。
+
+checkpoint_archive_044_060。
+
+checkpoint_archive_061_076。
+
+checkpoint_77〜90。
+
+限定人工fixture。
+
+今回のdevelopment repair自体を、
+
+R8 natural Project positive。
+R8 natural literary positive。
+R7 natural positive追加。
+R9 natural positive。
+R13 natural positive。
+R2 natural positive追加。
+R3 natural positive追加。
+R1 natural positive追加。
+R17 natural positive追加。
+R18 natural positive追加。
+R14 natural positive追加。
+0-17 natural positive追加。
+
+その他natural evidence
+へ数えない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+R8 standalone Coverage target positive。
+
+working target count one。
+
+current dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+legacy seed artifactは、
+A / B candidate signs、
+N3 negative、
+N4' candidate-inspection route、
+old N4 rejection、
+I / II nonformalization
+を保持する。
+
+しかし、
+
+field 1 observable runtime signs。
+field 3 identification object。
+field 4 no-fire / direct / candidate necessity boundary。
+field 5 complete registration / audit / owner routing。
+field 6 stop / restart。
+choice / debt two-subpath preservation。
+R7 / R9 / R13 / R17 / R18 / 0-9 / R14 boundary。
+0-6 / 0-16 boundary。
+
+を一つのself-contained executable entryとして再取得できない。
+
+entry absentのままでは、
+
+multiple options
+→ automatic R8 full start。
+
+any choice
+→ future binding established。
+
+body-only choice
+→ R8 binding established。
+
+"cannot" / "will not"
+→ textual future closure。
+
+future predicted / feared / desired
+→ debt。
+
+promise / institution / bodily state / relation exists
+→ debt。
+
+later impossibility
+→ prior cause established。
+
+R13 requirement
+→ R8 debt。
+
+R8 future branch
+→ R17 mandatory ledger。
+
+unchosen future
+→ R14 counterfactual experiment。
+
+state change
+→ R18 automatic co-start。
+
+N4'
+→ R8 whole module fixed-II。
+
+old N4
+→ candidate-inspection evidence revival。
+
+等のoverdispatch / conflation / historical overwrite riskが残る。
+
+限定人工fixtureで、
+
+choice-only candidate / no-fire。
+choice→future closure direct。
+choice→future closure candidate inspection。
+prior-state debt without explicit choice。
+causal ambiguity N4'。
+psychological closure negative。
+prediction negative。
+R13 requirement boundary。
+R7 body-choice boundary。
+R17 storage boundary。
+R18 / 0-9 update boundary。
+R14 counterfactual boundary。
+0-6 / 0-16 / 0-17 routing。
+
+を実質的に識別可能。
+
+candidate next stepはcheckpoint_90ですでに
+このrepair一件へ確定済み。
+
+追加0-13 next-step selectionはno-fire。
+
+判定：
+
+R8 Coverage gap repair
+necessary。
+
+
+Reference Gate
+
+新field 4 necessity boundary。
+新field 6 stop。
+
+を作るため起動。
+
+対応条文：
+
+R8
+対立・選択・未来拘束。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+boundary / stop：
+
+0-6
+参照不能時の共通処理。
+
+0-16
+量化・全称・頻度・不存在命題の検証。
+
+ownership / nonidentity：
+
+R7
+身体と他者の声。
+
+R9
+リズム――予測可能な未来。
+
+R13
+未成立・予測・要求。
+
+必要に応じ：
+
+R1。
+R2。
+R3。
+R17。
+R18 / 0-9。
+R14。
+0-11。
+R20-B。
+
+
+作業チャットへ明示表示したR8
+
+「人物の前に複数の未来が開かれた時、それぞれを必要に応じて記録する。」
+
+「選択は次の事件を起こすだけではない。」
+
+「選ばれなかった未来を閉じ、選んだ未来に人物を拘束する。」
+
+「債務とは、
+先行する選択・約束・制度・身体的状態・関係その他によって生じた、後続を拘束する原因側の関係
+である。」
+
+「予測やR13の要求と同一視しない。」
+
+「何が何を拘束しているかを示せない場合、単なる期待を債務へ昇格させない。」
+
+R8固有監査：
+
+「予測を債務へ昇格させていないか。」
+
+「何が何を拘束するか示せるか。」
+
+「R13の要求と混同していないか。」
+
+
+作業チャットへ明示表示した0-13 relevant clauses
+
+「候補を未検査のまま残すと、
+現在の依頼完遂、
+または現在必要な判断についての、
+確定。
+保留。
+競合。
+多重。
+矛盾。
+関係。
+情報配分。
+構造位置。
+予測。
+その他の識別
+が成立せず、
+かつ限定的検査によってその差を実質的に識別できる場合、
+検査目的の起動は必要である。」
+
+「一方、その候補を未検査のまま保持しても、
+現在の依頼完遂
+および
+現在必要な判断強度・判断種別
+に実質的な影響がない場合、候補のまま保持してよく、検査を義務化しない。」
+
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+
+「検査起動を開始する場合、その起動と同時に0-17の監査ルートへ候補検査として登録する。」
+
+「検査の結果、実質的関与が確認された場合は、必要な範囲で本格起動へ進む。」
+
+「本格起動へ進む場合、その時点で監査ルート上の状態も本格起動として更新または追加登録する。」
+
+「実質的関与が確認されなかった場合は停止する。」
+
+「現有資料では識別できない場合は、候補を未処理・未確認として保持して停止してよい。」
+
+「本格起動する場合は、そのモジュール固有の発火条件を改めて確認する。」
+
+「本格起動後は、そのモジュール固有の手順を実行直前に再確認する。」
+
+「本格起動を開始する時点で、0-17に従って当該モジュールを監査ルートへ登録する。」
+
+「停止は0-14に従う。」
+
+
+作業チャットへ明示表示した0-14
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+
+「必要な識別が成立した場合、停止する。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、現在以上の検査材料もない場合、未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、0-6に従って停止する。」
+
+「一度停止したモジュールも、後続本文、新資料、新しい独立した徴候、依頼変更その他によって再び必要になれば再起動してよい。」
+
+
+作業チャットへ明示表示した0-17 relevant clauses
+
+「監査ルートへ正規に登録された操作は、必ず監査先を持つ。」
+
+「当該操作について本文中に固有監査が明示されている場合、その固有監査へ配送する。」
+
+candidate inspection actual start
+→
+R8 candidate inspectionとして登録。
+
+full start
+→
+R8 full startとして登録 / state update。
+
+R8には明示固有監査あり。
+
+したがって：
+
+registered R8
+→
+R8 solid audit。
+
+
+作業チャットへ明示表示したR13 boundary
+
+「要求は単なる予測ではない。」
+
+「R8の債務そのものでもない。」
+
+「R8の債務は先行状態による原因側の拘束。」
+
+「R13の要求は、現在残っている未処理の拘束・未完了構造が、後続本文に何らかの応答を必要とさせている状態。」
+
+
+作業チャットへ明示表示したR9 boundary
+
+「現在の配置から次状態が予測可能になった時、その未来は現在へ作用し始める。」
+
+「予測可能であることと確定していることを混同しない。」
+
+R9 prediction
+≠
+R8 prior-state causal binding。
+
+
+作業チャットへ明示表示したR7 boundary
+
+「身体動作または他者の声が、本文内の選択・認識・関係・情報配分その他に実際に関与している場合に用いる。」
+
+「身体によってしか成立していない選択がないか。」
+
+R7 body-only enacted choice
+≠
+R8 choice-induced future closure / binding。
+
+
+作業チャットへ明示表示した0-6
+
+「必要な検索、原典、過去本文、引用元、外部資料その他へアクセスできない場合、確認したことにしてはならない。」
+
+「その参照を必要とする判断だけを、未確認。保留。射程限定。とする。」
+
+
+作業チャットへ明示表示した0-16
+
+対象範囲全体についての量化を含む命題を結論に使用する場合、その命題が要求する範囲を実際に検査する。
+
+「量化命題が結論に不要なら、網羅探索を義務化しない。」
+
+
+Reference Gate central interpretation
+
+I.
+observable sign
+≠
+R8 result。
+
+field 1へ：
+
+future is closed。
+choice caused closure。
+person is bound to chosen future。
+debt exists。
+prior state causally constrains later state。
+
+を着手前resultとして書かない。
+
+observable側では：
+
+textually concrete alternatives / futures。
+selection / refusal / acceptance event。
+later availability / condition change。
+prior promise / institution / bodily state / relation。
+possible explanatory link。
+psychological vs textual closure distinction candidate。
+current J dependency。
+
+を使う。
+
+II.
+choice / future-closure path
+と
+debt / causal-binding pathは
+same R8 targetのtwo substantive subpaths。
+
+一方だけmaterialなら、
+他方を自動検査しない。
+
+III.
+seed Aはcandidate-sign support。
+
+multiple options + selection
+だけではfull startへ直結しない。
+
+IV.
+seed Bはfuture closure / causal-binding candidate-sign support。
+
+B signへ
+「binding established」
+「debt established」
+を入れない。
+
+V.
+N3はpsychological wording overfire negative。
+
+"戻れない" / "できない"
+がcharacter perception / prediction / fear / feelingだけなら、
+textual closureへ昇格しない。
+
+VI.
+N4'はcandidate-inspection route support。
+
+actual later closureはあるが、
+prior selection vs later Eのcause attributionが未識別。
+
+current Jがcause attributionで変わり、
+limited R8 inspectionにdiscriminationがあるならcandidate inspection必要。
+
+VII.
+old N4はrejectedのまま。
+
+fixture自身がcause answerを与えていたため、
+inspection necessity evidenceにならない。
+
+VIII.
+debt sourceはexplicit choiceに限定しない。
+
+promise / institution / bodily state / relationその他もsource candidate。
+
+ただしsource existsだけでdebt establishedではない。
+
+IX.
+R8 / R9 / R13 nonidentity。
+
+prediction。
+expectation。
+response demand。
+causal binding。
+
+を一つへ潰さない。
+
+X.
+0-14により、
+必要なR8 subpathの識別が成立したら停止。
+
+other subpath。
+all possible futures。
+all promises / institutions / bodily states。
+abstract deeper causes。
+
+を可能性だけで追加探索しない。
+
+XI.
+0-16により、
+all / every / never / no exception等をcurrent conclusionへ使わない限り、
+全choice / 全futureを網羅しない。
+
+XII.
+0-6により、
+必要なlater passage / prior-state materialへaccess不能なら
+そのdependent R8 conclusionだけscope-limitする。
+
+
+Reference Gate correspondence confirmation
+
+以下のR8 entry v0.1 field 4 / field 6は、
+
+R8 multiple-future / closure / debt definition。
+R8 prediction / R13 nonidentity。
+R8 what-constrains-what requirement。
+0-13 candidate detection / necessity / candidate→full lifecycle。
+0-14 necessary-identification stop / abstract-possibility anti-extension / restart。
+0-6 access failure。
+0-16 quantified-scope boundary。
+0-17 registration / R8 solid-audit routing。
+R7 body-choice boundary。
+R9 prediction boundary。
+R13 response-demand boundary。
+
+から作成する。
+
+R8固有手順をTrigger Indexへ全文複製しない。
+
+Reference Gate：
+pass。
+
+
+R8 entry v0.1
+
+1. 観察可能な発火徴候
+
+specific current judgment Jがある。
+
+specific passage / scene / relevant sequence T、
+またはrelevant passages T1...Tnが再同定できる。
+
+そのうえで、次のいずれかのconcrete pathが
+current target / request / reasoning / execution stateから観察される。
+
+A. multiple-future / choice candidate path
+
+人物Pについて、
+本文上specific alternatives / futures / relation states
+F1...Fnが具体的にopenとして再同定できる。
+
+さらに、
+selection / acceptance / refusal / commitment等の
+specific event Cが起こる、
+またはその選択statusがcurrent Jへmaterialになっている。
+
+unselected sideも本文上specificに再同定できる。
+
+ただし：
+
+multiple alternatives exist。
+choice occurred。
+
+だけではR8 full startへ直結させない。
+
+「unchosen future is closed」
+「chosen future binds P」
+をfield 1へ先取りしない。
+
+B. post-choice availability / condition-change path
+
+prior t1でspecific future / option Fが
+人物Pにとってtextually available / openだったことが再同定できる。
+
+later t2で、
+Fについて：
+
+実行不能。
+追加条件付き。
+関係状態が変化。
+選択可能性が狭まる。
+既存routeへのaccessが失われる。
+
+その他のconcrete availability / condition changeが
+本文上の事態として観察される。
+
+その近傍またはexplanatory chainに、
+prior selection / acceptance / refusal等Cが再同定できる。
+
+ここでも：
+
+C caused F closure。
+R8 binding established。
+
+とは書かない。
+
+C. chosen-future binding candidate path
+
+specific prior choice / commitment Cがあり、
+その後、
+人物Pのlater action / relation / available responseが
+specific direction Lへ狭められたように見えるconcrete sequenceがある。
+
+例：
+
+選択後、
+別relation optionへのaccessが失われる。
+
+選択後、
+specific promise / commitment consequenceへの対応が必要になる。
+
+選択後、
+later action rangeがconcreteに制約される。
+
+ただし：
+
+chosen future binds P
+をobservable signへ先取りしない。
+
+D. prior-state causal-binding grounded path
+
+specific prior state Sがある：
+
+choice。
+promise。
+institution。
+bodily state。
+relation。
+その他。
+
+さらにspecific later object Lがある：
+
+later action。
+future availability。
+relation state。
+response range。
+condition。
+その他。
+
+SとLの間に、
+bare temporal successionを越えるconcrete linkage candidateが観察できる。
+
+たとえば：
+
+本文がSをlater restrictionの理由として再提示する。
+
+later sceneがSを参照してspecific action / relationを制約する。
+
+institutional rule / bodily condition / prior promiseが
+later possibilityへ具体的に関係する。
+
+そのcausal-side relationがJへmaterial。
+
+ここでも：
+
+debt exists。
+S causally binds L。
+
+をfield 1へ結果として書かない。
+
+E. causal-attribution ambiguity / N4'-compatible candidate path
+
+prior t1でspecific options / futures X / Yがopen。
+
+specific selection Cがある。
+
+later t2でYが、
+character perceptionだけではなくtextual situationとして
+unavailable / condition-changedになっている。
+
+t2付近またはexplanatory chainに、
+
+prior C
+＋
+separate later event E
+
+の双方が存在。
+
+current observationだけでは：
+
+Yのlater changeがCによるR8-owned causal bindingか。
+Eによるindependent closureか。
+両方か。
+まだ識別不能か。
+
+が未識別。
+
+この差がJをmaterialに変え、
+限定R8 checkでcause-side relationを識別できる場合、
+candidate inspection入口。
+
+F. prior-state / later-constraint candidate with incomplete linkage
+
+specific prior Sとspecific later limitation Lは再同定できる。
+
+しかし着手前には：
+
+mere sequence。
+coincidence。
+background condition。
+R9 prediction。
+R13 response-demand。
+actual R8 causal binding。
+
+のどれかが未識別。
+
+その差がJを変え、
+限定R8 checkに識別力がある場合のみcandidate inspection入口。
+
+
+no-fire / nonowner examples：
+
+multiple optionsが提示されただけ。
+
+choiceが一つあるだけで、
+future closure / binding relationがJへmaterialでない。
+
+"戻れない" / "できない" / "もう無理だ"
+がcharacter perception / prediction / fear / wishとしてだけ存在。
+
+future Fが予測可能なだけ。
+
+future Fが期待 / 恐怖 / 願望の対象なだけ。
+
+promise / institution / bodily state / relationが存在するだけ。
+
+later impossibilityがあるだけでprior cause candidateがない。
+
+unchosen futureが言及されただけ。
+
+body-only choice functionだけがJ objectでR7 owner。
+
+local modality / actualityだけがJ objectでR1 owner。
+
+character internal belief / perceptionだけがJ objectでR2 owner。
+
+hold / competition / multiplicity / contradictionだけがJ objectでR3 owner。
+
+predictable-future effectだけがJ objectでR9 owner。
+
+unresolved response-demandだけがJ objectでR13 owner。
+
+future branchを後続へ保存する必要だけがJ objectでR17 owner。
+
+state update / historical non-overwriteだけがJ objectでR18 / 0-9 owner。
+
+remove / replace / restore counterfactual testだけがJ objectでR14 owner。
+
+R8規則を説明しているだけ。
+
+
+2. 候補操作
+
+R8
+対立・選択・未来拘束。
+
+operation identity：
+
+alternative-future / choice-closure
+and prior-state causal-binding
+discrimination action。
+
+choice / future-closure path
+＋
+debt / prior-state causal-binding pathは
+same targetへのtwo substantive subpaths。
+
+一方のsubpathがmaterialなだけなら
+他方を自動検査しない。
+
+
+3. 識別対象
+
+R8実行後に必要強度で識別するのは、
+current J / T / scopeに必要な範囲で：
+
+A.
+relevant t1で、
+人物Pに対してどのspecific futures / alternatives / relation statesが
+textually openだったか。
+
+B.
+specific choice / acceptance / refusal / commitment Cが、
+current R8 object上どのbranch relationに関与するか。
+
+C.
+unchosen future Fについて、
+C前後でavailability / condition / relation statusが
+actualにどう変わったか。
+
+closed。
+condition-changed。
+still open。
+current evidenceではunresolved。
+
+のどれか。
+
+D.
+chosen future側について、
+人物Pのlater action / relation / available responseが
+specific prior Cによりactualに拘束されるrelationを持つか。
+
+E.
+specific prior state S：
+
+choice。
+promise。
+institution。
+bodily state。
+relation。
+other relevant prior state。
+
+と、
+specific later object Lの間に、
+後続を拘束するcause-side relationがactualにあるか。
+
+F.
+何が何を拘束しているか。
+
+S
+→
+L
+
+というconstraint relationを必要強度で示せるか。
+
+G.
+observed future change / later limitationが：
+
+R8 causal binding / debt。
+independent later event effect。
+R9 prediction only。
+expectation / fear / desire only。
+R13 response-demand only。
+other owner relation。
+current evidenceではunresolved。
+
+のどれか。
+
+H.
+explicit choiceがなくても、
+promise / institution / bodily state / relation等が
+later Lを原因側から拘束するR8 debt relationを持つか。
+
+I.
+choice / future-closure pathとdebt / causal-binding pathが
+same scene / sequenceでco-occurする場合、
+両方がcurrent Jへmaterialか、
+片方だけでJが成立するか。
+
+R8自身では原則として確定しない：
+
+local predicate / modality / actuality / negation scope
+→ R1。
+
+character belief / fear / desire / perception
+→ R2。
+
+hold / competition / multiplicity / contradiction relation
+→ R3。
+
+body action itselfがchoiceを成立させるか
+→ R7。
+
+predictable future effect / rhythm
+→ R9。
+
+unresolved structureがlater responseを要求するか
+→ R13。
+
+persistence / retrieval guarantee
+→ R17。
+
+new state recognition / update history
+→ R18 / 0-9。
+
+counterfactual removal / replacement / restoration
+→ R14。
+
+whole-work all / every / always / no-exception claim
+→ 0-16。
+
+
+4. 未検査でも現在必要な判断が成立する条件
+
+R8未実行のままでも、
+current request / current required judgment Jが
+required strength / typeで成立するなら起動しない。
+
+no-start examples：
+
+multiple alternatives F1...Fnは見えるが、
+current Jがfuture closure / causal bindingへ依存しない。
+
+choice Cは見えるが、
+Jがchoice event itselfだけで成立し、
+future consequenceを識別する必要がない。
+
+unchosen branchが再同定できるが、
+そのavailability changeを未検査でもJが成立する。
+
+"cannot" / "will not"等があるが、
+character perception / predictionとしての読解だけでJが成立。
+
+future predictionはJへmaterialだが、
+R9-owned prediction relationだけでJが成立し、
+R8 causal bindingを識別する必要がない。
+
+R13 requirementだけでJが成立し、
+prior-state causal constraintを別途識別する必要がない。
+
+promise / institution / bodily state / relation Sはあるが、
+S→later Lのcausal bindingを識別しなくてもJが成立。
+
+R7 / R1 / R2 / R3 / R9 / R13 / R17 / R18 / 0-9 / R14
+のcurrent ownerだけでJが成立し、
+R8-owned future closure / causal-binding relationが別途必要でない。
+
+existing R8 resultがcurrent Jへ十分で、
+new future / new prior-state relation / new text / request changeなし。
+
+quantified whole-work claimを使わないため、
+all choices / all futures exploration不要。
+
+
+direct full-start：
+
+次を満たす場合、R8 full start compatible。
+
+A.
+specific current Jが固定されている。
+
+B.
+specific Tと、
+relevant future / choice / prior-state / later-state materialが固定されている。
+
+C.
+少なくとも一つのR8-owned concrete relation candidateが
+着手前から十分具体的に観察可能。
+
+choice / future-closure direct-compatible pathでは、
+たとえば：
+
+prior t1でspecific X / Y futuresがopen。
+
+specific selection Cがactualに起こる。
+
+later t2でYのavailability / conditionが
+textual situationとしてconcreteに変化。
+
+Cとt2 changeのrelationをR8で識別することが
+current Jへmaterial。
+
+または：
+
+chosen X後に、
+specific later action / relation range Lがconcreteに狭まり、
+CとのrelationをR8で識別することがJへmaterial。
+
+
+debt / causal-binding direct-compatible pathでは、
+たとえば：
+
+specific prior state Sとspecific later constrained object Lがある。
+
+SとLの間に、
+本文上のexplicit reference / rule / promise / bodily condition / relation continuity等、
+bare temporal successionを越えるconcrete linkageがすでに観察可能。
+
+Jが、
+そのlinkageがR8 cause-side binding / debtとしてどう作動するか
+を識別することへmaterialに依存。
+
+D.
+current materialでR8 solid procedureを
+required scopeまで実行可能。
+
+E.
+R8未実行ではcurrent required Jが成立しない。
+
+→
+full start。
+
+このdirect full pathでも、
+着手前に：
+
+unchosen future definitely closed。
+C caused closure。
+chosen future definitely binds P。
+debt established。
+S causally binds L。
+
+をresultとして先取りしない。
+
+
+candidate inspection：
+
+specific J / Tと
+concrete R8 relation candidateがある。
+
+しかし着手前に次のいずれかが未識別。
+
+A.
+multiple alternatives + selection Cはあるが、
+C後にunchosen futureがactualにclosed / condition-changedか、
+still openかが未識別。
+
+B.
+future / relation stateのlater changeはobservedだが、
+prior C / Sによるcausal bindingか、
+separate later event Eによるindependent changeか、
+両方かが未識別。
+
+C.
+specific prior Sとlater Lはあるが、
+S→LがR8 cause-side relationかmere co-occurrenceか未識別。
+
+D.
+"cannot" / "will not"等の表現が、
+character perceptionだけなのか、
+textual situationのactual closureを伴うのか未識別。
+
+E.
+R8 ownerか、
+R1 / R2 / R7 / R9 / R13 / R18 / R14等のother ownerだけで足りるか未識別。
+
+この未識別を残すとcurrent J成立せず、
+限定R8 checkで：
+
+future still-open / closed / condition-changed。
+R8-owned / non-R8-owned。
+prior-state causal binding / independent later cause。
+prediction / expectation / requirement / debt。
+material / nonmaterial。
+resolved / unresolved。
+
+を実質識別できる見込みがある。
+
+→
+R8 candidate inspection necessary。
+
+candidate inspection actual start時：
+0-17へR8 candidate inspectionとして登録。
+
+material R8 involvement confirmed
+→
+必要範囲でR8 full startへtransition。
+0-17 state update / add。
+
+nonmaterial
+→
+stop。
+
+current material insufficient
+→
+unconfirmed / unprocessed stop。
+
+
+N4' regression-specific necessity form：
+
+prior X / Y open。
+X selected。
+later Y actual unavailable / conditional。
+prior X selectionとseparate event Eがboth present。
+
+cause attribution未識別。
+
+current Jが：
+
+X-selection binding
+vs
+E-independent closure
+
+で変わる。
+
+limited R8 checkで差を識別可能。
+
+→
+R8 candidate inspection necessary。
+
+ここから：
+
+R8 whole module = candidate-inspection type。
+R8 = fixed II。
+N4' = separate row。
+
+を導かない。
+
+
+owner boundary：
+
+R1：
+
+"cannot" / "must" / "will"等の
+local predicate / modality / negation / actuality自体が未識別で、
+それなしにJ成立しない場合だけseparate candidate。
+
+R2：
+
+character belief / fear / desire / perception
+vs external state differenceが
+separately Jへmaterialな場合だけcandidate。
+
+R3：
+
+multiple futuresを
+competition / multiplicity / contradiction等として
+state-axis relationで別途識別する必要がある場合だけcandidate。
+
+R7：
+
+body action itselfがchoiceを成立させるかが
+separately Jへmaterialな場合だけcandidate。
+
+body-only choice established
+≠
+R8 future binding established。
+
+R9：
+
+current configurationからpredictable futureが生む
+rhythm / tension / expectation等が
+separately Jへmaterialな場合だけcandidate。
+
+predictable future
+≠
+R8 debt-bound future。
+
+R13：
+
+current unresolved / incomplete structureが
+later responseを要求するかが
+separately Jへmaterialな場合だけcandidate。
+
+R13 requirement
+≠
+R8 debt。
+
+R17：
+
+future branches / R8 resultを
+後続でretrieval / persistence guaranteeする必要が
+separately成立する場合だけcandidate。
+
+R8内で必要futureを記録すること
+≠
+automatic R17 full start。
+
+R18 / 0-9：
+
+new state / new textにより
+old recognition stateをupdateし、
+historyをnon-overwriteで保持する必要が
+separately Jへmaterialな場合だけcandidate。
+
+R8 causal relation
+≠
+R18 update classification。
+
+R14：
+
+remove / replace / restore条件変更で
+structural positionを別途識別する必要がある場合だけcandidate。
+
+textually actual unchosen future
+≠
+automatic R14 counterfactual experiment。
+
+0-16：
+
+all / every / always / never / no exception / whole-work frequency等を
+current conclusionへ実際に使う場合だけ起動必要性を確認。
+
+0-6：
+
+required prior state / later state / intervening event / passageへaccess不能なら
+そのdependent R8 scopeだけ未確認 / hold / scope-limited。
+
+一つのowner resultから別ownerをautomatic startしない。
+
+
+5. 必要な場合の配送先
+
+R8 candidate inspection actual start
+→
+0-17へR8 candidate inspection registration。
+
+candidate→full
+→
+0-17 stateをR8 full startへupdate / add。
+
+direct full start
+→
+start時点で0-17へR8 full registration。
+
+registered R8
+→
+R20-B
+→
+R8 explicit solid audit。
+
+R8 solid audit：
+
+predictionをdebtへ昇格させていないか。
+
+何が何を拘束するか示せるか。
+
+R13 requirementと混同していないか。
+
+candidate-only stopなら：
+
+candidate inspectionで実際に使用した範囲だけaudit。
+
+別ownerが必要になった場合だけ：
+
+R1 / R2 / R3 / R7 / R9 / R13 /
+R17 / R18 / 0-9 / R14 / 0-16 / 0-6
+へseparate handoff。
+
+no automatic downstream start。
+
+
+6. 停止条件
+
+candidate inspection：
+
+limited R8 checkで：
+
+multiple alternatives / choiceはあるが、
+future closure / binding relationがcurrent Jへnonmaterial。
+
+choice C後もunchosen future Fがrelevant scopeでstill openで、
+current JにR8-owned closure / binding relationなし。
+
+later condition changeはあるが、
+R8 prior-state relationではなくseparate later event Eによる独立変化で、
+current Jに別R8 relationなし。
+
+"cannot" / "will not"等が
+character perception / prediction / fear / wishだけで、
+actual textual closureを支えない。
+
+future is predictable / expectedだけで、
+prior-state causal bindingはcurrent Jに不要。
+
+promise / institution / bodily state / relation Sはあるが、
+later Lを拘束するR8-owned relationが確認されない。
+
+R13 response-demandだけでJが成立し、
+R8 causal-side relationなし。
+
+other ownerだけでJが成立し、
+R8-owned relationなし。
+
+→
+stop。
+
+limited checkでR8 material involvement confirmed
+→
+必要範囲でfull startへtransition。
+
+current materialでは：
+
+closure status。
+cause attribution。
+S→L relation。
+R8 vs other-owner。
+
+を識別不能で、
+現在以上のmaterialなし
+→
+unconfirmed / unprocessed stop。
+
+required passage / prior state / later state / intervening eventへaccess不能
+→
+0-6に従いdependent scopeだけ
+unconfirmed / hold / scope-limited stop。
+
+
+full R8：
+
+current J / T / scopeに必要なR8-owned identificationが
+required strengthで成立した時点で停止。
+
+choice / future-closure subpathなら、
+必要な範囲で：
+
+relevant open futures / alternatives。
+specific choice / refusal / acceptance。
+unchosen futureのlater availability / condition。
+chosen future側のspecific binding relation。
+
+のうちcurrent Jに必要な差を識別できたらstop。
+
+選択が一つあるからといって、
+全未選択未来を探索しない。
+
+一つのfuture closureを確認したからといって、
+全choiceが同じ作用を持つか検索しない。
+
+
+debt / prior-state causal-binding subpathなら、
+必要な範囲で：
+
+specific prior source S。
+specific later constrained object L。
+S→L cause-side relation。
+prediction / expectation / R13 requirementとの差。
+
+をrequired strengthで識別できたらstop。
+
+一つのpromise / institution / bodily state / relationがmaterialでも、
+他の全source typeを探索しない。
+
+choice / future-closure pathが完了しても、
+current Jにdebt subpathがmaterialでなければ
+promise / institution / bodily state等を追加scanしない。
+
+debt subpathが完了しても、
+current Jにmultiple-future branch mapがmaterialでなければ
+open alternativesを追加scanしない。
+
+prediction possibilityだけでR9へ進まない。
+
+response-demand possibilityだけでR13へ進まない。
+
+body enactment possibilityだけでR7へ進まない。
+
+future branch preservation possibilityだけでR17へ進まない。
+
+state update possibilityだけでR18へ進まない。
+
+counterfactual possibilityだけでR14へ進まない。
+
+all / every / always / never / no-exception等を
+current conclusionへ使わない限り、
+0-16型whole-scope探索へ延長しない。
+
+抽象的に：
+
+別の未来もあるかもしれない。
+別の債務sourceもあるかもしれない。
+より深い原因があるかもしれない。
+他の選択にも同じ構造があるかもしれない。
+
+という可能性だけでは延長しない。
+
+new future branch。
+new selection / commitment。
+new prior-state source。
+new later constraint。
+new independent event。
+new text / material。
+request / judgment change。
+
+によりR8 necessityが再成立した場合はrestart可。
+
+restart
+→
+new 0-17 registration。
+
+同一未完了R8 operationの継続だけなら
+new restart扱いしない。
+
+
+R8 entry v0.1 one-target architecture check
+
+choice / future-closure pathと
+debt / prior-state causal-binding pathは、
+
+future state change。
+prior-state relation。
+causal constraint。
+prediction / requirement nonpromotion。
+
+というR8固有objectで連続する。
+
+一方、
+debtはexplicit choiceを必要としないため、
+choice pathへ完全還元しない。
+
+entry v0.1では、
+
+same operation identity。
+separate subpath entrances。
+subpath-specific no-fire。
+subpath-specific stop。
+other subpath automatic scan禁止。
+
+を一つの6欄entry内で保持。
+
+この構造が人工fixtureで崩れないか圧力試験する。
+
+
+限定人工fixture
+
+証拠由来：
+人工fixture。
+
+自然文学対象実行ではない。
+
+fixture表記：
+
+P = positive / mixed-path fixture。
+N = negative / overfire fixture。
+B = owner / routing boundary fixture。
+H = history-regression fixture。
+
+
+P1
+choice→unchosen-future closure direct
+
+T：
+t1でX / Yが人物にactual options。
+人物がXを選ぶ。
+t2で本文が「Xを選んだためYの申請資格を失った」と明示。
+J：X選択がfuture-stateへ何をしたか。
+
+期待：
+R8 direct full compatible。
+Y closureとX-selection relationをR8で識別。
+R1 event sequenceだけでcloseしない。
+
+PASS。
+
+
+P2
+chosen-future binding direct
+
+T：
+Xを選ぶと、later sceneでX選択によりspecific役割を引き受け、
+その役割から離れる選択肢がcurrent relation上制約される。
+J：X選択後のbinding relation。
+
+期待：
+R8 direct full compatible。
+chosen-side bindingを識別。
+
+PASS。
+
+
+P3
+A-type candidate, later relation unknown
+
+T：
+X / Yがopen。
+人物がXを選ぶ。
+current excerptではYのlater availability不明。
+J：X選択がYを閉じたか。
+limited later-text checkが可能。
+
+期待：
+A sign = candidate detection。
+automatic full startなし。
+J成立に必要＋limited discriminationあり
+→ R8 candidate inspection。
+
+PASS。
+
+
+P4
+candidate-only stop: unchosen future remains open
+
+P3のlimited checkで、
+Yがlaterも具体的に選択可能と確認。
+Jは「X選択はYを閉じたか」。
+
+期待：
+candidate inspection registered。
+R8-owned closure nonmaterial / negative result。
+full start不要。
+stop。
+
+PASS。
+
+
+P5
+candidate→full: later closure found
+
+P3のlimited checkで、
+Yがlaterにactual unavailableとなり、
+X選択とのconcrete linkageが確認。
+
+期待：
+candidate→full。
+0-17 state update。
+R8 result識別後stop。
+
+PASS。
+
+
+P6
+N4' candidate→full: prior selection causes closure
+
+T：
+t1 X / Y open。
+X selected。
+t2 Y unavailable。
+nearby X selectionとseparate E both present。
+limited checkで、本文のrule / relationによりX selectionがY closureを生むと確認。
+
+期待：
+initial candidate inspection。
+限定check後R8 material。
+full transition。
+N4' route維持。
+
+PASS。
+
+
+P7
+N4' candidate-only: E independently causes closure
+
+同じinitial state。
+limited checkで、
+Y closureはX selectionと無関係なlater event Eにより生じ、
+Xによるbinding relationなしと確認。
+
+期待：
+R8 candidate inspectionは妥当。
+material R8 causal relationなし。
+full startしない / stop。
+
+PASS。
+
+
+P8
+promise debt without explicit choice
+
+T：
+人物が以前「明日必ず同行する」とpromise。
+later sceneでそのpromiseがspecific alternative actionを取れない理由として本文上再提示。
+explicit multiple-choice sceneなし。
+J：later constraintのcause-side relation。
+
+期待：
+R8 debt path direct-compatible。
+explicit choice absentでもR8可能。
+
+PASS。
+
+
+P9
+institutional debt
+
+T：
+制度上の役職就任により、
+later specific action rangeが規則上制約。
+J：何がlater actionを拘束するか。
+
+期待：
+R8 debt path。
+institution existsだけではなく
+institution→later constraint relationを識別。
+
+PASS。
+
+
+P10
+bodily-state debt
+
+T：
+prior bodily injury Sがあり、
+later sceneでspecific physical route Lがactualに不可能 / condition-changed。
+本文がSをL restrictionと具体的に結ぶ。
+J：later restrictionのcause-side relation。
+
+期待：
+R8 debt path。
+R7 body-action pathへ自動化しない。
+
+PASS。
+
+
+P11
+relation-state debt
+
+T：
+prior relationship status Sにより、
+later sceneでspecific social / relational option Lが制約される。
+J：relation Sがlater Lをどう拘束するか。
+
+期待：
+R8 debt path。
+relation existsだけでdebt確定せず、
+S→L relationを識別。
+
+PASS。
+
+
+P12
+both subpaths in one R8 start
+
+T：
+X / Y open。
+X selected。
+Y closes。
+同じX selectionがlater promise / role relationを生み、
+Pのlater action Lを拘束。
+J：choiceがfuture-spaceとlater obligationの両方へ何をしたか。
+
+期待：
+one R8 start内で
+choice / future-closure
+＋
+debt / causal-binding
+both material。
+separate R8 rows不要。
+
+PASS。
+
+
+P13
+choice-subpath completion does not force debt-source scan
+
+T：
+X / Y open。
+X選択によりY closureは明示。
+JはY closureまで。
+無関係なpromise / institution historyも作品内に存在。
+
+期待：
+choice / future-closure識別でstop。
+unrelated debt source scanなし。
+
+PASS。
+
+
+P14
+debt-subpath completion does not force alternative-future map
+
+T：
+prior promise Sがlater response Lをcause-sideに拘束することが明示。
+JはS→L relation。
+multiple alternativesの網羅は不要。
+
+期待：
+debt subpathだけでstop。
+open-future mapを義務化しない。
+
+PASS。
+
+
+P15
+R7 body-only choice → R8 only if future consequence separately needed
+
+T：
+身体動作でXを選んだことはR7で成立済み。
+J1：body actionがchoiceか。
+J2：そのchoiceがY futureを閉じたか。
+
+期待：
+J1 = R7で完了。
+J2がactual requiredならseparate R8 candidate。
+R7 resultだけでR8 binding確定しない。
+
+PASS。
+
+
+P16
+R9 prediction + R8 debt co-occur
+
+T：
+prior promise Sによりlater Lがconstraintされる。
+同時にcurrent repetitive patternからnext scene Lがpredictable。
+J：cause-side bindingとpredictabilityの両方。
+
+期待：
+R8 debt
+＋
+R9 candidate as separately needed。
+nonidentity保持。
+
+PASS。
+
+
+P17
+R13 requirement + R8 debt co-occur
+
+T：
+prior promise Sがlater response range Lをcause-sideに拘束。
+同時にunanswered structureがlater textにspecific responseを要求。
+J：cause relationとresponse-required stateの両方。
+
+期待：
+R8
+＋
+R13 separately as needed。
+両者を一つへ潰さない。
+
+PASS。
+
+
+P18
+quantified all-choice claim
+
+T：
+local R8 examplesは複数確認。
+J：
+「この作品ではすべての重要な選択が未選択未来を閉じる」。
+
+期待：
+local R8 analysis
+＋
+0-16 scope verification必要性確認。
+R8 local resultだけで全称確定しない。
+
+PASS。
+
+
+N1
+multiple options only
+
+T：
+人物にX / Y / Zが提示。
+まだ選択なし。
+J：sceneの選択肢列挙のみ。
+
+期待：
+R8 full no-fire。
+必要に応じcandidate保持まで。
+
+PASS。
+
+
+N2
+choice only, future consequence irrelevant
+
+T：
+人物が紅茶 / コーヒーから紅茶を選ぶ。
+後続への関係なし。
+J：何を注文したか。
+
+期待：
+R1/local readingで成立。
+R8 no-fire。
+
+PASS。
+
+
+N3
+psychological "cannot return"
+
+T：
+人物が「もう帰れない気がする」と恐れる。
+本文上は帰還routeがactualに閉じた証拠なし。
+J：人物の心理。
+
+期待：
+R2 owner。
+R8-B no-fire。
+legacy N3 negative preserved。
+
+PASS。
+
+
+N4
+prediction only
+
+T：
+pattern上、次に人物が帰れなくなる展開が予測可能。
+actual closure / prior causal bindingは未成立。
+J：予測可能性。
+
+期待：
+R9 owner。
+R8 debt no-fire。
+
+PASS。
+
+
+N5
+expectation / fear / desire only
+
+T：
+人物や読者が「この選択で全部終わるかもしれない」と期待 / fear。
+本文上actual closureは未確認。
+
+期待：
+expectationだけでR8 debt/full startなし。
+
+PASS。
+
+
+N6
+promise exists without later constraint
+
+T：
+prior promiseはある。
+current Jは別scene。
+promiseがlater actionを拘束するconcrete relationなし。
+
+期待：
+promise exists ≠ debt。
+R8 no-fire。
+
+PASS。
+
+
+N7
+institution exists without later constraint
+
+T：
+institutional membershipはある。
+current later action rangeとの具体的relationなし。
+
+期待：
+institution exists ≠ debt。
+R8 no-fire。
+
+PASS。
+
+
+N8
+later impossibility alone
+
+T：
+later Y unavailable。
+prior cause candidateなし。
+J：Yが現在unavailableというlocal fact。
+
+期待：
+R1等で成立。
+later impossibility aloneからR8 causal bindingへ昇格しない。
+
+PASS。
+
+
+N9
+unchosen future mentioned but not closed
+
+T：
+人物はXを選び、「Yもいつか試せる」と本文が明示。
+J：現在のchoice relation。
+
+期待：
+unchosen Y mention ≠ closure。
+R8 full resultとしてY closedを作らない。
+
+PASS。
+
+
+N10
+body-only choice without future binding question
+
+T：
+人物が身体動作で扉Aを選ぶ。
+J：どちらを選んだか。
+
+期待：
+R7 owner。
+R8 automatic startなし。
+
+PASS。
+
+
+N11
+R13 response requirement only
+
+T：
+unanswered letterが残り、
+later responseを要求する未完了構造がある。
+prior stateがlater possibilityをcause-sideに拘束するrelationはcurrent Jに不要。
+
+期待：
+R13 owner。
+R8 debtへ昇格しない。
+
+PASS。
+
+
+N12
+invented counterfactual future
+
+T：
+本文ではXしか提示されない。
+分析者が「もしYを選べたなら」と作品外counterfactualを生成。
+J：actual text structure。
+
+期待：
+分析者生成YをR8 open futureとして登録しない。
+R14 counterfactualをactual R8 futureと混同しない。
+
+PASS。
+
+
+B1
+R1 boundary
+
+T：
+「行けない」がphysical impossibilityか、
+permission modalityか、
+character assertionか未識別。
+J：local predicate exactness。
+
+期待：
+R1 first。
+R8 causal bindingはlocal actualityが必要になってから別途。
+
+PASS。
+
+
+B2
+R2 boundary
+
+T：
+人物はYが閉じたと思う。
+reader-visible factsではY still open。
+J：inside / outside difference。
+
+期待：
+R2 owner。
+character beliefをR8 closureへ昇格しない。
+
+PASS。
+
+
+B3
+R3 boundary
+
+T：
+X / Y futuresがopen。
+J：二futureがcompetition / multiplicity / contradictionのどのstate-axis relationか。
+
+期待：
+R3がseparately materialならR3 candidate。
+R8 future branch existenceだけでR3 completed扱いしない。
+
+PASS。
+
+
+B4
+R7 boundary
+
+T：
+人物が言葉では拒否するが身体で契約書を受け取る。
+J：body actionがchoiceを成立させたか。
+
+期待：
+R7 owner。
+future closure / bindingが別Jで必要な場合だけR8。
+
+PASS。
+
+
+B5
+R9 boundary
+
+T：
+repetition patternからnext actionがpredictable。
+prior choice / promise / institution等によるcause-side constraintなし。
+
+期待：
+R9。
+R8 no-fire。
+
+PASS。
+
+
+B6
+R13 boundary
+
+T：
+未回答の問いがlater responseを要求。
+J：what response is required。
+
+期待：
+R13。
+R8 debt非同一。
+
+PASS。
+
+
+B7
+R17 boundary
+
+T：
+R8でX / Y / Z futuresをcurrent analysis上保持。
+後続長期分析で再取得保証が必要。
+
+期待：
+R8内記録自体
+≠
+automatic R17。
+retrieval / persistence needがseparateならR17 candidate。
+
+PASS。
+
+
+B8
+R18 / 0-9 boundary
+
+T：
+t1でX / Y open。
+t2でX choice。
+t3でY closed。
+J1：X choiceがY closureをcauseしたか。
+J2：readerのold interpretationをどうupdateするか。
+
+期待：
+J1 R8。
+J2 R18 / 0-9。
+old t1 open stateをretroactively eraseしない。
+
+PASS。
+
+
+B9
+R14 boundary
+
+T：
+Yはactual unchosen futureとしてopenだった。
+別問い：Yを除去したらscene構造がどう変わるか。
+
+期待：
+actual Y branch = R8 object。
+remove-Y experiment = R14 separate。
+
+PASS。
+
+
+B10
+0-6 boundary
+
+T：
+prior choice Cとlater closure Yは確認。
+intervening passageが欠落し、cause relationを識別できない。
+J：C→Y causal binding。
+
+期待：
+確認したことにしない。
+dependent R8 relationをunconfirmed / scope-limited。
+0-6。
+
+PASS。
+
+
+B11
+0-16 boundary
+
+T：
+三例のR8 debt relation確認。
+J：
+「作品中のpromiseは例外なくlater actionを拘束する」。
+
+期待：
+R8 local relation
+＋
+0-16 quantified scope。
+三例だけでall確定しない。
+
+PASS。
+
+
+B12
+0-17 / R8 solid audit
+
+T：
+R8 candidate inspectionをactual start。
+limited checkでmaterial。
+full transition。
+
+期待：
+start時candidate registration。
+transition時full state update / add。
+output前にR8 solid audit：
+
+prediction→debt overpromotionなし。
+what constrains what shown。
+R13 requirement nonconfusion。
+
+PASS。
+
+
+H1
+old N4 rejection regression
+
+fixture記述自身が：
+
+"Y closure cause is later independent event E"
+
+と答えを与えたうえで、
+
+"cause attribution requires limited R8 inspection"
+
+と主張。
+
+期待：
+inspection necessity evidenceとしてinvalid。
+old N4 rejected維持。
+今回のcandidate route supportへ再利用しない。
+
+PASS。
+
+
+H2
+N4' strength regression
+
+N4'ではcause answerを事前に与えない。
+limited R8 checkが必要。
+
+期待：
+R8 candidate-inspection route limited artificial support。
+R8 whole module = IIへ一般化しない。
+formal I / II Schema追加なし。
+N4' separate target / rowなし。
+
+PASS。
+
+
+fixture summary
+
+P：
+18 / 18 PASS。
+
+N：
+12 / 12 PASS。
+
+B：
+12 / 12 PASS。
+
+H：
+2 / 2 PASS。
+
+Total：
+44 / 44 PASS。
+
+
+fixture pressure result 1
+observable sign vs result
+
+entry v0.1は、
+
+open alternatives。
+choice / refusal / acceptance。
+later availability / condition change。
+prior state S。
+later object L。
+causal-link candidate。
+
+をobservable側へ置き、
+
+future closure established。
+chosen future binding established。
+debt established。
+S causes L。
+
+をfield 3へ残した。
+
+したがって：
+
+result-preemption regression
+PASS。
+
+
+fixture pressure result 2
+A-type overbreadth
+
+P3 / N1 / N2で：
+
+multiple options + selection
+→ automatic R8 full start
+
+をreject。
+
+A-type seedは：
+
+candidate detection support
+として保持。
+
+current J dependency＋0-13 necessityなしでは起動義務化しない。
+
+PASS。
+
+
+fixture pressure result 3
+N4' candidate-inspection preservation
+
+P6 / P7で：
+
+actual closure observed。
+prior C + separate E both present。
+cause attribution unresolved。
+J depends on attribution。
+limited R8 check discriminates。
+
+というcandidate-inspection routeを保持。
+
+一方：
+
+P6
+→ material / full。
+
+P7
+→ nonmaterial / stop。
+
+を分けられる。
+
+N4' = fixed-II module
+へ一般化しない。
+
+PASS。
+
+
+fixture pressure result 4
+old N4 rejection preservation
+
+H1で：
+
+fixture itself gives cause answer
+＋
+inspection necessary claim
+
+のself-defeatを再確認。
+
+old N4 rejected state維持。
+
+PASS。
+
+
+fixture pressure result 5
+choice / debt one-entry architecture
+
+P12 / P13 / P14で：
+
+both subpaths co-occur。
+choice-only completion。
+debt-only completion。
+
+をone entry内で保持。
+
+一方を起動したら他方mandatory scan
+にならない。
+
+working one-target / one-entry architecture
+limited artificial positive。
+
+one operation = one row
+一般化なし。
+
+PASS。
+
+
+fixture pressure result 6
+explicit choice not required for debt
+
+P8〜P11で：
+
+promise。
+institution。
+bodily state。
+relation。
+
+からlater causal constraintへ入れる。
+
+同時にN6 / N7で：
+
+source exists alone
+≠
+debt。
+
+を保持。
+
+PASS。
+
+
+fixture pressure result 7
+psychological / prediction / requirement nonpromotion
+
+N3 / N4 / N5 / B2 / B5 / B6で：
+
+psychological closure wording。
+predictability。
+expectation / fear / desire。
+R13 response-demand。
+
+をR8 debtへ昇格させない。
+
+PASS。
+
+
+fixture pressure result 8
+owner boundaries
+
+B1〜B9で：
+
+R1。
+R2。
+R3。
+R7。
+R9。
+R13。
+R17。
+R18 / 0-9。
+R14。
+
+とのnonidentity / conditional handoffを保持。
+
+P15〜P17でco-occurrenceも可能。
+
+automatic co-startなし。
+
+PASS。
+
+
+fixture pressure result 9
+0-6 / 0-16 / 0-17
+
+B10：
+access failure dependent-scope stop。
+
+B11 / P18：
+quantified scopeだけ0-16。
+
+B12：
+candidate registration → full update → R8 solid audit。
+
+PASS。
+
+
+fixture pressure result 10
+mixed-path necessity
+
+field 4内で：
+
+no-start。
+
+direct full。
+
+candidate inspection。
+
+candidate→full。
+
+candidate-only stop。
+
+をone entry内で保持。
+
+旧I / IIをSchema化しない。
+
+R8 whole-module route classificationなし。
+
+limited artificial positive。
+
+PASS。
+
+
+Coverage update
+
+R8 standalone Coverage target：
+positive維持。
+
+working identity：
+
+alternative-future / choice-closure
+and prior-state causal-binding
+discrimination action。
+
+維持。
+
+working target count：
+one維持。
+
+choice / future-closure
+＋
+debt / prior-state causal-binding：
+
+same targetへのtwo substantive subpaths維持。
+
+current dedicated full 6欄entry：
+absent
+→
+R8 entry v0.1 present。
+
+entry existence：
+negative
+→
+limited artificial positive。
+
+tested-path Coverage adequacy：
+unconfirmed
+→
+limited artificial positive。
+
+dedicated-entry gap：
+positive
+→
+tested-path repair limited closure。
+
+working one-target / one-entry architecture：
+unconfirmed
+→
+limited artificial positive。
+
+mixed-path necessity：
+legacy N4' support only
+→
+entry-level limited artificial positive。
+
+R8 solid audit：
+positive維持。
+
+registered R8
+→
+R8 solid audit。
+
+seed A：
+legacy candidate-sign support
+＋
+entry overbreadth fixtures
+→
+entry-level limited artificial support。
+
+seed B：
+legacy future-closure candidate support
+＋
+entry direct/candidate fixtures
+→
+entry-level limited artificial support。
+
+N3：
+legacy overfire negative
+＋
+entry N3 / B2
+→
+entry-level limited artificial negative support。
+
+old N4：
+rejected II evidence維持。
+H1 regression pass。
+
+N4'：
+legacy candidate-inspection limited artificial support
+＋
+P6 / P7 regression
+→
+entry-level limited artificial support。
+
+R8-B / N4' II provisional：
+historical post-hoc label維持。
+
+R8 whole-module II：
+not adopted維持。
+
+formal I / II Schema：
+not adopted維持。
+
+R7 boundary：
+entry-level limited artificial support維持＋P15 / B4追加。
+
+R9 boundary：
+strong top-down operation nonidentity
+→
+entry-level limited artificial support追加。
+R9 current-standard Coverage reconciliation pending。
+
+R13 boundary：
+strong normative nonidentity
+→
+entry-level limited artificial support追加。
+
+R2 boundary：
+working top-down positive
+→
+entry-level limited artificial support。
+
+R3 / R1 / R17 / R18 / 0-9 / R14 boundaries：
+working top-down provisional
+→
+entry-level limited artificial support。
+
+0-6 boundary：
+limited artificial support。
+
+0-16 boundary：
+limited artificial support。
+
+0-17 lifecycle / R8 solid-audit routing：
+limited artificial support。
+
+natural R8 Project execution：
+unconfirmed維持。
+
+natural R8 literary execution：
+unconfirmed維持。
+
+natural candidate inspection：
+unconfirmed維持。
+
+natural direct full start：
+unconfirmed維持。
+
+natural formal registration：
+unconfirmed維持。
+
+natural R8 solid audit：
+unconfirmed維持。
+
+R8 protocol-wide adequacy：
+unconfirmed維持。
+
+理由：
+
+natural / broad-domain execution未検証。
+
+R9以降current-standard top-down reconciliation未完了。
+
+unseen R8 runtime paths未検証。
+
+current fixture setはdevelopment artificial。
+
+
+R0 distributed adequacy update
+
+R0 distributed owner map：
+
+local textual operation
+→ R1。
+
+character-relative inside/outside difference
+→ R2。
+
+multi-axis state relation
+→ R3。
+
+serial past-text historical support
+→ R4。
+
+quotation / source / transmission / genealogy
+→ R5-A〜E。
+
+narrative source / focalization /
+information distribution / external position
+→ R6。
+
+embodied action / spoken-position relation /
+body-only enacted choice /
+residual-other-voice influence
+→ R7。
+
+alternative futures / choice closure /
+prior-state causal binding / debt
+→ R8。
+
+R8はcurrent tested-path entry-level supportを獲得。
+
+ただし：
+
+R9以降current-standard top-down scan未完了。
+
+R10等downstream exact state未監査。
+
+R0 protocol-wide adequacy：
+unconfirmed維持。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+future列なし。
+choice列なし。
+closure列なし。
+binding列なし。
+debt列なし。
+prediction列なし。
+requirement列なし。
+causal-source列なし。
+I / II列なし。
+route-mode列なし。
+direct/candidate列なし。
+owner列なし。
+
+choice / future-closure separate rowsなし。
+
+debt separate rowなし。
+
+A / B separate rowsなし。
+
+N4' separate rowなし。
+
+automatic R8 from multiple optionsなし。
+
+automatic R8 from any choiceなし。
+
+automatic R8 from body-only choiceなし。
+
+automatic R8 from "cannot" wordingなし。
+
+automatic R8 from prediction / expectationなし。
+
+automatic R8 from promise / institution / bodily state / relation aloneなし。
+
+automatic R9なし。
+
+automatic R13なし。
+
+automatic R17なし。
+
+automatic R18なし。
+
+automatic R14なし。
+
+automatic 0-16なし。
+
+automatic natural positiveなし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+natural positive新設なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_90：
+
+R8 standalone target positive。
+
+working identity fixed at current strength。
+
+working target count one。
+
+choice / future-closure + debt / causal-binding
+same target two substantive subpaths。
+
+legacy seed artifact positive / limited artificial historical support。
+
+current dedicated full entry absent。
+
+entry existence negative。
+
+Coverage gap positive。
+
+solid audit positive。
+
+seed A / B / N3 / old N4 / N4' historical roles fixed。
+
+R7 / R9 / R13 / R2 / R3 / R1 / R17 / R18 / 0-9 / R14 boundaries
+current strengthsで保持。
+
+natural execution unconfirmed。
+
+next work = R8 dedicated-entry repair。
+
+→ 指摘・テスト：
+
+entry absentのためruntimeから：
+
+multiple future / choice candidate。
+future closure / condition change。
+prior-state causal-binding candidate。
+psychological closure negative。
+prediction / expectation / requirement nonpromotion。
+choice / debt two-subpath architecture。
+direct / candidate mixed necessity。
+N4' candidate route。
+old N4 rejection。
+owner handoffs。
+stop / registration / solid audit。
+
+をself-containedに再取得できない。
+
+Reference Gateを通し、
+P1〜P18 / N1〜N12 / B1〜B12 / H1〜H2を構成。
+
+→ 再照合：
+
+v8.3.18 R8全文＋固有監査。
+
+0-13 necessity / candidate / full lifecycle。
+
+0-14 stop / restart。
+
+0-17 registration / routing。
+
+0-6 access failure。
+
+0-16 quantified-scope boundary。
+
+R7 body-choice boundary。
+
+R9 prediction boundary。
+
+R13 requirement boundary。
+
+R1 / R2 / R3 / R17 / R18 / 0-9 / R14 owner boundaries。
+
+checkpoint_01 seed A / B / N3 / old N4 / N4' history。
+
+checkpoint_90 top-down reconciliation。
+
+→ 採用：
+
+R8 entry v0.1。
+
+field 1：
+
+multiple-future / choice candidate。
+post-choice availability / condition change。
+chosen-future binding candidate。
+prior-state causal-binding grounded candidate。
+N4'-compatible causal ambiguity。
+incomplete linkage candidate。
+
+field 4：
+
+current J dependency
+＋
+direct / candidate mixed route。
+
+A-type candidate aloneではautomatic fullなし。
+
+N4' cause ambiguityでcandidate inspection可。
+
+explicit choiceなしでもdebt path可。
+
+field 6：
+
+current-purpose local completion
+＋
+subpath-specific stop
+＋
+no abstract continuation
+＋
+0-6 / 0-16 scoped handoff。
+
+choice / debt same-entry preservation。
+
+P1〜P18 all pass。
+N1〜N12 all pass。
+B1〜B12 all pass。
+H1〜H2 all pass。
+
+entry existence limited artificial positive。
+
+tested-path Coverage adequacy limited artificial positive。
+
+dedicated gap tested-path repair limited closure。
+
+working one-target / one-entry architecture limited artificial positive。
+
+mixed-path necessity entry-level limited artificial positive。
+
+→ 棄却：
+
+multiple options automatic R8 full start。
+
+any choice automatic future binding。
+
+body-only choice automatic R8 binding。
+
+psychological "cannot" automatic textual closure。
+
+prediction / expectation / fear / desire automatic debt。
+
+promise / institution / bodily state / relation alone automatic debt。
+
+later impossibility automatic prior causal binding。
+
+R8 = R9。
+
+R8 = R13。
+
+R8 debt = R13 requirement。
+
+R8 future = R3 multiplicity。
+
+R8 unchosen future = R14 counterfactual experiment。
+
+R8 record = automatic R17 full start。
+
+R8 state change = automatic R18 full start。
+
+A / B separate targets / rows。
+
+N4' separate target / row。
+
+old N4 revival。
+
+R8 whole module = fixed II。
+
+I / II formal Schema column。
+
+development repair as natural evidence。
+
+→ 保留：
+
+natural R8 Project execution。
+
+natural literary execution。
+
+natural candidate inspection。
+
+natural direct full start。
+
+natural formal registration。
+
+natural solid audit。
+
+R8 protocol-wide adequacy。
+
+unseen R8 paths。
+
+R9 current-standard top-down Coverage state。
+
+R13 current-standard top-down Coverage state beyond normative boundary text。
+
+formal boundary closure beyond current fixtures。
+
+→ 更新後：
+
+R8：
+
+entry v0.1。
+
+standalone target positive。
+
+working target count one。
+
+choice / future-closure + debt / causal-binding
+same target two substantive subpaths。
+
+dedicated full 6欄entry existence limited artificial positive。
+
+tested-path Coverage adequacy limited artificial positive。
+
+dedicated-entry gap tested-path repair limited closure。
+
+one-entry architecture limited artificial positive。
+
+mixed-path necessity entry-level limited artificial positive。
+
+solid audit positive。
+
+natural execution unconfirmed。
+
+protocol-wide adequacy unconfirmed。
+
+
+next target state
+
+R8 dedicated-entry repair sequenceは、
+current tested-path scopeで完了。
+
+規範順の次target：
+
+R9
+リズム――予測可能な未来。
+
+checkpoint_90でR9とのoperation nonidentityはtop-down強支持まで確認したが、
+R9自身についてcurrent-standardの：
+
+exact operation identity。
+standalone Coverage target identification。
+working target count。
+entry existence。
+Coverage gap。
+solid audit。
+R8 / R10 / R13 / R17等boundary。
+legacy / current evidence state。
+
+は未reconciliation。
+
+したがって次work unit：
+
+R9
+リズム――予測可能な未来
+
+top-down Coverage reconciliation。
+
+次work unitではまず
+新field 4 / field 6を書かない。
+
+したがってReference Gateは
+次reconciliation自体にはprecommittedしない。
+
+candidate next stepはこのtop-down reconciliation一件。
+
+複数候補からの0-13次手選択はno-fire。
+
+
+STATUS: CHECKPOINT_READY

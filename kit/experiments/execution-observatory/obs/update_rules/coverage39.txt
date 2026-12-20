@@ -1,0 +1,10 @@
+TARGET: R18
+  heading: R18 更新
+  standalone_target: positive
+  working_target_count: one (except E1/I2 shared identity represented as one shared target)
+  entrance: dedicated/current six-column v0.2
+  source: checkpoint_17+32+34; current confirmation cp111
+  tested_path_adequacy: limited artificial positive / current-known gap none known
+  natural_state: one live Project persistence-state update direct full-start positive with S1→E→S2 non-retroactive update preservation from Project_Persistence_State_Update_Natural_Execution_Pilot_v0.1; additionally, one live R17-pilot no-start purpose-separation observation confirms that R17 storage/retrieval does not itself create a second R18 update start; general natural adequacy across update classes remains unconfirmed
+  protocol_wide_adequacy: unconfirmed
+

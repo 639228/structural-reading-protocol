@@ -1,66 +1,17 @@
-# 導入方法
+# 導入と再開
+[配布ZIP](https://github.com/639228/structural-reading-protocol/releases/download/execution-observatory-v1.0.0/execution-observatory-1.0.0.zip) のSHA-256を [RELEASE.json](RELEASE.json) と照合して短い新規の場所に展開してください。ソースからなら次の2行で同版の場所に移ります。main の現行版にも kit があります。
 
-[English version](INSTALLATION.en.md)
+```
+git clone --branch execution-observatory-v1.0.0 https://github.com/639228/structural-reading-protocol.git srp
+cd srp/kit
+```
 
-この文書は、公開配布版をChatGPT等へ導入する方法を説明します。Protocol本文やTrigger Indexの意味内容を置き換えるものではありません。
+配布ZIPなら展開した直下で、以降は共通です。CPython 3.12 の標準ライブラリを使用します。
 
-## ChatGPTで初めて使う場合の推奨構成
+```
+python -I -B -X utf8 carry.py verify
+python -I -B -X utf8 carry.py show ADOPTION.md:1-10
+python -I -B -X utf8 carry.py find "以前の判断"
+```
 
-新しいChatGPTプロジェクトを作り、プロジェクトの「情報源」へ次の4ファイルを追加する方法を推奨します。
-
-1. `README.md`
-2. `INSTALLATION.md`
-3. `runtime/構造的読解プロトコル v8.3.18.txt`
-4. `runtime/Trigger_Index_candidate_v0.1.txt`
-
-READMEとINSTALLATIONは配布・導入上の案内文書です。
-
-実際の意味判断と操作内容を所有する正規の実行用ファイルは、次の2ファイルです。
-
-- `runtime/構造的読解プロトコル v8.3.18.txt`
-- `runtime/Trigger_Index_candidate_v0.1.txt`
-
-すでに利用方法を理解している場合、この2ファイルが最小runtime構成です。
-
-## ChatGPTでの導入手順
-
-1. ChatGPTで新しいプロジェクトを作る。
-2. プロジェクト指示は空欄のままでよい。
-3. プロジェクトの「情報源」へREADME、INSTALLATION、Protocol本文、Trigger Indexの4ファイルを追加する。
-4. プロジェクト内で新しいチャットを始める。
-5. READMEの「ChatGPTでの詳しい導入手順」にある初期指示を、そのチャットの最初に1回送る。
-6. その後、読解対象の文章を貼り付けるか、対象ファイルを添付する。
-7. 普通の日本語で質問する。利用者がProtocolの操作名を指定する必要はない。
-8. 同じチャットを続ける場合、通常は初期指示の再送は不要。
-9. 同じプロジェクト内でも新しいチャットを作った場合は、初期指示を最初にもう一度送る運用を推奨する。
-
-## プロジェクト指示を空欄にする理由
-
-Protocol本文やTrigger Indexをプロジェクト指示へコピー・要約すると、正本とは別の規則表現が生まれます。
-
-基本利用では、正規のファイルを「情報源」から直接参照できる状態を保ち、プロジェクト指示を別の正本置き場として使わない方が、配布物の役割分離を保ちやすくなります。
-
-これは配布上の導入方法であり、Protocol本文の新しい意味規則ではありません。
-
-## 読み込み時に守ること
-
-1. Protocol本文を、意味判断と各操作の内容を定める規範仕様として扱う。
-2. Trigger Indexを、観察可能な徴候から既存操作へ到達する実行時の振り分けとして扱う。
-3. Trigger Indexを固定チェックリストとして扱わない。
-4. 徴候があるだけで操作を自動起動しない。
-5. `NO START`、`NO FIRE`、`STOP`を正規の実行結果として扱う。
-6. Protocol本文とTrigger Indexをまとめ直して別の要約仕様へ置き換えない。
-7. Coverage / Regression / Retrieval / Manifest / 監査資料 / 履歴資料を、実行用正本2ファイルの代わりにしない。
-8. 直接ファイル参照が可能なら、会話記憶や二次要約から再構成するより、正規ファイルを直接参照する。
-
-## 通常利用で追加しなくてよいもの
-
-`developer_research/`、`evidence_provenance/`、`release_control/`、`tests/` のファイルを、通常の読解のために全部「情報源」へ追加する必要はありません。
-
-それらは、回帰試験、被覆監査、来歴確認、公開版検証など、現在の作業が実際に必要とする場合だけ使用します。
-
-## 言語上の注意
-
-正規の実行用文書は日本語です。
-
-英語READMEと英語版導入文書は案内文書であり、英語版Protocolまたは英語版Trigger Indexではありません。英語入力または翻訳した実行用文書による同等の意味上の挙動は、現在の証拠では確立されていません。
+verify が失敗したら元の配布物を保全し、新規に展開して確認します。目録や検証条件を手元の変更に合わせて書き換えないでください。同期フォルダーに実行記録を置かないでください。[AIの導入](kit/README.md) と [移設・別版への更新](kit/GUIDE.md) を確認します。会話のAI自体は別に用意します。有料APIは使いません。

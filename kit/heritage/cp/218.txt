@@ -1,0 +1,183 @@
+Trigger_Index_seed_checkpoint_218
+
+保存構造基準
+
+current normative source:
+構造的読解プロトコル v8.3.18。
+
+current immutable checkpoint history at work-unit start:
+checkpoint_archive_ultravolume_001_217.txt
+bytes=6802313
+sha256=866940d125fc010bd7855fd49de0cfee9b43e7e818ad430209ce95eecb6ba76e。
+
+latest logical development checkpoint:
+checkpoint_217 byte-preserved inside checkpoint_archive_ultravolume_001_217.txt。
+
+WORK-UNIT START / V1.0 PROJECT PERSISTENCE CHECK
+
+Current attached Project-source inventory:
+25 / 25。
+free 0。
+
+Direct current Project-source rediscovery / inventory confirmation PASS:
+- Regression_Fixtures_candidate_v1.0.txt
+- Artifact_Retrieval_Index_candidate_v1.0.txt
+- Cross_Artifact_Consistency_Audit_v0.11.txt
+- Post_Materialization_Composition_Delta_Integration_Audit_v0.9.txt
+- checkpoint_archive_ultravolume_001_217.txt
+- retained v0.9 predecessor set
+- retained Integration Audit v0.8
+- retained Pass 10
+- retained Project_Source_Audit_Superarchive_v0.7。
+
+V1.0 DIRECT IDENTITIES
+
+Regression v1.0:
+bytes=1221916
+sha256=61da242ffd409e82a254fcbac42e58b767dbc86ebe371064d7f32ed4836797f4
+77 blocks / 1,743 unique RF IDs / 76 predecessor blocks preserved / 1,681 predecessor IDs preserved / TMH10 62 integrated。
+
+Retrieval v1.0:
+bytes=251472
+sha256=e192e0d8aeaf14433fdc32a057f1a5001df039f4128e98a5d8eb77d9930bc763
+61 Trigger / 366 fields / 80 Coverage / 77 Regression / 1,743 RF / 61 Manifest / saved pointer failure 0。
+
+Cross v0.11:
+bytes=6036
+sha256=d2b70e81a0f7bdbd8b611c899168496454040dfee12ac6d665e4f1770d5f46ef
+72 / 72 PASS at local TMH10 refresh strength。
+
+Integration Audit v0.9:
+bytes=8529
+sha256=04ba7e928f554664569aab8e5b306810f259cfa480f027e98b24f9f39d3d628d
+status=PASS_LOCAL_TMH10_COMPOSITION_DELTA_INTEGRATION。
+
+CAPACITY REPAIR SELECTION
+
+Create:
+Composition_Stress_Source_Superarchive_v0.1.txt
+bytes=46685
+sha256=01c546647492ad340575af9ae9e6d1b11b3c30ad628ab74fa55549aede05ba5f。
+
+It byte-preserves exactly once:
+1. Long_Context_Route_Composition_Stress_Pass_1_v0.1.txt bytes=19500 sha256=29dce11c0d43f5cc200bf38473e35ac1918c458d3d9e294d38fedcfcd0857925
+2. Long_Context_Route_Composition_Stress_Pass_2_v0.1.txt bytes=22965 sha256=0f7bdc10ee692eb15e242939ee6ee4991a0a0ce8d534394b41b4db50be371032。
+
+Capacity transaction:
+remove Pass1 + Pass2 standalone; add opaque superarchive
+25 / 25 -> 24 / 25 free1。
+
+Semantic retirement: none。
+Provenance retirement: none。
+Current v0.9/v1.0 owner removal: none。
+Current Integration Audit removal: none。
+
+V1.0 DISCOVERY / PROMOTION JUDGMENT
+
+Created:
+Project_Source_Refreshed_v1.0_Discovery_Audit_v0.1.txt
+bytes=10964
+sha256=6b9d5bc1fe639d9a2d9aea92f7181a050e09f55501502330368d7c1d6db3537f。
+result=35 / 35 PASS。
+
+Adopt at local judgment strength:
+PASS_PROJECT_SOURCE_V1.0_REFRESH_DISCOVERY。
+PREFERRED_CURRENT_LOOKUP_V1.0_PROMOTED_PENDING_PROJECT_PERSISTENCE。
+
+Do not treat v1.0 preferred lookup as Project-persisted current state until this audit + successor checkpoint archive are directly rediscovered in the next Project-source cycle。
+
+Expected source count after capacity repair + adding discovery audit:
+25 / 25 free0。
+
+REFERENCE GATE
+
+new field4: none。
+new field6: none。
+field4/6 rewrite: none。
+new Trigger row: none。
+new Coverage target: none。
+Schema change: none。
+Reference Gate: not used。
+
+CURRENT ARCHITECTURE JUDGMENT
+
+current concrete runtime Coverage gap:
+none discovered。
+
+Trigger / Coverage / Manifest semantics:
+unchanged。
+
+Pass 10 evidence:
+limited artificial at 62 tested states only。
+
+full 1,743 semantic dispatcher replay:
+unconfirmed / not claimed。
+
+natural theory-application execution:
+unconfirmed。
+natural literary/research execution:
+unconfirmed。
+natural whole-protocol execution:
+unconfirmed。
+protocol-wide adequacy:
+unconfirmed。
+
+PROJECT PERSISTENCE TRANSACTION
+
+SOURCE CAPACITY CLASS:
+REMOVE exactly:
+1. Long_Context_Route_Composition_Stress_Pass_1_v0.1.txt
+2. Long_Context_Route_Composition_Stress_Pass_2_v0.1.txt
+ADD exactly:
+1. Composition_Stress_Source_Superarchive_v0.1.txt
+net -1。
+
+DISCOVERY AUDIT CLASS:
+ADD exactly:
+1. Project_Source_Refreshed_v1.0_Discovery_Audit_v0.1.txt
+net +1。
+
+CHECKPOINT CLASS:
+REMOVE exactly:
+1. checkpoint_archive_ultravolume_001_217.txt
+ADD exactly:
+1. checkpoint_archive_ultravolume_001_218.txt
+net 0。
+
+Do NOT add this Trigger_Index_seed_checkpoint_218.txt standalone。
+It is byte-preserved inside checkpoint_archive_ultravolume_001_218.txt。
+
+Expected final Project source count:
+25 / 25。
+free 0。
+
+Do NOT retire:
+- Regression v0.9
+- Retrieval v0.9
+- Cross v0.10
+- Integration Audit v0.8
+in this transaction。
+
+NEXT REQUIRED WORK UNIT
+
+First directly rediscover:
+- Composition_Stress_Source_Superarchive_v0.1.txt
+- Project_Source_Refreshed_v1.0_Discovery_Audit_v0.1.txt
+- checkpoint_archive_ultravolume_001_218.txt
+- current v1.0 owner set
+- retained v0.9 predecessor set
+- current Integration Audit v0.9 and predecessor Integration Audit v0.8。
+
+Verify expected 25 / 25 free0 and verify Pass1/Pass2 exact payload recovery from superarchive。
+
+If PASS:
+adopt Project-persisted PREFERRED_CURRENT_LOOKUP_V1.0_PROMOTED。
+Then perform a separate v0.9 predecessor-retirement judgment before any physical removal of v0.9 Regression / Retrieval / Cross predecessors。
+Do not infer retirement authorization from promotion itself。
+
+STATUS:
+PASS_PROJECT_SOURCE_V1.0_REFRESH_DISCOVERY
+PREFERRED_CURRENT_LOOKUP_V1.0_PROMOTED_PENDING_PROJECT_PERSISTENCE
+V0.9_PREDECESSOR_RETIREMENT_PENDING_SEPARATE_JUDGMENT
+PROJECT_PERSISTENCE_PENDING
+REFERENCE_GATE_NOT_USED

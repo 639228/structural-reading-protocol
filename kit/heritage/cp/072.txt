@@ -1,0 +1,2015 @@
+Trigger_Index_seed_checkpoint_72
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+
+standalone logical checkpoints：
+checkpoint_61〜71。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_71.txt
+
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜71の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_71時点
+
+R0：
+
+standalone Coverage target：
+not adopted。
+
+working identity：
+
+common first-layer purpose /
+state-transition reading orientation /
+scope-and-layer discipline
+
+＋
+
+distributed first-layer execution owners。
+
+dedicated entry：
+not found / unnecessary。
+
+dedicated Coverage gap：
+negative。
+
+common applicability：
+positive。
+
+distributed protocol-wide adequacy：
+unconfirmed。
+
+次target：
+R1。
+
+
+今回の対象
+
+R1
+発見を分類より先に置く
+
+について：
+
+1.
+R1全文再照合。
+
+2.
+heading identity。
+
+3.
+作品なら本文 / 質問ならactual words
+のstatus。
+
+4.
+観察候補列挙
+vs
+fixed checklist。
+
+5.
+局所実行差分。
+
+6.
+全文実行差分。
+
+7.
+0-13全文精読とのownership。
+
+8.
+述語中心局所確認。
+
+9.
+引っかかり三状態。
+
+10.
+引っかかり製造禁止。
+
+11.
+R1 solid audit有無。
+
+12.
+0-17 registration status。
+
+13.
+operation-text audit routing。
+
+14.
+R0 boundary。
+
+15.
+0-1 boundary。
+
+16.
+0-13 candidate / granularity boundary。
+
+17.
+R2 boundary。
+
+18.
+R3 boundary。
+
+19.
+one target / multiple target。
+
+20.
+explicit entry existence。
+
+21.
+Coverage gap。
+
+22.
+natural / Project evidence strength。
+
+23.
+next repair。
+
+をtop-down Coverage側から監査。
+
+
+今回、
+
+新しいfield 4 necessity boundary。
+
+新しいfield 6 stop。
+
+full 6欄entry。
+
+は作成しない。
+
+
+したがってReference Gateは起動しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+
+checkpoint_archive_025_043。
+
+checkpoint_archive_044_060。
+
+Trigger_Index_seed_checkpoint_61〜71。
+
+
+特に：
+
+checkpoint_60：
+
+0-13全文精読 entry v0.1。
+
+full reading + local R1
+限定人工fixture。
+
+R1別start / registration。
+
+全文精読へR1を吸収しないboundary。
+
+
+checkpoint_71：
+
+R0 state-transition orientation
+→
+R1 local owner候補。
+
+R1を次target指定。
+
+
+新人工fixtureなし。
+
+新自然対象実行なし。
+
+
+今回のCoverage / operation-identity audit自体を、
+
+R1 natural positive。
+
+0-13全文精読 natural positive。
+
+0-17 natural event positive。
+
+0-1 natural positive。
+
+R2 / R3 natural positive。
+
+その他natural evidence
+
+へ数えない。
+
+
+Reference Gate status
+
+今回扱うのは：
+
+operation identity。
+
+Coverage target identification。
+
+ownership。
+
+entry existence。
+
+Coverage gap。
+
+natural evidence。
+
+next target。
+
+
+新necessity boundary / stopなし。
+
+
+Reference Gate：
+not used。
+
+
+R1規範再照合
+
+
+R1
+発見を分類より先に置く。
+
+
+冒頭：
+
+作品ならまず本文を読む。
+
+質問なら実際の語を読む。
+
+
+観察候補：
+
+理由の分からない配置。
+
+妙な言葉。
+
+不自然な身体動作。
+
+沈黙。
+
+反復。
+
+欠落。
+
+過剰。
+
+語調変化。
+
+説明できない違和感。
+
+
+ただし：
+
+これらを全文へ順番に適用する
+チェックリストにしない。
+
+
+局所実行差分：
+
+ある一文または少数文が
+現在の判断を実質的に拘束する場合、
+
+必要に応じて確認。
+
+
+その文が：
+
+前状態から何を受けたか。
+
+何を新しく成立させたか。
+
+人物・関係・情報・選択・未来・意味等の
+何を変えたか。
+
+何を確定せず後続へ渡したか。
+
+
+必要なら：
+
+S1
+→
+当該文の実行
+→
+S2。
+
+
+全文実行差分：
+
+0-13により
+短い対象の全文精読を選択した場合、
+
+局所実行差分を
+isolated important sentenceだけへ限定しない。
+
+
+S0
+→ 文1
+→ S1
+→ 文2
+→ S2
+→ ...
+
+として
+continuous transitionを追ってよい。
+
+
+必要に応じ：
+
+いつ。
+
+どこから。
+
+誰の発話 / 認識 / 記述。
+
+誰に向ける。
+
+言葉の由来。
+
+何を受ける。
+
+何を成立。
+
+何を変える。
+
+何を未確定で次へ渡す。
+
+を見る。
+
+
+ただし：
+
+各文で全欄埋めしない。
+
+判断非関与項目から
+存在しない問題を生成しない。
+
+全文一文通過
+≠
+same analysis fieldsによる均質化。
+
+
+述語中心局所確認：
+
+名詞 / 主題語だけから
+解釈を立ち上げない。
+
+
+必要な場合
+まず述語を見る。
+
+
+誰が行う。
+
+何を対象。
+
+actual。
+
+possible。
+
+impossible。
+
+want。
+
+refuse。
+
+declare。
+
+predict。
+
+assume。
+
+negated。
+
+attempted but failed。
+
+predicateによるstate change。
+
+等。
+
+
+negative：
+
+述語確認が
+current judgmentを変えない場合まで
+文法分析を義務化しない。
+
+
+引っかかり：
+
+少なくとも
+
+A.
+明確な引っかかりなし。
+
+B.
+引っかかったが
+まだ何とも言えない。
+
+C.
+照合その他により
+構造的根拠が生じた。
+
+というstates。
+
+
+引っかかりを製造しない。
+
+
+R1 solid audit
+
+R1 sectionを
+R1開始からR2直前まで再照合。
+
+
+R1末尾に
+「固有監査」
+headingなし。
+
+
+R1専用solid auditなし。
+
+
+したがって：
+
+R1が0-17へ正規登録された場合、
+
+明示固有監査なし
+→
+operation-text audit。
+
+
+central observation 1
+R1 heading is mixed
+
+
+R1 heading
+「発見を分類より先に置く」
+
+には、
+
+A.
+common observation-first discipline。
+
+B.
+independent local reading action。
+
+C.
+full-reading時のembedded procedure。
+
+D.
+candidate / hitch state discipline。
+
+が同居。
+
+
+heading全体を
+
+one generic operation
+
+へ圧縮すると、
+
+常時適用constraintと
+conditional local executionと
+embedded full-reading procedureと
+candidate state
+
+を一つのnecessity構造へ潰す。
+
+
+したがって：
+
+R1 heading-level
+one-all-path standalone target：
+
+not adopted。
+
+
+ただし、
+
+R1内部に
+independent runtime targetは存在。
+
+
+central observation 2
+observation-first discipline
+
+
+「作品なら本文」
+「質問ならactual words」
+
+は、
+
+R1 local operationの
+毎回別start object
+
+というより、
+
+第一層読解全体の
+observation-before-classification constraint。
+
+
+0-1にも：
+
+reference target actual wordingを先に読む。
+
+発見が先。
+
+classification / summary / theory /
+problem-type / evaluationは後。
+
+observation candidatesを
+全文checklistへしない。
+
+というcommon disciplineが存在。
+
+
+したがって：
+
+R1冒頭だけを
+
+「actual wordsを読むoperation」
+
+として独立row化しない。
+
+
+0-1
+=
+binding reference fixation /
+actual reference orientation。
+
+
+R1
+=
+そのreference内で
+必要な局所作動差を
+actualに読むspecific owner。
+
+
+central observation 3
+local execution-difference action
+
+
+R1本文は明示的に：
+
+一文 / 少数文が
+current judgmentを
+materially constrain
+
+＋
+必要に応じて確認
+
+とする。
+
+
+確認結果により、
+
+state inheritance。
+
+new establishment。
+
+change。
+
+unresolved carry-forward。
+
+その他
+
+が識別可能。
+
+
+これは、
+
+R0 purpose statement。
+
+0-1 reference fixation。
+
+0-13 granularity selection。
+
+だけでは
+代行されない。
+
+
+actual local textual operation。
+
+
+したがって：
+
+R1 local textual execution-discrimination：
+
+Coverage target identification
+positive。
+
+
+working target identity：
+
+local textual execution-difference /
+predicate-sensitive close-reading action。
+
+
+正式protocol名称は
+R1のまま。
+
+
+central observation 4
+predicate-centered path
+
+
+述語中心局所確認は、
+
+local judgmentが
+
+predicate。
+
+subject。
+
+object。
+
+actuality。
+
+possibility。
+
+negation。
+
+tense / modalityに相当する差。
+
+attempt / declaration / prediction。
+
+state change。
+
+等へ依存する場合の
+R1 local inspection subpath。
+
+
+独立target splitの根拠は現時点で弱い。
+
+
+理由：
+
+局所実行差分と同じく、
+
+specific local text。
+
+current judgment dependency。
+
+actual textual operation。
+
+state change / proposition operation。
+
+を識別。
+
+
+predicate pathだけに
+別audit / registration / handoff ownerなし。
+
+
+したがって：
+
+predicate-centered local check
+=
+same R1 independent target内の
+specific method / subpath。
+
+
+dedicated second target：
+not adopted。
+
+
+ただしrepair fixtureで
+one-entry preservationを圧力試験する。
+
+
+central observation 5
+full execution difference
+
+
+R1全文実行差分は、
+
+「0-13により
+短い対象の全文精読を選択した場合」
+
+という
+explicit dependencyを持つ。
+
+
+つまり：
+
+full-scope launch / necessity
+→
+0-13全文精読 owner。
+
+
+R1全文実行差分は、
+
+選択済みfull-reading executionにおける
+state-transition reading procedure。
+
+
+これを別の
+
+R1 full-reading Trigger
+
+へしない。
+
+
+checkpoint_60でも：
+
+full reading中に
+specific local negation scopeが
+whole judgmentを分ける場合、
+
+0-13全文精読
+＋
+local R1
+
+を別startとする。
+
+
+つまり：
+
+0-13全文精読に
+R1 local operationを
+常時吸収しない。
+
+
+同時に：
+
+0-13全文精読の
+state-transition procedureを
+R1 full-operationとして
+二重startしない。
+
+
+現在のownership：
+
+whole-scope mode / necessity / passage completion
+→
+0-13全文精読。
+
+
+embedded state-transition reading procedure
+→
+R1本文を参照するが
+standalone new targetではない。
+
+
+new local discriminative issue
+→
+R1 local target別start可能。
+
+
+central observation 6
+hitch states
+
+
+R1は：
+
+no hitch。
+
+hitch but not yet interpretable。
+
+structural ground after checking。
+
+を区別。
+
+
+これは：
+
+hitch detection
+=
+structure established
+
+を禁止。
+
+
+また：
+
+hitchをmanufactureしない。
+
+
+しかしR1本文は、
+
+「hitch stateを識別するための
+separate inspection operation」
+
+を独立に定義していない。
+
+
+hitchは：
+
+initial observation candidate。
+
+0-13 candidate state。
+
+local R1 / 0-18 / other owner checkの
+possible input。
+
+
+したがって：
+
+hitch-state handling
+=
+common candidate-state / evidence-strength constraint。
+
+
+standalone Coverage target：
+not adopted。
+
+
+C stateに到達するための
+actual checkが必要なら、
+
+そのcheck ownerを
+別途dispatch。
+
+
+central observation 7
+observation candidate list
+
+
+理由不明配置。
+
+妙な言葉。
+
+身体動作。
+
+沈黙。
+
+反復。
+
+欠落。
+
+過剰。
+
+語調変化。
+
+違和感。
+
+
+これらは：
+
+possible observable candidate sources。
+
+
+not：
+
+fixed Trigger list。
+
+not：
+
+all must be checked。
+
+not：
+
+appearance
+→
+specific R module full start。
+
+
+例：
+
+身体動作 observed
+≠
+automatic R7 full start。
+
+
+反復 observed
+≠
+automatic R9/R10 etc。
+
+
+必要なら
+0-13 candidate necessity
+＋
+specific owner Trigger。
+
+
+R1 entry repair時も
+
+candidate vocabularyを
+全文チェックリストとして複製しない。
+
+
+central observation 8
+0-17 registration
+
+
+0-17 current text：
+
+単に局所解像度を少し上げた事実だけを
+独立監査対象として
+必ず登録する必要はない。
+
+
+しかし：
+
+その局所精読において
+R1その他の監査対象操作を
+実際に使用したなら、
+
+その実際のoperationを登録。
+
+
+したがって：
+
+local resolution increase only
+≠
+R1 launch。
+
+
+R1 local operation actual use
+→
+0-17 registration。
+
+
+これは
+checkpoint_60 RF-FC-B2
+artificial boundaryとも一致。
+
+
+registration event：
+
+R1 actual start。
+
+
+audit destination：
+
+R1 solid auditなし。
+
+
+→
+operation-text audit。
+
+
+R1 full-reading procedureが
+0-13 full reading内embeddedなだけなら、
+
+same state-transition actを
+additional R1 startとして
+自動登録しない。
+
+
+local R1がactual newly usedなら
+separate registration。
+
+
+central observation 9
+R0 boundary
+
+
+R0：
+
+first-layer purpose /
+state-transition orientation。
+
+
+R1：
+
+concrete local execution discrimination。
+
+
+R0
+≠
+R1。
+
+
+R0 purpose適用だけで
+R1 execution済みにしない。
+
+
+central observation 10
+0-1 boundary
+
+
+0-1：
+
+current binding reference Xを固定。
+
+actual wordingを先に読む。
+
+discovery-before-classification common discipline。
+
+
+R1：
+
+X内の
+specific sentence / few sentences / predicate relationが
+
+current Jをmaterially constrainする場合の
+local close-reading action。
+
+
+したがって：
+
+reference fixation / orientation
+≠
+local textual discrimination。
+
+
+0-1 completion
+≠
+R1 completion。
+
+
+R1 local check中に
+reference identity自体が未固定と判明したら
+0-1へ。
+
+
+central observation 11
+0-13 boundary
+
+
+0-13：
+
+candidate detection。
+
+candidate inspection necessity。
+
+full start necessity。
+
+adaptive reading granularity。
+
+full reading mode。
+
+inquiry operations。
+
+
+R1：
+
+selected / necessary local textual checkの
+specific substantive owner。
+
+
+したがって：
+
+local feature catches attention
+≠
+R1 full start。
+
+
+hitch B
+=
+candidate state possible。
+
+
+current Jが
+specific local text / predicate relationで分岐し、
+
+R1 inspectionにsubstantive discriminationがあり、
+
+uninspectedではcurrent required judgmentが成立しない
+
+なら
+R1 repair時のnecessity candidate。
+
+
+ただし、
+
+このfield 4は今回書かない。
+
+
+0-13 Reference Gate後にのみformalize。
+
+
+central observation 12
+R2 boundary
+
+
+R2：
+
+character perception / value / fear / desire /
+understandability matters
+→
+character internal state限定
+→
+external positionへ戻り差を見る。
+
+
+R1：
+
+R2開始前に、
+actual local wording / action / predicate /
+state differenceを発見・確認しうる。
+
+
+R1 resultから
+
+who knows / sees / hears etc
+がmaterialになるなら
+R2 candidate。
+
+
+R1が
+character information-state comparisonを
+吸収しない。
+
+
+R2固有監査あり。
+
+
+R1固有監査なし。
+
+
+central observation 13
+R3 boundary
+
+
+R3：
+
+pending / competition / multiplicity /
+contradiction state discrimination。
+
+
+R1：
+
+local textual operation / state differenceを
+まず確認。
+
+
+R1で
+
+A / non-A。
+
+multiple contexts。
+
+unresolved carry-forward。
+
+等が露出しても、
+
+それが
+
+保留。
+
+競合。
+
+多重。
+
+矛盾。
+
+のどのstateかを
+R1だけで自動確定しない。
+
+
+必要ならR3。
+
+
+逆に、
+
+R3を使うために
+hitchを製造しない。
+
+
+operation identity candidates
+
+
+A.
+R1 heading全体が
+one standalone observation operation。
+
+
+B.
+R1はcommon orientationだけ。
+
+
+C.
+common orientation
+＋
+independent local reading action
+＋
+embedded full-reading procedure
+＋
+candidate-state constraint。
+
+
+判定：
+
+C採用。
+
+
+R1 overall working identity：
+
+common observation-first /
+non-checklist /
+hitch-state discipline
+
+＋
+
+independent local textual
+execution-discrimination action
+
+＋
+
+predicate-sensitive local subpath
+
+＋
+
+0-13-full-reading-owned
+embedded full-transition procedure。
+
+
+Coverage target identification
+
+
+R1 heading-level one-all-path target：
+
+not adopted。
+
+
+R1 local textual execution-discrimination：
+
+positive。
+
+
+predicate-specific standalone target：
+
+not adopted。
+
+
+full-execution-difference standalone target：
+
+not adopted。
+
+
+hitch-state standalone target：
+
+not adopted。
+
+
+common observation-first constraint：
+
+positive applicability /
+nonstandalone。
+
+
+one target / multiple target
+
+
+independent standalone targetsとして
+現在採用するのは：
+
+1.
+R1 local textual execution-discrimination。
+
+
+predicate pathはsame target subpath。
+
+
+full passageは0-13 owner。
+
+
+hitchはcommon candidate-state constraint。
+
+
+したがって：
+
+R1 independent target count
+working state：
+
+one。
+
+
+ただし、
+
+one-entry adequacyは
+repair fixture前なので未確認。
+
+
+one operation = one row
+一般則にはしない。
+
+
+entry existence audit
+
+
+canonical Project sourcesを検索：
+
+R1 entry。
+
+R1 entry v0.x。
+
+R1 full 6欄entry。
+
+R1 Trigger。
+
+R1 Coverage。
+
+局所実行差分 entry。
+
+述語中心 entry。
+
+
+確認：
+
+v8.3.18 R1本文。
+
+
+checkpoint_60：
+
+0-13 full reading + local R1
+artificial boundary fixture。
+
+R1 separate start / registration。
+
+
+checkpoint_71：
+
+R1 concrete local owner candidate。
+
+
+確認できない：
+
+R1 dedicated full 6欄entry。
+
+
+R1 entry v0.x。
+
+
+R1 local action dedicated Trigger row。
+
+
+R1 dedicated solid audit。
+
+
+したがって：
+
+R1 local target：
+
+explicit full 6欄entry
+absent。
+
+
+Coverage gap：
+
+positive。
+
+
+working gap：
+
+R1 local textual execution-discrimination
+dedicated-entry gap。
+
+
+これは：
+
+R1 heading all-path gap
+ではない。
+
+
+full-reading gap
+ではない。
+
+
+hitch-state gap
+ではない。
+
+
+predicate separate-row gap
+でもない。
+
+
+natural / Project evidence
+
+
+natural R1 local execution：
+
+unconfirmed。
+
+
+natural literary target：
+
+unconfirmed。
+
+
+formal natural
+R1 → 0-17 → operation-text audit chain：
+
+unconfirmed。
+
+
+existing artificial support：
+
+checkpoint_60 RF-FC-B2。
+
+full reading中、
+
+一文のnegation scopeが
+whole judgmentを分ける。
+
+R1 actual start。
+
+0-13全文精読 + R1。
+
+R1 separate registration。
+
+
+これは：
+
+limited artificial boundary support。
+
+
+not：
+
+R1 full entry validation。
+
+
+not：
+
+natural positive。
+
+
+今回R1 top-down audit自体も
+natural evidenceへ数えない。
+
+
+Coverage state
+
+
+R1 overall:
+
+working identity：
+
+common observation-first /
+non-checklist /
+hitch-state discipline
+
+＋
+
+independent local textual
+execution-discrimination
+
+＋
+
+predicate-sensitive local subpath
+
+＋
+
+embedded full-transition procedure under 0-13 full reading。
+
+
+heading-level one-all-path target：
+
+not adopted。
+
+
+local target：
+
+Coverage target identification
+positive。
+
+
+working target identity：
+
+local textual execution-difference /
+predicate-sensitive close-reading action。
+
+
+dedicated entry：
+
+absent。
+
+
+Coverage gap：
+
+positive。
+
+
+one independent target architecture：
+
+working positive /
+repair validation pending。
+
+
+predicate separate target：
+
+not adopted。
+
+
+full-reading target：
+
+not adopted
+under R1 ownership。
+
+
+hitch-state target：
+
+not adopted。
+
+
+registration：
+
+R1 actual use
+→
+0-17。
+
+
+mere local resolution increase：
+
+no automatic R1 registration。
+
+
+audit：
+
+R1 solid auditなし。
+
+registered R1
+→
+operation-text audit。
+
+
+natural execution：
+
+unconfirmed。
+
+
+protocol-wide adequacy：
+
+unconfirmed。
+
+
+R0 distributed adequacy update
+
+
+checkpoint_71で：
+
+R0 distributed protocol-wide adequacy
+unconfirmed。
+
+
+今回R1監査により：
+
+R0 local state-transition orientation
+→
+R1 concrete local owner
+
+のdistributionは
+positive。
+
+
+R0 whole-state-transition orientation
+→
+0-13 full reading + R1 embedded procedure
+
+のownership relationも
+positive。
+
+
+ただし：
+
+R2以降未監査。
+
+
+R0 distributed protocol-wide adequacy：
+
+unconfirmed維持。
+
+
+Schema / formalization
+
+
+現6欄Schema変更なし。
+
+
+observation-type列なし。
+
+
+local/full列なし。
+
+
+predicate列なし。
+
+
+hitch-state列なし。
+
+
+R1 heading one-rowなし。
+
+
+R1 full-reading rowなし。
+
+
+predicate separate rowなし。
+
+
+hitch rowなし。
+
+
+candidate list checklist化なし。
+
+
+automatic R2なし。
+
+
+automatic R3なし。
+
+
+automatic all-module launchなし。
+
+
+mere local-resolution
+→
+R1 launch
+にしない。
+
+
+R1
+=
+0-1
+にしない。
+
+
+R1
+=
+0-13全文精読
+にしない。
+
+
+R1
+=
+R2
+にしない。
+
+
+R1
+=
+R3
+にしない。
+
+
+R1 solid audit新設なし。
+
+
+natural positive新設なし。
+
+
+one operation = one row一般化なし。
+
+
+Coverage Map正式Schema化なし。
+
+
+changelog
+
+
+変更前：
+
+checkpoint_71：
+
+R1 exact identity pending。
+
+R1 target pending。
+
+R1 one/multi target pending。
+
+R1 entry pending。
+
+R1 gap pending。
+
+R1 natural evidence pending。
+
+
+→ 再照合：
+
+v8.3.18 R1 full section。
+
+
+0-17 registration clause。
+
+
+0-1 discovery-first common rule。
+
+
+0-13 granularity / full reading。
+
+
+R2 / R3。
+
+
+checkpoint_60 full reading + local R1 fixture。
+
+
+→ 発見1：
+
+R1 heading内部はmixed。
+
+
+→ 発見2：
+
+observation-first / actual words / candidate-list
+=
+common discipline。
+
+
+→ 発見3：
+
+local execution difference
+=
+concrete independent runtime action。
+
+
+→ 発見4：
+
+predicate-centered local check
+=
+same local targetのspecific subpath。
+
+
+→ 発見5：
+
+full execution difference
+=
+0-13 full reading dependent embedded procedure。
+
+
+→ 発見6：
+
+hitch states
+=
+candidate-state / evidence-strength discipline。
+
+
+→ 発見7：
+
+R1 solid auditなし。
+
+
+→ 発見8：
+
+0-17は
+mere local resolution increaseと
+actual R1 useを明示区別。
+
+
+actual R1 use
+→
+registration。
+
+
+→ 採用：
+
+R1 overall identity C。
+
+
+R1 local target positive。
+
+
+working target identity：
+
+local textual execution-difference /
+predicate-sensitive close-reading action。
+
+
+one independent target architecture
+working positive。
+
+
+R1 actual use registration。
+
+
+registered R1
+→
+operation-text audit。
+
+
+R0 local distribution positive。
+
+
+→ 棄却：
+
+R1 heading-wide one generic Trigger。
+
+
+R1 common orientation only。
+
+
+R1 predicate separate target。
+
+
+R1 full-reading separate target。
+
+
+R1 hitch-state separate target。
+
+
+observation-candidate checklist。
+
+
+hitch = structural ground。
+
+
+mere local resolution = R1 launch。
+
+
+full reading = automatic R1 separate start。
+
+
+R1 solid audit。
+
+
+R1 audit work = natural positive。
+
+
+→ 保留：
+
+R1 dedicated-entry repair。
+
+
+R1 one-entry tested adequacy。
+
+
+R1 necessity mode。
+
+
+candidate-inspection route。
+
+
+natural local R1 execution。
+
+
+natural literary target。
+
+
+natural formal 0-17 chain。
+
+
+R1 protocol-wide adequacy。
+
+
+next target
+
+
+current top-down Coverage gap：
+
+R1 local textual execution-discrimination
+dedicated full 6欄entry absent。
+
+
+次work unit：
+
+R1 local target
+Coverage gap repair。
+
+
+repair necessityを
+current Coverage closure上で直接判断。
+
+
+candidate next step一件なら
+0-13次手選択は原則no-fire。
+
+
+repair時：
+
+Reference Gate必須。
+
+
+最低限：
+
+R1 full section。
+
+0-13 generic necessity /
+candidate detection /
+reading granularity /
+full-reading boundary。
+
+0-14 stop。
+
+0-17 registration /
+operation-text audit。
+
+0-1 reference / discovery-first boundary。
+
+0-11 explanation ≠ execution。
+
+0-6 access failure if relevant。
+
+R2。
+
+R3。
+
+
+を作業チャットへ実文表示後、
+
+field 4 / field 6を書く。
+
+
+pressure candidates：
+
+P1 sentence state transition。
+
+P2 predicate / negation / modality。
+
+P3 local phrase enough。
+
+P4 full reading + newly material local R1。
+
+P5 hitch B → limited check necessary。
+
+P6 hitch B but current judgment unaffected。
+
+P7 local R1 exposes R2 need。
+
+P8 local R1 exposes R3 need。
+
+P9 actual words already sufficient without extra local dissection。
+
+P10 question wording local constraint。
+
+
+negative：
+
+N1 observation candidate only。
+
+N2 fixed checklist。
+
+N3 grammar for its own sake。
+
+N4 manufactured hitch。
+
+N5 full reading automatic R1 duplicate。
+
+N6 mere resolution increase。
+
+N7 noun/theme classification before textual relation。
+
+N8 R1 result automatically R2/R3。
+
+
+one-entry pressure：
+
+local execution-difference
+＋
+predicate-sensitive path
+＋
+hitch candidate boundary
+
+を
+one current 6欄entryで
+normative boundary保持できるか。
+
+
+STATUS: CHECKPOINT_READY

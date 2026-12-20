@@ -1,0 +1,571 @@
+{
+  "design04": "01506f5277590af6f4736fb16a037f9673e39c881bcea694ad56d9b423cc4c60",
+  "design06": "e5ae1de9e5514c250877fbc13a233902564cb6ac9dba59d9b295d7b431d508ef",
+  "parts": {
+    "R18": {
+      "asset": "v21",
+      "lines_1based_inclusive": [
+        5346,
+        5422
+      ],
+      "bytes_0based_half_open": [
+        150951,
+        153128
+      ],
+      "size": 2177,
+      "sha256": "83d64b37cb5c84e510eed84bb3927c8bec2b39cc5f0ee22c5d9987501cb6f508",
+      "decision": "S1・新証拠・S2の時間関係がUnit 9の対象。現行規範の固有監査順を保つ。",
+      "parent_sha256": "743a88d2d0611027ee51b0250d73a6d54607ffe4d3482360447ffcd654f55a44"
+    },
+    "0-9": {
+      "asset": "v21",
+      "lines_1based_inclusive": [
+        1454,
+        1564
+      ],
+      "bytes_0based_half_open": [
+        45377,
+        48145
+      ],
+      "size": 2768,
+      "sha256": "6a2c39f981a3e8e4d51446767f471090a39676af8284c541d7cff4aeaadda410",
+      "decision": "旧記録を別時点として保持。後発の棄却と当時の不合理を別々に示す。",
+      "parent_sha256": "743a88d2d0611027ee51b0250d73a6d54607ffe4d3482360447ffcd654f55a44"
+    },
+    "0-19": {
+      "asset": "v21",
+      "lines_1based_inclusive": [
+        3306,
+        3326
+      ],
+      "bytes_0based_half_open": [
+        101002,
+        102310
+      ],
+      "size": 1308,
+      "sha256": "c33da28539b5b196232c16221a9ebea652c47b80e305cfbe3c68af7fd4da69a9",
+      "decision": "現Jの必要関係を保持し、条件が変わって影響する部分だけを再評価する。",
+      "parent_sha256": "743a88d2d0611027ee51b0250d73a6d54607ffe4d3482360447ffcd654f55a44"
+    },
+    "R3": {
+      "asset": "v21",
+      "lines_1based_inclusive": [
+        3587,
+        3639
+      ],
+      "bytes_0based_half_open": [
+        108135,
+        109665
+      ],
+      "size": 1530,
+      "sha256": "24cef45c732201fdafcee87c8d734ea94ce7cea973467bf85ef537b6bc034c03",
+      "decision": "対象・話者・時点・関係・条件・経路・否定射程の必要部分を比較し、競合と矛盾を分離する。",
+      "parent_sha256": "743a88d2d0611027ee51b0250d73a6d54607ffe4d3482360447ffcd654f55a44"
+    },
+    "ROW39": {
+      "asset": "trigger",
+      "lines_1based_inclusive": [
+        24815,
+        25013
+      ],
+      "bytes_0based_half_open": [
+        482051,
+        488726
+      ],
+      "size": 6675,
+      "sha256": "b5b18797af392aef6bab190af5b82c5de6815c975695d77124e7f8a05f53ca48",
+      "decision": "六欄は起動徴候・対象・必要性・配送・停止の入口。第3欄が明示参照する旧本文を追加供給する。",
+      "parent_sha256": "6c20f6919f323bdf25f3aaf298a5fb62da93f94d4839aaedbba849ddf341614b"
+    },
+    "ROW39payload": {
+      "asset": "trigger",
+      "lines_1based_inclusive": [
+        24818,
+        25011
+      ],
+      "bytes_0based_half_open": [
+        482240,
+        488704
+      ],
+      "size": 6464,
+      "sha256": "ee9514794bcf5cf78d0cc787d67503d2fbae0e0daf4d6876b3ee5b803956abd3",
+      "decision": "台帳のpayload指紋は第1欄先頭から末尾文の最後のバイトまで。ROW境界と末尾LFを含まない。",
+      "parent_sha256": "6c20f6919f323bdf25f3aaf298a5fb62da93f94d4839aaedbba849ddf341614b"
+    },
+    "ROW39F1": {
+      "asset": "trigger",
+      "lines_1based_inclusive": [
+        24818,
+        24870
+      ],
+      "bytes_0based_half_open": [
+        482240,
+        483988
+      ],
+      "size": 1748,
+      "sha256": "e293f746c9d60eada7bef4de1d2b08592fe8c2b5579f9275074c512e7c1bf7d5",
+      "decision": "徴候を結論から分離",
+      "parent_sha256": "6c20f6919f323bdf25f3aaf298a5fb62da93f94d4839aaedbba849ddf341614b"
+    },
+    "ROW39F2": {
+      "asset": "trigger",
+      "lines_1based_inclusive": [
+        24871,
+        24874
+      ],
+      "bytes_0based_half_open": [
+        483988,
+        484020
+      ],
+      "size": 32,
+      "sha256": "b42b605e48a94dac10b23e23c3f0c2fe826ca60ef202bf4d45186a6c897d51da",
+      "decision": "操作名",
+      "parent_sha256": "6c20f6919f323bdf25f3aaf298a5fb62da93f94d4839aaedbba849ddf341614b"
+    },
+    "ROW39F3": {
+      "asset": "trigger",
+      "lines_1based_inclusive": [
+        24875,
+        24890
+      ],
+      "bytes_0based_half_open": [
+        484020,
+        484481
+      ],
+      "size": 461,
+      "sha256": "d10242e02f0831bf61fd20220c91f6758e966d7a2f51f8e6c816af879f4af898",
+      "decision": "旧欄へ参照",
+      "parent_sha256": "6c20f6919f323bdf25f3aaf298a5fb62da93f94d4839aaedbba849ddf341614b"
+    },
+    "ROW39F4": {
+      "asset": "trigger",
+      "lines_1based_inclusive": [
+        24891,
+        24930
+      ],
+      "bytes_0based_half_open": [
+        484481,
+        486034
+      ],
+      "size": 1553,
+      "sha256": "f614bd13fd814abf8e8467a4e3c27440902f1c7b890c8e9bcbda8c5abdb1cc2d",
+      "decision": "必要性による分岐",
+      "parent_sha256": "6c20f6919f323bdf25f3aaf298a5fb62da93f94d4839aaedbba849ddf341614b"
+    },
+    "ROW39F5": {
+      "asset": "trigger",
+      "lines_1based_inclusive": [
+        24931,
+        24958
+      ],
+      "bytes_0based_half_open": [
+        486034,
+        487057
+      ],
+      "size": 1023,
+      "sha256": "2c04dd23faedbb7ad81112923d60c78fda67e4d260fe00f96842bd83d3ad4c13",
+      "decision": "登録・固有監査配送",
+      "parent_sha256": "6c20f6919f323bdf25f3aaf298a5fb62da93f94d4839aaedbba849ddf341614b"
+    },
+    "ROW39F6": {
+      "asset": "trigger",
+      "lines_1based_inclusive": [
+        24959,
+        24990
+      ],
+      "bytes_0based_half_open": [
+        487057,
+        488130
+      ],
+      "size": 1073,
+      "sha256": "a14d133e628bc097b1e0e255dd08c683172a38b080892e2ce3dd3e59c1b29e72",
+      "decision": "停止・再起動",
+      "parent_sha256": "6c20f6919f323bdf25f3aaf298a5fb62da93f94d4839aaedbba849ddf341614b"
+    },
+    "cp17f3": {
+      "asset": "archive",
+      "lines_1based_inclusive": [
+        10657,
+        10680
+      ],
+      "bytes_0based_half_open": [
+        508664,
+        509501
+      ],
+      "size": 837,
+      "sha256": "41680537c899359a6c9800142fbf25a38171c6fecd75597b67d90d9b0ebc1f56",
+      "decision": "旧第3欄全文。実質更新なしも識別対象に残す。",
+      "checkpoint": 17,
+      "checkpoint_bytes": [
+        4942,
+        5779
+      ],
+      "checkpoint_lines": [
+        143,
+        166
+      ],
+      "parent_sha256": "3cb5cea6bbbc845565abb95be917abb8eb5e15854b45cd3561ac439ba93ad1ec"
+    },
+    "cp32f3": {
+      "asset": "archive",
+      "lines_1based_inclusive": [
+        22258,
+        22272
+      ],
+      "bytes_0based_half_open": [
+        810380,
+        810840
+      ],
+      "size": 460,
+      "sha256": "ef4c51d85a244bc8f7b61b8031b22823707484b8e0b640552e67827c18f168ac",
+      "decision": "確定度のみが変わる場合を一項追加。方向は事前注入しない。",
+      "checkpoint": 32,
+      "checkpoint_bytes": [
+        13584,
+        14044
+      ],
+      "checkpoint_lines": [
+        635,
+        649
+      ],
+      "parent_sha256": "3cb5cea6bbbc845565abb95be917abb8eb5e15854b45cd3561ac439ba93ad1ec"
+    },
+    "cp32scope": {
+      "asset": "archive",
+      "lines_1based_inclusive": [
+        22274,
+        22293
+      ],
+      "bytes_0based_half_open": [
+        810841,
+        811211
+      ],
+      "size": 370,
+      "sha256": "c138b43247ac14c0c9c89cbf9a651d312b99a0796f81f8d44712c09053beb1b3",
+      "decision": "第4〜6欄は旧版を維持する。",
+      "checkpoint": 32,
+      "checkpoint_bytes": [
+        14045,
+        14415
+      ],
+      "checkpoint_lines": [
+        651,
+        670
+      ],
+      "parent_sha256": "3cb5cea6bbbc845565abb95be917abb8eb5e15854b45cd3561ac439ba93ad1ec"
+    },
+    "cp34": {
+      "asset": "archive",
+      "lines_1based_inclusive": [
+        23462,
+        23482
+      ],
+      "bytes_0based_half_open": [
+        837427,
+        837887
+      ],
+      "size": 460,
+      "sha256": "22a9285fa775b906901dcd23dc764e01544b98544565069e98e8363a89111271",
+      "decision": "branch統合に際して必要性・配送・停止を改めていない。",
+      "checkpoint": 34,
+      "checkpoint_bytes": [
+        2226,
+        2686
+      ],
+      "checkpoint_lines": [
+        111,
+        131
+      ],
+      "parent_sha256": "3cb5cea6bbbc845565abb95be917abb8eb5e15854b45cd3561ac439ba93ad1ec"
+    },
+    "cp111version": {
+      "asset": "archive",
+      "lines_1based_inclusive": [
+        200185,
+        200188
+      ],
+      "bytes_0based_half_open": [
+        3878784,
+        3878860
+      ],
+      "size": 76,
+      "sha256": "d5874477ecf0c2fbc2809cfb1857a6e1c86b3e9b9bc8982844c67d3a363bbe65",
+      "decision": "当時の規範はv8.3.18。現行版との対応は下記の区間から別に確認した。",
+      "checkpoint": 111,
+      "checkpoint_bytes": [
+        693,
+        769
+      ],
+      "checkpoint_lines": [
+        26,
+        29
+      ],
+      "parent_sha256": "3cb5cea6bbbc845565abb95be917abb8eb5e15854b45cd3561ac439ba93ad1ec"
+    },
+    "cp111R4": {
+      "asset": "archive",
+      "lines_1based_inclusive": [
+        201015,
+        201054
+      ],
+      "bytes_0based_half_open": [
+        3898593,
+        3899612
+      ],
+      "size": 1019,
+      "sha256": "b2b11872faa52dd63a6ba02dddc93b57a803600a1ff0ad9710bb71aab0446b45",
+      "decision": "現行R18 L5350・R4 L3647–3653・0-18 L3302に整合。R4の独立判断とR18内の再読を分ける。",
+      "checkpoint": 111,
+      "checkpoint_bytes": [
+        20502,
+        21521
+      ],
+      "checkpoint_lines": [
+        856,
+        895
+      ],
+      "parent_sha256": "3cb5cea6bbbc845565abb95be917abb8eb5e15854b45cd3561ac439ba93ad1ec"
+    },
+    "cp111R10": {
+      "asset": "archive",
+      "lines_1based_inclusive": [
+        201058,
+        201098
+      ],
+      "bytes_0based_half_open": [
+        3899637,
+        3900572
+      ],
+      "size": 935,
+      "sha256": "4d38d931b77b41cebc6cf5d5a057f2d057d42813bf2608c356e730142ec295ab",
+      "decision": "現行R10 L4387–4393・R18 L5352–5362に整合。経路の存在をR18内で捏造しない。",
+      "checkpoint": 111,
+      "checkpoint_bytes": [
+        21546,
+        22481
+      ],
+      "checkpoint_lines": [
+        899,
+        939
+      ],
+      "parent_sha256": "3cb5cea6bbbc845565abb95be917abb8eb5e15854b45cd3561ac439ba93ad1ec"
+    },
+    "cp111R3": {
+      "asset": "archive",
+      "lines_1based_inclusive": [
+        201102,
+        201129
+      ],
+      "bytes_0based_half_open": [
+        3900597,
+        3901247
+      ],
+      "size": 650,
+      "sha256": "be5c266b68d24588d8c646e9e6673a6b7334ca60709f884352cc2e4e7389ae2f",
+      "decision": "現行R3 L3593–3639・R18 L5364に整合。現状態の軸と軸の時間変化を区別する。",
+      "checkpoint": 111,
+      "checkpoint_bytes": [
+        22506,
+        23156
+      ],
+      "checkpoint_lines": [
+        943,
+        970
+      ],
+      "parent_sha256": "3cb5cea6bbbc845565abb95be917abb8eb5e15854b45cd3561ac439ba93ad1ec"
+    },
+    "cp111strength": {
+      "asset": "archive",
+      "lines_1based_inclusive": [
+        201133,
+        201165
+      ],
+      "bytes_0based_half_open": [
+        3901272,
+        3902041
+      ],
+      "size": 769,
+      "sha256": "1e128ecac17d5a4da4d8cdc4f699b732e4e62b99ee2f54a680cc2eacbd39cd44",
+      "decision": "現行0-4 L1076–1082・0-7 L1364–1380・0-9 L1534・R18 L5416に整合。来歴・現在強度・強度推移を別々に扱う。",
+      "checkpoint": 111,
+      "checkpoint_bytes": [
+        23181,
+        23950
+      ],
+      "checkpoint_lines": [
+        974,
+        1006
+      ],
+      "parent_sha256": "3cb5cea6bbbc845565abb95be917abb8eb5e15854b45cd3561ac439ba93ad1ec"
+    },
+    "cp111loss": {
+      "asset": "archive",
+      "lines_1based_inclusive": [
+        201283,
+        201305
+      ],
+      "bytes_0based_half_open": [
+        3904606,
+        3905406
+      ],
+      "size": 800,
+      "sha256": "3cd0a64ab458c72debca2f3ca0f17658e653546455d67a774e3080f2ac12fb37",
+      "decision": "現行R17 L5272–5278/L5340・R18 L5422・0-13 L2064–2080・0-19 L3318–3324に整合。回復不能を再検査せず、残る差と独立判断を保存する。",
+      "checkpoint": 111,
+      "checkpoint_bytes": [
+        26515,
+        27315
+      ],
+      "checkpoint_lines": [
+        1124,
+        1146
+      ],
+      "parent_sha256": "3cb5cea6bbbc845565abb95be917abb8eb5e15854b45cd3561ac439ba93ad1ec"
+    },
+    "retrieval39": {
+      "asset": "retrieval",
+      "lines_1based_inclusive": [
+        462,
+        471
+      ],
+      "bytes_0based_half_open": [
+        43021,
+        44144
+      ],
+      "size": 1123,
+      "sha256": "48f2ebabde1e144985bb96e6c0a62313ff677374e7b744666a6eb5114a81cd7f",
+      "decision": "ナビゲーションの6欄座標を実バイト列と照合する。",
+      "parent_sha256": "761bba15ebdc787c4bb12640ce56b5f164338e3c43bc03ffa783d1f688528f80"
+    },
+    "manifest39": {
+      "asset": "material",
+      "lines_1based_inclusive": [
+        465,
+        475
+      ],
+      "bytes_0based_half_open": [
+        27244,
+        28330
+      ],
+      "size": 1086,
+      "sha256": "a22524bb7e27ea14fe5a78cb3788f6880b91bcb3ded1ad29df7564350addc1c0",
+      "decision": "17＋32＋34＋111の来歴、field 4/6の由来、有限人工・自然実行の射程を分離する。",
+      "parent_sha256": "8139b28e1392903a4f4c84be15d8380863be7d480b3000e6e8d29a17ec32de37"
+    },
+    "coverage39": {
+      "asset": "coverage",
+      "lines_1based_inclusive": [
+        391,
+        400
+      ],
+      "bytes_0based_half_open": [
+        20411,
+        21226
+      ],
+      "size": 815,
+      "sha256": "597f02ace46d45fb56c7e30c3f4ad19e5b2ba5224ea4c3749bf36c7d42de9108",
+      "decision": "限定的支持を継承。一般自然実行・全規範の十分性は未確認。",
+      "parent_sha256": "bd35974a35735b2f2fbc1b6e07235d0670f3595b092356b90dca22938d982d86"
+    }
+  },
+  "edges": [
+    [
+      "ROW39F3",
+      "cp17f3",
+      "retain"
+    ],
+    [
+      "ROW39F3",
+      "cp32f3",
+      "append"
+    ],
+    [
+      "cp34",
+      "ROW39",
+      "provenance"
+    ],
+    [
+      "cp111version",
+      "ROW39",
+      "reconciliation"
+    ]
+  ],
+  "checkpoints": {
+    "17": {
+      "asset": "archive",
+      "header_line": 10510,
+      "begin_marker_line": 10514,
+      "end_marker_line": 11082,
+      "lines_1based_inclusive": [
+        10515,
+        11080
+      ],
+      "bytes_0based_half_open": [
+        503722,
+        521812
+      ],
+      "size": 18090,
+      "sha256": "d17319bbb38a7c498668b9d77c4d739241b73e4107b4a0e9ed37c892acf68d38",
+      "original_ends_lf": true,
+      "separator_hex": "0a",
+      "match": true
+    },
+    "32": {
+      "asset": "archive",
+      "header_line": 21619,
+      "begin_marker_line": 21623,
+      "end_marker_line": 22506,
+      "lines_1based_inclusive": [
+        21624,
+        22504
+      ],
+      "bytes_0based_half_open": [
+        796796,
+        816446
+      ],
+      "size": 19650,
+      "sha256": "7ed9a9f8b225ac0540c3193efebb4cd38990f37cfd55bdee7125fb4c5ab6b41c",
+      "original_ends_lf": true,
+      "separator_hex": "0a",
+      "match": true
+    },
+    "34": {
+      "asset": "archive",
+      "header_line": 23347,
+      "begin_marker_line": 23351,
+      "end_marker_line": 24681,
+      "lines_1based_inclusive": [
+        23352,
+        24679
+      ],
+      "bytes_0based_half_open": [
+        835201,
+        860278
+      ],
+      "size": 25077,
+      "sha256": "9796be2f3538c12d20965c19140dabcfb989ff2e6b5366e6859b9638eb69e1f6",
+      "original_ends_lf": true,
+      "separator_hex": "0a",
+      "match": true
+    },
+    "111": {
+      "asset": "archive",
+      "header_line": 200155,
+      "begin_marker_line": 200159,
+      "end_marker_line": 202018,
+      "lines_1based_inclusive": [
+        200160,
+        202017
+      ],
+      "bytes_0based_half_open": [
+        3878091,
+        3924568
+      ],
+      "size": 46477,
+      "sha256": "a52ea3b353961d333f3f1a270e3bf17ce145fde0e94e0a85f6162e64132f027e",
+      "original_ends_lf": true,
+      "separator_hex": "",
+      "match": true
+    }
+  }
+}

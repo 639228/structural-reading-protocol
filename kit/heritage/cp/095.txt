@@ -1,0 +1,3008 @@
+Trigger_Index_seed_checkpoint_95
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+checkpoint_archive_077_093.txt
+
+active standalone logical checkpoint：
+Trigger_Index_seed_checkpoint_94.txt
+
+第五archiveはphysical container integrationのみ。
+checkpoint_77〜93のlogical checkpoint identity / historical stateはarchive内で維持。
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜94の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_94時点
+
+R10
+韻律・表記・タイトル・モチーフ・多重意味状態：
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+formal-textual-execution / motif-context-path
+and layered-meaning discrimination action。
+
+日本語圧縮：
+
+文字・音・配置・表示形式が本文で実際にどう働くかを読み、
+同一の語・像・モチーフ・行為について、
+本文中で再同定可能な文脈差から意味経路と作用を区別し、
+意味の追加・重層化・反転・棄却・置換を混同せず識別する操作。
+
+working target count：
+one。
+
+same target substantive subpaths：
+
+A.
+formal / typographic / phonological execution。
+
+B.
+motif / meaning-context / layered meaning。
+
+一方のstartは他方のmandatory scanを意味しない。
+
+R10 solid audit：
+positive。
+
+registered R10
+→
+R10 solid audit。
+
+current dedicated full 6欄entry：
+absent。
+
+entry existence：
+negative。
+
+legacy R10 full entry：
+not found。
+
+Coverage gap：
+positive。
+
+working gap：
+
+R10 formal-textual-execution / motif-context-path
+and layered-meaning discrimination
+
+dedicated-entry gap。
+
+R3 boundary：
+stronger top-down positive
+＋ existing limited artificial support。
+
+R9 boundary：
+top-down positive
+＋ entry-level limited artificial support。
+
+R1 / R6 / R7 / R5-B / R12 / R4 / R18 / 0-7 / 0-16：
+working top-down positive at checkpoint_94 strength。
+
+natural R10 execution：
+unconfirmed。
+
+R10 protocol-wide adequacy：
+unconfirmed。
+
+checkpoint_94次工程：
+
+R10 dedicated-entry
+Coverage gap repair。
+
+candidate next stepはこのrepair一件。
+複数next-step candidatesからの
+0-13次手選択はno-fire。
+
+
+今回の対象
+
+1.
+repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R10 full 6欄entry v0.1。
+
+4.
+formal-feature observable sign
+vs
+formal execution result。
+
+5.
+punctuation / linebreak / spacing / ruby / spelling / phonology / ending / layout。
+
+6.
+formal feature existence only negative。
+
+7.
+「すべてへ意味」overread negative。
+
+8.
+title / chapter-title anti-deduction。
+
+9.
+motif / meaning-context observable sign。
+
+10.
+re-identifiable contextual difference。
+
+11.
+difference alone ≠ separate meaning path。
+
+12.
+multiple candidates ≠ multiple-established meaning state。
+
+13.
+opposite-direction effect path。
+
+14.
+path invention prohibition。
+
+15.
+layering / addition / replacement / rejection / reversal / invalidation。
+
+16.
+direct full-start path。
+
+17.
+candidate-inspection path。
+
+18.
+candidate→full transition。
+
+19.
+candidate-only stop。
+
+20.
+formal / motif one-entry pressure。
+
+21.
+formal completion ≠ motif mandatory scan。
+
+22.
+motif completion ≠ formal mandatory scan。
+
+23.
+R3 state-axis boundary。
+
+24.
+R9 predictable-future boundary。
+
+25.
+R1 local syntax / reference boundary。
+
+26.
+R6 information-position boundary。
+
+27.
+R7 body / other-voice boundary。
+
+28.
+R5-B speaker / reownership boundary。
+
+29.
+R12 qualification / authenticity boundary。
+
+30.
+R4 historical support boundary。
+
+31.
+R18 update-history boundary。
+
+32.
+0-7 provenance / path-state boundary。
+
+33.
+0-16 quantified scope boundary。
+
+34.
+0-6 access failure。
+
+35.
+0-17 registration。
+
+36.
+R10 solid audit routing。
+
+37.
+限定人工fixture。
+
+38.
+Coverage state更新。
+
+39.
+R0 distributed adequacy update。
+
+40.
+next top-down target state。
+
+を行う。
+
+
+新Schema。
+
+formal-feature列。
+typography列。
+phonology列。
+title列。
+motif列。
+meaning-path列。
+meaning-component列。
+re-identifiable-difference列。
+multiple-meaning列。
+meaning-update列。
+route-mode列。
+direct/candidate列。
+owner列。
+
+formal path separate row。
+motif / meaning-path path separate row。
+title separate row。
+meaning-update separate row。
+
+punctuationからautomatic R10。
+linebreakからautomatic R10。
+spelling variationからautomatic R10。
+rubyからautomatic R10。
+sound repetitionからautomatic R10。
+title存在からautomatic R10。
+formal differenceからautomatic meaning。
+same motifからautomatic meaning path。
+speaker / time differenceからautomatic separate path。
+two candidatesからautomatic multiplicity。
+opposite wordingからautomatic contradiction。
+R10からautomatic R3。
+R10からautomatic R9。
+R6 / R7 / R5-B resultからautomatic R10 completion。
+meaning updateからautomatic R18。
+local R10からautomatic quantified whole-work claim。
+automatic natural positive。
+
+を前提化しない。
+
+今回のdevelopment repair自体を、
+
+R10 natural Project positive。
+R10 natural literary positive。
+R3 natural positive追加。
+R9 natural positive追加。
+R1 natural positive追加。
+R6 natural positive追加。
+R7 natural positive追加。
+R5-B natural positive追加。
+R12 natural positive追加。
+R4 natural positive追加。
+R18 natural positive追加。
+0-7 natural positive追加。
+0-16 natural positive追加。
+0-17 natural positive追加。
+
+その他natural evidence
+へ数えない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+R10 standalone Coverage target positive。
+working target count one。
+current dedicated full 6欄entry absent。
+Coverage gap positive。
+
+checkpoint_94で、
+R10がruntimeから保持すべき差として少なくとも：
+
+specific current judgment J。
+specific text / passage / scene / title / repeated element scope T。
+formal feature candidate F_form。
+formal execution materiality。
+formal effect non-preemption。
+title anti-deduction。
+specific repeated word / image / motif / action X。
+re-identifiable contextual differences D1...Dn。
+meaning-path branch materiality。
+path-specific effect。
+opposite-direction candidate。
+multiple-candidate vs actual multiple-path distinction。
+meaning update：addition / layering / replacement / rejection / reversal / invalidation。
+direct full start。
+candidate inspection。
+candidate→full。
+candidate-only stop。
+R3 / R9 / R1 / R6 / R7 / R5-B / R12 / R4 / R18 / 0-7 / 0-16 / 0-6 boundary。
+registration / solid audit。
+stop / restart。
+
+が必要と確定した。
+
+entry absentのままでは：
+
+punctuation exists
+→ automatic R10 full start。
+
+linebreak exists
+→ semantic effect established。
+
+ruby exists
+→ symbolic meaning established。
+
+sound repetition exists
+→ meaning established。
+
+title exists
+→ titleから本文意味を演繹。
+
+same motif repeats
+→ fixed dictionary meaning。
+
+speaker / time difference exists
+→ separate meaning paths established。
+
+two interpretations imaginable
+→ multiple meaning actual state。
+
+opposite-direction wording
+→ R3 contradiction automatic。
+
+meaning path needed to avoid contradiction
+→ analyst-invented path。
+
+later meaning B
+→ earlier A erased。
+
+later meaning B
+→ A permanently preserved even when text invalidates A。
+
+R6 information-position difference
+→ R10 path completed。
+
+R7 body / other-voice difference
+→ R10 path completed。
+
+R5-B speaker difference
+→ R10 path completed。
+
+R9 repetition / sentence length
+→ R10 completed。
+
+local R10 result
+→ whole-work all / always claim。
+
+等のoverdispatch / conflation / history-loss / overclaim riskが残る。
+
+current Coverage closureには、
+これらをself-containedに再取得できるdedicated entryが必要。
+
+candidate next stepはcheckpoint_94で
+このrepair一件へ確定済み。
+
+追加0-13次手選択はno-fire。
+
+判定：
+
+R10 Coverage gap repair
+necessary。
+
+
+Reference Gate
+
+新field 4 necessity boundary。
+新field 6 stop。
+
+を作るため起動。
+
+対応条文：
+
+R10
+韻律・表記・タイトル・モチーフ・多重意味状態。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+R20-B
+監査ルート・ルーティング監査。
+
+boundary：
+
+R3
+未確定・競合・多重・矛盾を潰さない。
+
+R9
+リズム――予測可能な未来。
+
+R1
+発見を分類より先に置く。
+
+0-7
+確認・推論・情報状態を分ける。
+
+0-16
+量化・全称・頻度・不存在命題の検証。
+
+必要に応じ：
+
+R6。
+R7。
+R5-B。
+R12。
+R4。
+R18。
+0-6。
+0-11。
+
+
+作業チャットへ明示表示したR10 relevant clauses
+
+「文字、音、配置、表示形式自体が実行要素になっている場合に用いる。」
+
+「必要なら、
+文の長さ。
+句読点。
+改行。
+空白。
+反復間隔。
+漢字とひらがな。
+表記揺れ。
+ルビ。
+音韻。
+語尾。
+版面。
+を見る。」
+
+「すべてへ意味を探さない。」
+
+「タイトル・章題から本文を演繹しない。」
+
+「同一モチーフの意味を辞書化しない。」
+
+「以前の意味成分が残ったまま、新しい意味成分が加わり、複数の意味が異なる重みで同時に作動することがある。」
+
+「意味文脈の経路を別経路として成立させる場合、その分岐は本文中の再同定可能な差によって追跡できなければならない。」
+
+「話者・時点が異なるだけで、必ず別経路になるわけではない。」
+
+「その差が意味作用の分岐に実際に関与している必要がある。」
+
+「『文学だから両方である』という理由だけで多重成立を認めない。」
+
+「各経路が本文によって実際に成立している必要がある。」
+
+「意味を分ける必要があるから経路を作る、という順序へ逆転させない。」
+
+「意味状態の更新は単線的な置換とは限らない。」
+
+「A → B
+だけでなく、
+A → A/B
+経路1：Aを維持
+経路2：Bを追加
+A/B → A/B/C
+などがありうる。」
+
+「一方、本文によってAが明確に棄却・反転・失効した場合、重層性を守るためにAを永久保存しない。」
+
+R10固有監査：
+
+「表記差から意味を即断していないか。」
+
+「タイトルから本文を演繹していないか。」
+
+「後のモチーフ意味によって過去を上書きしていないか。」
+
+「複数意味を単線的な『意味の進化』へ変換していないか。」
+
+「単なる複数候補を多重成立へ昇格させていないか。」
+
+「多重成立を『どちらとも読める』という保留へ弱めていないか。」
+
+「保留・競合・多重・矛盾を四択にしていないか。」
+
+「別経路の成立が本文中の再同定可能な差によって追跡できるか。」
+
+「分析者の概念名だけを別経路成立の証拠にしていないか。」
+
+「意味経路を捏造して実際の矛盾を消していないか。」
+
+「意味の追加・重層化と旧意味の棄却・置換を混同していないか。」
+
+
+作業チャットへ明示表示した0-13 relevant clauses
+
+「候補を未検査のまま残すと、
+現在の依頼完遂、
+または現在必要な判断についての、
+確定。
+保留。
+競合。
+多重。
+矛盾。
+関係。
+情報配分。
+構造位置。
+予測。
+その他の識別
+が成立せず、
+かつ限定的検査によってその差を実質的に識別できる場合、
+検査目的の起動は必要である。」
+
+「一方、その候補を未検査のまま保持しても、
+現在の依頼完遂
+および
+現在必要な判断強度・判断種別
+に実質的な影響がない場合、候補のまま保持してよく、検査を義務化しない。」
+
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+
+「検査起動を開始する場合、その起動と同時に0-17の監査ルートへ候補検査として登録する。」
+
+「検査の結果、実質的関与が確認された場合は、必要な範囲で本格起動へ進む。」
+
+「実質的関与が確認されなかった場合は停止する。」
+
+「現有資料では識別できない場合は、候補を未処理・未確認として保持して停止してよい。」
+
+「本格起動する場合は、そのモジュール固有の発火条件を改めて確認する。」
+
+「本格起動を開始する時点で、0-17に従って当該モジュールを監査ルートへ登録する。」
+
+
+作業チャットへ明示表示した0-14
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、現在以上の検査材料もない場合、未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、0-6に従って停止する。」
+
+「一度停止したモジュールも、後続本文、新資料、新しい独立した徴候、依頼変更その他によって再び必要になれば再起動してよい。」
+
+
+作業チャットへ明示表示した0-17 / R20-B
+
+「候補検査。
+本格起動。
+……
+その他、現在の出力前に監査先への配送を必要とする操作
+を実際に起動する場合、
+その起動と同時に、現在の監査ルートへ当該操作を登録する。」
+
+「明示固有監査がある操作は、その固有監査へ配送する。」
+
+「候補検査だけなら、その範囲だけ監査する。」
+
+
+作業チャットへ明示再確認したboundary clauses
+
+R3：
+
+「保留・競合・多重・矛盾を必要に応じて区別するが、四択にしない。」
+
+「多重は『AかBか決められない』という意味ではない。」
+
+「表面的にAと非Aが存在する場合……それでも同一条件下にAと非Aが成立する場合、矛盾自体を本文の作動として保持する。」
+
+R9：
+
+「現在の配置から次状態が予測可能になった時、その未来は現在へ作用し始める。」
+
+「予測可能であることと確定していることを混同しない。」
+
+R1：
+
+「ある一文または少数文が現在の判断を実質的に拘束する場合、必要に応じて確認する。」
+
+0-7：
+
+「意味文脈の経路を別経路として扱う場合、その分岐が本文上の再同定可能な差に基づいているかを確認する。」
+
+「分析者が便宜上『経路A』『経路B』と命名したこと自体は、二つの本文上の経路が成立した証拠ではない。」
+
+0-16：
+
+「量化命題が結論に不要なら、網羅探索を義務化しない。」
+
+0-6：
+
+「必要な検索、原典、過去本文、引用元、外部資料その他へアクセスできない場合、確認したことにしてはならない。」
+
+「その参照を必要とする判断だけを、未確認。保留。射程限定。とする。」
+
+
+Reference Gate central interpretation
+
+I.
+formal feature exists
+≠
+R10 result
+
+punctuation。
+linebreak。
+spacing。
+ruby。
+spelling variation。
+phonological recurrence。
+ending form。
+layout。
+
+title / chapter title。
+
+が観察されても、
+
+そのfeatureがactual execution elementである。
+具体的meaning / relation / emphasis / temporal / attentional effectを持つ。
+
+とはfield 1で先取りしない。
+
+R10実行後field 3で識別してよい。
+
+
+II.
+repetition / same motif exists
+≠
+meaning path established
+
+same Xが複数回ある。
+same title wordが本文にもある。
+same wordがspeaker A/Bにある。
+same imageがt1/t2にある。
+
+だけではseparate pathを成立させない。
+
+必要なのは：
+
+re-identifiable contextual difference D
+＋
+Dがmeaning-effect branchへmaterialかどうかのR10 discrimination。
+
+
+III.
+multiple candidates
+≠
+multiple meaning actual state
+
+二つの解釈を思いついた。
+辞書的意味が二つある。
+critic labelsが二つある。
+
+だけではmultiple-established meaningではない。
+
+actual path C1 / C2と
+path-specific effect E1 / E2が
+本文で成立する必要。
+
+
+IV.
+direct full-start route
+
+着手前に：
+
+A.
+specific current judgment J。
+
+B.
+specific target / passage / feature / motif scope T。
+
+C.
+JがR10 owner object：
+
+formal feature自体のactual execution effect。
+または
+meaning-context path existence / effect / update。
+
+を実質的に要求。
+
+D.
+必要なlocal material / contextual differenceがalready available enough。
+
+E.
+R10を未実行ではcurrent required judgmentが成立しない。
+
+F.
+owner ambiguityがcurrent Jを妨げるほど残っていない。
+
+が成立する場合、
+R10 full start。
+
+例：
+
+「この改行がこの局所作用へどう関与するか」を
+具体的前後配置とともに問う。
+
+「同じ語Xがspeaker A / Bの異なる関係で
+meaning effectを実際に分岐させるか」を問う際、
+必要な発話・関係差が既に固定されている。
+
+「後半のXが旧meaning Aを残してBを追加したのか、
+Aを明示棄却してBへ置換したのか」を
+actual passages上で判定する必要がある。
+
+full start
+→ 0-17 full registration。
+
+
+V.
+candidate-inspection route
+
+observable candidateはあるが、
+R10 materiality自体が未識別。
+
+例：
+
+punctuation / linebreak差はあるが、
+current Jを変えるactual effectか装飾的差か未識別。
+
+same motif Xがrepeatedだが、
+context difference Dがmeaning branchへmaterialか未識別。
+
+speaker / time / relation差はあるが、
+meaning effectを分ける差か未識別。
+
+opposite-directionに見える表現があるが、
+actual different pathsが成立するか未識別。
+
+later meaning Bがあるが、
+A維持＋B追加かA失効→Bか未識別。
+
+その差を未検査ではcurrent Jが成立せず、
+限定R10 checkに識別力がある。
+
+→ R10 candidate inspection。
+
+candidate actual start
+→ 0-17 candidate registration。
+
+material confirmed
+→ full transition。
+
+nonmaterial
+→ candidate-only stop。
+
+
+VI.
+upstream owner first / separate owner
+
+R10がowner内容をinventしない。
+
+local predicate / negation / reference / syntax fact未識別
+→ R1。
+
+narrative source / information position未識別
+→ R6。
+
+body / word relation / residual other-voice relation未識別
+→ R7。
+
+origin / current speaker / reownership relation未識別
+→ R5-B。
+
+qualification / authenticity relation未識別
+→ R12。
+
+serial past-text historical support未識別
+→ R4。
+
+already-established path effectsの
+hold / competition / multiplicity / contradiction relationがcurrent J
+→ R3。
+
+predictable future / future-distance / anticipation dynamicsがcurrent J
+→ R9。
+
+old state→update event→new stateのhistory managementがcurrent J
+→ R18。
+
+meaning-state provenance separationがcurrent J
+→ 0-7。
+
+all / always / no-counterexample claimがcurrent J
+→ 0-16。
+
+R10は必要なowner resultをinputにできるが、
+owner resultを自動R10 completionとしない。
+
+
+VII.
+field 4 necessity
+
+no start / candidate hold：
+
+formal featureがあるだけ。
+
+unusual typographyだがcurrent Jはsemantic/formal effectを要求しない。
+
+titleがあるだけ。
+
+same motifが繰り返されるだけ。
+
+speaker / time / relation differenceがあるだけ。
+
+二つのinterpretationを思いついただけ。
+
+R9 future-distanceだけでcurrent Jが成立。
+
+R3 state relationだけでcurrent Jが成立し、
+underlying meaning pathsはalready established。
+
+R6 / R7 / R5-B / R12 owner resultだけでcurrent Jが成立。
+
+prior R10 resultが同じJ/T/scopeについて十分で、
+new material / sign / requestなし。
+
+local R10 resultだけでcurrent Jが成立し、
+quantified conclusion不要。
+
+→ R10を追加起動しない。
+
+一方、
+R10-owned discriminationを未処理ではcurrent Jが成立せず、
+limited R10 checkにsubstantive discriminationがあるなら
+candidate inspection necessary。
+
+owner / target / materialがalready fixedし、
+R10 execution自体がcurrent Jを完成させるなら
+direct full start possible。
+
+R10 whole moduleを
+direct-only / candidate-only / fixed I / fixed II
+としない。
+
+
+VIII.
+field 6 stop
+
+candidate stop：
+
+formal featureはあるがcurrent Jへnonmaterial。
+
+formal effectを検討したがR9 / R1等別ownerだけで十分。
+
+same motif / contextual differenceはあるが
+meaning branchへnonmaterial。
+
+speaker / time differenceだけで
+meaning effect branchなし。
+
+two candidates onlyでactual pathsなし。
+
+limited checkでpath inventionが必要だと判明
+→ R10 pathを作らずstop。
+
+current materialではeffect / path / update mode識別不能
+＋ additional materialなし
+→ unresolved / unprocessed stop。
+
+required reference inaccessible
+→ 0-6 dependent scope only。
+
+full R10 stop：
+
+current J / T / scopeに必要なR10-owned識別が得られた時点。
+
+formal pathなら：
+
+specific formal featureがactual execution elementか。
+必要ならどの具体的effectへmaterialか。
+
+motif pathなら：
+
+re-identifiable difference。
+separate path成立の有無。
+path-specific effect。
+必要ならopposite direction。
+必要ならmeaning update mode。
+
+をcurrent Jに必要な粒度で得た時点。
+
+formal path completionから
+motif path全走査へ進まない。
+
+motif path completionから
+punctuation / ruby / layout等全走査へ進まない。
+
+一方、current Jが両方を必要とするなら
+same R10 full start内で必要な両subpathを実行可能。
+
+all instances / whole work / no counterexample
+を確定する必要がある場合だけ0-16を別途確認。
+
+abstract possibilityだけで延長しない。
+
+new text / new formal arrangement / new motif recurrence /
+new re-identifiable difference / new meaning update /
+new request
+でR10 necessityが再成立すればrestart可。
+
+same unfinished operationの継続はrestartではない。
+
+
+Reference Gate correspondence
+
+field 1：
+observable formal / contextual material。
+result preemptionなし。
+
+field 3：
+operation後に初めて識別できる
+formal execution / path existence / effect / updateを含めてよい。
+
+field 4：
+field 3結果を前提にせず、
+current J dependency / owner / available material / limited discrimination
+でnecessity判定。
+
+field 6：
+0-14 common stop
+＋ R10固有anti-overread / anti-deduction / anti-path-invention
+＋ one-target two-subpath scope preservation。
+
+Reference Gate result：
+pass。
+
+
+R10 entry v0.1
+
+1.
+観察可能な発火徴候
+
+共通入口：
+
+A.
+current request / reading / analysis / evaluation / inquiryに
+specific current judgment Jがある。
+
+B.
+Jに関係するspecific text scope Tが再同定できる。
+
+Tは必要に応じて：
+
+one sentence。
+several sentences。
+line / paragraph。
+title / chapter title。
+scene。
+repeated word / image / motif / action cluster。
+その他。
+
+C.
+Jが、次のR10-owned differenceの少なくとも一つによって
+materialに分岐しうる具体的状態がある。
+
+formal / typographic / phonological path
+または
+motif / meaning-context / layered-meaning path。
+
+この時点でfinal effect / meaning path resultを先取りしない。
+
+
+A-path：formal / typographic / phonological execution candidate signs
+
+F1.
+T内にspecific formal feature Fが観察できる。
+
+例：
+
+文長差。
+句読点配置。
+改行。
+空白。
+反復間隔。
+漢字 / ひらがな差。
+表記揺れ。
+ルビ。
+音韻配置。
+語尾差。
+版面 / layout。
+その他。
+
+F2.
+Fを比較する具体的なlocal arrangement / counterpart / before-after / recurrence / surrounding relationが再同定できる。
+
+F3.
+current Jが、
+F自体がactual execution elementとしてmaterialか、
+またはFとspecific textual effectの関係を識別する必要に依存しうる。
+
+ここで
+「Fは意味を持つ」
+「Fは速度を上げる」
+「Fは強調である」
+等をTrigger resultとして先取りしない。
+
+F4.
+direct full-start candidate：
+
+request / Jがexplicitまたは実質的に
+specific Fのactual textual effectを要求し、
+comparison materialがalready available enough。
+
+F5.
+candidate-inspection candidate：
+
+specific Fとcomparison materialはあるが、
+Fがcurrent Jへmaterialなexecution elementか、
+nonmaterial / incidentalかが未識別。
+
+limited R10 checkにその差の識別力がある。
+
+F6.
+title / chapter title：
+
+title Ttと本文側specific passage / motif / wording relationがcurrent Jにmaterialな候補として再同定できる。
+
+ただし
+「titleだから本文全体meaningを決める」
+とは先取りしない。
+
+
+B-path：motif / meaning-context / layered-meaning candidate signs
+
+M1.
+specific word / image / motif / action Xが再同定できる。
+
+M2.
+Xについて二つ以上のoccurrences / contexts C1...Cnがあり、
+少なくとも一つのspecific contextual difference Dが本文上で追跡可能。
+
+D候補には：
+
+speaker。
+time。
+object。
+relation。
+scene。
+event。
+body state。
+recurrence position。
+quotation source。
+utterance origin。
+information position。
+word history。
+medium。
+reference relation。
+predicate combination。
+その他。
+
+が含まれうる。
+
+これらをfixed checklistにしない。
+
+M3.
+Dがあること自体ではなく、
+current Jが
+Dがmeaning-effect branchへmaterialかどうか
+を識別する必要に依存しうる。
+
+M4.
+same Xがdifferent contextsで
+opposite-directionに見えるspecific textual effects / propositions / relationsがある。
+
+ただし
+「actual opposite meaning paths established」
+「multiplicity established」
+「contradiction established」
+とは先取りしない。
+
+M5.
+meaning update candidate：
+
+earlier contextでXに関連するspecific meaning component Aが
+already established / textually supported。
+
+later contextでnew component / reversal / invalidation candidate Bが再同定でき、
+current Jが
+A維持＋B追加か、
+A失効 / 反転 / 置換か
+によって変わる。
+
+M6.
+direct full-start candidate：
+
+specific X / C1...Cn / Dがfixedし、
+current Jが
+path existence / path-specific effect / meaning update
+を直接必要とする。
+
+M7.
+candidate-inspection candidate：
+
+X / contexts / Dは具体的だが、
+Dがmeaning branchへmaterialか未識別。
+
+limited R10 comparisonで
+material / nonmaterial / upstream-owner-needed / unresolved
+を識別可能。
+
+
+common negative / no-fire
+
+N1.
+punctuation / linebreak / ruby / spelling variation / sound repetition / layout
+が存在するだけ。
+
+N2.
+「珍しい表記」「美しい音」「変わった配置」だけ。
+
+N3.
+title / chapter titleが存在するだけ。
+
+N4.
+titleの一般語義だけから本文全体を説明しようとすること。
+
+N5.
+same word / image / motif / actがrepeatedするだけ。
+
+N6.
+speaker / time / sceneが違うだけ。
+
+N7.
+two interpretations / dictionary senses / critic labelsを思いついただけ。
+
+N8.
+「文学だから複数意味があるはず」。
+
+N9.
+pathを分ければ矛盾が消えるという分析上の都合だけ。
+
+N10.
+R9のpredictable-future / future-distance / anticipation effectだけがcurrent J owner。
+
+N11.
+R3のalready-established state-axis relationだけがcurrent J owner。
+
+N12.
+R6 information position / R7 body relation / R5-B speaker relation / R12 authenticity relationだけでcurrent Jが成立。
+
+N13.
+local R10 result already sufficient
+＋ new material / requestなし。
+
+N14.
+量化命題不要なのにwhole workの全formal feature / all motif occurrenceを網羅するためだけ。
+
+N15.
+R10規範を説明するだけ。
+
+
+2.
+候補操作
+
+R10
+韻律・表記・タイトル・モチーフ・多重意味状態。
+
+working identity：
+
+formal-textual-execution / motif-context-path
+and layered-meaning discrimination action。
+
+working target count：
+one。
+
+substantive subpaths：
+
+A.
+formal / typographic / phonological execution。
+
+B.
+motif / meaning-context / layered meaning。
+
+separate rowsにはしない。
+
+一方のactual startから他方の全走査を自動発生させない。
+
+
+3.
+識別対象
+
+current J / Tに必要な範囲で、次を識別する。
+
+formal path：
+
+1.
+specific formal feature Fが
+current textでactual execution elementとしてmaterialか。
+
+2.
+materialなら、
+Fがどのspecific textual effectへどう関与するか。
+
+meaning / relation / emphasis / segmentation / attention / voice / temporal organization / other effect
+のうちcurrent Jに必要なもの。
+
+R9-owned predictable-future / future-distance effectはR9と混同しない。
+
+3.
+comparison arrangementのどの差がeffect identificationを支えるか。
+
+4.
+title / chapter titleがcurrent passage / motif / wordingへmaterialに関与するか。
+
+関与する場合もtitleから本文を演繹せず、
+actual text-side relationを保持。
+
+motif / meaning-context path：
+
+5.
+Xについて、
+どのcontextual difference Dが本文上でre-identifiableか。
+
+6.
+Dがmeaning-effect branchへactualにmaterialか。
+
+7.
+separate pathが成立するなら、
+各path C1...Cnで
+which target / relation / time / contextに対し
+what effect E1...Enが成立するか。
+
+8.
+opposite-directionに見える場合、
+actual different-path opposite effectsか、
+same-condition oppositionか、
+current material insufficientか。
+
+same-condition state-axis relationのfinal representationはR3 owner。
+
+9.
+multiple candidates onlyか、
+actual multiple text-supported paths / effectsか。
+
+10.
+meaning updateが：
+
+addition。
+layering。
+weight shift。
+replacement。
+rejection。
+reversal。
+invalidation。
+
+その他どのrelationとしてcurrent Jに必要か。
+
+11.
+old meaning Aがlater Bによって
+maintained / supplemented / displaced / invalidated
+のどれか。
+
+過去text historical supportをactual past-text returnで確かめる必要がある場合はR4 owner。
+
+12.
+R10 resultのevidence provenance：
+
+textually confirmed difference。
+R1 / R6 / R7 / R5-B等upstream owner result。
+inference。
+unconfirmed material。
+
+を必要に応じ0-7上で混同しない。
+
+13.
+current Jに対して
+R10自身が完了すべきscope
+と
+separate ownerへhandoffすべきscope。
+
+R10 itself does not：
+
+R1 local syntax / negation / referenceをinventする。
+
+R6 narrative source / information positionをinventする。
+
+R7 body / residual other-voice relationをinventする。
+
+R5-B speaker / reownership relationをinventする。
+
+R12 authenticity / qualificationを決める。
+
+R9 predictable futureをformal effectへ吸収する。
+
+R3 hold / competition / multiplicity / contradiction relationを自動完了する。
+
+R4 past-text historical supportを記憶だけで確定する。
+
+R18 update historyをautomatic管理する。
+
+0-16 quantified scopeをlocal evidenceだけで確定する。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+R10 candidate signが存在しても、次の場合はR10を追加起動しない。
+
+A.
+formal / typographic / phonological feature Fはあるが、
+current request / required judgment Jが
+Fのactual effectを必要としない。
+
+B.
+Fの存在確認だけでJが成立し、
+meaning / relation / execution effectを判断する必要がない。
+
+C.
+title / chapter titleはあるが、
+current Jがtitle-text relationへ依存しない。
+
+D.
+same motif / word / image / act Xがrepeatedするが、
+current Jがmeaning-path differentiationを必要としない。
+
+E.
+contextual difference Dはあるが、
+meaning-effect branchへmaterialかどうかがcurrent Jを変えない。
+
+F.
+two interpretations / meaningsを思いついたが、
+actual multiple-path establishmentがcurrent Jに不要。
+
+G.
+R9 predictable-future / future-distance / anticipation dynamicsだけでcurrent Jが成立。
+
+H.
+R3で扱うstate-axis relationだけがcurrent Jで必要で、
+underlying meaning paths / effectsはalready established enough。
+
+I.
+R1 / R6 / R7 / R5-B / R12 / R4 / R18等のowner resultだけでcurrent Jが成立し、
+R10-owned discriminationを追加しなくてよい。
+
+J.
+same J / T / scopeについてprior R10 resultが必要強度で十分で、
+new text / new formal arrangement / new contextual difference / new requestなし。
+
+K.
+local / finite R10 resultでcurrent Jが成立し、
+all / always / no-counterexample / whole-work claimを使用しない。
+
+以上では、
+R10候補を保持できても
+検査可能性だけを理由に起動しない。
+
+
+R10 candidate inspection necessary：
+
+次の全体が成立する場合、
+限定R10検査を開始する。
+
+1.
+specific J / T / candidate FまたはX/Dがある。
+
+2.
+R10-owned materiality：
+
+formal feature Fがactual execution elementか。
+
+または
+contextual difference Dがmeaning branchへmaterialか。
+
+または
+meaning updateがlayering / replacement等のどれか。
+
+のいずれかが未識別。
+
+3.
+その未識別を残すとcurrent request / required judgmentが成立しない。
+
+4.
+限定R10 comparisonに
+material / nonmaterial / upstream-owner-needed / unresolved
+の実質的識別力がある。
+
+→ R10 candidate inspection。
+
+候補検査開始時点で0-17 candidate registration。
+
+material involvement confirmed
+＋ full R10 discrimination needed
+→ full startへtransitionしregistration state update / add。
+
+nonmaterial
+→ candidate-only stop。
+
+upstream owner factが未識別
+→ R10が推測で埋めず必要ownerへhandoffし、R10 candidateは必要範囲でstop。
+
+
+R10 direct full-start possible：
+
+次が着手前に成立する場合、
+candidate inspectionを形式的に挟まずfull startしてよい。
+
+1.
+specific current J。
+
+2.
+specific T / FまたはX / contexts / D。
+
+3.
+JがR10-owned identificationを明示的または実質的に要求。
+
+4.
+必要なlocal / contextual materialがalready available enough。
+
+5.
+owner ambiguityがcurrent startを妨げない。
+
+6.
+R10 executionなしではJが成立しない。
+
+例：
+
+specific punctuation effectをactual passage relationから問う。
+
+specific title-text relationをtitle deductionなしに問う。
+
+specific Xのtwo contextsについてmeaning branch / effectを問う。
+
+specific later BがAへのadditionかreplacementかをactual textから問う。
+
+full start時点で0-17 full registration。
+
+
+重要：
+
+R10 whole moduleを
+fixed direct-only。
+fixed candidate-only。
+formal I / II。
+
+へ分類しない。
+
+route-mode列を追加しない。
+
+
+5.
+必要な場合の配送先
+
+candidate detectionだけ：
+
+no full registration。
+
+候補についてR10固有限定検査をactualに開始：
+
+0-17へ
+R10 candidate inspection
+として登録。
+
+候補検査でmaterial involvement確認
+＋ full R10 execution必要：
+
+R10 full startへstate update / add。
+
+直接full start：
+
+start時点で0-17へR10 fullとして登録。
+
+R10には明示固有監査あり。
+
+registered R10
+→ R20-B
+→ R10 solid audit。
+
+candidate-onlyなら
+candidateでactualに使用したR10範囲だけaudit。
+
+fullなら
+今回actualに使用したsubpath / relation / update scopeだけaudit。
+
+一つのR10 full startで
+formal pathとmotif pathの両方がcurrent Jに必要なら、
+同一entry / registrationのactual scopeとして両方を扱ってよい。
+
+一方、one subpathだけが必要なら
+other subpathをaudit対象へ自動追加しない。
+
+separate ownerが独立して必要になった場合だけhandoff：
+
+local syntax / negation / reference / predicate relation
+→ R1。
+
+narrative source / focalization / information position
+→ R6。
+
+body / word relation / residual other voice
+→ R7。
+
+origin / current speaker / listener / reownership
+→ R5-B。
+
+qualification / authenticity
+→ R12。
+
+predictable future / future-distance / anticipation dynamics
+→ R9。
+
+hold / competition / multiplicity / contradiction state-axis relation
+→ R3。
+
+serial past-text historical support
+→ R4。
+
+old state / update event / new state history management
+→ R18。
+
+provenance separation
+→ 0-7 common constraint / 必要ならoperation。
+
+quantified / all / always / no-counterexample / absence claim
+→ 0-16。
+
+required reference inaccessible
+→ 0-6 dependent scope。
+
+別owner resultを
+R10 execution completionの代替にしない。
+
+R10 resultから
+separate ownerをautomatic co-startしない。
+
+
+6.
+停止条件
+
+R10 candidate inspectionは次で停止。
+
+A.
+formal feature Fは観察されたが、
+limited checkでcurrent Jへmaterialなexecution effect関与なし。
+
+B.
+formal effect candidateの差が
+R9 / R1 / other ownerだけで処理され、
+R10 own discrimination不要。
+
+C.
+same motif / X / contextual difference Dはあるが、
+Dがmeaning-effect branchへmaterialでない。
+
+D.
+speaker / time / scene differenceはあるが、
+separate meaning pathを支えるactual effect differenceなし。
+
+E.
+multiple interpretations / candidatesだけで、
+actual text-supported multiple paths / effectsなし。
+
+F.
+meaning separationのためには
+analyst-invented pathが必要になる。
+
+→ pathを作らずR10 candidate stop。
+
+G.
+limited checkでR10 material involvementなし。
+
+H.
+current materialではformal effect / path materiality / update modeを識別できず、
+現在以上の材料なし。
+
+→ unresolved / unprocessed stop。
+
+I.
+required reference / past text / source material inaccessible。
+
+→ 0-6に従いreference-dependent scopeだけhold / limitedしstop。
+
+J.
+upstream owner factが必要で、
+R10 own checkだけではcurrent discriminationできない。
+
+→ needed ownerへhandoffし、
+R10 candidateをfull startしたことにせずstop / suspend current candidate scope。
+
+
+R10 full startは、
+current J / T / actual scopeに必要なR10-owned identificationが得られた時点で停止。
+
+formal / typographic / phonological pathでは、
+今回必要な：
+
+specific Fがactual execution elementか。
+
+materialならどのspecific effectへどう関与するか。
+
+comparison差が何か。
+
+を得た時点。
+
+全punctuation / all ruby / all sound / all layoutを走査しない。
+
+
+title pathでは：
+
+current title-text relationのmateriality / effectを
+actual text relationから必要強度で識別した時点。
+
+作品全体meaningをtitleから演繹しない。
+
+all titlesを走査しない。
+
+
+motif / meaning-context pathでは、
+current Jに必要な：
+
+X / contexts。
+re-identifiable D。
+Dのbranch materiality。
+path-specific effect。
+必要ならopposite direction。
+必要ならmultiple candidate vs actual path。
+必要ならmeaning update mode。
+
+を識別した時点。
+
+all occurrencesを義務探索しない。
+
+
+meaning updateでは：
+
+A保持＋B追加。
+A/B layering。
+A→B replacement。
+A rejection / reversal / invalidation。
+
+のcurrent Jに必要な差を識別した時点。
+
+later BがあるだけでAをeraseしない。
+
+textがAを明確にinvalidatedしたなら
+layering保護のためAを永久activeにしない。
+
+
+one-target / two-subpath stop rule：
+
+formal pathの必要識別が完了
+≠
+motif path mandatory scan。
+
+motif pathの必要識別が完了
+≠
+formal-feature inventory mandatory scan。
+
+current Jが両subpathを必要とする場合だけ
+同一R10 startのactual scopeとして両方を実行。
+
+
+quantified claim：
+
+「この作品ではすべてのX」
+「always」
+「no counterexample」
+「全表記差が同じ作用」
+
+等がcurrent conclusionに必要なら
+0-16を別途起動。
+
+量化不要ならwhole-work exhaustive searchをstop requirementにしない。
+
+
+restart：
+
+一度停止したR10も、
+
+new text。
+new formal arrangement。
+new title relation material。
+new motif recurrence。
+new re-identifiable contextual difference。
+new opposite-direction candidate。
+new meaning update。
+new request / judgment scope。
+
+によってR10 necessityが再成立すればrestartしてよい。
+
+restartは0-17へnew startとして登録。
+
+same unfinished R10 operationを
+新しい監査単位で継続するだけなら
+0-17の監査上の再入に従い、restartと混同しない。
+
+abstract possibilityだけでrestartしない。
+
+
+R10 artificial entry-validation fixtures
+
+P1
+punctuation direct full
+
+specific sentence Sでcomma placement differenceがあり、
+current Jはcommaがtwo clausesのrelation / emphasisへどう関与するかを問う。
+comparison material fixed。
+
+判定：
+R10 direct full possible。
+meaning resultはexecution後。
+pass。
+
+P2
+linebreak candidate→full
+
+poem-like passageでlinebreak Fあり。
+current Jはbreakがsemantic groupingへmaterialかを必要とする。
+initially materiality unresolved。
+limited comparisonでbreak位置を変えたreadingとactual layoutの差がcurrent relationへmaterialと確認。
+
+判定：
+R10 candidate inspection
+→ full transition。
+pass。
+
+P3
+spacing direct
+
+specific blank space separates two utterance blocks。
+current J explicitly asks whether spacing itself is execution element in relation / segmentation。
+material available。
+
+判定：
+direct full。
+pass。
+
+P4
+ruby
+
+same base word has ruby altering available reading candidate。
+current J depends on actual ruby/base relation。
+
+判定：
+R10 candidate/full as materiality state requires。
+base wordだけのdictionary meaningへ還元しない。
+pass。
+
+P5
+phonology
+
+specific sound recurrence appears in a local sequence。
+current J asks whether recurrence functions as textual execution element in that sequence。
+
+判定：
+R10 possible。
+sound recurrence existsだけではeffect resultを先取りしない。
+pass。
+
+P6
+sentence-ending form
+
+same speaker shifts from repeated ending A to ending B at a specific local relation change。
+current J requires whether ending form itself contributes to the textual change。
+
+判定：
+R10 candidate/full possible。
+R6 / R12 not automatic。
+pass。
+
+P7
+layout
+
+page layout places one isolated word apart from paragraph body。
+current J specifically concerns isolation effect。
+
+判定：
+R10 direct full possible。
+page layout existsだけのautomatic meaningなし。
+pass。
+
+P8
+title relation without deduction
+
+title word X reappears in a specific passage under identifiable relation。
+current J asks how title occurrence participates in that passage。
+
+判定：
+R10 can inspect actual title-text relation。
+作品全体meaningをtitleからdeduceしない。
+pass。
+
+P9
+formal candidate-only nonmaterial
+
+one spelling variation exists。
+current J asks a relation that is already fully established independent of spelling。
+limited check confirms variation does not change current J。
+
+判定：
+R10 candidate-only stop。
+pass。
+
+P10
+motif direct full
+
+motif X occurs in C1 and C2。
+C1/C2 have re-identifiable relation difference D already fixed。
+current J explicitly asks whether D produces distinct meaning effects。
+
+判定：
+R10 direct full possible。
+pass。
+
+P11
+speaker difference material
+
+same phrase X spoken by A and B。
+R5-B already establishes speaker/origin relations。
+current passages additionally show different objects/relations tied to X。
+current J asks whether meaning effects diverge。
+
+判定：
+R10 may establish paths if D material。
+R5-B result is input, not completion。
+pass。
+
+P12
+time difference material
+
+X at t1 and t2。
+time difference accompanies concrete relation reversal and current J asks meaning branch。
+
+判定：
+R10 possible。
+time difference alone not enough; material relation evidence needed。
+pass。
+
+P13
+opposite-direction actual paths
+
+X in C1 supports relation A; X in C2 under distinct re-identifiable condition supports non-A effect。
+both path effects text-supported。
+
+判定：
+R10 identifies path-specific opposite effects。
+R3 separately if state-axis relation needed。
+pass。
+
+P14
+multiple candidates only
+
+critic can imagine meanings A/B for X。
+no re-identifiable branch or actual effect evidence。
+
+判定：
+no multiple-established meaning。
+R10 candidate may stop / no-fire depending J。
+pass。
+
+P15
+layering A→A/B
+
+earlier X supports A。
+later X retains explicit A relation and adds B relation under a new re-identifiable path。
+
+判定：
+R10 may identify layering / addition。
+A not erased。
+pass。
+
+P16
+replacement A→B
+
+earlier A established。
+later text explicitly rejects prior A relation and installs B for same current path。
+
+判定：
+R10 may identify replacement / invalidation。
+A not permanently active merely for multiplicity preservation。
+pass。
+
+P17
+reversal
+
+later use of X marks explicit reversal of earlier direction in same tracked path。
+
+判定：
+reversal possible result。
+layering not automatic。
+pass。
+
+P18
+re-identifiable path requirement
+
+analysis proposes C1/C2 paths but cannot point to any textual difference third party can re-check。
+
+判定：
+separate paths not established。
+pass。
+
+P19
+difference alone no path
+
+A says X at t1; B says X at t2。
+no evidence that speaker/time difference affects meaning effect。
+
+判定：
+no separate R10 paths solely from difference。
+pass。
+
+P20
+formal + motif co-occurrence in one R10 start
+
+same passage has linebreak F material to local grouping and motif X whose re-identifiable recurrence changes relation。
+current J explicitly requires both。
+
+判定：
+one R10 entry can execute both subpaths in actual scope。
+no row split required。
+pass。
+
+P21
+formal completion does not force motif scan
+
+current J only asks punctuation effect in one sentence。
+text also contains repeated motifs elsewhere。
+
+判定：
+formal path complete → stop R10 for current J。
+no motif inventory。
+pass。
+
+P22
+motif completion does not force formal scan
+
+current J only asks meaning-path difference of X。
+layout / punctuation exist elsewhere but irrelevant。
+
+判定：
+motif path complete → stop。
+no typography scan。
+pass。
+
+P23
+R3 co-occurrence
+
+R10 establishes C1→A and C2→non-A actual paths。
+current J additionally asks whether this is multiplicity or same-condition contradiction。
+
+判定：
+R10 content result
+＋ separate R3 start as needed。
+R10 does not complete R3 axis relation。
+pass。
+
+P24
+R9 co-occurrence
+
+repetition spacing both creates predictable next arrival F and has local visual grouping effect。
+current J asks both anticipation dynamics and formal effect。
+
+判定：
+R9 + R10 may co-occur as separate owners。
+no absorption。
+pass。
+
+P25
+R1 upstream
+
+meaning-path split depends on whether negation scopes over predicate P or whole clause。
+negation fact unresolved。
+
+判定：
+R1 first / separate。
+R10 does not invent scope。
+return to R10 if path judgment remains necessary。
+pass。
+
+P26
+R6 input
+
+R6 establishes same image X is presented from character-internal vs narratively external information positions。
+current J asks whether that positional difference changes X's meaning effect。
+
+判定：
+R10 separately needed if material。
+R6 result alone not R10 completion。
+pass。
+
+P27
+R7 input
+
+R7 establishes gesture G is body-only enacted choice in one scene and residual-other-voice form in another is not established。
+current J asks motif meaning of G across scenes。
+
+判定：
+R10 may use body relation facts but must establish meaning paths separately。
+pass。
+
+P28
+R5-B input
+
+R5-B establishes A-origin / B-current reownership relation for same phrase X。
+current J asks whether X carries two context-specific meaning effects。
+
+判定：
+R10 owner for path/effect。
+reownership not automatic multiplicity。
+pass。
+
+P29
+R12 authenticity boundary
+
+same phrase X appears in two mouths。
+current J asks whether B can legitimately speak it as own due to lived qualification, not what X means in each path。
+
+判定：
+R12 owner。
+R10 no-fire unless meaning-effect issue separately material。
+pass。
+
+P30
+R4 historical support
+
+new installment establishes new meaning path B for motif X。
+current J asks whether old installment already supported B。
+
+判定：
+R4 actual past-text return owner for historical support。
+R10 current meaning path result insufficient。
+pass。
+
+P31
+R18 update history
+
+R10 identifies current meaning state A/B after new text。
+current J additionally requires preserving old A-only state and update event chronology。
+
+判定：
+R18 separate if update history material。
+R10 not automatic R18 completion。
+pass。
+
+P32
+0-7 provenance
+
+path C1→A is text-confirmed; C2→B is inferential but strongly supported。
+
+判定：
+R10 can identify effects at supported strengths;
+0-7 keeps confirmation/inference routes distinct。
+pass。
+
+P33
+0-16 quantified claim
+
+local R10 establishes three X occurrences with related effect。
+current conclusion says "all X in the work have this effect"。
+
+判定：
+0-16 required for quantified scope。
+R10 local evidence alone insufficient。
+pass。
+
+P34
+formal candidate-only owner handoff
+
+linebreak effect seems temporal, but current J specifically asks whether it accelerates arrival of predicted F。
+limited R10 check shows issue is future-distance dynamics rather than independent formal meaning effect。
+
+判定：
+R10 candidate may stop;
+R9 owner as needed。
+pass。
+
+P35
+motif candidate-only nonmaterial
+
+same X in C1/C2 with speaker difference。
+current J asks only who said X and who heard it。
+
+判定：
+R5-B owner;
+R10 no full start / candidate stop。
+pass。
+
+P36
+0-6 partial access failure
+
+current page image unavailable, so layout effect cannot be checked;
+text wording and motif contexts remain available。
+
+判定：
+layout-dependent R10 scope unconfirmed / limited via 0-6。
+available motif analysis not automatically weakened。
+pass。
+
+P37
+title negative plus local motif positive
+
+title suggests meaning A, but actual motif contexts support B/C paths。
+
+判定：
+title does not override text。
+R10 follows actual paths。
+pass。
+
+P38
+explicit old meaning invalidation
+
+text explicitly says earlier association A no longer applies after event E。
+current J asks current meaning state。
+
+判定：
+R10 must not preserve A as active merely to maximize layering。
+pass。
+
+P39
+path-invention contradiction guard
+
+same-condition A/non-A remain after all text-supported path differences checked。
+analysis could invent new context labels to avoid contradiction。
+
+判定：
+R10 does not invent path。
+R3 contradiction candidate as needed。
+pass。
+
+P40
+one target mixed route preservation
+
+formal subpath is direct full because question explicitly asks punctuation effect;
+motif subpath in same passage is only candidate because path materiality uncertain。
+current J needs both eventually。
+
+判定：
+same R10 entry preserves mixed direct/candidate necessity without route-mode column。
+formal full scope does not predeclare motif materiality。
+pass。
+
+
+N1
+punctuation exists only
+→ no automatic R10。
+pass。
+
+N2
+linebreak exists only
+→ no automatic semantic effect。
+pass。
+
+N3
+ruby exists only
+→ no automatic symbolism。
+pass。
+
+N4
+title exists only
+→ no automatic R10 full start。
+pass。
+
+N5
+title word = work meaning
+→ prohibited deduction。
+pass。
+
+N6
+motif repeats only
+→ no fixed dictionary meaning / path result。
+pass。
+
+N7
+same word by different speakers only
+→ no automatic separate meaning paths。
+pass。
+
+N8
+same word at different times only
+→ no automatic separate meaning paths。
+pass。
+
+N9
+two interpretations imaginable
+→ no actual multiplicity。
+pass。
+
+N10
+"literary, so both"
+→ no actual multiplicity。
+pass。
+
+N11
+analyst names path A/B
+→ no path evidence。
+pass。
+
+N12
+invent path to avoid contradiction
+→ prohibited。
+pass。
+
+N13
+all formal features must mean something
+→ prohibited overread。
+pass。
+
+N14
+short sentence only
+→ neither R10 effect nor R9 speed automatic。
+pass。
+
+N15
+R6 / R7 / R5-B difference only
+→ R10 completion not automatic。
+pass。
+
+N16
+local result → whole-work always claim
+→ prohibited without 0-16 as needed。
+pass。
+
+
+B1
+R3 boundary
+
+R10 establishes path contents;
+R3 owns hold / competition / multiplicity / contradiction relation when separately needed。
+pass。
+
+B2
+R9 boundary
+
+predictable future / anticipation dynamics owner R9;
+formal / context meaning effect owner R10。
+pass。
+
+B3
+R1 boundary
+
+local syntax / reference fact owner R1;
+formal execution / meaning path owner R10。
+pass。
+
+B4
+R6 boundary
+
+information position owner R6;
+meaning-effect branch materiality owner R10。
+pass。
+
+B5
+R7 boundary
+
+body / other-voice relation owner R7;
+body/gesture motif meaning path owner R10 when needed。
+pass。
+
+B6
+R5-B boundary
+
+origin/current speaker/reownership owner R5-B;
+context-specific meaning path owner R10。
+pass。
+
+B7
+R12 boundary
+
+qualification/authenticity owner R12;
+meaning effect owner R10 only if separately material。
+pass。
+
+B8
+R4 boundary
+
+past serial textual support owner R4;
+current meaning path content owner R10。
+pass。
+
+B9
+R18 boundary
+
+current meaning update relation may be R10 content;
+old→event→new history management owner R18 when separately needed。
+pass。
+
+B10
+0-7 boundary
+
+provenance separation owner 0-7;
+path/effect content owner R10。
+pass。
+
+B11
+0-16 boundary
+
+local R10 does not verify all/always/no-counterexample claims。
+pass。
+
+B12
+0-6 boundary
+
+inaccessible layout/source-dependent scope only limited;
+independent available scope preserved。
+pass。
+
+B13
+0-17 lifecycle
+
+candidate actual start → candidate registration。
+full start → full registration。
+candidate→full → state update/add。
+pass。
+
+B14
+candidate-only audit
+
+candidate check stops nonmaterial;
+R20-B audits only candidate-used R10 scope。
+pass。
+
+B15
+solid audit routing
+
+registered R10 → explicit R10 solid audit。
+no operation-text substitution for R10 solid audit。
+pass。
+
+B16
+R20-C dispatch
+
+same word opposite-direction is concrete R10/R3 candidate sign,
+but actual necessity still goes through 0-13 and owner separation。
+pass。
+
+
+H1
+one target / two subpaths
+
+formal and motif paths remain independently reachable entrances inside one working R10 target。
+no automatic row split。
+pass。
+
+H2
+one-entry no all-subpath scan
+
+one subpath actual completion does not force the other。
+pass。
+
+H3
+both subpaths same entry
+
+current J requiring both can be handled without duplicate R10 registration rows solely because subpaths differ。
+pass。
+
+H4
+result-preemption guard
+
+field 1 does not say formal feature "has meaning" or contextual difference "is a separate path" before execution。
+pass。
+
+H5
+mixed direct/candidate preserved
+
+same entry can have direct full in one actual scope and candidate inspection in another without route-mode schema。
+pass。
+
+H6
+title not separate target
+
+title relation remains R10 special path / anti-deduction case under current evidence strength。
+pass。
+
+H7
+re-identifiable differences not checklist
+
+speaker/time/object/etc are candidate difference types, not mandatory columns or exhaustive scan list。
+pass。
+
+H8
+history preservation
+
+later B does not erase earlier A automatically;
+explicit invalidation does not force A permanent active status。
+pass。
+
+
+fixture result
+
+Positive / executable fixtures：
+40 / 40 PASS。
+
+Negative / no-fire fixtures：
+16 / 16 PASS。
+
+Boundary / routing fixtures：
+16 / 16 PASS。
+
+Architecture / history fixtures：
+8 / 8 PASS。
+
+Total：
+80 / 80 PASS。
+
+
+one-entry pressure result
+
+pressure 1：
+formal direct full
+＋ motif candidate inspection
+をsame entryで保持可能。
+
+pressure 2：
+formal completion後にmotif mandatory scanなし。
+
+pressure 3：
+motif completion後にformal inventoryなし。
+
+pressure 4：
+formal + motif両方がcurrent Jにmaterialなら
+same R10 full scopeで両方実行可能。
+
+pressure 5：
+R10 content resultとR3 state-axis resultを別ownerとして保持可能。
+
+pressure 6：
+R9 predictable futureとR10 formal meaning effectを別ownerとして保持可能。
+
+pressure 7：
+upstream owner resultをinputに使ってもR10 completionへ自動昇格しない。
+
+pressure 8：
+meaning updateをlayering一択へしない。
+
+判定：
+
+working one-target / one-entry architecture
+limited artificial positive。
+
+one operation = one row一般則
+は導かない。
+
+
+Coverage state update
+
+R10 dedicated full 6欄entry v0.1：
+present。
+
+entry existence：
+negative
+→ limited artificial positive。
+
+R10 standalone Coverage target：
+positive維持。
+
+working target count：
+one維持。
+
+same target substantive subpaths：
+
+formal / typographic / phonological execution。
+
+motif / meaning-context / layered meaning。
+
+one-entry architecture：
+unconfirmed
+→ limited artificial positive。
+
+mixed-path necessity：
+unconfirmed
+→ entry-level limited artificial positive。
+
+formal path tested adequacy：
+unconfirmed
+→ limited artificial positive。
+
+motif path tested adequacy：
+unconfirmed
+→ limited artificial positive。
+
+cross-subpath nonmandatory-scan：
+unconfirmed
+→ limited artificial positive。
+
+result-preemption guard：
+unconfirmed
+→ limited artificial positive。
+
+owner-boundary preservation：
+current tested set limited artificial positive。
+
+R10 dedicated-entry gap：
+positive
+→ tested-path repair limited closure。
+
+R10 protocol-wide adequacy：
+unconfirmed維持。
+
+natural R10 Project execution：
+unconfirmed。
+
+natural R10 literary execution：
+unconfirmed。
+
+natural formal execution：
+unconfirmed。
+
+natural motif / meaning-path execution：
+unconfirmed。
+
+natural candidate inspection：
+unconfirmed。
+
+natural direct full start：
+unconfirmed。
+
+natural formal 0-17 registration：
+unconfirmed。
+
+natural R10 solid audit：
+unconfirmed。
+
+今回のdevelopment repair自体を
+natural positiveへ昇格しない。
+
+
+R10 solid audit routing state
+
+R10 explicit solid audit：
+positive維持。
+
+R10 candidate actual start
+→ 0-17 candidate registration。
+
+R10 full actual start
+→ 0-17 full registration。
+
+candidate→full
+→ route state update / add。
+
+registered R10
+→ R20-B
+→ R10 explicit solid audit。
+
+candidate-only
+→ actual candidate-used scope only audit。
+
+full
+→ actual application subpath / relation / update scope only audit。
+
+formal pathを使っただけでmotif audit全項目を
+mechanical checklistとして走査しない。
+
+ただしR10固有監査中、
+今回actualに関係するprohibition / path / update ruleは確認する。
+
+
+R0 distributed adequacy update
+
+R0 distributed owner map current state：
+
+local textual operation
+→ R1。
+
+character-relative inside/outside difference
+→ R2。
+
+multi-axis state relation
+→ R3。
+
+serial past-text historical support
+→ R4。
+
+quotation / source / transmission / genealogy
+→ R5-A〜E。
+
+narrative source / focalization / information distribution / external position
+→ R6。
+
+embodied action / spoken-position relation /
+body-only enacted choice / residual-other-voice influence
+→ R7。
+
+alternative futures / choice closure /
+prior-state causal binding / debt
+→ R8。
+
+predictable future / anticipation-state dynamics /
+present rhythmic effect
+→ R9。
+
+formal textual / phonological / typographic execution
+＋
+motif-context meaning-path / layered meaning discrimination
+→ R10。
+
+R10 dedicated entry now present at limited artificial strength。
+
+R11以降current-standard top-down scan未完了。
+
+R0 protocol-wide adequacy：
+unconfirmed維持。
+
+
+R3 downstream adequacy update
+
+R3 / R10 boundary：
+
+meaning-path existence / content / effect / update
+→ R10。
+
+hold / competition / multiplicity / contradiction state-axis relation
+→ R3。
+
+checkpoint_77 support
+＋ checkpoint_94 top-down
+＋ checkpoint_95 R10 entry-level fixture support。
+
+R3 entry state変更なし。
+R3 protocol-wide adequacy unconfirmed維持。
+
+
+R9 downstream adequacy update
+
+R9 / R10 boundary：
+
+predictable-future / future-distance / anticipation dynamics
+→ R9。
+
+formal / contextual meaning effect
+→ R10。
+
+shared surface：
+repetition / sentence length / linebreak / sequence等。
+
+checkpoint_93 R9 entry fixture
+＋ checkpoint_94 top-down
+＋ checkpoint_95 R10 entry fixture support。
+
+R9 entry state変更なし。
+R9 protocol-wide adequacy unconfirmed維持。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+formal-feature列なし。
+typography列なし。
+phonology列なし。
+title列なし。
+motif列なし。
+meaning-path列なし。
+meaning-component列なし。
+re-identifiable-difference列なし。
+multiple-meaning列なし。
+meaning-update列なし。
+route-mode列なし。
+direct/candidate列なし。
+owner列なし。
+
+formal path separate rowなし。
+motif path separate rowなし。
+title separate rowなし。
+meaning-update separate rowなし。
+
+working target count oneを
+protocol general ruleへしない。
+
+I / II formalizationなし。
+
+Coverage Map Schema変更なし。
+
+natural evidence category変更なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_94：
+
+R10 standalone Coverage target positive。
+working identity established。
+working target count one。
+formal + motif two substantive subpaths。
+R10 solid audit positive。
+current dedicated full 6欄entry absent。
+entry existence negative。
+Coverage gap positive。
+field 4 / field 6 pending。
+working one-entry architecture under repair pressure。
+natural R10 execution unconfirmed。
+next work = R10 dedicated-entry repair。
+
+→ 指摘・テスト：
+
+current gapのままでは、
+formal feature existenceとeffect result。
+context differenceとpath result。
+multiple candidatesとactual multiplicity。
+layeringとreplacement。
+R10とR3 / R9 / R1 / R6 / R7 / R5-B / R12 / R4 / R18 / 0-16 owner。
+
+direct / candidate lifecycle。
+stop / restart。
+
+をruntime self-contained entryから再取得できない。
+
+Reference GateでR10 / 0-13 / 0-14 / 0-17 / R20-Bおよびboundary clausesを実文再表示。
+
+80 artificial fixturesでpressure。
+
+→ 再照合：
+
+R10はformal featureへall-meaning searchを要求しない。
+
+title deduction禁止。
+
+path splitにはre-identifiable difference
+＋ meaning-effect materialityが必要。
+
+multiple candidatesだけではmultiple-established meaningではない。
+
+meaning updateはlayeringだけでなくrejection / replacementもありうる。
+
+0-13はuninspected candidateがcurrent Jを妨げるかでnecessity判定。
+
+0-14はneeded identificationでstop。
+
+0-17はcandidate / full actual start時にregistration。
+
+R10にはexplicit solid auditあり。
+
+→ 採用：
+
+R10 entry v0.1。
+
+field 1 result-preemption guard。
+
+field 4 mixed direct / candidate necessity。
+
+field 5 complete routing。
+
+field 6 subpath-scoped stop / restart。
+
+working one-target / one-entry architecture limited artificial positive。
+
+formal / motif tested-path adequacy limited artificial positive。
+
+owner-boundary tested support limited artificial positive。
+
+R10 dedicated-entry gap tested-path repair limited closure。
+
+→ 棄却：
+
+punctuation / linebreak / ruby / sound / titleからautomatic R10。
+
+formal differenceからautomatic meaning。
+
+same motifからautomatic path。
+
+speaker / time differenceからautomatic path。
+
+multiple candidatesからautomatic multiplicity。
+
+path invention。
+
+title deduction。
+
+later meaningからautomatic overwrite。
+
+layering保護のためexplicitly invalidated old meaning永久保存。
+
+R10 automatic R3 / R9 / R18。
+
+formal / motif separate rows。
+
+route-mode / direct-candidate新列。
+
+one operation = one row一般化。
+
+development repair → natural positive。
+
+→ 保留：
+
+natural R10 Project execution。
+
+natural R10 literary execution。
+
+natural formal execution。
+
+natural motif / meaning-path execution。
+
+natural candidate-inspection route。
+
+natural direct full route。
+
+natural registration / solid-audit chain。
+
+R10 protocol-wide adequacy。
+
+one-target architecture protocol-wide adequacy。
+
+→ 更新後：
+
+R10 entry v0.1 present。
+
+entry existence limited artificial positive。
+
+tested-path Coverage adequacy limited artificial positive。
+
+dedicated-entry gap tested-path repair limited closure。
+
+working one-target / one-entry architecture limited artificial positive。
+
+mixed-path necessity entry-level limited artificial positive。
+
+Reference Gate pass。
+
+natural R10 execution unconfirmed。
+
+protocol-wide adequacy unconfirmed。
+
+
+current R10 state
+
+R10
+韻律・表記・タイトル・モチーフ・多重意味状態：
+
+entry v0.1。
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+formal-textual-execution / motif-context-path
+and layered-meaning discrimination action。
+
+working target count：
+one。
+
+same target substantive subpaths：
+
+formal / typographic / phonological execution。
+
+motif / meaning-context / layered meaning。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+dedicated-entry gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+mixed-path necessity：
+entry-level limited artificial positive。
+
+R10 solid audit：
+positive。
+
+registered R10
+→ R10 solid audit。
+
+natural R10 execution：
+unconfirmed。
+
+R10 protocol-wide adequacy：
+unconfirmed。
+
+
+next work state
+
+R10 dedicated-entry repairは
+current tested paths上 limited closure。
+
+current top-down next target：
+
+R11
+理論と具体的作動検査
+
+top-down Coverage reconciliation。
+
+次work unitでは：
+
+R11全文再照合。
+heading / operation identity。
+standalone Coverage target。
+working target count。
+theory-candidate / actual-use distinction。
+theory adoption vs non-adoption discriminative difference。
+text-to-theory deformation prohibition。
+original theoretical source / operational summary provenance。
+meaning-path compression prohibition。
+0-13 question handoff。
+R15-C boundary。
+R5-D / R5-A / R5-C boundaries as needed。
+R10 boundary。
+R3 boundary as needed。
+0-17 / R20-B routing。
+R11 solid audit。
+legacy / current entry existence。
+Coverage gap。
+natural / artificial evidence state。
+R0 distributed adequacy update。
+next repair state。
+
+をtop-downで監査する。
+
+新field 4 / field 6は作成しないため、
+次work unitのReference Gateは原則not used。
+
+今回のR10 repair自体を
+R11 natural evidenceへ数えない。
+
+
+STATUS: CHECKPOINT_READY

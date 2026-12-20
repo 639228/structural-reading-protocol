@@ -1,0 +1,985 @@
+Trigger_Index_seed_checkpoint_27
+
+保存構造基準
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_26.txt
+
+checkpoint_01〜24の履歴参照はarchive_001_024を正本とし、
+checkpoint_25 / 26をactive系列の直接継続状態として扱う。
+過去状態を後知恵で上書きしない。
+
+基準状態
+checkpoint_01〜26の既採否を維持する。
+規範仕様は構造的読解プロトコル v8.3.18。
+現6欄Schemaは変更しない。
+Trigger IndexとCoverage Mapは分離する。
+
+row-unit working principle：
+「規範的境界を保存した最小実行entry」
+を開発上のpost-hoc working principleとして維持する。
+
+Coverage Map：
+target identification と coverage adequacy を開発監査上で分ける。
+entry exists と Coverage adequate は同値ではない。
+
+R15-C：
+entry v0.1。
+
+Coverage target identification = positive。
+entry existence = limited artificial positive。
+
+checkpoint_25までのlimited artificial adequacy：
+問い履歴管理。
+複数確認済み発見統合。
+研究上の問いへの移行。
+研究命題候補の形成・更新・検証。
+0-13 boundary。
+R17 boundary。
+R18 boundary。
+research-specific operation boundary。
+direct / candidate-inspection route。
+主要negative。
+
+checkpoint_26：
+natural Project necessity / inquiry-management pattern positive 1主例。
+確認済み自然path：
+問い履歴管理。
+複数確認済み発見統合。
+両path co-occurrence。
+現在の探究前進への実質的必要性。
+
+formal R15-C execution / 0-17 registration / solid auditは未確認。
+R15-C protocol-wide Coverage adequacyは未確定。
+
+今回の対象
+checkpoint_26の次工程として、
+
+R15-C entry v0.1の
+research-proposition management pathが、
+
+P1
+→ 新しい確認済み証拠／反証E
+→ P2更新。
+P1棄却。
+P1保留。
+別P3形成。
+
+という複数の研究命題状態変化を、
+
+R18の
+旧状態→更新契機→新状態
+というhistory-update operationと混同せず、
+
+一つのR15-C entry内で
+必要性・配送・停止まで保持できるか
+
+人工限定fixtureで圧力試験する。
+
+別R15-C row、
+研究命題専用Schema列、
+命題状態mode列、
+長期研究mode列
+を必要と前提化しない。
+
+今回の証拠由来
+人工fixture。
+
+Project自然実行、
+文学本文・研究対象その他の自然実行、
+説明記述・事後再構成
+とは区別する。
+
+Reference Gate status
+今回、
+R15-C entry v0.1の
+
+observable sign。
+identification target。
+necessity boundary。
+routing。
+stop。
+
+を変更しない。
+
+R18 entry v0.1の
+必要性境界・配送・停止も変更しない。
+
+新しい必要性境界・停止条件を作成しない。
+
+したがって新規Reference Gateは起動しない。
+
+規範再照合
+
+R15-C発火条件は、
+単なる局所問いでは起動せず、
+主として、
+
+問い履歴管理。
+複数の確認済み発見・差分・残差の統合。
+研究上の問いへの移行。
+研究命題候補の形成・更新・検証。
+
+が必要な場合に起動する。
+
+checkpoint_25のentry v0.1では、
+research-proposition management pathを、
+
+確認済み発見群と具体的研究上の問いがあり、
+現在の依頼・研究工程を前進させるために、
+
+それらがどの命題候補Pを支持するか。
+既存Pをどう更新する必要があるか。
+Pを現在必要な強度で検証・反証可能な状態へ置けるか。
+
+という形成・更新・検証が
+現在の実行目的として具体的に必要な状態
+
+としている。
+
+識別対象は、
+
+今回形成・更新・検証すべきPがあるか。
+ある場合、
+その現在の射程。
+証拠状態。
+検証状態。
+
+を必要範囲で扱うこと。
+
+停止は、
+
+今回必要な研究命題候補Pについて、
+
+形成。
+更新。
+検証。
+棄却。
+保留。
+その他。
+
+現在必要な命題状態が成立した時点。
+
+R15-C本文の全機能完遂を
+一回の起動の停止条件にしない。
+
+R18は、
+同一更新対象上の旧状態S1と更新契機Eに具体的差があり、
+現在必要なら、
+
+S1が失効するか。
+追加・重層化するか。
+別経路・別条件として並立するか。
+同一条件下で競合するか。
+確定度・証拠状態その他がどう変化するか。
+
+を識別し、
+
+旧状態S1。
+更新契機E。
+更新後状態S2。
+必要な場合の更新理由。
+
+を後知恵で上書きせず保持する。
+
+したがって、
+研究命題Pが更新対象である場合でも、
+
+R15-C：
+現在の研究問い・研究工程に対して、
+どのPを形成・更新・検証・棄却・保留する必要があるかを
+探究状態として管理する。
+
+R18：
+P1がどの状態で成立し、
+Eで何が変わり、
+P2その他へどう状態更新したかを
+旧状態を上書きせず更新履歴として成立させる。
+
+と実行目的を分離する。
+
+同じ
+P1 → E → P2
+という表面形だけでは
+Dispatch target identityを決めない。
+
+人工fixtures
+
+RF-R15C-PROP-P1
+scope narrowing / P1→P2
+
+研究上の問いQが成立済み。
+
+確認済み独立事実F1/F2/F3から、
+研究命題候補P1：
+
+「条件集合Cに属する全事例で機構Mが成立する」
+
+を現在検証中。
+
+新しい確認済み事実Eは、
+Cの一部C2でMが成立しないことを示す。
+
+同時に、
+C1ではF1/F2/F3によりMが引き続き支持される。
+
+現在の研究工程は、
+P1をそのまま維持するか、
+全体を棄却するか、
+射程をC1へ限定したP2へ更新するか
+を決めなければ前進できない。
+
+判定：
+R15-C positive。
+
+R15-C中心目的：
+現在Qに対して、
+どの研究命題状態を採るかを管理する。
+
+結果候補：
+P1の全称射程を捨て、
+P2へ限定更新。
+
+R18：
+P1の旧射程、
+E、
+P2の新射程、
+更新理由
+を旧状態上書きなしで保持する必要が
+現在の出力・後続判断に実質的に関与するなら
+別candidate。
+
+R15-C positive
+=
+R18 automatic launch
+とはしない。
+
+RF-R15C-PROP-P2
+decisive rejection / replacementなし
+
+研究問いQとP1があり、
+現在の研究工程はP1の検証を要求。
+
+独立した反証E1/E2により、
+P1の中心予測が同一条件下で成立しないことが確認済み。
+
+現在、
+P1の射程を狭めても核心命題を保存できない。
+
+現在依頼は、
+P1が維持可能かを判定することまで。
+
+代替命題を形成することは要求されず、
+新しい未解決からP3を作る必要もまだ成立していない。
+
+判定：
+R15-C positive。
+
+現在必要な命題状態：
+P1棄却。
+
+停止：
+P1棄却が現在必要強度で成立した時点。
+
+「研究を続けるなら別Pがあるかもしれない」
+という抽象可能性だけでP3を生成しない。
+
+R18：
+P1成立時の証拠状態と、
+E1/E2後の棄却状態の履歴差が
+現在必要なら別candidate。
+
+RF-R15C-PROP-P3
+hold / genuine unresolved competition
+
+研究問いQとP1が存在。
+
+新しい確認済みEは、
+P1の一部予測と緊張する。
+
+しかし、
+P1を支持する独立F1/F2も残り、
+EとP1の関係について
+
+H1：
+P1の核心反証。
+
+H2：
+P1射程外条件による非反証。
+
+が現在資料上で実質的に競合。
+
+追加確認Xが現在利用不能。
+
+現在の研究工程は、
+P1を確定維持／棄却することではなく、
+現在の証拠状態に一致した命題状態を成立させる必要がある。
+
+判定：
+R15-C positive。
+
+現在必要な命題状態：
+P1保留、
+または必要な射程で未確定。
+
+停止：
+現在利用可能な証拠で
+保留理由・未識別差が成立し、
+追加材料なしなら停止。
+
+慎重さだけで保留するのではなく、
+実在競合と資料限界に拘束される。
+
+R15-Cは
+「必ず更新後P2を作る」
+操作ではない。
+
+RF-R15C-PROP-P4
+P1 rejection → alternative P3 formation
+
+研究問いQは、
+現在工程上、
+少なくとも一つの反証可能な説明命題候補を
+成立させなければ次の検査へ進めない。
+
+P1はEによって棄却。
+
+しかし同じEと既確認F2/F3から、
+P1の補修では扱えない新しい残差Rが生じる。
+
+Rを扱うには、
+P1の単なる縮小版ではない
+別構造の命題候補P3を形成する必要がある。
+
+現在起動目的は
+「P1を検証すること」
+だけではなく、
+
+Qに対して
+現在検証可能な研究命題状態を成立させ、
+次の識別的検査へ進めること
+
+までを要求している。
+
+判定：
+R15-C positive。
+
+P1棄却
+→
+P3形成
+
+を同一R15-C research-proposition management path内で扱える。
+
+別row不要。
+
+注意：
+P3の具体内容はTrigger側へ先取りしない。
+
+P3形成のために必要な本文・外部資料確認等が別操作なら、
+その発火条件を別途確認する。
+
+RF-R15C-PROP-P4b
+P1 rejectionで停止すべきcontrol
+
+状態はP4と近いが、
+現在依頼は
+「P1が維持可能かを検証せよ」
+だけ。
+
+P1棄却後に、
+代替Pを形成しなければ成立しない
+現在判断・次工程は存在しない。
+
+判定：
+R15-CはP1棄却で停止。
+
+P3を義務生成しない。
+
+P4との差は、
+反証後に新命題を作れるかではなく、
+現在の依頼・研究工程が
+新しい命題状態を実際に必要とするか。
+
+RF-R15C-PROP-P5
+verification positive / P1維持
+
+QとP1があり、
+現在工程はP1の具体的予測Vを検証する必要がある。
+
+必要な別操作による確認の結果、
+独立EがVを支持。
+
+現在必要な検証強度では、
+P1を維持して次工程へ進める。
+
+判定：
+R15-C positive。
+
+研究命題管理は
+更新・棄却だけでなく、
+検証後にP1維持
+という結果も取りうる。
+
+R18は、
+証拠状態・確定度の変化履歴が
+現在必要なら別candidate。
+
+状態変化を現在扱う必要がなければ、
+R15-C positiveからR18を自動起動しない。
+
+RF-R15C-PROP-C1
+candidate inspection / Eの関与未識別
+
+QとP1が現在活動中。
+
+新しい確認済み事実Eが現れた。
+
+Eは表面上P1と緊張するが、
+
+P1の射程内の反証なのか。
+P1と別条件の独立事実なのか。
+
+は未識別。
+
+この差により、
+P1維持／更新／棄却／保留
+の現在判断が変わる。
+
+P1の条件・Eの条件・確認済み資料を
+限定比較すれば識別可能。
+
+A：
+EはP1射程外。
+現在P管理を変更する必要なし。
+→ R15-C候補検査で停止。
+
+B：
+EはP1射程内で実質的に関与。
+→ R15-C本格起動し、
+現在必要な命題状態を管理。
+
+判定：
+research-proposition managementでも
+candidate-inspection routeを同一entryで保持可能。
+
+RF-R15C-PROP-N1
+stable P / no current management need
+
+QとP1は成立済み。
+
+現在は、
+P1の形成。
+更新。
+検証。
+棄却。
+保留。
+代替命題形成。
+
+を行う必要がない。
+
+後続で同じP1へ戻るための保存だけが必要。
+
+判定：
+R15-C非発火。
+
+必要ならR17 candidate。
+
+「研究命題が存在する」
+だけでR15-Cを起動しない。
+
+RF-R15C-PROP-B1
+R18 only / history-state handling
+
+現在の研究作業では、
+P1→E→P2という実質更新結果自体は
+別の適切な研究操作によりすでに成立済み。
+
+現在の依頼は、
+
+P1が当時どの証拠状態で成立していたか。
+Eで何が変わったか。
+P2へどう更新されたか。
+
+を旧状態上書きなしで提示すること。
+
+新しいP形成。
+現在Pの更新判断。
+P検証。
+複数発見統合。
+研究問い管理。
+
+を現在行う必要はない。
+
+判定：
+R18 positive。
+R15-C非発火。
+
+Pの履歴更新を扱う
+=
+R15-C研究命題管理
+ではない。
+
+RF-R15C-PROP-B2
+R15-C + R18 co-occurrence
+
+Qに対してP1を現在検証中。
+
+新Eにより、
+P1の全称射程が維持不能。
+
+現在研究工程ではP2への限定更新が必要。
+→ R15-C。
+
+同時に、
+後続論証では
+
+P1が以前どの証拠で成立していたか。
+Eが何を変えたか。
+なぜP2へ狭めたか。
+
+を保持することが現在判断に実質的に必要。
+→ R18。
+
+判定：
+R15-C + R18 co-occurrence。
+
+同じP1→E→P2表面形から
+一方だけを自動選択しない。
+
+RF-R15C-PROP-B3
+R17 interaction
+
+P1→E→P2のR15-C管理が完了。
+
+現在のR15-C目的も完了。
+
+後続の別研究工程Jで、
+P1/P2の文言、
+E、
+証拠対応、
+反証点、
+更新理由、
+原資料ポインタ
+へ再到達する必要があり、
+現在文脈だけでは保証がない。
+
+判定：
+必要ならR17 candidate。
+
+R15-Cのresearch-proposition management
+と
+R17のpersistence / retrieval
+を分離。
+
+RF-R15C-PROP-L1
+longitudinal repeated management
+
+t1：
+Qの下でP1形成。
+
+t2：
+独立E1によりP1射程を狭めP2へ更新。
+
+t3：
+独立E2によりP2核心が反証され、
+P2を棄却。
+
+t4：
+新しい確認済みF群により、
+別構造のP3形成が現在必要。
+
+この長期系列について、
+
+一つのR15-C Trigger rowを
+各時点の必要なresearch-proposition managementへ
+再利用できる。
+
+P1形成用row。
+P1→P2更新用row。
+棄却用row。
+P3形成用row。
+
+へ分割する必要はない。
+
+ただし、
+一度R15-Cを起動したら
+t1〜t4まで連続稼働し続ける
+とはしない。
+
+各起動は0-14に従い、
+その時点で現在必要な命題状態が成立したら停止する。
+
+後から独立した新証拠E2、
+新しいF群、
+依頼変更その他が生じ、
+再びR15-Cが必要なら再起動を検討する。
+
+したがって：
+
+same Trigger entry
+≠
+one indefinitely open execution。
+
+row再利用と
+実行継続を混同しない。
+
+停止圧力試験
+
+A.
+現在目的が
+「P1が維持可能か検証」
+までなら、
+P1棄却で停止。
+
+代替P生成を追加しない。
+
+B.
+現在目的が
+「Qに対して次の検証へ進める研究命題状態を成立」
+まで含むなら、
+P1棄却だけでは目的未達で、
+P3形成が現在必要ならそこまで進む。
+
+C.
+P3形成後、
+さらにP4/P5を作れるという抽象可能性だけで継続しない。
+
+D.
+後日新Eが来た場合、
+前回停止済みなら再起動を検討。
+同じentryを使うことを
+同一実行の継続としない。
+
+判定：
+checkpoint_25の既存stop
+「今回必要な命題状態が成立した時点」
+で保持可能。
+
+新stop不要。
+
+圧力試験結果
+
+1.
+R15-C research-proposition management pathは、
+一つのentry v0.1内で、
+
+形成。
+検証後維持。
+射程限定更新。
+棄却。
+保留。
+別命題形成。
+candidate inspection。
+長期再起動。
+
+を保持できた。
+
+2.
+P状態ごとの別R15-C row必須反例は未成立。
+
+3.
+P1→E→P2という表面形は
+R15-C / R18のDispatch identityを決めない。
+
+R15-C：
+現在の研究問い・工程を成立させるために、
+どのPをどう管理するか。
+
+R18：
+旧P状態→E→新P状態を
+後知恵で上書きせず履歴更新として保持する。
+
+という実行目的差で分離可能。
+
+4.
+R15-C ⇒ R18ではない。
+
+現在必要なP管理が成立しても、
+旧状態差を独立に履歴更新として扱う必要が
+現在判断に実質的に関与しなければ、
+R18を自動起動しない。
+
+0-9等の共通履歴規則は維持するが、
+それをR18 full launchへ自動変換しない。
+
+5.
+R18 ⇒ R15-Cでもない。
+
+P1→E→P2がすでに成立済みで、
+現在必要なのが旧状態・更新契機・新状態の
+履歴提示・再照合だけなら、
+R18だけが成立しうる。
+
+6.
+R15-C + R18 co-occurrenceは成立しうる。
+
+同じEが、
+現在Pの管理判断と、
+過去P状態の更新履歴
+の両方を必要にする場合、
+両操作を別目的で起動候補として確認する。
+
+7.
+棄却・保留は、
+R15-C entry v0.1に新しいobservable pathを追加しなくても扱える。
+
+existing research-proposition management signの
+
+既存Pをどう更新する必要があるか。
+Pを現在必要な強度で検証・反証可能な状態へ置けるか。
+
+から到達でき、
+
+identification targetの
+Pの射程・証拠状態・検証状態
+
+と、
+
+stopの
+形成・更新・検証・棄却・保留その他
+で結果差を保持できる。
+
+8.
+別P3形成も、
+現在研究工程上必要なら
+既存の「研究命題候補形成」pathで扱える。
+
+P1棄却が起きた
+→
+必ずP3形成
+とはしない。
+
+新しい命題形成の必要性は
+現在依頼・研究工程・未解決に拘束される。
+
+9.
+長期管理は
+「R15-Cを開きっぱなしにする」
+意味ではない。
+
+同じentryを、
+新しい独立証拠・未解決・研究工程上の必要性が
+後から成立した時に
+再起動可能な入口として再利用する。
+
+0-14の停止／再起動原則で足りる。
+
+10.
+candidate-inspection routeも
+research-proposition managementについて限定人工positive。
+
+EがP射程内か外か等を限定確認すれば、
+R15-C関与有無を実質的に識別できる場合に成立。
+
+11.
+R15-C entry v0.1変更なし。
+
+observable sign。
+identification target。
+necessity boundary。
+routing。
+stop。
+
+すべて変更不要。
+
+したがって新Reference Gate不要。
+
+Coverageへの含意
+
+R15-C target：
+
+Coverage target identification：
+positive。
+
+entry existence：
+limited artificial positive。
+
+limited artificial adequacy supportへ今回追加：
+
+research-proposition
+scope narrowing update。
+decisive rejection。
+evidence-based hold。
+verification with P retained。
+replacement proposition formation。
+candidate-inspection relevance check。
+R15-C / R18 nonimplication。
+R15-C + R18 co-occurrence。
+longitudinal stop / restart。
+
+checkpoint_25までの
+問い履歴管理。
+複数発見統合。
+研究問い移行。
+研究命題形成。
+0-13 / R17 / R18 / research-operation boundaries。
+direct / candidate inspection。
+主要negative。
+
+も維持。
+
+natural Project necessity / inquiry-management positive：
+checkpoint_26の1主例を維持。
+
+自然未確認：
+research-question transition natural path。
+research-proposition management natural path。
+natural target。
+formal R15-C execution / 0-17 registration / solid audit。
+
+protocol-wide Coverage adequacy：
+未確定。
+
+今回の人工拡張
+=
+protocol-wide adequate
+とはしない。
+
+row-unit / Schemaへの含意
+
+同一R15-C entry v0.1で、
+研究命題の複数状態変化と長期再起動を保持可能。
+
+P-state列。
+proposition-transition mode列。
+longitudinal mode列。
+R18 co-occurrence列。
+
+は不要。
+
+現6欄Schema変更なし。
+新列追加なし。
+I/II formalizationなし。
+boundary mode列追加なし。
+natural-evidence列追加なし。
+Coverage Map正式列化なし。
+Coverage completeness正式段階化なし。
+one operation = one row一般化なし。
+全モジュール横展開なし。
+
+changelog
+
+変更前：
+R15-C entry v0.1。
+研究命題候補の形成・更新・検証は
+limited artificial positive。
+長期研究での
+P更新・棄却・保留・再形成patternは未圧力試験。
+R18 boundaryは単発interaction fixture中心。
+
+→ 規範再照合：
+R15-Cの
+研究命題候補形成・更新・検証。
+entry v0.1のresearch-proposition management sign。
+識別対象のP射程・証拠状態・検証状態。
+stopの形成・更新・検証・棄却・保留その他。
+
+R18の
+同一命題の証拠状態・確定度を含む状態差。
+S1 / E / S2の更新履歴。
+R15-Cとの別発火確認。
+
+→ 人工fixture：
+scope narrowing P1。
+decisive rejection P2。
+evidence-based hold P3。
+replacement proposition P4。
+replacement不要control P4b。
+verification-retain P5。
+candidate inspection C1。
+stable P negative N1。
+R18-only B1。
+R15-C + R18 B2。
+R17 interaction B3。
+longitudinal repeated management L1。
+
+→ 採用：
+research-proposition managementの
+更新・棄却・保留・別P形成を
+R15-C entry v0.1内で保持可能。
+candidate-inspection routeの研究命題管理上の限定人工positive。
+R15-C / R18双方向非含意。
+R15-C + R18 co-occurrence。
+same entry reuse ≠ continuous execution。
+長期研究では0-14に従いstop/restartする。
+
+→ 棄却：
+P状態ごとの自動row分割。
+P1棄却後の代替P義務生成。
+研究継続を理由にR15-Cを無期限継続。
+P1→E→P2表面形だけでR15-C/R18を決定。
+R15-C positiveからR18自動起動。
+R18 history updateからR15-C実行推定。
+研究命題が存在するだけでR15-C起動。
+
+→ 維持：
+R15-C entry v0.1。
+R15-C necessity boundary。
+R15-C routing。
+R15-C stop。
+R18 entry v0.1。
+R15-C / R18 / R17 / 0-13分離。
+現6欄Schema。
+row-unit working principle。
+Coverage target / adequacy分離。
+one operation = one row未採用。
+I/II未formal化。
+全モジュール横展開なし。
+
+→ 保留：
+R15-C protocol-wide Coverage adequacy。
+R15-C natural target positive。
+research-question transition natural path。
+research-proposition management natural path。
+formal R15-C execution / 0-17 registration / solid audit。
+複数研究問いの分岐・併合pattern。
+R15-Cとその他近接operation interaction。
+Coverage Map正式Schema。
+
+次工程
+
+R15-C research-proposition longitudinal patternは
+限定人工fixtureで閉包した。
+
+checkpoint_25以来のR15-C主要未試験のうち、
+次に残る識別的な内部patternは
+
+複数研究問いの分岐・併合
+
+である。
+
+検査一点：
+
+一つの研究問いQ1から、
+確認済み差Eによって
+
+Q2a / Q2b
+
+という複数の研究問いが
+実際に別々の識別対象を持って分岐する場合、
+
+または後続確認により
+Q2a / Q2bを一つのQ3へ統合する必要が生じた場合、
+
+R15-C entry v0.1の
+問い履歴管理＋複数発見統合
+で、
+
+分岐。
+並列継続。
+一方棄却。
+再併合。
+
+を一つのentry内で保持できるか。
+
+単なる「問いが二つある」を分岐とせず、
+R18の履歴更新やR17の保存とも混同しない。
+
+別row・branch mode列・research-question graph列を
+必要と前提化しない。
+
+必要性境界・停止条件を変更する場合はReference Gateを通す。
+
+STATUS: CHECKPOINT_READY

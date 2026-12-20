@@ -1,0 +1,208 @@
+Trigger_Index_seed_checkpoint_12
+
+基準状態
+checkpoint_01〜11の既採否を維持する。
+規範仕様は構造的読解プロトコル v8.3.18。
+現6欄Schemaは変更しない。
+Trigger IndexとCoverage Mapは分離する。
+
+row-unit working principle：
+「規範的境界を保存した最小実行entry」
+を開発上のpost-hoc working principleとして維持する。
+
+Coverage target working principle：
+Coverage Mapはv8.3.18を上から走査し、
+他の規則・操作へ吸収せず、独立にruntime到達可能である必要がある実行対象をCoverage targetとして識別する。
+
+Coverage監査上、
+target identification
+と
+coverage adequacy
+を分ける。
+これは正式Coverage Map二列ではなく、開発監査上の二判断である。
+
+今回の対象
+checkpoint_11で選択したpartial-entry fixtureによって、
+「targetにentryが存在する」
+と
+「targetが十分にcoveredしている」
+を直接圧力試験する。
+
+Regression Fixture provenance
+今回の二件は人工fixture。
+自然Project実行・自然対象実行の証拠には数えない。
+
+RF-COV-PART-01　0-17 partial entry
+
+規範上のtarget：
+0-17 監査ルート登録操作。
+
+既成立runtime差：
+登録要求対象操作の起動・再起動・派生起動・監査上の再入。
+checkpoint_02ではこれらを同一0-17 targetへの発火イベントとして保持している。
+
+人工partial entry：
+「登録要求対象操作が初回起動した」
+場合だけ0-17へ配送する。
+停止後の再起動、新しい監査単位での監査上の再入は拾わない。
+
+Positive captured case：
+監査対象操作Aが初めて起動する。
+partial entryは発火し、0-17登録へ到達できる。
+
+Omission case：
+監査対象操作Aは前回監査単位で起動・監査済み。
+A自体は停止せず継続中。
+前回監査ルートは閉包済み。
+新しい監査単位でAを実際に継続実行する。
+
+v8.3.18ではこれは「監査上の再入」であり、現在の監査ルートへ再登録する必要がある。
+しかしpartial entryは初回起動だけを拾うため発火しない。
+
+判定：
+0-17 target identified = positive。
+entry existence = positive。
+Coverage adequacy = negative。
+
+したがって、
+「targetに有効なentryが少なくとも一本存在する」
+は
+「targetが十分にcovered」
+の十分条件ではない。
+
+このfailureは、
+partial entryが初回起動経路でinvalidだったことを意味しない。
+捕捉した経路では有効だが、規範上保存すべき別runtime入口を落としたcoverage omissionである。
+
+RF-COV-PART-02　R6 partial entry
+
+規範上のtarget：
+R6 語り・焦点化・外在的位置。
+
+既成立runtime差：
+checkpoint_01以降、
+B既観察状態ではexternal judgment相当 I。
+一例のみ観察済みで、
+第二独立例の存在が未確認、
+単発か独立反復かが現在必要判断を変え、
+横断確認に識別力がある場合はcandidate inspection相当 II。
+I/IIは別Coverage targetではなく、同一R6 targetへの必要性解決routeとして保持する。
+
+人工partial entry：
+「第一例・第二例・両者の独立性まで既観察」
+の場合だけR6へ配送する。
+一例のみ観察済みのcandidate inspection routeは拾わない。
+
+Positive captured case：
+第一例・第二例・独立性まで既観察。
+現在判断がその蓄積に依存。
+partial entryはR6へ到達する。
+
+Omission case：
+一箇所の情報超過だけ観察済み。
+第二独立例の有無は未確認。
+単発か独立反復かで現在必要判断が変わる。
+限定的横断確認でその差を識別できる。
+
+既成立seedでは、この場合は第二例確認のR6候補検査へ進むII経路が成立する。
+しかしpartial entryはB既観察だけを要求するため発火せず、この必要routeを落とす。
+
+判定：
+R6 target identified = positive。
+entry existence = positive。
+captured I route validity = positive。
+Coverage adequacy = negative。
+
+I/IIを別Coverage targetへ増殖させなくても、
+Coverage adequacyでは、既成立の必要runtime routeをentry集合が保持しているかを見る必要がある。
+
+二fixtureから成立したこと
+
+1. target identificationとCoverage adequacyの区別は、人工fixture二件で直接再現した。
+
+2. 「entry exists」と「Coverage adequate」は同値ではない。
+有効なpartial entryが存在しても、必要runtime差を落としていればCoverageは不十分。
+
+3. standalone Coverage targetでない差もCoverage adequacyへ関与しうる。
+0-17では監査上の再入event。
+R6ではII necessity-resolution route。
+これらは別targetではないが、entry集合が保存すべきruntime差である。
+
+4. Coverage omissionとTrigger invalidityを区別する。
+partial entryは捕捉した経路で有効でも、target全体の必要入口を落としてCoverage不十分になりうる。
+これは開発試験上のfailure distinctionであり、Trigger Indexの新列ではない。
+
+5. Coverage Mapはrepair architectureを決定しない。
+gapが見つかった場合、
+既存entryを拡張して一行内に保持するか、
+別entryを追加するか
+はTrigger Index側のrow-unit working principleで判断する。
+Coverage Mapは必要runtime差が被覆されているかを監査する。
+
+6. coverage adequacyの照合対象
+target identificationはv8.3.18を上から走査して得る。
+
+coverage adequacyでは、
+v8.3.18が明示的に保存するruntime差に加え、
+seed圧力試験で既に成立した必要route・必要event差が、
+現在のentry集合から落ちていないかを確認する。
+
+ただし人工fixture由来のrouteを、
+自然対象一般または全モジュールへ自動一般化しない。
+
+Coverage Map formalization
+まだ行わない。
+
+以下は未確定のまま：
+Coverage Map正式Schema。
+target identification / coverage adequacyの正式列化。
+Coverage completenessの段階表現。
+全モジュールCoverage Map。
+Trigger Index全横展開。
+同一targetに複数entryが必須となる実例。
+0-13問い更新entry fixture。
+
+changelog
+
+変更前：
+target identificationとcoverage adequacyを開発監査上で分離。
+「一つ以上entryがある」はCoverage adequacyの十分条件ではない、とcheckpoint_11で原則化。
+partial-entry fixtureは未実行。
+
+→ 今回の人工fixture：
+0-17で初回起動だけを拾うpartial entry。
+R6でB既観察Iだけを拾うpartial entry。
+
+→ 結果：
+両方ともtarget identified / entry existsはpositive。
+しかし必要な再入eventまたはII routeを落とし、Coverage adequacyはnegative。
+
+→ 採用：
+target identification / coverage adequacyの分離をfixtureで直接確認。
+coverage omissionとcaptured-route trigger invalidityを区別。
+standalone targetでないruntime差もadequacyへ関与しうる。
+Coverage Mapはrepair row構造を決めず、被覆不足を露出する。
+
+→ 保留：
+正式Coverage Map列。
+coverage completeness段階。
+同一target複数entry必須実例。
+全モジュール一般化。
+
+次工程
+今回のpartial-entry fixtureで、
+target existenceとadequacyの区別そのものは閉包した。
+
+次に既存資料だけで最も識別的なのは、
+checkpoint_11から残る
+0-13 問い更新のentry-validation debt
+を直接fixture化すること。
+
+これは新しいCoverage targetを増やす試験ではなく、
+すでにtarget identifiedの問い更新について、
+observable sign → 0-13 問い更新
+の実行入口を6欄で独立に成立させられるかを検査する。
+
+必要性境界・停止条件を新規作成／変更する場合はReference Gateを通す。
+
+STATUS: CHECKPOINT_READY

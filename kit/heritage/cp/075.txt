@@ -1,0 +1,4059 @@
+Trigger_Index_seed_checkpoint_75
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+
+standalone logical checkpoints：
+checkpoint_61〜74。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_74.txt
+
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜74の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_74時点
+
+R2
+内在化と外在化：
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+character-perspective
+internal/external differential reading action。
+
+expanded identity：
+
+target character Cの
+
+perceptual / cognitive /
+valuational / fear / desire /
+understandability-relevant internal state
+
+を必要範囲で限定し、
+
+C外部のtext / reader-held stateへ戻り、
+
+current judgmentに必要な
+inside/outside differenceを読むoperation。
+
+independent target count：
+working one。
+
+dedicated full 6欄entry：
+absent。
+
+Coverage gap：
+positive。
+
+working gap：
+
+R2 internal/external differential reading
+dedicated-entry gap。
+
+R2 solid audit：
+positive。
+
+R2 candidate / full registration lifecycle：
+normative positive。
+
+registered R2
+→
+R2 solid audit。
+
+R2 / R6：
+nonidentity。
+
+R2 / R19：
+nonidentity。
+
+R2 / 0-18 externalization：
+nonidentity。
+
+R1→R2：
+owner-level handoff positive /
+automatic startなし。
+
+natural R2 execution：
+unconfirmed。
+
+natural literary R2：
+unconfirmed。
+
+natural formal registration / solid audit chain：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+
+checkpoint_74次工程：
+
+R2 dedicated-entry
+Coverage gap repair。
+
+
+今回の対象
+
+1.
+repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R2 full 6欄entry v0.1。
+
+4.
+observable candidate
+vs
+inspection result。
+
+5.
+direct full-start path。
+
+6.
+candidate-inspection path。
+
+7.
+candidate→full transition。
+
+8.
+candidate-only stop。
+
+9.
+knowledge / ignorance。
+
+10.
+perception / nonperception。
+
+11.
+audibility。
+
+12.
+possibility / impossibility belief。
+
+13.
+value。
+
+14.
+fear。
+
+15.
+desire。
+
+16.
+understandability。
+
+17.
+inside-state limitation。
+
+18.
+external-position return。
+
+19.
+inside/outside difference。
+
+20.
+internalize-only incomplete。
+
+21.
+future-ideal judging prohibition。
+
+22.
+R1 boundary。
+
+23.
+R6 boundary。
+
+24.
+R3 boundary。
+
+25.
+R19 / 0-18 boundary。
+
+26.
+0-6 access failure。
+
+27.
+0-11 explanation ≠ execution。
+
+28.
+0-17 registration。
+
+29.
+R20-B solid-audit routing。
+
+30.
+one-entry pressure。
+
+31.
+限定人工fixture。
+
+32.
+Coverage state更新。
+
+33.
+next target R3。
+
+を行う。
+
+
+新Schema。
+
+character-state列。
+
+inside/outside列。
+
+position-type列。
+
+knowledge/perception/value/fear/desire列。
+
+candidate/direct-mode列。
+
+comparison-result列。
+
+future-ideal列。
+
+R2/R6-shared-info列。
+
+externalization-type列。
+
+automatic R6。
+
+automatic R3。
+
+automatic R19。
+
+automatic R2 from R1。
+
+automatic natural positive。
+
+を前提化しない。
+
+
+今回のdevelopment repair自体を、
+
+R2 natural Project positive。
+
+R2 natural literary positive。
+
+R6 natural positive。
+
+R3 natural positive。
+
+R19 natural positive。
+
+0-17 natural positive。
+
+その他natural evidence
+
+へ数えない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+R2は
+independent Coverage target positive。
+
+dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+
+current top-down Coverage closureでは、
+
+人物C。
+
+C-relative internal state candidate。
+
+external textual / reader position。
+
+current judgment dependency。
+
+direct full start。
+
+candidate inspection。
+
+candidate→full。
+
+candidate-only stop。
+
+R1 / R6 / R3 / R19 boundary。
+
+registration / solid audit。
+
+stop。
+
+を
+
+observable runtime stateから
+self-containedに再取得できるentryが必要。
+
+
+entry absentのままでは、
+
+character appears。
+
+psychology appears。
+
+reader knows more。
+
+R1 local predicate result。
+
+R6 information-distribution result。
+
+等から
+
+R2 candidate detection
+
+と
+
+R2 actual start
+
+が不安定。
+
+
+また、
+
+internalize-only executionを
+R2 completionへ誤認する危険がある。
+
+
+candidate next stepは
+このrepair一件。
+
+
+複数next-step candidatesからの
+0-13次手選択はno-fire。
+
+
+判定：
+
+R2 Coverage gap repair
+necessary。
+
+
+Reference Gate
+
+
+新field 4 necessity boundary。
+
+新field 6 stop。
+
+を作るため起動。
+
+
+対応条文：
+
+R2
+内在化と外在化。
+
+
+0-13
+候補検知・検査起動・本格起動・
+読解粒度・能動的探究を分ける。
+
+
+0-14
+モジュールの共通停止原則。
+
+
+0-17
+監査ルート記録。
+
+
+R20-B
+監査ルート・ルーティング監査。
+
+
+boundary：
+
+R1
+発見を分類より先に置く。
+
+
+R6
+語り・焦点化・外在的位置。
+
+
+R19
+他席による前提・手続き外在化検査。
+
+
+0-18
+監査支援の三経路。
+
+
+0-11
+説明・理解・実行を混同しない。
+
+
+0-6
+参照不能時の共通処理。
+
+
+必要に応じ：
+
+R3
+未確定・競合・多重・矛盾を潰さない。
+
+
+0-4
+証拠状態と結論強度。
+
+
+作業チャットへ明示表示したR2
+
+
+「人物の知覚、価値、恐怖、欲望、理解可能性が
+判断に関与する場合、
+その人物の内部へ一度入る。」
+
+
+「必要に応じて、
+
+その人物が現在知っているもの。
+
+知らないもの。
+
+見えるもの。
+
+見えないもの。
+
+聞こえるもの。
+
+聞こえないもの。
+
+可能だと考えられるもの。
+
+不可能だと考えているもの。
+
+を限定する。」
+
+
+「その後、
+人物には見えないもの・知らないもの・
+本文または読者だけが保持するものを含む
+外在的位置へ戻り、
+差を見る。」
+
+
+「外在的位置を、
+人物の不足を未来の理想状態から
+裁定する位置として使わない。」
+
+
+「この内在化／外在化は
+対象人物についての読解操作である。」
+
+
+「R19・0-18の外在化検査は
+読解者自身の前提・手続きを
+別位置へ置く操作であり、
+同一ではない。」
+
+
+R2固有監査：
+
+「人物の情報状態を実際に限定したか。」
+
+
+「人物外部にある情報へ戻ったか。」
+
+
+「外在的位置を未来の完成像から
+裁く位置へ変えていないか。」
+
+
+「説明しただけで
+実行したことにしていないか。」
+
+
+「対象人物についての外在化と、
+読解者自身のR19による外在化を
+混同していないか。」
+
+
+作業チャットへ明示表示した0-13
+
+
+候補検知：
+
+「あるモジュールを本格起動する条件が
+まだ成立していなくても、
+初読で局所的特徴が注意を引いた場合、
+それを起動候補として保持してよい。」
+
+
+「候補として気づくこと
+
+と、
+
+そのモジュールが本文に
+実際に必要であると判断すること
+
+を混同しない。」
+
+
+候補検査：
+
+候補を未検査のまま残すと、
+
+current request / required judgmentの
+必要識別が成立せず、
+
+かつ
+
+「限定的検査によって
+その差を実質的に識別できる場合、
+
+検査目的の起動は必要である。」
+
+
+「一方、その候補を未検査のまま保持しても、
+
+現在の依頼完遂
+
+および
+
+現在必要な判断強度・判断種別
+
+に実質的な影響がない場合、
+候補のまま保持してよく、
+検査を義務化しない。」
+
+
+「検査できるから検査するのではない。
+検査しなければ
+今回必要な判断が成立しない時に検査する。」
+
+
+「成立しない場合で、
+限定検査に識別力があるなら検査する。」
+
+
+「成立するなら、
+検査可能であることだけを理由に
+検査を追加しない。」
+
+
+「検査起動を開始する場合、
+その起動と同時に
+0-17の監査ルートへ
+候補検査として登録する。」
+
+
+「検査の結果、
+実質的関与が確認された場合は、
+必要な範囲で本格起動へ進む。」
+
+
+「本格起動へ進む場合、
+その時点で監査ルート上の状態も
+本格起動として更新または追加登録する。」
+
+
+「実質的関与が確認されなかった場合は停止する。」
+
+
+「現有資料では識別できない場合は、
+候補を未処理・未確認として保持して
+停止してよい。」
+
+
+本格起動：
+
+「本格起動する場合は、
+そのモジュール固有の発火条件を
+改めて確認する。」
+
+
+「本格起動後は、
+そのモジュール固有の手順を
+実行直前に再確認する。」
+
+
+「本格起動を開始する時点で、
+0-17に従って
+当該モジュールを
+監査ルートへ登録する。」
+
+
+「停止は0-14に従う。」
+
+
+作業チャットへ明示表示した0-14
+
+
+「モジュールは、
+起動目的に必要な識別が得られた時点で停止する。」
+
+
+「次の可能性が論理的に残ることだけを理由に
+探索を継続しない。」
+
+
+「必要な識別が成立した場合、停止する。」
+
+
+「実質的関与が確認されなかった場合、停止する。」
+
+
+「現有資料では識別不能であり、
+現在以上の検査材料もない場合、
+未確認または未処理として停止する。」
+
+
+「必要な参照対象へアクセスできない場合、
+0-6に従って停止する。」
+
+
+「一度停止したモジュールも、
+後続本文、新資料、新しい独立した徴候、
+依頼変更その他によって
+再び必要になれば再起動してよい。」
+
+
+作業チャットへ明示表示した0-17
+
+
+「候補として気づいただけで
+監査対象操作を実行していない場合、
+本格起動として登録しない。」
+
+
+「限定的検査を開始した場合、
+
+対象モジュールの候補検査
+
+として登録する。」
+
+
+「本格起動条件が成立し、
+本格起動へ進んだ場合、
+
+本格起動
+
+として状態を更新または追加登録する。」
+
+
+「候補検査だけで停止した場合、
+本格起動したことにしない。」
+
+
+作業チャットへ明示表示したR20-B
+
+
+「登録された各操作を、
+0-17で定義された対応する監査先へ配送する。」
+
+
+「明示固有監査がある操作は、
+その固有監査へ配送する。」
+
+
+「明示固有監査がない登録対象は、
+その操作の操作本文監査へ配送する。」
+
+
+「候補検査だけなら、
+その範囲だけ監査する。」
+
+
+R2には明示固有監査あり。
+
+
+したがって：
+
+registered R2 candidate inspection
+→
+R2 solid auditのcandidate-used範囲。
+
+
+registered R2 full start
+→
+R2 solid audit。
+
+
+作業チャットへ明示表示したR6
+
+
+「必要な場合、
+
+この文はどこから発されているか。
+
+誰に見えているか。
+
+誰に聞こえているか。
+
+人物が知らないが読者が知るものは何か。
+
+を見る。」
+
+
+「人称分類だけで終えず、
+情報配分を見る。」
+
+
+R2：
+
+character Cの
+internal state
+vs
+C-external state。
+
+
+R6：
+
+utterance / focalization /
+information distribution。
+
+
+同じfactが
+両方のinputになりうるが
+same operationではない。
+
+
+作業チャットへ明示表示した0-11
+
+
+「規則を説明できることは、
+規則を実行できることの証拠ではない。」
+
+
+「本文へ戻るべきだと説明しただけでは
+本文へ戻ったことにならない。」
+
+
+R2固有監査自身も：
+
+「説明しただけで
+実行したことにしていないか。」
+
+
+作業チャットへ明示表示した0-6
+
+
+「必要な検索、
+原典、
+過去本文、
+引用元、
+外部資料その他へ
+アクセスできない場合、
+確認したことにしてはならない。」
+
+
+「その参照を必要とする判断だけを、
+
+未確認。
+
+保留。
+
+射程限定。
+
+とする。」
+
+
+「同時に、
+現在利用できる資料だけで成立する
+独立した読解・推定・確定・探究・評価まで
+一緒に弱めてはならない。」
+
+
+作業チャットへ明示表示したR19 / 0-18 boundary
+
+
+R19：
+
+自席が固定している
+
+前提。
+
+探索範囲。
+
+命題変形。
+
+手続き脱落。
+
+問いの欠落。
+
+その他を
+
+「別位置へ外在化して露出させる」。
+
+
+R19は
+reader / analyst self externalization。
+
+
+0-18：
+
+externalization inspectionは
+current conclusion / premise / search range /
+procedure等を
+selfとは異なる位置へ外在化。
+
+
+R2：
+
+target character externalization。
+
+
+same word
+「外在化」
+だけで
+same operationにしない。
+
+
+作業チャットへ明示表示したR1 boundary
+
+
+R1：
+
+specific sentence / few sentencesが
+current judgmentをmaterially拘束する場合、
+
+state inheritance。
+
+new establishment。
+
+change。
+
+unresolved carry-forward。
+
+predicate relation。
+
+等を
+local text operationとして確認。
+
+
+R1で
+
+「Cは見えなかった」。
+
+「Cは知らなかった」。
+
+「Cは可能だと思った」。
+
+等のlocal predicate relationを
+識別しただけでは、
+
+R2の
+
+internal state limitation
+→
+external return
+→
+difference
+
+を完了していない。
+
+
+R1 resultが
+character-relative comparisonを
+current Jへmaterialにした場合、
+
+R2 candidate。
+
+
+Reference Gate central interpretation
+
+
+I.
+observable sign
+≠
+R2 result
+
+
+Trigger field 1へ、
+
+「CはXを知らない」。
+
+「readerだけがXを知る」。
+
+「Cの恐怖は現実と食い違う」。
+
+「Cの選択は情報不足で決まった」。
+
+「Cは実際には不可能なのに可能だと思っている」。
+
+などの
+
+R2 execution後に初めて
+必要強度で識別されるresultを
+先取りしない。
+
+
+observable sideでは：
+
+target character C。
+
+current judgment J。
+
+C-relative statement / perception /
+speech / action / reaction /
+fear / desire / value / possibility judgment等の
+specific textual material M1。
+
+C外部のtextual circumstance /
+reader-visible event /
+other-character information /
+narrative fact /
+world-state candidate M2。
+
+Jが
+C-positionとoutside-positionの差で
+分岐しうるconcrete relation。
+
+comparison未完了。
+
+を使う。
+
+
+II.
+character presence
+≠
+R2 candidate
+
+
+人物が登場。
+
+
+人物に台詞がある。
+
+
+人物の心理描写がある。
+
+
+人物が何かを知らないように見える。
+
+
+readerが別情報を持つ。
+
+
+だけでは
+R2 full startにしない。
+
+
+current J dependencyを見る。
+
+
+III.
+direct full-start path
+
+
+着手前に：
+
+A.
+target C。
+
+
+B.
+specific current J。
+
+
+C.
+Jが
+
+Cのperception / knowledge /
+value / fear / desire /
+understandability / possibility-state
+
+と
+
+C-external textual / reader position
+
+のdifferenceに
+materially依存。
+
+
+D.
+R2 operationで
+そのdifferenceを識別できる。
+
+
+E.
+未実行ではcurrent required judgmentが成立しない。
+
+
+が成立する場合、
+
+candidate inspectionを
+儀礼的前段階にせず
+
+R2 full start。
+
+
+例：
+
+「この場面でCにとって
+どの選択が可能に見えていたかと、
+読者が知る実際の条件を分けて読め。」
+
+
+「Cがこの時点で知っていたことと、
+読者だけが知ることの差が
+この判断にどう関係するか。」
+
+
+IV.
+candidate-inspection path
+
+
+observable state：
+
+C-relative internal-state candidate M1。
+
+outside-state candidate M2。
+
+current J。
+
+
+しかし、
+
+M1 / M2 differenceが
+current Jへmaterialか
+まだ未識別。
+
+
+一方、
+
+未検査ではcurrent Jに必要な
+
+character-relative perspective difference
+
+の有無を決められず、
+
+limited R2 inspectionで
+
+material。
+
+nonmaterial。
+
+current materialでは unresolved。
+
+を識別可能。
+
+
+→
+R2 candidate inspection。
+
+
+V.
+candidate→full
+
+
+candidate inspectionで、
+
+C internal / outside differenceが
+current Jへ
+materially関与
+
+と確認。
+
+
+さらに
+
+R2 full two-position comparisonが
+current J成立に必要。
+
+
+→
+R2 full start。
+
+
+0-17 route stateを
+full startへupdate / add。
+
+
+VI.
+candidate-only stop
+
+
+limited inspectionで、
+
+C-relative differenceが
+current Jへ
+実質関与しない
+
+と識別。
+
+
+→
+candidate-only stop。
+
+
+full startなし。
+
+
+また：
+
+current materialsでは
+materialityを識別不能
+
+＋
+current additional materialなし。
+
+
+→
+candidate unresolvedでstop。
+
+
+VII.
+internalize-only
+≠
+completion
+
+
+C内部へ入った。
+
+
+Cの知識状態を限定した。
+
+
+Cの恐怖 / 欲望を説明した。
+
+
+だけでは
+R2 full purpose未完了。
+
+
+R2本文が要求する
+
+「その後」
+
+のexternal position return
+
+＋
+
+difference discrimination
+
+が必要。
+
+
+VIII.
+outside return does not mean ideal judgment
+
+
+external positionでは、
+
+Cに後から何を知ってほしかったか。
+
+
+完全情報なら何をすべきだったか。
+
+
+理想的人物ならどう判断すべきだったか。
+
+
+を基準に
+current Cを不足として裁かない。
+
+
+current textual / reader-held outside state
+とのdifferenceだけを見る。
+
+
+IX.
+R6 boundary
+
+
+R2で
+
+C内部 / reader外部差
+
+を識別
+
+≠
+
+その情報が
+どの語り位置から与えられたかを識別。
+
+
+narrative source / focalization /
+information distributionが
+current Jへ必要になったら
+
+R6 candidate。
+
+
+R6で
+reader-only informationを識別
+
+≠
+R2 full start。
+
+
+character-relative comparisonが
+current Jへ必要な場合だけ
+R2 candidate。
+
+
+X.
+R3 boundary
+
+
+R2で
+
+C-positionではA。
+
+outside-positionではnon-A。
+
+が識別されても、
+
+different positionなら
+それ自体で単純 contradictionとしない。
+
+
+same-condition A/non-A。
+
+pending。
+
+competition。
+
+multiplicity。
+
+contradiction。
+
+のstate discriminationが
+current Jへ必要なら
+
+R3 candidate。
+
+
+XI.
+R19 / 0-18 boundary
+
+
+R2 position shift
+≠
+reader-self externalization。
+
+
+R2実行を理由に
+R19 actual start扱いしない。
+
+
+R19 executionを
+R2 completionにしない。
+
+
+XII.
+access failure
+
+
+R2 full purposeに必要な
+
+C-relative source text。
+
+relevant prior / later passage。
+
+outside text / reader-held reference。
+
+その他X
+
+へaccess不能なら、
+
+その範囲を
+checkedことにしない。
+
+
+0-6へ。
+
+
+available materialだけで成立する
+independent local resultまで
+無差別弱化しない。
+
+
+XIII.
+registration / audit
+
+
+candidate inspection actual start：
+
+0-17へ
+R2 candidate inspection。
+
+
+candidate→full：
+
+full startへstate update / add。
+
+
+direct full start：
+
+start時点で
+R2 full start。
+
+
+R2 has solid audit。
+
+
+R20-B：
+
+registered R2
+→
+R2 solid audit。
+
+
+Reference Gate correspondence
+
+
+field 1：
+
+observable C / J / M1 / M2 relation。
+
+R2 result先取りなし。
+
+
+field 3：
+
+inspection後に識別される
+
+internal state。
+
+outside state。
+
+inside/outside difference。
+
+current J implication。
+
+
+field 4：
+
+R2
+「判断に関与する場合」
+
+＋
+0-13 generic necessity。
+
+
+direct full-start
+＋
+candidate-inspection。
+
+
+field 6：
+
+0-14 common stop。
+
+0-13 candidate-only stop。
+
+
+R2 purpose：
+
+internal limitation
+＋
+external return
+＋
+difference。
+
+
+R6 / R3 / downstream completionまで
+R2を無限延長しない。
+
+
+Reference Gate result：
+
+pass。
+
+
+R2 entry v0.1
+
+
+1.
+観察可能な発火徴候
+
+
+positive / candidate signs：
+
+
+A.
+current task / interpretation /
+analysis / evaluation / inquiry等に
+
+specific current judgment J
+
+がある。
+
+
+B.
+Jがspecific target character Cの
+
+perception。
+
+knowledge / ignorance。
+
+audibility。
+
+value。
+
+fear。
+
+desire。
+
+understandability。
+
+possible / impossible judgment。
+
+その他
+C-relative state
+
+に関係。
+
+
+C.
+text中に
+C-relative stateを確認しうる
+specific material M1がある。
+
+
+例：
+
+Cの発話。
+
+Cの知覚記述。
+
+Cの行動。
+
+Cの反応。
+
+Cの予測。
+
+Cの恐怖。
+
+Cの欲望。
+
+Cのvalue statement。
+
+Cのpossible / impossible judgment。
+
+
+D.
+同じcurrent issueについて、
+
+C外部のtextual / reader positionを
+構成しうる
+specific material M2がある、
+または
+current textから
+outside positionを再同定可能。
+
+
+M2例：
+
+Cの視野外の出来事。
+
+C不在時の場面。
+
+他人物の保持情報。
+
+readerへ提示された別事実。
+
+Cの理解とは独立に提示された
+world-state / relation / constraint。
+
+
+E.
+Jが
+
+C-position
+
+と
+
+outside-position
+
+のrelation / differenceによって
+分岐しうることが
+current stateから具体的に観察できる。
+
+
+どちらが正しいか。
+
+differenceがあるか。
+
+differenceがJをどう拘束するか。
+
+は
+field 1で確定しない。
+
+
+F.
+direct full-start sign：
+
+request / J自体が
+
+C internal position
+vs
+outside position
+
+のcomparisonを
+explicitまたは実質的に要求。
+
+
+G.
+candidate-inspection sign：
+
+M1 / M2が
+same current issueへ関係しそうだが、
+
+inside/outside differenceの
+material involvement自体が未識別。
+
+
+未検査ではcurrent J成立せず、
+
+limited R2 checkに
+material / nonmaterial / unresolved
+の識別力あり。
+
+
+H.
+R1 local resultが、
+
+Cの見える / 見えない。
+
+知る / 知らない。
+
+possible / impossible judgment。
+
+fear / desire等
+
+を具体化。
+
+
+current Jが
+outside-state comparisonへ
+materialに依存する可能性が発生。
+
+
+→
+R2 candidate possible。
+
+
+I.
+R6 resultが、
+
+reader-only information /
+focalization difference
+
+を具体化。
+
+
+current Jが
+C-relative inside/outside comparisonへ
+materialに依存する可能性が発生。
+
+
+→
+R2 candidate possible。
+
+
+negative / nonfire：
+
+
+N1.
+人物Cが登場するだけ。
+
+
+N2.
+心理描写があるだけ。
+
+
+N3.
+Cの発話 / 行動があるだけ。
+
+
+N4.
+reader-only informationが一件あるだけ。
+
+
+N5.
+Cとreaderの情報差が
+current Jへ関与しない。
+
+
+N6.
+current Jが
+R1 local predicate relationだけで成立し、
+inside/outside comparison不要。
+
+
+N7.
+current Jが
+R6 narrative-source /
+information-distributionだけで成立し、
+character-relative comparison不要。
+
+
+N8.
+same C / J / scopeについて
+必要なR2 comparison済み
+＋
+new material / new requestなし。
+
+
+N9.
+「人物視点でも考えてみよう」
+というabstract empathy instructionだけ。
+
+
+N10.
+未来の完成像から
+Cを評価したいだけ。
+
+
+これはR2 triggerではない。
+
+
+N11.
+R19 other-seat externalizationを
+実行しただけ。
+
+
+N12.
+all charactersについて
+knowledge / perception / fear / desire
+を機械的に列挙したいだけ。
+
+
+fixed checklist化。
+
+
+2.
+候補操作
+
+
+R2
+内在化と外在化。
+
+
+working identity：
+
+character-perspective
+internal/external differential reading action。
+
+
+3.
+識別対象
+
+
+current J / target character Cについて
+必要範囲で：
+
+
+A.
+C internal positionで、
+
+現在知るもの / 知らないもの。
+
+
+見えるもの / 見えないもの。
+
+
+聞こえるもの / 聞こえないもの。
+
+
+possibleと考えるもの /
+impossibleと考えるもの。
+
+
+value。
+
+
+fear。
+
+
+desire。
+
+
+understandability。
+
+
+その他
+current JにmaterialなC-relative state。
+
+
+B.
+C外部の
+text / reader-held positionで
+current issueについて何が成立するか。
+
+
+C.
+inside / outside relation：
+
+一致。
+
+
+差。
+
+
+部分一致。
+
+
+scope差。
+
+
+information asymmetry。
+
+
+belief / world-state difference。
+
+
+value / circumstance difference。
+
+
+fear / available condition difference。
+
+
+desire / available condition difference。
+
+
+current materialでは不足。
+
+
+等。
+
+
+D.
+そのdifferenceが
+current Jの
+
+action interpretation。
+
+choice interpretation。
+
+expectation。
+
+prediction。
+
+responsibility description。
+
+possibility description。
+
+relationship understanding。
+
+information state。
+
+その他
+
+をどう拘束するか。
+
+
+E.
+R6へ渡すべき
+narrative-source / focalization /
+information-distribution questionが
+具体化したか。
+
+
+F.
+R3へ渡すべき
+pending / competition / multiplicity /
+contradiction relationが
+具体化したか。
+
+
+G.
+別source check / certainty /
+inquiry / update等が
+具体的に必要になったか。
+
+
+R2は：
+
+narrative sourceを
+R6の代わりに確定しない。
+
+
+state classificationを
+R3の代わりに完了しない。
+
+
+reader-self blind spotを
+R19の代わりに検査しない。
+
+
+future idealから
+Cの価値を評価しない。
+
+
+final certaintyを
+0-4の代わりに確定しない。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+
+R2 candidate signsがあっても、
+
+次の場合は
+R2を追加起動しなくてよい。
+
+
+A.
+current Jが
+C internal / outside differenceへ
+materially依存しない。
+
+
+B.
+C internal stateだけ、
+または
+outside stateだけで
+
+current required judgmentが
+independently成立し、
+
+comparisonによる
+substantive discriminationが不要。
+
+
+C.
+reader-only information等が存在しても、
+current Jとは別問題。
+
+
+D.
+R1 local wording relationだけで
+current J成立。
+
+
+E.
+R6 narrative information-distributionだけで
+current J成立。
+
+
+F.
+same C / J / scopeのR2 comparisonを
+必要範囲で完了済み
+＋
+new material / signなし。
+
+
+G.
+abstractly
+
+character perspective could matter。
+
+reader may know more。
+
+psychology may be interesting。
+
+だけ。
+
+
+H.
+future ideal / hindsight evaluationを
+行いたいだけ。
+
+
+I.
+R19 externalizationが利用可能なだけ。
+
+
+direct full-start：
+
+
+specific C。
+
+
+specific J。
+
+
+C-relative internal state domain。
+
+
+specific outside textual / reader position。
+
+
+Jがinside/outside differenceにmaterially依存。
+
+
+R2 comparisonにsubstantive discrimination。
+
+
+uninspectedではcurrent required judgmentが成立しない。
+
+
+が
+着手前に成立する場合、
+
+R2 full start。
+
+
+candidate-inspection：
+
+
+C-relative M1。
+
+
+outside-state M2。
+
+
+current J。
+
+
+があるが、
+
+differenceのmaterial involvement自体は未識別。
+
+
+その未識別を残すと
+current J成立せず、
+
+limited R2 inspectionに
+material / nonmaterial / unresolved
+を分ける識別力がある。
+
+
+→
+R2 candidate inspection。
+
+
+したがってtested fixture上：
+
+direct external-judgment-like route
+＋
+candidate-inspection route
+
+のmixed path。
+
+
+formal two-mode schema化なし。
+
+
+R2全natural casesへ一般化なし。
+
+
+required reference inaccessible：
+
+「未検査でも成立」
+
+へ自動分類しない。
+
+
+R2 execution unavailable / incomplete
+＋
+0-6 handoff。
+
+
+5.
+必要な場合の配送先
+
+
+R2 candidate inspection actual start
+→
+0-17
+R2 candidate inspection。
+
+
+candidate→full
+→
+0-17 route stateを
+R2 full startへupdate / add。
+
+
+direct full start
+→
+start時点で
+R2 full start。
+
+
+registered R2
+→
+R20-Bから
+R2 solid audit。
+
+
+candidate-onlyなら
+今回使用したcandidate範囲だけaudit。
+
+
+specific local textual operation未識別
+→
+R1 candidate。
+
+
+narrative source / focalization /
+information distributionがmaterial
+→
+R6 candidate。
+
+
+pending / competition / multiplicity /
+same-condition contradiction等がmaterial
+→
+R3 candidate。
+
+
+required text / external reference inaccessible
+→
+0-6。
+
+
+binding reference recheckが別途必要
+→
+0-18 reference checking / relevant owner。
+
+
+final judgment strength再設定必要
+→
+0-4。
+
+
+new local unresolved / inquiry need
+→
+0-13 relevant inquiry operation。
+
+
+reader-self premise fixation /
+procedure blind spotが具体化
+＋
+R19 necessity成立
+→
+R19。
+
+
+ただし：
+
+R2 position shift
+≠
+automatic R19。
+
+
+各downstream ownerは
+自身のnecessity boundaryで起動。
+
+
+6.
+停止条件
+
+
+candidate-inspection path：
+
+
+A.
+limited R2 checkで、
+
+inside/outside differenceが
+current Jへ
+実質的に関与しない
+
+と識別。
+
+
+→
+candidate-only stop。
+
+
+full startしない。
+
+
+B.
+limited checkで、
+
+differenceがcurrent Jへmaterial
+
+と確認。
+
+
+さらにfull R2 comparison必要。
+
+
+→
+candidate phaseを閉じ、
+
+R2 full startへupdate。
+
+
+C.
+current materialでは、
+
+material / nonmaterial
+
+を識別不能
+
+＋
+current additional materialなし。
+
+
+→
+candidate unresolvedでstop。
+
+
+必要なら0-6 / scope limitation。
+
+
+full-start path：
+
+
+D.
+target Cについて、
+
+current purposeに必要な
+C-internal stateを限定。
+
+
+E.
+current purposeに必要な
+C-external text / reader positionへ
+actual return。
+
+
+F.
+inside / outside relation / differenceを
+current Jが要求する解像度で識別。
+
+
+D+E+Fが成立した時点で
+R2 purpose complete。
+
+
+→
+stop。
+
+
+internalize-onlyは
+full completionではない。
+
+
+G.
+inside / outside differenceが
+R6 / R3 / 0-4 / 0-18 /
+0-13その他のdownstream needを
+具体化した場合、
+
+R2自身のdifference identificationが
+今回必要強度まで成立した時点で
+R2はstop可能。
+
+
+downstream完了まで
+R2を無限延長しない。
+
+
+H.
+required external position / sourceへ
+access不能：
+
+checkedことにしない。
+
+
+0-6へ。
+
+
+R2は
+inaccessible / incomplete stateでstop。
+
+
+available internal-only resultを
+full R2 completionにしない。
+
+
+I.
+outside materialを確認した結果、
+
+inside/outside differenceがない
+
+または
+
+current Jへ非関与
+
+と分かった場合も、
+
+その必要識別が目的なら
+正当なR2 resultとしてstop。
+
+
+differenceを捏造しない。
+
+
+not stop requirements：
+
+
+Cの全知識状態。
+
+
+全知覚状態。
+
+
+全価値。
+
+
+全恐怖。
+
+
+全欲望。
+
+
+全可能性判断。
+
+
+全人物。
+
+
+作品全体の全reader-only information。
+
+
+全語り位置。
+
+
+全R6問題。
+
+
+全R3問題。
+
+
+最終評価。
+
+
+future idealとの差。
+
+
+全可能なhidden information。
+
+
+を列挙・閉包する必要なし。
+
+
+new text / new C-state /
+new outside information /
+new request / new independent signで
+
+同じR2 operationが
+再び必要なら
+
+0-14に従いrestart可能。
+
+
+Reference Gate result：
+
+pass。
+
+
+限定人工fixture
+
+
+RF-R2-P1
+knowledge gap direct
+
+
+text state：
+
+C exits before
+event X is revealed to reader。
+
+
+later question：
+
+Cのchoiceを、
+Cがその時点で知りえた内容から読む必要。
+
+
+observable：
+
+C temporal position。
+
+reader-visible X。
+
+
+resultは未確定。
+
+
+判定：
+
+R2 direct full start。
+
+
+internal knowledge scope
+→ outside reader state
+→ difference。
+
+
+pass。
+
+
+RF-R2-P2
+perception limit
+
+
+C is behind wall。
+
+
+reader is shown event Y outside。
+
+
+current J：
+
+Cのimmediate reactionが
+Yへの知覚反応かを判断。
+
+
+判定：
+
+R2 direct full start。
+
+
+C visible/audible state
+vs
+outside event。
+
+
+pass。
+
+
+RF-R2-P3
+fear vs outside condition
+
+
+C explicitly fears door cannot open。
+
+
+text separately presents
+door mechanism / condition。
+
+
+current J：
+
+Cのfearが
+C-relative possibility judgmentとして
+choiceにどう関与するか。
+
+
+判定：
+
+R2 positive。
+
+
+「実際に開く / 開かない」
+resultはinspection後。
+
+
+pass。
+
+
+RF-R2-P4
+desire vs available possibility
+
+
+C wants to return。
+
+
+outside textual condition contains
+constraint on return。
+
+
+current J：
+
+Cのdesireと
+available conditionを分ける必要。
+
+
+判定：
+
+R2 positive。
+
+
+R8 causal constraintとは別。
+
+
+pass。
+
+
+RF-R2-P5
+value difference
+
+
+C values silence as safety。
+
+
+reader has scene material
+showing another current circumstance。
+
+
+current J：
+
+Cのchoice rationaleを
+C-value positionから読む必要。
+
+
+判定：
+
+R2 positive。
+
+
+outside positionを
+moral superior positionにしない。
+
+
+pass。
+
+
+RF-R2-P6
+understandability
+
+
+C receives partial message M。
+
+
+reader has full message M+N。
+
+
+current J：
+
+Cのinterpretationが
+その時点で理解可能だった範囲。
+
+
+判定：
+
+R2 positive。
+
+
+pass。
+
+
+RF-R2-P7
+R1 exposes R2 candidate
+
+
+R1 identifies local predicate:
+
+「Cには見えなかった」。
+
+
+current J now concerns
+C action vs reader-known event。
+
+
+判定：
+
+R1 result
+→
+R2 candidate。
+
+
+automatic R2 completionなし。
+
+
+R2 full startは
+own necessityへ。
+
+
+pass。
+
+
+RF-R2-P8
+R6 exposes R2 candidate
+
+
+R6 identifies
+reader-only information X
+as narrative-distribution fact。
+
+
+current J:
+
+Cのfear / choiceが
+X-unaware positionで
+どう成立するか。
+
+
+判定：
+
+R2 candidate。
+
+
+pass。
+
+
+RF-R2-P9
+R2 exposes R6
+
+
+R2 identifies
+C lacks X
+while reader has X。
+
+
+new current question：
+
+readerは
+どの語り位置からXを得たか。
+
+
+判定：
+
+R2 stop。
+
+
+R6 candidate。
+
+
+R2に吸収しない。
+
+
+pass。
+
+
+RF-R2-P10
+R2 exposes R3
+
+
+C-position：
+A possible。
+
+
+outside-position：
+A impossible candidate。
+
+
+current J next asks：
+
+same-condition contradictionか、
+position-relative differenceか。
+
+
+判定：
+
+R2 difference stop。
+
+
+R3 candidate。
+
+
+R2だけでcontradiction確定なし。
+
+
+pass。
+
+
+RF-R2-P11
+candidate inspection
+
+
+observable：
+
+C reaction suggests limited knowledge。
+
+
+reader also has adjacent information X。
+
+
+current J：
+
+C/reader differenceが
+choice interpretationへmaterialか不明。
+
+
+uninspectedではJ成立しない。
+
+
+limited checkで
+material / nonmaterial識別可能。
+
+
+判定：
+
+R2 candidate inspection。
+
+
+pass。
+
+
+RF-R2-P12
+candidate-only stop
+
+
+P11-type state。
+
+
+limited comparisonで、
+
+inside/outside differenceが
+current Jへnonmaterial
+
+と確認。
+
+
+判定：
+
+candidate-only stop。
+
+
+full startなし。
+
+
+pass。
+
+
+RF-R2-P13
+candidate→full
+
+
+initially materiality unresolved。
+
+
+limited inspectionで、
+
+C's possibility judgment
+vs outside condition
+
+が
+current choice interpretationを
+materially分けると確認。
+
+
+判定：
+
+candidate
+→
+full。
+
+
+route state update。
+
+
+pass。
+
+
+RF-R2-P14
+no difference is valid result
+
+
+C knows X。
+
+
+reader also knows only X。
+
+
+current J explicitly asks whether
+reader has informational advantage。
+
+
+R2 comparison necessary。
+
+
+結果：
+
+relevant differenceなし。
+
+
+判定：
+
+R2 direct full start
+→
+difference absent identified
+→
+stop。
+
+
+differenceを捏造しない。
+
+
+pass。
+
+
+RF-R2-P15
+internal explicit but external return needed
+
+
+C internal state explicitly says
+「I do not know X」。
+
+
+current J：
+
+reader advantageがあるか。
+
+
+outside text not yet compared。
+
+
+判定：
+
+inside state explicit
+≠
+R2 complete。
+
+
+outside return necessary。
+
+
+pass。
+
+
+RF-R2-P16
+minimal scope
+
+
+only one scene / one decision needs
+C vs reader difference。
+
+
+判定：
+
+that scene rangeだけでR2 complete。
+
+
+全character biography /
+whole work knowledge map不要。
+
+
+pass。
+
+
+negative fixtures
+
+
+RF-R2-N1
+character present only
+
+
+C appears。
+
+
+current J unrelated to
+C perspective difference。
+
+
+判定：
+
+no-fire。
+
+
+pass。
+
+
+RF-R2-N2
+psychology only
+
+
+text describes C sadness。
+
+
+current question：
+
+wording / metaphor only。
+
+
+inside/outside comparison不要。
+
+
+判定：
+
+R2 no-fire。
+
+
+pass。
+
+
+RF-R2-N3
+reader knows more but irrelevant
+
+
+reader knows X。
+
+
+C does not appear in
+current causal / interpretive judgment。
+
+
+判定：
+
+R2 no-fire。
+
+
+pass。
+
+
+RF-R2-N4
+future ideal judging
+
+
+analysis asks：
+
+「後で全部知ったCなら
+もっと賢く選べたのに」
+
+だけで
+current sceneを不足評価。
+
+
+判定：
+
+R2 misuse。
+
+
+external position
+≠
+future ideal judge。
+
+
+pass。
+
+
+RF-R2-N5
+R19 conflation
+
+
+assistant sends current analysis to
+other seat。
+
+
+blind-spot candidate exposed。
+
+
+判定：
+
+R19。
+
+
+R2 execution negative。
+
+
+pass。
+
+
+RF-R2-N6
+R6 conflation
+
+
+question：
+
+who narrates X?
+who has access to X?
+what focalization?
+
+
+character-relative
+choice / fear / value comparison不要。
+
+
+判定：
+
+R6。
+
+
+R2 no-fire。
+
+
+pass。
+
+
+RF-R2-N7
+all-character checklist
+
+
+for every character,
+list:
+
+knows.
+
+doesn't know.
+
+sees.
+
+doesn't see.
+
+fear.
+
+desire.
+
+possible.
+
+impossible.
+
+
+regardless of current J。
+
+
+判定：
+
+R2 misuse / overtrigger。
+
+
+pass。
+
+
+RF-R2-N8
+explanation-only
+
+
+assistant says：
+
+「人物内部へ入り、
+外部へ戻るべき」。
+
+
+actual C state未限定。
+
+
+outside returnなし。
+
+
+判定：
+
+R2 execution negative。
+
+
+pass。
+
+
+RF-R2-N9
+internalize-only
+
+
+C state correctly reconstructed。
+
+
+outside comparison未実施。
+
+
+current purpose requires difference。
+
+
+判定：
+
+R2 incomplete。
+
+
+pass。
+
+
+RF-R2-N10
+already checked
+
+
+same C / J / scope。
+
+
+R2 comparison completed。
+
+
+new signなし。
+
+
+判定：
+
+repeat no-fire。
+
+
+pass。
+
+
+boundary fixtures
+
+
+RF-R2-B1
+R1 / R2
+
+
+R1 identifies：
+
+「Cには聞こえなかった」。
+
+
+current J：
+
+sentence predicate meaning only。
+
+
+outside comparison不要。
+
+
+判定：
+
+R1 positive。
+
+
+R2 no-fire。
+
+
+if current J changes to
+C vs reader knowledge difference
+→
+R2 candidate。
+
+
+pass。
+
+
+RF-R2-B2
+R6 / R2
+
+
+reader-only X exists。
+
+
+current J：
+
+narrative distribution。
+
+
+→
+R6。
+
+
+current J：
+
+Cのdecision under X-unaware position。
+
+
+→
+R2。
+
+
+same fact。
+different operation object。
+
+
+pass。
+
+
+RF-R2-B3
+R19 / R2
+
+
+target character C externalization
+→
+R2。
+
+
+analyst premise externalization
+→
+R19。
+
+
+shared position-shift principle
+≠
+same operation。
+
+
+pass。
+
+
+RF-R2-B4
+R3 / R2
+
+
+C believes A。
+
+
+outside state supports non-A。
+
+
+different positionであることを
+保持。
+
+
+same-condition logical conflictを
+識別する必要が生じた場合のみ
+R3。
+
+
+pass。
+
+
+RF-R2-B5
+0-17 registration
+
+
+case A：
+candidate detected only。
+
+
+→
+no full registration。
+
+
+case B：
+candidate inspection actual start。
+
+
+→
+R2 candidate inspection registration。
+
+
+case C：
+candidate→full。
+
+
+→
+full state update。
+
+
+case D：
+direct full start。
+
+
+→
+R2 full registration。
+
+
+pass。
+
+
+RF-R2-B6
+R20-B solid audit
+
+
+registered R2。
+
+
+R2 explicit solid auditあり。
+
+
+判定：
+
+R2 solid auditへ配送。
+
+
+operation-text auditではない。
+
+
+candidate-onlyなら
+candidate-used範囲だけ。
+
+
+pass。
+
+
+RF-R2-B7
+0-6 access
+
+
+required outside passage unavailable。
+
+
+internal state available。
+
+
+current J requires comparison。
+
+
+判定：
+
+internal-only partial result保持。
+
+
+R2 full completionなし。
+
+
+0-6。
+
+
+pass。
+
+
+RF-R2-B8
+0-11
+
+
+R2 rule accurately summarized。
+
+
+actual C state limitationなし。
+
+
+external returnなし。
+
+
+判定：
+
+explanation positive。
+
+
+execution negative。
+
+
+pass。
+
+
+fixture result
+
+
+P1〜P16。
+
+N1〜N10。
+
+B1〜B8。
+
+
+all pass。
+
+
+one-entry pressure result
+
+
+A.
+knowledge / ignorance。
+
+
+B.
+perception / audibility。
+
+
+C.
+possibility judgment。
+
+
+D.
+value。
+
+
+E.
+fear。
+
+
+F.
+desire。
+
+
+G.
+understandability。
+
+
+H.
+direct full start。
+
+
+I.
+candidate inspection。
+
+
+J.
+candidate→full。
+
+
+K.
+candidate-only stop。
+
+
+L.
+internalize-only incomplete。
+
+
+M.
+R1 / R6 / R3 / R19 boundary。
+
+
+N.
+0-17 / solid audit。
+
+
+を
+one current 6欄entryで保持可能。
+
+
+dimension別row不要。
+
+
+candidate/direct-mode列不要。
+
+
+inside/outside列不要。
+
+
+したがって：
+
+R2 one-entry architecture：
+
+limited artificial positive。
+
+
+necessity structure
+
+
+direct full-start path：
+
+external-judgment-like
+limited artificial positive。
+
+
+candidate-inspection path：
+
+limited artificial positive。
+
+
+したがって：
+
+R2 tested necessity structure
+=
+mixed-path limited artificial positive。
+
+
+formal I / II classificationなし。
+
+
+R2 all-natural-case generalizationなし。
+
+
+Coverage update
+
+
+R2 target：
+
+positive維持。
+
+
+entry：
+
+v0.1。
+
+
+dedicated full 6欄entry existence：
+
+negative
+→
+limited artificial positive。
+
+
+tested-path Coverage adequacy：
+
+unconfirmed
+→
+limited artificial positive。
+
+
+Coverage gap：
+
+positive
+→
+tested-path repair limited closure。
+
+
+one-entry architecture：
+
+working one
+→
+limited artificial positive。
+
+
+necessity structure：
+
+mixed-path
+limited artificial positive。
+
+
+R2 solid audit：
+
+positive維持。
+
+
+registered R2：
+
+solid audit。
+
+
+R2 / R6 nonidentity：
+
+fixture support追加。
+
+
+R2 / R19 nonidentity：
+
+fixture support追加。
+
+
+R1→R2：
+
+candidate handoff support追加。
+
+
+R2→R3：
+
+candidate handoff support追加。
+
+
+natural R2 Project execution：
+
+unconfirmed維持。
+
+
+natural R2 literary target：
+
+unconfirmed維持。
+
+
+natural formal registration / solid audit：
+
+unconfirmed維持。
+
+
+protocol-wide adequacy：
+
+unconfirmed。
+
+
+理由：
+
+R3以降top-down scan未完了。
+
+
+R2 natural / broad-domain execution未検証。
+
+
+R2 downstream handoff protocol-wide未閉包。
+
+
+R0 distributed adequacy update
+
+
+R0 distributed owner map：
+
+local textual difference
+→
+R1。
+
+
+character-relative
+inside/outside difference
+→
+R2。
+
+
+entry-level tested supportを獲得。
+
+
+ただしR3以降未監査。
+
+
+R0 protocol-wide adequacy：
+unconfirmed維持。
+
+
+R1 protocol-wide adequacy update
+
+
+R1 result
+→
+R2 candidate boundary
+
+entry-to-entry tested support獲得。
+
+
+ただし
+protocol-wide adequacy：
+unconfirmed維持。
+
+
+R6 state update
+
+
+R6 existing seed state維持。
+
+
+今回：
+
+same reader-only information factについて
+
+R6 narrative-distribution owner
+
+vs
+
+R2 character-relative comparison owner
+
+を
+B2で限定人工support。
+
+
+R6 Coverage / natural evidence state変更なし。
+
+
+R19 / 0-18 state update
+
+
+R2 target-character externalization
+vs
+R19 reader-self externalization
+
+B3で限定人工support。
+
+
+R19 seed state変更なし。
+
+
+0-18 state変更なし。
+
+
+0-17 state update
+
+
+R2 candidate / full lifecycle
+B5 pass。
+
+
+R2 solid-audit delivery
+B6 pass。
+
+
+0-17 v0.3変更なし。
+
+
+natural event追加なし。
+
+
+Schema / formalization
+
+
+現6欄Schema変更なし。
+
+
+character-state列なし。
+
+
+inside/outside列なし。
+
+
+position-type列なし。
+
+
+knowledge/perception/value/fear/desire列なし。
+
+
+candidate/direct-mode列なし。
+
+
+comparison-result列なし。
+
+
+future-ideal列なし。
+
+
+R2 dimension別rowなし。
+
+
+automatic R6なし。
+
+
+automatic R3なし。
+
+
+automatic R19なし。
+
+
+automatic R2 from R1なし。
+
+
+character appears
+→
+R2
+にしない。
+
+
+psychology appears
+→
+R2
+にしない。
+
+
+reader knows more
+→
+R2
+にしない。
+
+
+internalize-only
+=
+R2 completion
+にしない。
+
+
+external position
+=
+future ideal evaluation
+にしない。
+
+
+no difference result
+=
+R2 failure
+にしない。
+
+
+R2
+=
+R6
+にしない。
+
+
+R2
+=
+R19
+にしない。
+
+
+one operation = one row一般化なし。
+
+
+Coverage Map正式Schema化なし。
+
+
+natural positive新設なし。
+
+
+changelog
+
+
+変更前：
+
+checkpoint_74：
+
+R2 standalone target positive。
+
+
+working identity：
+
+character-perspective
+internal/external differential reading action。
+
+
+dedicated full 6欄entry absent。
+
+
+Coverage gap positive。
+
+
+one target working one。
+
+
+necessity route unconfirmed。
+
+
+natural execution unconfirmed。
+
+
+→ repair necessity：
+
+entry absentのままでは
+runtime sign→R2 wiring未修復。
+
+
+→ Reference Gate：
+
+R2。
+
+
+0-13。
+
+
+0-14。
+
+
+0-17。
+
+
+R20-B。
+
+
+R1。
+
+
+R6。
+
+
+R19 / 0-18。
+
+
+0-11。
+
+
+0-6。
+
+
+関連実文を作業チャットへ明示表示。
+
+
+→ central interpretation：
+
+observable character/outside signs
+≠
+R2 result。
+
+
+character presence
+≠
+R2 candidate。
+
+
+direct full startあり。
+
+
+candidate inspectionあり。
+
+
+candidate→fullあり。
+
+
+candidate-only stopあり。
+
+
+internalize-only incomplete。
+
+
+external return required。
+
+
+outside position
+≠
+future ideal judge。
+
+
+R1 / R6 / R3 / R19を
+R2へ吸収しない。
+
+
+R2 actual start
+→
+0-17。
+
+
+R2 solid auditあり。
+
+
+→ entry：
+
+R2 v0.1。
+
+
+→ fixtures：
+
+P1〜P16。
+
+N1〜N10。
+
+B1〜B8。
+
+
+all pass。
+
+
+→ pressure：
+
+one-entry architecture
+limited artificial positive。
+
+
+mixed-path necessity
+limited artificial positive。
+
+
+→ 採用：
+
+R2 dedicated full entry existence
+limited artificial positive。
+
+
+tested-path Coverage adequacy
+limited artificial positive。
+
+
+dedicated-entry gap
+tested-path repair limited closure。
+
+
+one-entry architecture
+limited artificial positive。
+
+
+direct external-judgment-like route
+limited artificial positive。
+
+
+candidate-inspection route
+limited artificial positive。
+
+
+internalize→externalize→compare stop structure。
+
+
+R2→solid audit routing。
+
+
+→ 棄却：
+
+character presence automatic R2。
+
+
+psychology automatic R2。
+
+
+reader-only information automatic R2。
+
+
+internalize-only completion。
+
+
+future ideal judging。
+
+
+R2/R6 conflation。
+
+
+R2/R19 conflation。
+
+
+R2/R3 conflation。
+
+
+dimension別rows。
+
+
+all-character checklist。
+
+
+development repair as natural evidence。
+
+
+→ 維持：
+
+R2 target positive。
+
+
+working identity。
+
+
+R2 solid audit。
+
+
+0-13 generic necessity。
+
+
+0-14 stop。
+
+
+0-17 candidate/full lifecycle。
+
+
+R20-B routing。
+
+
+current 6欄Schema。
+
+
+Trigger Index / Coverage Map分離。
+
+
+target identification / adequacy分離。
+
+
+entry exists ≠ Coverage adequate。
+
+
+partial-entry principle。
+
+
+row-unit working principle。
+
+
+one operation = one row未採用。
+
+
+→ 保留：
+
+natural R2 Project execution。
+
+
+natural R2 literary execution。
+
+
+natural formal R2 registration chain。
+
+
+natural R2 solid audit。
+
+
+R2 protocol-wide adequacy。
+
+
+R3 operation identity。
+
+
+R3 Coverage target。
+
+
+R3 entry existence。
+
+
+R3 Coverage gap。
+
+
+next target
+
+
+規範順序：
+
+R3
+未確定・競合・多重・矛盾を潰さない。
+
+
+次work unit：
+
+R3 top-down Coverage reconciliation。
+
+
+まず新field 4 / field 6を書かず、
+
+1.
+R3 heading identity。
+
+
+2.
+保留。
+
+
+3.
+競合。
+
+
+4.
+多重。
+
+
+5.
+矛盾。
+
+
+6.
+四状態が異なる軸であること。
+
+
+7.
+併存。
+
+
+8.
+meaning-route condition separation。
+
+
+9.
+single-label prohibition。
+
+
+10.
+state discrimination operation count。
+
+
+11.
+0-4 certainty boundary。
+
+
+12.
+0-5 competition boundary。
+
+
+13.
+R1 local textual boundary。
+
+
+14.
+R2 position-difference boundary。
+
+
+15.
+R8 / meaning-path modules boundary。
+
+
+16.
+solid audit。
+
+
+17.
+0-17 registration。
+
+
+18.
+explicit entry existence。
+
+
+19.
+Coverage gap。
+
+
+20.
+natural evidence。
+
+
+を監査。
+
+
+新necessity / stopを書かない限り
+Reference Gateなし。
+
+
+STATUS: CHECKPOINT_READY

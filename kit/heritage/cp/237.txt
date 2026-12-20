@@ -1,0 +1,162 @@
+Trigger_Index_seed_checkpoint_237
+
+STATUS: LOGICAL CHECKPOINT / NATURAL PILOT PERSISTENCE CLOSED / EVIDENCE-STATE PROJECTION REFRESH NECESSITY LOCAL PASS / PROJECT PERSISTENCE PENDING
+
+Normative source:
+構造的読解プロトコル v8.3.18
+
+Development predecessor:
+logical Trigger_Index_seed_checkpoint_236.txt
+(byte-preserved inside checkpoint_archive_ultravolume_001_236.txt)
+
+WORK-UNIT START / CURRENT PROJECT MEMBERSHIP AUTHORITY
+
+Current attached Project inventory:
+24 / 25.
+free slots: 1.
+
+Direct current Project-source rediscovery confirmed:
+- Project_Persistence_State_Update_Natural_Execution_Pilot_v0.1.txt
+  bytes=10372
+  sha256=2edb17e5bf36be5fe0822375372bb850c1652b8d56643ee4d69199cc37709956
+- checkpoint_archive_ultravolume_001_236.txt
+  bytes=6971627
+  sha256=46bfaccbff389a7160f4f9692f2b27f9cf6399545143c1cdcfa6a9f72b2454ba
+
+Therefore checkpoint_236 persistence condition is satisfied.
+
+ADOPTED AS PROJECT-PERSISTED
+
+PASS_LIVE_PROJECT_PERSISTENCE_STATE_UPDATE_NATURAL_EXECUTION_LIMITED
+
+saved strength only:
+- R18 direct full-start natural Project occurrence positive at one live persistence transition;
+- 0-17 registration → R18 solid audit → finite closure positive at one live monitored event;
+- 0-7 one live no-start necessity-boundary observation positive, standalone natural execution unconfirmed;
+- 0-9 non-retroactive discipline applied inside R18, standalone natural execution unconfirmed.
+
+PREFERRED_CURRENT_LOOKUP_V1.2_PROMOTED_STABLE remains Project-persisted.
+
+CURRENT CONCRETE DEVELOPMENT DELTA
+
+Coverage_Map_candidate_v0.1 and Materialization_Source_Manifest_v0.1 still contain predecessor natural-state projections for 0-7 / 0-9 / 0-17 / R18.
+The Project-persisted natural pilot therefore creates bounded current-state projection staleness.
+
+This is not a runtime Coverage gap.
+Existing entrances succeeded in the live pilot.
+
+Artifact_Retrieval_Index_candidate_v1.2 fixes exact Coverage v0.1 / Manifest v0.1 hashes and physical boundaries, so partial projection refresh would create structural fragmentation.
+
+CREATED LOCAL NECESSITY AUDIT
+
+Natural_Evidence_State_Projection_Refresh_Necessity_Audit_v0.1.txt
+bytes=11936
+sha256=51bb6c489cabb4cc541ef532d88db2642255dd858570209f0e108f4178e24393
+
+result:
+PASS_NATURAL_EVIDENCE_STATE_PROJECTION_REFRESH_NECESSITY
+
+Selected complete refresh set for a later work unit:
+1. Coverage_Map_candidate_v0.2.txt
+2. Materialization_Source_Manifest_v0.2.txt
+3. Artifact_Retrieval_Index_candidate_v1.3.txt
+4. Cross_Artifact_Consistency_Audit_v0.14.txt
+
+Selected evidence-state deltas only:
+- 0-7: one live no-start boundary observation; standalone natural execution remains unconfirmed.
+- 0-9: one live non-retroactive discipline application inside R18; standalone natural execution remains unconfirmed.
+- 0-17: one live R18 registration/audit/closure event positive; general natural adequacy unconfirmed.
+- R18: one live persistence-state direct update positive; general natural adequacy unconfirmed.
+
+No Trigger row rewrite.
+No Regression refresh.
+No new Coverage target.
+No new runtime operation.
+No field 4 / field 6 rewrite.
+No Schema change.
+No full 1,875 semantic replay.
+Reference Gate: not used.
+
+CAPACITY
+
+Current before adding necessity audit:
+24 / 25 free1.
+
+Add exactly:
+Natural_Evidence_State_Projection_Refresh_Necessity_Audit_v0.1.txt
+
+Expected after audit persistence + checkpoint archive replacement:
+25 / 25 free0.
+
+Do not partially add the four refresh artifacts.
+
+SELECTED LATER PHYSICAL-ONLY CAPACITY REPAIR
+
+Create Project_Source_History_Superarchive_v0.7.txt as an opaque byte-preserved carrier for exactly:
+- Project_Source_History_Superarchive_v0.6.txt
+- Project_Source_Predecessor_Retirement_Audit_v0.9.txt
+- Project_Source_Post_Retirement_Stability_Audit_v0.8.txt
+- Project_Source_Refreshed_v1.1_Discovery_Audit_v0.1.txt
+- Project_Source_Predecessor_Retirement_Audit_v0.10.txt
+- Project_Source_Post_Retirement_Stability_Audit_v0.9.txt
+
+Planned arithmetic after this audit fills capacity:
+25 / 25 -> remove6 + add1 = 20 / 25 free5.
+Then add four complete refresh artifacts = 24 / 25 free1.
+Checkpoint archive replacement net0.
+
+This is physical source management only.
+Semantic retirement: none.
+Provenance retirement: none.
+
+CURRENT JUDGMENT
+
+Project-persisted natural pilot:
+positive at one-live-transition saved strength.
+
+current-state projection staleness:
+positive, bounded to natural evidence metadata for 0-7 / 0-9 / 0-17 / R18.
+
+runtime Coverage gap:
+none discovered.
+
+Trigger six-column Schema:
+unchanged.
+
+Reference Gate:
+not used.
+
+natural literary / research / serial-literary / whole-protocol execution:
+unconfirmed.
+
+protocol-wide adequacy:
+unconfirmed.
+
+PROJECT PERSISTENCE BOUNDARY
+
+Natural_Evidence_State_Projection_Refresh_Necessity_Audit_v0.1 is local / Project persistence pending.
+Selected History v0.7 capacity repair and four-artifact refresh are not yet executed.
+
+NEXT REQUIRED WORK UNIT
+
+First directly rediscover:
+- Natural_Evidence_State_Projection_Refresh_Necessity_Audit_v0.1.txt
+- checkpoint_archive_ultravolume_001_237.txt
+and verify actual Project state 25 / 25 free0.
+
+If PASS:
+1. execute selected History v0.7 physical-only consolidation;
+2. verify exact byte recovery of all six logical sources;
+3. create the four selected complete projection-refresh artifacts together;
+4. create logical checkpoint_238 and successor archive;
+5. leave refreshed projection Project persistence pending until a subsequent current-inventory rediscovery.
+
+Do not use free capacity as semantic-retirement authorization.
+
+LABELS
+
+PASS_LIVE_PROJECT_PERSISTENCE_STATE_UPDATE_NATURAL_EXECUTION_LIMITED
+PASS_NATURAL_EVIDENCE_STATE_PROJECTION_REFRESH_NECESSITY
+PREFERRED_CURRENT_LOOKUP_V1.2_PROMOTED_STABLE
+PROJECT_PERSISTENCE_PENDING_FOR_NATURAL_EVIDENCE_STATE_PROJECTION_REFRESH_NECESSITY
+REFERENCE_GATE_NOT_USED

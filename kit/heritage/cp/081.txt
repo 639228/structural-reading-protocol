@@ -1,0 +1,4922 @@
+Trigger_Index_seed_checkpoint_81
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+
+standalone logical checkpoints：
+checkpoint_77〜80。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_80.txt
+
+archive作業自体を
+Trigger / Coverage / natural evidenceへ数えない。
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜80の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_80時点
+
+R5 heading：
+
+standalone substantive target：
+negative。
+
+dispatch / noncollapse boundary。
+
+R5-A〜E：
+
+各standalone Coverage target：
+positive。
+
+current substantive target count：
+five。
+
+各working target count：
+one。
+
+各solid audit：
+positive。
+
+dedicated full 6欄entry：
+
+A absent。
+B absent。
+C absent。
+D absent。
+E absent。
+
+Coverage gaps：
+
+A positive。
+B positive。
+C positive。
+D positive。
+E positive。
+
+R5-A legacy row-unit evidence：
+
+checkpoint_10
+limited artificial development support only。
+
+R5-A multiple entrancesを
+one rowへ保持可能という
+limited falsification。
+
+full entry existence positiveにはしない。
+
+natural R5-A〜E：
+unconfirmed。
+
+checkpoint_80末尾で：
+
+0-13 next-step selection actual restart。
+
+R5-A dedicated-entry repair
+を次手として選択。
+
+R5-A substantive start自体とは
+混同しない。
+
+
+今回の対象
+
+1.
+R5-A repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R5-A full 6欄entry v0.1。
+
+4.
+observable trigger
+vs
+post-search result。
+
+5.
+confirmed quotation route。
+
+6.
+grounded quotation/source suspicion route。
+
+7.
+distinctive wording only negative。
+
+8.
+source already known route。
+
+9.
+source discovery purpose。
+
+10.
+original/current difference-analysis purpose。
+
+11.
+memory candidate role。
+
+12.
+internal-source / self-reuse scope。
+
+13.
+cultural-domain anti-bias。
+
+14.
+anti-exhaustive-domain search。
+
+15.
+direct full-start。
+
+16.
+candidate inspection。
+
+17.
+candidate→full。
+
+18.
+candidate-only stop。
+
+19.
+source-not-found result。
+
+20.
+absence / uniqueness nonpromotion。
+
+21.
+0-1 reference fixation。
+
+22.
+0-6 inaccessible original/source。
+
+23.
+0-8 proxy / memory boundary。
+
+24.
+0-16 quantified/absence boundary。
+
+25.
+0-18 owner-embedded reference check。
+
+26.
+R5-C intermediate-medium boundary。
+
+27.
+R4 serial-past-text boundary。
+
+28.
+0-17 registration。
+
+29.
+R5-A solid audit。
+
+30.
+one-entry pressure。
+
+31.
+限定人工fixture。
+
+32.
+Coverage state update。
+
+33.
+next repair selection。
+
+を行う。
+
+
+新Schema。
+
+quotation列。
+
+source列。
+
+memory-candidate列。
+
+internal/external列。
+
+cultural-domain列。
+
+search-stage列。
+
+difference-analysis列。
+
+direct/candidate列。
+
+absence列。
+
+medium列。
+
+owner列。
+
+automatic 0-16。
+
+automatic 0-18 duplicate。
+
+automatic R5-C。
+
+automatic R4。
+
+automatic R15-C。
+
+automatic natural positive。
+
+を前提化しない。
+
+
+今回のdevelopment repair自体を、
+
+R5-A natural Project positive。
+
+R5-A natural textual execution positive。
+
+R5-C natural positive。
+
+0-16 natural positive。
+
+0-18 natural positive。
+
+R4 natural positive。
+
+その他natural evidence
+
+へ数えない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+R5-A standalone Coverage target positive。
+
+dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+
+current R5 top-down reconciliationでは、
+
+R5-Aについて
+
+quotation confirmed。
+
+grounded quotation/source suspicion。
+
+distinctive wording only。
+
+current J dependency。
+
+source discovery。
+
+original verification。
+
+source-known difference analysis。
+
+memory candidate。
+
+internal source / self-reuse。
+
+direct full start。
+
+candidate inspection。
+
+candidate→full。
+
+candidate-only stop。
+
+source not found。
+
+absence-claim boundary。
+
+intermediate-medium handoff。
+
+0-1 / 0-6 / 0-8 /
+0-16 / 0-18 / R5-C / R4 boundary。
+
+registration / solid audit。
+
+stop。
+
+をruntimeから
+self-containedに再取得できるentryが必要。
+
+
+legacy row-unit artifactは、
+
+confirmed quote entrance
+＋
+grounded suspicion entrance
+
+をone rowへ保持できることだけを
+limited falsifyした。
+
+
+field 4。
+
+field 6。
+
+full routing。
+
+solid audit。
+
+source-not-found。
+
+absence boundary。
+
+difference-analysis completion。
+
+owner handoff。
+
+を被覆しない。
+
+
+したがって：
+
+legacy artifact aloneでは
+current Coverage closure不成立。
+
+
+candidate next stepは
+checkpoint_80ですでにR5-Aへ選択済み。
+
+
+複数next-step candidatesからの
+追加0-13次手選択はrepair着手前にはno-fire。
+
+
+判定：
+
+R5-A Coverage gap repair
+necessary。
+
+
+Reference Gate
+
+
+新field 4 necessity boundary。
+
+新field 6 stop。
+
+を作るため起動。
+
+
+対応条文：
+
+R5 heading
+引用・出所・伝達・研究系譜。
+
+
+R5-A
+引用・出典探索。
+
+
+0-13
+候補検知・検査起動・本格起動・
+読解粒度・能動的探究を分ける。
+
+
+0-14
+モジュールの共通停止原則。
+
+
+0-17
+監査ルート記録。
+
+
+boundary：
+
+0-1
+参照対象を固定する。
+
+
+0-6
+参照不能時の共通処理。
+
+
+0-8
+参照対象と代理物を混同しない。
+
+
+0-16
+量化・全称・頻度・不存在命題の検証。
+
+
+0-18
+監査支援の三経路。
+
+
+R5-C
+出所・媒体・伝達経路。
+
+
+R4
+連載では実際の過去本文へ戻る。
+
+
+必要に応じ：
+
+0-2
+命題・判断種別・要求確度。
+
+
+0-7
+確認・推論・情報状態。
+
+
+R15-C
+research-question transition。
+
+
+E9
+新規性・独創性・先行関係評価。
+
+
+作業チャットへ明示表示したR5 heading
+
+
+「R5-A〜Eは関連するが、
+発火条件を共有しない。」
+
+
+「一つが非該当であることを理由に、
+他を休止させない。」
+
+
+「別操作が必要になった場合、
+その発火条件を確認し、
+起動時点で監査ルートへ登録する。」
+
+
+作業チャットへ明示表示したR5-A発火条件
+
+
+「引用であると確認された場合、
+または
+引用・出典・由来を具体的に疑う根拠が生じた場合、
+探索の必要性を判断する。」
+
+
+「特徴的な文言が存在するだけで
+検索義務を発生させない。」
+
+
+作業チャットへ明示表示したR5-A探索順序
+
+
+「原則として三段階で行う。」
+
+
+第一段階：
+
+本文に実在する文字列から探す。
+
+
+完全一致で十分な候補が得られない場合、
+
+本文文字列を核として、
+
+短縮。
+
+分割。
+
+表記変更。
+
+特徴語抽出。
+
+複数箇所の組合せ。
+
+その他を必要に応じて行う。
+
+
+第二段階：
+
+記憶候補がある場合、
+本文との具体的対応を明らかにする。
+
+
+語形。
+
+意味。
+
+構文。
+
+配置。
+
+人物・場面・モチーフ。
+
+翻訳・言い換え・省略・変形。
+
+その他の具体的対応点を見る。
+
+
+第三段階：
+
+候補に検査可能な根拠が生じた後、
+
+候補名で原典・信頼できる資料を確認する。
+
+
+「原典を見なければ
+対応の有無そのものを検査できない場合、
+
+原典未確認であることを理由に
+探索を停止させない。」
+
+
+「『何を確認したい候補なのか』を
+本文側から具体化できれば
+検査対象として進めてよい。」
+
+
+作業チャットへ明示表示したR5-A探索範囲
+
+
+文化的・学術的序列で
+不必要に狭めない。
+
+
+本文に具体的徴候がある限り、
+
+古典。
+
+哲学。
+
+宗教。
+
+絵画。
+
+ゲーム。
+
+BGM。
+
+歌謡曲。
+
+広告。
+
+ネットミーム。
+
+匿名俗説。
+
+その他も候補になりうる。
+
+
+ただし：
+
+文化的平等を理由に
+無関係な領域を網羅探索しない。
+
+
+自作内部も
+引用元・再使用元になりうる。
+
+
+前話。
+
+外伝。
+
+章題。
+
+作者別作品。
+
+作者自身の文章。
+
+同一作者圏の過去テクスト。
+
+
+具体的対応があれば
+探索対象になりうる。
+
+
+探索履歴：
+
+次回探索の事前分布として使用可。
+
+
+結論にはしない。
+
+
+作業チャットへ明示表示したR5-A出所確認後
+
+
+「出所を確認できた場合、
+必要なら原典の前後へ行く。」
+
+
+「出典名を特定しただけで
+引用分析を終了しない。」
+
+
+必要に応じて：
+
+原典の話者。
+
+聞き手。
+
+参与者。
+
+引用先の話者。
+
+聞き手。
+
+省略。
+
+追加。
+
+語順変更。
+
+翻訳。
+
+文脈移動。
+
+話者変更。
+
+関係変化。
+
+を見る。
+
+
+原典との差分で新意味が生じた場合、
+
+原典側意味が消えたか。
+
+差として残ったまま重層化したか。
+
+を必要に応じて区別。
+
+
+差分帰属に
+
+既訳。
+
+別版。
+
+抄訳。
+
+編集。
+
+中間媒体。
+
+その他
+
+が関与する可能性
+→
+R5-C必要性確認。
+
+
+作業チャットへ明示表示したR5-A固有監査
+
+
+「本文文字列
+→
+記憶候補との具体的照合
+→
+候補名による検査、
+
+という順序を保ったか。」
+
+
+「原典確認前の完全証明を要求して
+探索停止していないか。」
+
+
+「出所確認前に
+引用機能を完成させていないか。」
+
+
+「出典特定だけで
+必要な差分分析を終了していないか。」
+
+
+「探索範囲を
+文化的序列だけで狭めていないか。」
+
+
+「自作内部の具体的な引用・反復候補を、
+外部引用でないという理由だけで
+除外していないか。」
+
+
+「逆に、
+探索範囲の広さを理由に
+無関係な領域を網羅していないか。」
+
+
+「中間媒体が関与するなら
+R5-Cの必要性を確認したか。」
+
+
+作業チャットへ明示表示した0-13
+
+
+candidate detection：
+
+candidate notice
+≠
+actual necessity。
+
+
+candidate detectionだけでは
+meaning / source / origin等を完成させない。
+
+
+candidate inspection actual start
+→
+0-17 candidate registration。
+
+
+検査目的起動：
+
+candidate featureが
+current judgmentをmaterially変える可能性。
+
+
+limited operationで
+
+material。
+
+nonmaterial。
+
+unresolved。
+
+を識別見込み。
+
+
+ただし：
+
+inspectable
+≠
+necessary。
+
+
+candidate uninspectedなら
+
+current request / required judgment
+が成立せず、
+
+limited inspectionに
+substantive discriminationがある
+
+→
+candidate inspection necessary。
+
+
+uninspectedでも
+current request / required judgment strength/type成立
+
+→
+candidate保持可。
+
+
+「検査できるから検査するのではない。
+検査しなければ今回必要な判断が成立しない時に検査する。」
+
+
+candidate inspection result material
+→
+必要範囲でfull start。
+
+
+candidate→full時
+0-17 state update / add。
+
+
+nonmaterial
+→
+stop。
+
+
+current materials insufficient
+→
+unprocessed / unconfirmed stop。
+
+
+full start：
+
+module-specific trigger再確認。
+
+
+solid procedure再確認。
+
+
+start時点で0-17 registration。
+
+
+stop：
+0-14。
+
+
+作業チャットへ明示表示した0-14
+
+
+「モジュールは、
+起動目的に必要な識別が得られた時点で停止する。」
+
+
+「次の可能性が論理的に残ることだけを理由に
+探索を継続しない。」
+
+
+necessary discrimination complete
+→
+stop。
+
+
+material involvement absent
+→
+stop。
+
+
+current material insufficient
+＋
+no additional check material
+→
+unconfirmed / unprocessed stop。
+
+
+required reference inaccessible
+→
+0-6。
+
+
+new evidence / request / sign
+→
+restart possible。
+
+
+作業チャットへ明示表示した0-17
+
+
+candidate detection only
+→
+full registrationなし。
+
+
+candidate inspection start
+→
+R5-A candidate inspection registration。
+
+
+candidate→full
+→
+R5-A full startへstate update / add。
+
+
+direct full start
+→
+start時点でR5-A full registration。
+
+
+R5-Aにはexplicit solid audit。
+
+
+registered R5-A
+→
+R5-A solid audit。
+
+
+R5 heading全体へ一括登録しない。
+
+
+作業チャットへ明示表示した0-1
+
+
+後続操作前に、
+
+current judgmentを拘束する
+actual reference targetを確認。
+
+
+作品本文。
+
+引用。
+
+原典。
+
+過去本文。
+
+その他
+
+を区別。
+
+
+対象を
+
+general issue。
+
+typical question。
+
+easy-to-answer claim。
+
+stronger / weaker proposition。
+
+へ変換しない。
+
+
+R5-Aでは：
+
+何の本文文字列 / quotation candidate /
+source relationを調べるのか
+
+がcurrent purpose上fixedであることを確認。
+
+
+作業チャットへ明示表示した0-6
+
+
+必要な
+
+検索。
+
+原典。
+
+引用元。
+
+外部資料。
+
+へaccess不能なら、
+
+checked扱い禁止。
+
+
+reference-dependent judgmentだけ：
+
+unconfirmed。
+
+hold。
+
+scope-limited。
+
+
+memory / reputation / surrounding material /
+plausible inference
+
+で穴埋めしない。
+
+
+search unavailable
+≠
+source unknown。
+
+
+external verification unavailable
+≠
+source unknown。
+
+
+unconfirmed
+≠
+nonexistent。
+
+
+作業チャットへ明示表示した0-8
+
+
+summary
+≠
+text。
+
+
+memory
+≠
+past/original text。
+
+
+theory explanation
+≠
+original。
+
+
+search snippet
+≠
+source material。
+
+
+ただし
+補助物がその情報のprimary source
+である場合はactual roleを確認。
+
+
+R5-Aでは：
+
+memory candidate
+=
+candidate cue。
+
+
+search snippet
+=
+candidate / locator
+になりうる。
+
+
+automatic source confirmationにはしない。
+
+
+作業チャットへ明示表示した0-16
+
+
+all / always / never / only / first / last /
+nonexistence等を
+current conclusionへ使うなら、
+
+claim scopeを実際に検査。
+
+
+「見つからなかった」
+≠
+「存在しないことが確認された」。
+
+
+quantified claim不要
+→
+exhaustive search義務なし。
+
+
+R5-A search failureだけから：
+
+no source exists。
+
+unique source。
+
+first use。
+
+only version。
+
+all versions。
+
+へ昇格しない。
+
+
+必要ならseparate 0-16。
+
+
+作業チャットへ明示表示した0-18
+
+
+reference checking：
+
+current judgment / inference / operationを
+
+text。
+
+original。
+
+external material。
+
+search result。
+
+その他binding reference
+
+へactual returnしcomparison。
+
+
+R5-A自身が
+
+same original/source
+＋
+same source/current comparison
+
+を
+solid procedureとしてactual executeする場合、
+
+same actを
+R5-A + standalone 0-18
+としてduplicate startしない。
+
+
+separable another reference X
+→
+0-18 candidate。
+
+
+作業チャットへ明示表示したR5-C
+
+
+source / medium / transmission
+がjudgmentに関与
+→
+R5-C。
+
+
+source
+≠
+medium。
+
+
+A→B→C
+をA→Cへ圧縮しない。
+
+
+difference stage unknownなら
+current author/speakerだけへ
+automatic attributionしない。
+
+
+R5-A：
+
+quotation/source candidate search
+＋
+original verification
+＋
+source/current local difference。
+
+
+R5-C：
+
+medium / chain / direct receipt /
+external verifiability。
+
+
+作業チャットへ明示表示したR4
+
+
+serial / continuing textで、
+
+later meaningをpastへ自動遡及させず、
+
+past text itselfへ戻って
+historical supportを確認。
+
+
+same past passageが
+source/reuse/quotation origin candidateとして問題
+→
+R5-A possible。
+
+
+same past passageが
+later meaning historical supportだけの問題
+→
+R4。
+
+
+Reference Gate central interpretation
+
+
+I.
+observable sign
+≠
+source result
+
+
+field 1へ：
+
+「source is X」。
+
+「this is definitely quotation」。
+
+「original says Y」。
+
+「difference is omission」。
+
+「no source exists」。
+
+を
+
+R5-A execution後に初めて
+必要強度で識別可能なresultとして
+先取りしない。
+
+
+ただし：
+
+quotation confirmed
+
+が
+external attribution / prior verified evidence /
+explicit quotation marker等により
+already current factである場合、
+
+R5-A normative trigger entranceとして使用可。
+
+
+II.
+distinctive wording
+≠
+grounded source suspicion
+
+
+特徴的文言がある。
+
+
+unusual phrase。
+
+
+cultural referenceっぽい。
+
+
+有名そう。
+
+
+だけでは
+R5-A trigger sufficientにしない。
+
+
+grounded suspicion側は、
+
+specific current text fragment / structure T。
+
+
+specific candidate source family / source relation
+or
+specific concrete correspondence cue。
+
+
+current Jへrelationがmaterialになりうる。
+
+
+等、
+
+何を確認したいcandidateかを
+本文側からconcretely固定できる
+observable stateを必要とする。
+
+
+最終source identityは先取りしない。
+
+
+III.
+quotation confirmed
+≠
+automatic search
+
+
+R5-A本文：
+
+quotation confirmed
+or grounded suspicion
+→
+探索の必要性を判断。
+
+
+したがって：
+
+quotation confirmed
+だけでは
+full search mandatoryではない。
+
+
+source / original relation / differenceが
+
+current request。
+
+required judgment。
+
+active inquiry。
+
+evaluation。
+
+research proposition。
+
+その他current J
+
+を変えないなら、
+
+R5-A追加起動不要。
+
+
+IV.
+direct full-start
+
+
+着手前に：
+
+A.
+specific current judgment J。
+
+
+B.
+specific text fragment / utterance /
+reuse candidate T fixed。
+
+
+C.
+次のいずれか：
+
+C1.
+Tがquotation / reuseであることはalready confirmed。
+
+C2.
+Tについてsource/originを具体的に疑う
+observable groundsあり。
+
+
+D.
+Jが
+
+source identity。
+
+source correspondence。
+
+original verification。
+
+source/current difference。
+
+quotation function as source-dependent relation。
+
+の少なくとも一つへmaterially依存。
+
+
+E.
+R5-A actual exploration / original checkに
+substantive discrimination。
+
+
+F.
+R5-A未実行では
+current required J成立しない。
+
+
+→
+R5-A full start。
+
+
+このpathでは
+
+searchしてから
+「search必要だったか」
+を決めるcandidate stageを
+mechanically追加しない。
+
+
+V.
+candidate-inspection
+
+
+observable：
+
+A.
+specific T。
+
+
+B.
+grounded source/origin suspicion
+or
+specific memory candidate /
+correspondence cue。
+
+
+C.
+current J。
+
+
+D.
+しかし：
+
+source relationがJへmaterialか。
+
+
+mere resemblance / memory associationで
+nonmaterialか。
+
+
+R5-C / R4 / other owner issueか。
+
+
+が未識別。
+
+
+E.
+その差を未検査で残すと
+current J成立せず。
+
+
+F.
+limited R5-A checkにより
+
+R5-A material。
+
+R5-A nonmaterial。
+
+other-owner-needed。
+
+current unresolved。
+
+を実質識別可能。
+
+
+→
+R5-A candidate inspection。
+
+
+candidate stageを
+full cultural-domain searchへしない。
+
+
+candidate purposeに必要な範囲だけ。
+
+
+VI.
+0-1 owner first
+
+
+specific T / source-relation target自体が
+未固定。
+
+
+「何かの引用かもしれない」
+だけ。
+
+
+どのphrase / relationを
+current Jがbinding targetとするか不明。
+
+
+→
+0-1 / local reading first。
+
+
+R5-Aを
+unbounded source-generation operationへしない。
+
+
+VII.
+memory candidate
+
+
+memory candidateあり
+≠
+source confirmed。
+
+
+memory candidate＋
+specific Tとのconcrete correspondence
+がcurrent Jへmaterialに関与しうる。
+
+
+→
+R5-A candidate/full input possible。
+
+
+memoryを原典代用にしない。
+
+
+VIII.
+source known route
+
+
+source Xはalready verified。
+
+
+current Jがsource nameだけで成立
+＋
+difference analysis不要。
+
+
+→
+new R5-A no-fire possible。
+
+
+source X knownだが、
+
+current Jが
+
+original context。
+
+speaker/listener relation。
+
+omission/addition。
+
+translation。
+
+context movement。
+
+relation change。
+
+source-current meaning difference。
+
+へmaterialに依存。
+
+
+→
+R5-A full start possible。
+
+
+「source known」
+≠
+R5-A always complete。
+
+
+「source known」
+≠
+difference analysis always necessary。
+
+
+current J dependencyで決める。
+
+
+IX.
+source not found
+
+
+necessary discriminative searchを
+current scopeで実行。
+
+
+source candidate not confirmed。
+
+
+valid R5-A result：
+
+source unconfirmed / unresolved。
+
+
+これ自体から：
+
+no source exists。
+
+original absent。
+
+unique self-generated phrase。
+
+prior use nonexistent。
+
+を生成しない。
+
+
+current Jが
+source unresolvedのままでも
+scope-limitedに成立するならstop。
+
+
+absence / uniqueness claim必要
+→
+0-16。
+
+
+X.
+internal-source / self-reuse
+
+
+source candidateが
+
+past installment。
+
+chapter title。
+
+author other work。
+
+author own prose。
+
+same-work earlier text。
+
+等でも、
+
+specific quotation / reuse origin relation
+がcurrent Jへmaterial
+→
+R5-A。
+
+
+external cultureでないことだけで除外しない。
+
+
+ただし：
+
+same continuing past textの
+historical support only
+→
+R4。
+
+
+XI.
+cultural domain
+
+
+specific textual groundsがあれば
+high / low culture hierarchyで
+candidate除外しない。
+
+
+しかし：
+
+all cultural domains equal
+
+を理由に
+multiple unrelated domainsを
+exhaustive searchしない。
+
+
+search scopeは
+current T / candidate / Jの
+discriminative relationへ拘束。
+
+
+XII.
+R5-C handoff
+
+
+R5-Aでsource X確認。
+
+
+difference Dあり。
+
+
+D attributionが
+
+translation。
+
+edition。
+
+abridgement。
+
+editing。
+
+intermediate medium。
+
+relay chain。
+
+のどこで生じたか
+current Jへmaterial。
+
+
+→
+R5-C candidate。
+
+
+R5-Aが
+chainを推測して埋めない。
+
+
+R5-C resultが必要になるまで
+R5-A source identity / local differenceとして
+independentに成立する部分は保持。
+
+
+XIII.
+0-18 boundary
+
+
+R5-A original verification自身が
+same reference returnをowner-embedded execution。
+
+
+same original / same comparison
+duplicate 0-18なし。
+
+
+R5-A外のseparate binding source
+→
+0-18 possible。
+
+
+XIV.
+0-16 boundary
+
+
+R5-A：
+which source / correspondence / local difference。
+
+
+0-16：
+quantified scope / absence / uniqueness。
+
+
+one search failure
+≠
+absence proof。
+
+
+XV.
+completion need is purpose-sensitive
+
+
+R5-A solid audit：
+
+「出典特定だけで
+必要な差分分析を終了していないか。」
+
+
+したがって：
+
+difference analysisが
+current Jへ必要なら、
+source name identification aloneでstopしない。
+
+
+一方：
+
+current Jが
+source identityだけを要求し、
+
+original relationがrequired strengthでverified、
+
+additional difference analysisが
+current Jをmaterially変えないなら、
+
+「必要なら原典の前後へ行く」
+に従い、
+
+all possible contextual differencesを
+義務探索しない。
+
+
+Reference Gate correspondence
+
+
+field 1：
+
+observable：
+
+T。
+
+confirmed quotation state。
+
+grounded source suspicion。
+
+memory candidate cue。
+
+current J。
+
+source-known state。
+
+difference-analysis need cue。
+
+
+final source / difference result
+を先取りしない。
+
+
+field 3：
+
+operation後に：
+
+candidate correspondence。
+
+source identity confirmation / nonconfirmation。
+
+original-current relation。
+
+local difference。
+
+meaning relation。
+
+scope。
+
+を含めてよい。
+
+
+field 4：
+
+field 3 resultを前提にせず、
+
+J dependency。
+
+T fixation。
+
+grounded suspicion。
+
+already-known source state。
+
+limited-check discrimination。
+
+でnecessity判定。
+
+
+direct full
+＋
+candidate inspectionを保存。
+
+
+field 6：
+
+0-14 common stop。
+
+
+R5-A purpose：
+
+current Jに必要な
+source/original/difference discrimination。
+
+
+candidate-only stop。
+
+
+source unresolved valid stop。
+
+
+absence claimへのautomatic promotion禁止。
+
+
+difference neededなら
+source nameだけでstop禁止。
+
+
+difference unnecessaryなら
+all context analysis義務なし。
+
+
+Reference Gate result：
+
+pass。
+
+
+R5-A entry v0.1
+
+
+1.
+観察可能な発火徴候
+
+
+positive / candidate signs：
+
+
+A.
+current task / reading / analysis /
+evaluation / inquiry / researchに
+
+specific current judgment J
+
+がある。
+
+
+B.
+Jに関係する
+specific text-side target Tがある。
+
+
+T examples：
+
+specific phrase。
+
+utterance。
+
+sentence。
+
+title。
+
+repeated wording。
+
+self-reuse candidate。
+
+translation-like wording。
+
+other concrete text unit。
+
+
+Tを
+「引用らしい何か」
+というabstract targetへしない。
+
+
+C.
+次のいずれかがobservable：
+
+
+C1.
+Tがquotation / reuseであることが
+
+explicit attribution。
+
+reliable prior verification。
+
+textual marking。
+
+other already-established evidence
+
+によって
+current state上confirmed。
+
+
+ただしsource identity / original relation
+までconfirmedとは限らない。
+
+
+C2.
+Tについて、
+
+quotation / source / originを
+concretely疑うgroundsがある。
+
+
+groundsは少なくとも、
+
+specific T
+＋
+specific correspondence cue /
+specific source-relation candidate /
+specific reusable-origin question
+
+として再同定可能。
+
+
+「distinctive」
+「familiar」
+「cultural referenceっぽい」
+だけをgroundsにしない。
+
+
+C3.
+specific memory candidate Mがあり、
+
+Tとのconcrete correspondenceの有無が
+current Jを変えうる。
+
+
+memory candidate自体を
+source confirmationにしない。
+
+
+C4.
+source Xはalready known / verifiedだが、
+
+current Jが
+
+original context。
+
+source/current wording。
+
+speaker/listener arrangement。
+
+omission/addition。
+
+translation。
+
+context shift。
+
+relation change。
+
+other local difference
+
+へmaterialに依存。
+
+
+C5.
+Tがsame-work / same-author past text等の
+internal quotation / reuse candidateであり、
+
+current Jが
+source/reuse relationへmaterialに依存。
+
+
+D.
+direct full-start sign：
+
+T fixed。
+
+
+confirmed quotation
+or
+grounded source/origin suspicion。
+
+
+Jがsource/original/difference relationへmaterial。
+
+
+R5-A actual operationに
+substantive discrimination。
+
+
+E.
+candidate-inspection sign：
+
+grounded suspicion / memory candidateあり。
+
+
+しかし：
+
+R5-A relation materiality
+or
+R5-A vs other-owner relation
+
+が未識別。
+
+
+limited R5-A checkで
+
+material。
+
+nonmaterial。
+
+other-owner-needed。
+
+unresolved。
+
+を識別可能。
+
+
+negative / no-fire：
+
+
+N1.
+特徴的文言があるだけ。
+
+
+N2.
+unusual wordingだけ。
+
+
+N3.
+「何かの引用かも」
+というabstract possibilityだけ。
+
+
+N4.
+familiarity / vague memory only。
+
+
+N5.
+high culture / pop cultureどちらかに
+ありそうというdomain intuitionだけ。
+
+
+N6.
+文化的平等のため
+all domainsをsearchしたいだけ。
+
+
+N7.
+source already verified
+＋
+current Jがsource identityだけで成立
+＋
+additional original/difference analysis不要。
+
+
+N8.
+same source / same J / same scopeについて
+R5-A required discrimination済み
+＋
+new material / signなし。
+
+
+N9.
+same continuing past textについて
+later meaning historical supportだけがissue。
+
+
+→
+R4 side。
+
+
+N10.
+source identityではなく
+medium / transmission chainだけがissue。
+
+
+→
+R5-C side。
+
+
+N11.
+research concept / experiment genealogyだけ。
+
+
+→
+R5-D side。
+
+
+N12.
+source not foundという事実だけから
+absence / uniquenessをproveしたい。
+
+
+→
+0-16 side。
+
+
+2.
+候補操作
+
+
+R5-A
+引用・出典探索。
+
+
+working identity：
+
+quotation/source discovery,
+original-source verification,
+and source-to-current difference discrimination。
+
+
+正式名称は変更しない。
+
+
+3.
+識別対象
+
+
+current J / Tについて
+必要な範囲で：
+
+
+A.
+Tとcandidate source / originとの
+concrete correspondenceが
+
+検査対象として成立するか。
+
+
+または
+
+current materialでは成立しないか。
+
+
+B.
+specific source / original / reuse originが
+必要強度で確認できるか。
+
+
+または
+
+unconfirmedか。
+
+
+C.
+source確認前なら、
+
+何を確認すべきcandidateとして
+現在進められるか。
+
+
+source identityを
+trigger側で先取りしない。
+
+
+D.
+source確認後、
+current Jへ必要なら：
+
+original/currentの
+
+speaker。
+
+listener。
+
+participants。
+
+wording。
+
+omission。
+
+addition。
+
+word order。
+
+translation。
+
+context movement。
+
+speaker change。
+
+relation change。
+
+other concrete difference
+
+のどれがmaterialか。
+
+
+この列挙を
+毎回の固定チェックリストにしない。
+
+
+E.
+differenceがある場合、
+
+current Jへ必要な範囲で、
+
+original-side meaningが
+保持 / 消失 / 重層化等の
+どのrelationを持つか。
+
+
+必要ならlocal meaning ownerと連携。
+
+
+F.
+difference attributionについて、
+
+R5-A local source-current differenceだけで
+成立するか。
+
+
+または
+
+translation / version / editing /
+intermediate medium / transmission chain
+の識別が必要か。
+
+
+G.
+search result state：
+
+source confirmed。
+
+
+candidate remains testable。
+
+
+source unconfirmed。
+
+
+current materials insufficient。
+
+
+other-owner-needed。
+
+
+H.
+source-not-found resultから
+
+nonexistence / uniqueness / firstness
+
+をautomatic導出しない。
+
+
+R5-A does not itself：
+
+
+unboundedly generate possible sources。
+
+
+replace original with memory。
+
+
+resolve transmission chain instead of R5-C。
+
+
+verify quantified absence instead of 0-16。
+
+
+perform serial historical-support check instead of R4。
+
+
+duplicate same original return as standalone 0-18。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+
+R5-A signsがあっても、
+
+次の場合は
+R5-A candidate/full operationを
+追加しなくてよい。
+
+
+A.
+distinctive / unusual / familiar wordingだけで、
+
+quotation/source/originを
+具体的に疑うgroundsがない。
+
+
+B.
+quotation / reuseはconfirmedでも、
+
+current Jが
+
+source identity。
+
+original verification。
+
+source/current relation。
+
+difference analysis。
+
+へmaterially依存しない。
+
+
+C.
+grounded source candidateはあるが、
+
+candidateを未検査でも
+
+current request。
+
+required judgment strength/type。
+
+active inquiry。
+
+evaluation。
+
+が
+必要強度で成立。
+
+
+D.
+source already verifiedで、
+
+current Jはsource identityだけで成立し、
+
+additional original-context / difference analysisが
+current Jをmaterially変えない。
+
+
+E.
+memory candidateはあるが、
+
+vague familiarityのみで
+concrete correspondence cueなし。
+
+
+F.
+same R5-A relationを
+required scopeで完了済み
+＋
+new material / question / scopeなし。
+
+
+G.
+search failureから
+absence / uniquenessを
+current Jへ使わない。
+
+
+H.
+current issueが
+R4 / R5-C / R5-D / 0-16等
+別ownerだけで成立し、
+
+R5-A独自source/original discrimination不要。
+
+
+direct full-start：
+
+
+1.
+specific current J。
+
+
+2.
+specific T fixed。
+
+
+3.
+次のいずれか：
+
+quotation / reuse confirmed。
+
+or
+
+source/originを具体的に疑うgroundsあり。
+
+
+4.
+Jが
+
+source identity。
+
+original verification。
+
+source/current correspondence。
+
+required local difference analysis。
+
+のいずれかへmaterialに依存。
+
+
+5.
+R5-A actual operationに
+substantive discrimination。
+
+
+6.
+R5-A未実行では
+current required J成立しない。
+
+
+→
+R5-A full start。
+
+
+source X already knownでも、
+
+difference analysisがcurrent Jへmaterialなら
+full start possible。
+
+
+candidate-inspection：
+
+
+1.
+specific J。
+
+
+2.
+specific T。
+
+
+3.
+grounded source/origin suspicion
+or
+specific memory candidate / correspondence cue。
+
+
+4.
+しかし、
+
+R5-A relationがJへmaterialか。
+
+
+mere resemblance / nonmaterialか。
+
+
+other owner issueか。
+
+
+が未識別。
+
+
+5.
+その差を未検査では
+current J成立せず。
+
+
+6.
+limited R5-A checkで
+
+material。
+
+nonmaterial。
+
+other-owner-needed。
+
+current unresolved。
+
+を実質識別可能。
+
+
+→
+R5-A candidate inspection。
+
+
+owner-first / owner-handoff：
+
+
+specific T未固定
+→
+0-1 / local owner。
+
+
+required original/source inaccessible
+→
+0-6。
+
+
+memory / snippet / summaryのreference role自体未識別
+→
+0-8。
+
+
+absence / uniqueness / all-versions claim
+→
+0-16。
+
+
+transmission / medium relation
+→
+R5-C。
+
+
+serial historical-support relation
+→
+R4。
+
+
+これらがcurrent decisive differenceで、
+
+R5-A limited operation自身に
+独立追加識別力がない場合、
+
+R5-A full startしない。
+
+
+formal external/candidate mode化なし。
+
+
+5.
+必要な場合の配送先
+
+
+R5-A candidate inspection actual start
+→
+0-17
+R5-A candidate inspection。
+
+
+candidate→full
+→
+0-17 route stateを
+R5-A full startへupdate / add。
+
+
+direct full start
+→
+start時点で
+R5-A full start。
+
+
+registered R5-A
+→
+R20-B
+→
+R5-A solid audit。
+
+
+candidate-onlyなら
+今回使用したcandidate範囲だけaudit。
+
+
+R5-A solid audit：
+
+search sequence integrity。
+
+
+early full-proof demand禁止。
+
+
+source確認前のfunction完成禁止。
+
+
+source-name-only premature stop禁止。
+
+
+cultural hierarchy bias禁止。
+
+
+internal source exclusion禁止。
+
+
+unrelated-domain exhaustive search禁止。
+
+
+intermediate-medium時
+R5-C necessity確認。
+
+
+specific target T未固定
+→
+0-1。
+
+
+required source/original inaccessible
+→
+0-6。
+
+
+memory/snippet/reference-role issue
+→
+0-8。
+
+
+absence / uniqueness / firstness /
+all-versions claim
+→
+0-16 candidate。
+
+
+R5-A固有procedureで
+same original / same comparisonをactual実行
+→
+duplicate standalone 0-18なし。
+
+
+separate binding reference X
+→
+0-18 candidate。
+
+
+medium / version / transmission chain
+がdifference attributionへmaterial
+→
+R5-C candidate。
+
+
+same continuing past textの
+historical support issue
+→
+R4 candidate。
+
+
+research-history / experiment genealogy
+→
+R5-D candidate。
+
+
+new inquiry-history / research-proposition management
+が別途必要
+→
+R15-C candidate。
+
+
+final conclusion strength
+→
+0-4 as separately necessary。
+
+
+各ownerは
+own necessity boundaryでstart。
+
+
+R5-A result
+≠
+automatic downstream start。
+
+
+6.
+停止条件
+
+
+candidate-inspection path：
+
+
+A.
+limited R5-A checkで、
+
+grounded-looking correspondenceが
+current Jへnonmaterial
+
+と識別。
+
+
+→
+candidate-only stop。
+
+
+full startなし。
+
+
+B.
+limited R5-A checkで、
+
+R5-A source/original relationが
+current Jへmaterial
+
+と確認。
+
+
+さらにR5-A full operation必要。
+
+
+→
+candidate phase closure。
+
+
+R5-A full startへupdate。
+
+
+C.
+limited checkで、
+
+decisive issueが
+
+0-1 target fixation。
+
+0-8 reference-role。
+
+R5-C medium/transmission。
+
+R4 historical support。
+
+0-16 quantified absence。
+
+R5-D genealogy。
+
+その他owner
+
+と識別され、
+
+R5-A full operationの
+独立追加識別力なし。
+
+
+→
+R5-A candidate stop。
+
+
+necessary ownerへhandoff。
+
+
+owner result後、
+R5-A still neededならrestart / derived start。
+
+
+D.
+candidate purposeに必要な範囲で
+
+concrete correspondence / materiality
+を識別できず、
+
+current additional material / source pathなし。
+
+
+→
+R5-A candidate unresolved stop。
+
+
+full-start path：
+
+
+E.
+current purposeが
+source identity / original verificationなら、
+
+specific source/original relationを
+current Jに必要な強度で
+
+confirmed
+or
+unconfirmed
+
+として識別。
+
+
+必要強度成立
+→
+stop可。
+
+
+F.
+source confirmed
+＋
+current Jがdifference analysisへmaterialなら、
+
+source nameだけではstopしない。
+
+
+current Jに必要な
+source/current local differenceを
+必要範囲で識別。
+
+
+G.
+difference analysisがcurrent Jへ不要なら、
+
+source confirmed後に
+all original context differencesを
+completenessのため義務探索しない。
+
+
+H.
+source candidateを
+current discriminative search範囲で
+confirmできず、
+
+現在以上の
+specific discriminative search materialなし。
+
+
+→
+source unconfirmed
+としてstop可。
+
+
+「source nonexistent」
+へ昇格しない。
+
+
+I.
+required original / sourceへaccess不能。
+
+
+→
+R5-A completed扱いにしない。
+
+
+0-6へhandoff。
+
+
+reference-dependent resultを
+
+unconfirmed / hold / scope-limited。
+
+
+J.
+difference attributionが
+intermediate medium / version chainへ依存し、
+
+R5-Cなしでは
+current required R5-A difference judgment成立不能。
+
+
+→
+R5-A current dependent part
+unresolved。
+
+
+R5-Cへhandoff。
+
+
+R5-A自身の独立成立部分は保持。
+
+
+K.
+current purposeに必要な
+
+source / original / local difference
+
+discriminationが成立した時点でstop。
+
+
+not stop requirements：
+
+
+all cultural domains search。
+
+
+all possible sources enumerate。
+
+
+all editions inspect。
+
+
+all translations inspect。
+
+
+all self-works inspect。
+
+
+all original context analyze。
+
+
+all quotations cross-integrate。
+
+
+all transmission paths resolve。
+
+
+all research history trace。
+
+
+source not found
+→ prove nonexistence。
+
+
+を要求しない。
+
+
+new text。
+
+new candidate。
+
+new source material。
+
+new question。
+
+new version。
+
+new current-J dependency。
+
+により
+same source relationを
+re-identifyする必要が生じれば
+
+0-14に従いrestart可。
+
+
+Reference Gate correspondence check
+
+
+field 1：
+
+T。
+
+confirmed quotation state。
+
+grounded suspicion。
+
+memory candidate cue。
+
+source-known state。
+
+current J。
+
+をobservableに置く。
+
+
+final source identity /
+difference resultは置かない。
+
+
+field 3：
+
+post-operation source identity。
+
+correspondence。
+
+confirmation / nonconfirmation。
+
+difference。
+
+scope。
+
+を置く。
+
+
+field 4：
+
+post-resultを前提にせず、
+
+J dependency。
+
+T fixation。
+
+grounded suspicion。
+
+already-known source state。
+
+limited discrimination。
+
+でnecessity判定。
+
+
+field 6：
+
+0-14 common stop。
+
+candidate lifecycle。
+
+source unresolved valid stop。
+
+difference-required continuation。
+
+difference-not-required anti-overread。
+
+0-6 access failure。
+
+0-16 absence boundary。
+
+
+Reference Gate result：
+
+pass。
+
+
+限定人工fixture
+
+
+RF-R5A-P1
+confirmed quotation + source needed
+
+
+T is explicitly marked as a quotation。
+
+
+current J：
+
+which source / original context?
+
+
+source relation not yet verified。
+
+
+判定：
+
+R5-A direct full start。
+
+
+pass。
+
+
+RF-R5A-P2
+confirmed quotation but source irrelevant
+
+
+quotation status already known。
+
+
+current J only concerns
+local syntax of quoted sentence。
+
+
+source identity does not change J。
+
+
+判定：
+
+R5-A no additional start。
+
+
+pass。
+
+
+RF-R5A-P3
+grounded source suspicion
+
+
+specific T。
+
+
+specific remembered phrase family M。
+
+
+concrete wording / structure correspondence cue exists。
+
+
+current J changes if source relation holds。
+
+
+判定：
+
+R5-A direct full possible
+if materiality already known。
+
+
+source identity not pre-assumed。
+
+
+pass。
+
+
+RF-R5A-P4
+distinctive wording only
+
+
+T is unusual。
+
+
+no specific source relation cue。
+
+
+current J does not require source。
+
+
+判定：
+
+R5-A no-fire。
+
+
+pass。
+
+
+RF-R5A-P5
+vague memory
+
+
+「どこかで見た気がする」。
+
+
+no concrete correspondence。
+
+
+判定：
+
+not sufficient grounded suspicion。
+
+
+R5-A no-fire。
+
+
+pass。
+
+
+RF-R5A-P6
+memory candidate with candidate inspection
+
+
+specific memory candidate M。
+
+
+specific T。
+
+
+whether M/T relation matters to J unresolved。
+
+
+limited correspondence check discriminative。
+
+
+判定：
+
+R5-A candidate inspection。
+
+
+pass。
+
+
+RF-R5A-P7
+candidate-only stop
+
+
+P6 limited check：
+
+similarity only generic,
+no material source relation for J。
+
+
+判定：
+
+candidate-only stop。
+
+
+pass。
+
+
+RF-R5A-P8
+candidate→full
+
+
+P6 limited check：
+
+specific correspondence anchor confirmed。
+
+
+source/original relation now material to J。
+
+
+further source verification needed。
+
+
+判定：
+
+candidate→full。
+
+
+0-17 state update。
+
+
+pass。
+
+
+RF-R5A-P9
+source candidate requires original
+
+
+concrete candidate X obtained。
+
+
+correspondence cannot be adequately tested
+without original text。
+
+
+original accessible。
+
+
+判定：
+
+do not stop because original not yet checked。
+
+
+proceed within R5-A full operation。
+
+
+pass。
+
+
+RF-R5A-P10
+source known, difference needed
+
+
+source X already verified。
+
+
+current J：
+
+how current text transformed original?
+
+
+判定：
+
+R5-A direct full start
+for required difference analysis。
+
+
+pass。
+
+
+RF-R5A-P11
+source known, difference not needed
+
+
+source X verified。
+
+
+current J asks only source name。
+
+
+required certainty achieved。
+
+
+difference details do not affect J。
+
+
+判定：
+
+R5-A no new start / stop。
+
+
+“analyze all differences anyway”
+reject。
+
+
+pass。
+
+
+RF-R5A-P12
+internal self-reuse
+
+
+specific T in current work。
+
+
+specific earlier author text P candidate。
+
+
+current J asks whether T reuses P。
+
+
+判定：
+
+R5-A possible。
+
+
+external-source-only restriction rejected。
+
+
+pass。
+
+
+RF-R5A-P13
+R4 boundary
+
+
+same P / T。
+
+
+current J instead asks:
+
+did earlier episode already textually support
+a meaning established later?
+
+
+no quotation-origin question。
+
+
+判定：
+
+R4。
+
+
+R5-A no-fire。
+
+
+pass。
+
+
+RF-R5A-P14
+R5-C handoff
+
+
+source X verified。
+
+
+current text differs from X。
+
+
+known translation / edited edition B
+may mediate difference。
+
+
+current J needs attribution of difference stage。
+
+
+判定：
+
+R5-A local source/difference result retained。
+
+
+R5-C candidate。
+
+
+R5-A does not infer chain。
+
+
+pass。
+
+
+RF-R5A-P15
+source not found
+
+
+specific discriminative searches exhausted
+for current scope。
+
+
+no source confirmed。
+
+
+current J can be stated:
+
+“source remains unconfirmed.”
+
+
+判定：
+
+valid R5-A stop。
+
+
+no nonexistence claim。
+
+
+pass。
+
+
+RF-R5A-P16
+absence claim
+
+
+same as P15。
+
+
+current J requires:
+
+“there is no source”
+or
+“this is unique.”
+
+
+判定：
+
+R5-A search result insufficient。
+
+
+0-16 candidate。
+
+
+pass。
+
+
+RF-R5A-P17
+original inaccessible
+
+
+specific source candidate X。
+
+
+original required to verify correspondence。
+
+
+original inaccessible。
+
+
+判定：
+
+R5-A completed扱い禁止。
+
+
+0-6。
+
+
+dependent source relation unconfirmed。
+
+
+pass。
+
+
+RF-R5A-P18
+search snippet only
+
+
+search snippet suggests source X。
+
+
+original not yet checked。
+
+
+判定：
+
+snippet can be candidate / locator。
+
+
+not source confirmation。
+
+
+continue if needed / accessible。
+
+
+pass。
+
+
+RF-R5A-P19
+cultural hierarchy bias
+
+
+specific concrete correspondence points
+to game item text。
+
+
+current J source-dependent。
+
+
+判定：
+
+candidate not excluded
+because “low culture”。
+
+
+R5-A possible。
+
+
+pass。
+
+
+RF-R5A-P20
+culture equality oversearch
+
+
+specific candidate points to source family X。
+
+
+analysis proposes searching
+literature / philosophy / games / ads / memes
+all equally “just in case.”
+
+
+判定：
+
+reject exhaustive unrelated-domain search。
+
+
+R5-A scope stays discriminative。
+
+
+pass。
+
+
+RF-R5A-P21
+same original as 0-18
+
+
+R5-A full operation
+actual checks original X
+and compares T/X。
+
+
+判定：
+
+same X / same comparison
+owner-embedded。
+
+
+standalone 0-18 duplicateなし。
+
+
+pass。
+
+
+RF-R5A-P22
+separate 0-18
+
+
+R5-A checks original X。
+
+
+current J separately depends on
+editorial note Y
+not part of R5-A source procedure。
+
+
+判定：
+
+Y reference check
+→
+0-18 candidate。
+
+
+pass。
+
+
+RF-R5A-P23
+source function premature completion
+
+
+memory candidate X exists。
+
+
+original/source not verified。
+
+
+analysis says:
+“therefore quotation functions as transformed X.”
+
+
+判定：
+
+R5-A solid-audit failure。
+
+
+source confirmation before function completion needed。
+
+
+pass。
+
+
+RF-R5A-P24
+difference analysis premature stop
+
+
+source X verified。
+
+
+current J asks whether
+current text removes reciprocity from X。
+
+
+analysis stops at
+“source = X.”
+
+
+判定：
+
+R5-A incomplete。
+
+
+required difference analysis continue。
+
+
+pass。
+
+
+RF-R5A-N1
+distinctive phrase
+
+
+distinctive only。
+
+
+no grounded source cue。
+
+
+no current source-dependent J。
+
+
+判定：
+
+no-fire。
+
+
+pass。
+
+
+RF-R5A-N2
+research by possibility
+
+
+“this could come from religion, philosophy,
+games, songs, or memes.”
+
+
+no specific cue。
+
+
+判定：
+
+no-fire / oversearch。
+
+
+pass。
+
+
+RF-R5A-N3
+source already sufficient
+
+
+source identity verified。
+
+
+current J fulfilled。
+
+
+no material difference question。
+
+
+判定：
+
+no new R5-A。
+
+
+pass。
+
+
+RF-R5A-N4
+generic historical reread
+
+
+past installment reread needed
+for historical support only。
+
+
+判定：
+
+R4。
+
+
+R5-A no-fire。
+
+
+pass。
+
+
+RF-R5A-N5
+transmission only
+
+
+source identity already fixed。
+
+
+only question:
+who transmitted through whom?
+
+
+判定：
+
+R5-C。
+
+
+R5-A no additional start
+unless source-current local relation separately needed。
+
+
+pass。
+
+
+RF-R5A-N6
+genealogy only
+
+
+professional concept research history。
+
+
+判定：
+
+R5-D。
+
+
+R5-A no-fire。
+
+
+pass。
+
+
+RF-R5A-N7
+absence from one failed search
+
+
+one search returns no result。
+
+
+analysis says:
+“no source exists.”
+
+
+判定：
+
+reject。
+
+
+R5-A source unconfirmed only。
+
+
+0-16 if absence claim necessary。
+
+
+pass。
+
+
+RF-R5A-N8
+already completed
+
+
+same T / J / source / difference scope。
+
+
+R5-A required discrimination complete。
+
+
+no new material。
+
+
+判定：
+
+repeat no-fire。
+
+
+pass。
+
+
+RF-R5A-B1
+0-1 boundary
+
+
+specific T not fixed
+→
+0-1 / local reading。
+
+
+specific T fixed + source question material
+→
+R5-A。
+
+
+pass。
+
+
+RF-R5A-B2
+0-8 boundary
+
+
+memory M treated as original
+→
+0-8 issue。
+
+
+memory M as candidate cue
+＋
+actual original verification
+→
+R5-A proper。
+
+
+pass。
+
+
+RF-R5A-B3
+0-6 boundary
+
+
+required original accessible
+→
+R5-A can verify。
+
+
+required original inaccessible
+→
+0-6。
+
+
+pass。
+
+
+RF-R5A-B4
+0-16 boundary
+
+
+source not found
+→
+R5-A unresolved。
+
+
+no source exists / only source X
+→
+0-16 if used as conclusion。
+
+
+pass。
+
+
+RF-R5A-B5
+0-18 boundary
+
+
+same original check
+owned by R5-A
+→
+no duplicate 0-18。
+
+
+separate binding reference
+→
+0-18 candidate。
+
+
+pass。
+
+
+RF-R5A-B6
+R5-C boundary
+
+
+source X and local T/X difference
+→
+R5-A。
+
+
+where difference entered A→B→C
+→
+R5-C。
+
+
+pass。
+
+
+RF-R5A-B7
+R4 boundary
+
+
+quotation/reuse origin relation
+→
+R5-A。
+
+
+later-meaning historical support
+→
+R4。
+
+
+pass。
+
+
+pressure result
+
+
+P1〜P24：
+
+all pass。
+
+
+N1〜N8：
+
+all pass。
+
+
+B1〜B7：
+
+all pass。
+
+
+one-entry pressure
+
+
+confirmed quotation entrance。
+
+
+grounded suspicion entrance。
+
+
+memory candidate。
+
+
+source-known difference route。
+
+
+internal source。
+
+
+cultural anti-bias。
+
+
+anti-exhaustive search。
+
+
+direct full start。
+
+
+candidate inspection。
+
+
+candidate→full。
+
+
+candidate-only stop。
+
+
+source unresolved valid result。
+
+
+difference-required continuation。
+
+
+difference-unneeded stop。
+
+
+0-1 / 0-6 / 0-8 /
+0-16 / 0-18 /
+R5-C / R4 boundaries。
+
+
+solid audit。
+
+
+を
+
+one current R5-A 6欄entryで
+tested fixtures上
+normative differenceを失わず保持できた。
+
+
+legacy checkpoint_10の
+
+multiple entrance one-row
+limited falsification
+
+を
+full executable-entry pressureへ拡張。
+
+
+別row必須反例：
+
+not observed。
+
+
+したがって：
+
+working one-target / one-entry architecture
+limited artificial positive。
+
+
+one operation = one row
+一般則にはしない。
+
+
+necessity structure result
+
+
+direct full-start：
+
+limited artificial positive。
+
+
+candidate-inspection：
+
+limited artificial positive。
+
+
+candidate→full：
+
+limited artificial positive。
+
+
+candidate-only stop：
+
+limited artificial positive。
+
+
+source-known difference route：
+
+limited artificial positive。
+
+
+source-unconfirmed valid stop：
+
+limited artificial positive。
+
+
+owner handoff：
+
+limited artificial positive。
+
+
+したがって：
+
+R5-A necessity
+=
+mixed-path limited artificial positive。
+
+
+formal external/candidate type。
+
+boundary-mode列。
+
+search-stage列。
+
+をSchema化しない。
+
+
+R5-A Coverage state update
+
+
+standalone Coverage target：
+positive維持。
+
+
+working identity：
+
+quotation/source discovery,
+original-source verification,
+and source-to-current difference discrimination。
+
+
+working target count：
+one維持。
+
+
+entry：
+
+R5-A v0.1。
+
+
+dedicated full 6欄entry existence：
+
+limited artificial positive。
+
+
+tested-path Coverage adequacy：
+
+limited artificial positive。
+
+
+dedicated-entry gap：
+
+tested-path repair limited closure。
+
+
+one-entry architecture：
+
+limited artificial positive。
+
+
+legacy row-unit support：
+
+full entry pressureと整合。
+
+
+ただしlegacy artifact自体を
+natural positiveへ昇格しない。
+
+
+necessity：
+
+mixed-path limited artificial positive。
+
+
+direct full start：
+
+limited artificial positive。
+
+
+candidate inspection：
+
+limited artificial positive。
+
+
+candidate→full：
+
+limited artificial positive。
+
+
+candidate-only stop：
+
+limited artificial positive。
+
+
+source-known difference route：
+
+limited artificial positive。
+
+
+source-unconfirmed stop：
+
+limited artificial positive。
+
+
+R5-A solid audit：
+
+positive。
+
+
+registered R5-A
+→
+R5-A solid audit。
+
+
+natural R5-A Project execution：
+
+unconfirmed。
+
+
+natural quotation/source target execution：
+
+unconfirmed。
+
+
+natural candidate inspection：
+
+unconfirmed。
+
+
+natural direct full start：
+
+unconfirmed。
+
+
+natural formal
+R5-A→0-17 registration：
+
+unconfirmed。
+
+
+natural R5-A solid audit：
+
+unconfirmed。
+
+
+protocol-wide adequacy：
+
+unconfirmed。
+
+
+R5-A / R5-C update
+
+
+R5-A：
+
+source identity / original verification /
+local source-current difference。
+
+
+R5-C：
+
+source-medium-transmission chain /
+difference-stage attribution。
+
+
+entry-level boundary：
+
+limited artificial positive。
+
+
+automatic R5-Cなし。
+
+
+R5-C Coverage gap：
+
+positive維持。
+
+
+R5-A / 0-18 update
+
+
+R5-A same original check
+=
+owner-embedded reference-checking function。
+
+
+same act duplicate 0-18なし。
+
+
+separate binding reference
+→
+0-18 candidate。
+
+
+entry-level boundary：
+
+limited artificial positive。
+
+
+0-18 state本体変更なし。
+
+
+R5-A / 0-16 update
+
+
+source not found
+≠
+source nonexistent。
+
+
+source confirmed
+≠
+unique / first / only source。
+
+
+absence / uniqueness / all-versions等
+current conclusionへ使用
+→
+0-16。
+
+
+entry-level boundary：
+
+limited artificial positive。
+
+
+0-16 state本体変更なし。
+
+
+R5-A / 0-6 update
+
+
+required original inaccessible
+→
+source relationをconfirmed扱いしない。
+
+
+memory / snippetで穴埋めしない。
+
+
+dependent-scope unconfirmed。
+
+
+limited artificial boundary positive。
+
+
+0-6 state本体変更なし。
+
+
+R5-A / R4 update
+
+
+same internal / past textでも：
+
+quotation / reuse origin relation
+→
+R5-A。
+
+
+later meaning historical support
+→
+R4。
+
+
+entry-level boundary：
+
+limited artificial positive。
+
+
+R4 state本体変更なし。
+
+
+Schema / formalization
+
+
+現6欄Schema変更なし。
+
+
+R5-A second rowなし。
+
+
+quotation列なし。
+
+
+source列なし。
+
+
+memory列なし。
+
+
+internal/external列なし。
+
+
+culture-domain列なし。
+
+
+search-stage列なし。
+
+
+difference-analysis列なし。
+
+
+direct/candidate列なし。
+
+
+absence列なし。
+
+
+medium列なし。
+
+
+owner列なし。
+
+
+automatic search from distinctive phraseなし。
+
+
+automatic search from confirmed quotationなし。
+
+
+automatic original-context full analysisなし。
+
+
+automatic all-domain explorationなし。
+
+
+external culture only restrictionなし。
+
+
+memory candidate = source confirmationなし。
+
+
+search snippet = source confirmationなし。
+
+
+source not found = source nonexistentなし。
+
+
+source identified = difference analysis completeなし。
+
+
+source identified = R5-C completeなし。
+
+
+R5-A = R5-Cなし。
+
+
+R5-A = R4なし。
+
+
+R5-A = 0-16なし。
+
+
+R5-A = 0-18なし。
+
+
+R5-A result
+→ automatic R15-Cなし。
+
+
+R5-A result
+→ automatic E9 novelty judgmentなし。
+
+
+development repair
+→ natural positiveなし。
+
+
+one operation = one row一般化なし。
+
+
+Coverage Map正式Schema化なし。
+
+
+changelog
+
+
+変更前：
+
+checkpoint_80：
+
+R5-A standalone target positive。
+
+
+working target count one。
+
+
+legacy row-unit limited support。
+
+
+dedicated full 6欄entry absent。
+
+
+Coverage gap positive。
+
+
+solid audit positive。
+
+
+natural execution unconfirmed。
+
+
+next repair：
+R5-A。
+
+
+→ 指摘・テスト：
+
+legacy row-unit evidenceでは、
+
+confirmed quote / grounded suspicion
+multiple entrance preservation
+
+しか確認しておらず、
+
+necessity。
+
+stop。
+
+registration。
+
+solid audit。
+
+source-not-found。
+
+absence boundary。
+
+difference analysis。
+
+R5-C handoff。
+
+0-18 same-act boundary。
+
+をself-containedに保持しない。
+
+
+→ 再照合：
+
+R5 heading。
+
+
+R5-A full body。
+
+
+R5-A solid audit。
+
+
+0-13。
+
+
+0-14。
+
+
+0-17。
+
+
+0-1。
+
+
+0-6。
+
+
+0-8。
+
+
+0-16。
+
+
+0-18。
+
+
+R5-C。
+
+
+R4。
+
+
+→ Reference Gate：
+
+actual clausesを
+作業チャットへ明示表示。
+
+
+field 4 / field 6を
+displayed clausesから作成。
+
+
+correspondence確認。
+
+
+pass。
+
+
+→ test：
+
+P1〜P24。
+
+
+N1〜N8。
+
+
+B1〜B7。
+
+
+all pass。
+
+
+one-entry pressure：
+
+limited artificial positive。
+
+
+→ 採用：
+
+R5-A entry v0.1。
+
+
+dedicated full 6欄entry existence
+limited artificial positive。
+
+
+tested-path Coverage adequacy
+limited artificial positive。
+
+
+dedicated-entry gap
+tested-path repair limited closure。
+
+
+one-entry architecture
+limited artificial positive。
+
+
+mixed-path necessity
+limited artificial positive。
+
+
+direct full start。
+
+
+candidate inspection。
+
+
+candidate→full。
+
+
+candidate-only stop。
+
+
+source-known difference route。
+
+
+source-unconfirmed valid stop。
+
+
+internal/self-reuse route。
+
+
+R5-A / R5-C boundary。
+
+
+R5-A / 0-18 boundary。
+
+
+R5-A / 0-16 boundary。
+
+
+R5-A / 0-6 boundary。
+
+
+R5-A / R4 boundary。
+
+
+registered R5-A
+→
+R5-A solid audit。
+
+
+→ 棄却：
+
+distinctive phrase automatic search。
+
+
+vague memory automatic search。
+
+
+confirmed quotation automatic search。
+
+
+all cultural domains equal search。
+
+
+external culture only search。
+
+
+memory candidate as source confirmation。
+
+
+search snippet as source confirmation。
+
+
+source not found as nonexistence。
+
+
+source found as uniqueness。
+
+
+source identified as all required difference analysis complete。
+
+
+source identified as R5-C complete。
+
+
+R5-A source search as quantified absence verification。
+
+
+same original check
+R5-A + standalone 0-18 duplicate。
+
+
+R5-A = R4。
+
+
+R5-A = R5-C。
+
+
+development repair as natural evidence。
+
+
+→ 維持：
+
+current 6欄Schema。
+
+
+Trigger Index / Coverage Map分離。
+
+
+target identification / adequacy分離。
+
+
+entry exists ≠ Coverage adequate。
+
+
+partial-entry principle。
+
+
+row-unit working principle。
+
+
+one operation = one row未採用。
+
+
+0-13 generic necessity lifecycle。
+
+
+0-14 common stop。
+
+
+0-17 registration lifecycle。
+
+
+0-16 quantified claim owner。
+
+
+0-18 same-act duplicate prohibition。
+
+
+archive work natural evidence非算入。
+
+
+→ 保留：
+
+natural R5-A Project execution。
+
+
+natural textual quotation/source execution。
+
+
+natural candidate inspection。
+
+
+natural direct full start。
+
+
+natural formal registration。
+
+
+natural solid audit。
+
+
+R5-A protocol-wide adequacy。
+
+
+R5-B full entry。
+
+
+R5-C full entry。
+
+
+R5-D full entry。
+
+
+R5-E full entry。
+
+
+R5-E / R15-B exact boundary。
+
+
+next repair selection
+
+
+remaining dedicated-entry gaps：
+
+R5-B。
+
+R5-C。
+
+R5-D。
+
+R5-E。
+
+
+複数候補あり。
+
+
+0-13 next-step selection
+actual restart。
+
+
+selection criteria：
+
+normative order。
+
+dependency。
+
+newly repaired R5-A boundary usefulness。
+
+remaining gap closure。
+
+
+candidate：
+
+R5-B。
+
+R5-C。
+
+R5-D。
+
+R5-E。
+
+
+R5-B選択理由：
+
+1.
+normative order next。
+
+
+2.
+R5-B独立targetは
+R5-A resultのspeaker/original relationから
+co-occurrenceしうるが、
+R5-Aへ吸収されない。
+
+
+3.
+R5-B / R12近接境界を
+full entry levelで圧力試験できる。
+
+
+4.
+R5-CはA-level source/difference ownerが
+entry化されたことで
+次段階でも監査可能だが、
+規範順を飛ばす識別利益は現在確認できない。
+
+
+判定：
+
+next repair =
+R5-B dedicated-entry Coverage gap repair。
+
+
+0-13 next-step selection：
+
+actual Project operation occurrence。
+
+
+R5-B substantive startとは
+混同しない。
+
+
+selection complete
+→
+0-13 next-step selection stop。
+
+
+natural evidence count：
+
+0-13 next-step selection
+existing natural Project occurrenceへ
+additional repetition support。
+
+
+same workflowなので
+independent countを機械的に増やさない。
+
+
+next target
+
+
+R5-B
+話者と再所有
+
+dedicated-entry Coverage gap repair。
+
+
+repair necessityを
+current Coverage closure上で判断。
+
+
+new field 4 / field 6
+→
+Reference Gate必須。
+
+
+最低限表示：
+
+R5 heading。
+
+
+R5-B全文。
+
+
+R5-B固有監査。
+
+
+0-13。
+
+
+0-14。
+
+
+0-17。
+
+
+0-1。
+
+
+0-6 as relevant。
+
+
+0-7 provenance / information state as relevant。
+
+
+R12
+発話の資格と真正性。
+
+
+R10
+meaning-path relation as relevant。
+
+
+R5-A
+source/origin relation boundary。
+
+
+R5-C
+transmission boundary。
+
+
+0-18
+same-act reference check as relevant。
+
+
+pressure candidates：
+
+origin speaker vs current speaker。
+
+listener / nonlistener。
+
+use / understand / transform / reown。
+
+reownership ≠ origin erasure。
+
+same words dual meaning paths。
+
+R12 qualification/authenticity boundary。
+
+R5-A source identity boundary。
+
+R5-C transmission boundary。
+
+candidate / direct paths。
+
+one-entry pressure。
+
+
+STATUS: CHECKPOINT_READY

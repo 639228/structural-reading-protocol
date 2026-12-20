@@ -1,0 +1,3080 @@
+Trigger_Index_seed_checkpoint_132
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+checkpoint_archive_077_093.txt
+checkpoint_archive_094_109.txt
+checkpoint_archive_110_124.txt
+
+standalone logical checkpoints：
+Trigger_Index_seed_checkpoint_125.txt
+Trigger_Index_seed_checkpoint_126.txt
+Trigger_Index_seed_checkpoint_127.txt
+Trigger_Index_seed_checkpoint_128.txt
+Trigger_Index_seed_checkpoint_129.txt
+Trigger_Index_seed_checkpoint_130.txt
+Trigger_Index_seed_checkpoint_131.txt
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_131.txt
+
+第七archiveはphysical container integrationのみ。
+checkpoint_110〜124のlogical checkpoint identity / historical stateはarchive内で維持。
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜131の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial / distributed entranceは、
+一routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+一方、
+dedicated row absence
+≠
+automatic Coverage gap。
+
+既存entryの配送先・owner routeから
+規範的境界を失わず独立runtime actionへ到達できる場合、
+distributed entranceとして評価する。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_131時点
+
+E6
+反事実感度と変数操作：
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+evaluation-layer counterfactual-sensitivity /
+variable-change downstream-impact structural-importance discrimination action。
+
+日本語圧縮：
+
+評価中に要素・条件Xを限定的に変更し、
+結果がどの程度・どこまで変わるかを見て、
+反事実感度からXの構造的重要性を評価する操作。
+ただし反事実世界の自然感を外部事実化せず、
+第一層の条件変更結果から価値を自動生成せず、
+新しい本文確認が必要なら第一層へ戻る。
+
+working target count：
+one。
+
+low / high sensitivity branches：
+same target。
+
+E6 dedicated full 6欄entry：
+absent。
+
+entry existence：
+negative。
+
+distributed entrance：
+partial positive。
+
+general self-contained runtime entrance：
+insufficient。
+
+Coverage gap：
+positive。
+
+working gap：
+
+evaluation-layer counterfactual-sensitivity /
+variable-change downstream-impact structural-importance discrimination
+self-contained dedicated-entry gap。
+
+important-looking non-result：
+maintained。
+
+low-sensitivity branch strength：
+low structural-importance possibility / evidence, not certainty。
+
+high-sensitivity branch：
+small condition change → many downstream changes → high structural importance route。
+
+AI-naturalness non-evidence：
+maintained。
+
+counterfactual / actual fact noncollapse：
+maintained。
+
+first-layer-result reuse / no automatic value judgment：
+maintained。
+
+E1 return boundary：
+maintained。
+
+E6 / R14：
+nonidentity maintained。
+
+E6 / 0-5：
+nonidentity maintained。
+
+E6 / E4：
+nonidentity maintained。
+
+E6 / E5：
+nonidentity maintained。
+
+E6 / E3：
+nonidentity maintained。
+
+E6 / E9：
+nonidentity maintained。
+
+E6 / E16-A：
+nonidentity maintained。
+
+E6 / E16-C：
+nonidentity maintained。
+
+E6 / E17：
+nonidentity maintained。
+
+actual E6 evaluation operation start → 0-17 registration：
+positive normative routing。
+
+E6 explicit solid audit：
+not found。
+
+registered E6 audit destination：
+E16-B → E6 operation-text audit。
+
+natural formal E6 execution：
+unconfirmed。
+
+E6 protocol-wide adequacy：
+unconfirmed。
+
+current six-column Schema：
+unchanged / repair test required。
+
+checkpoint_131次工程：
+
+E6 dedicated-entry Coverage gap repair。
+
+candidate next stepはこのrepair一件。
+複数候補からの0-13次手選択はno-fire。
+
+
+今回の対象
+
+1.
+E6 repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+E6 dedicated full 6欄entry v0.1作成。
+
+4.
+evaluation actual active domain。
+
+5.
+current evaluation proposition / comparison J。
+
+6.
+specific target / scope T。
+
+7.
+specific element / variable X。
+
+8.
+specific bounded condition change C。
+
+9.
+what is fixed / what is changed。
+
+10.
+change imaginable
+≠
+E6 necessary。
+
+11.
+important-looking / prominent
+≠
+structurally important result。
+
+12.
+baseline result R0 / changed-condition result R1。
+
+13.
+result difference / downstream impact ΔR。
+
+14.
+low-sensitivity routeのstrength保存。
+
+15.
+high-sensitivity route。
+
+16.
+small / many / almost unchangedをfixed numeric thresholdにしない。
+
+17.
+AI-generated changed-world naturalness / unnaturalness non-evidence。
+
+18.
+counterfactual-created relation
+≠
+actual text fact。
+
+19.
+first-layer confirmed condition-change result reuse。
+
+20.
+first-layer result
+≠
+automatic structural-importance value judgment。
+
+21.
+new textual structure / function / relation confirmation needed → E1 / I2 return。
+
+22.
+direct full-start path。
+
+23.
+candidate-inspection path。
+
+24.
+candidate→full transition。
+
+25.
+candidate-only stop。
+
+26.
+no-start / abstract possibility / descriptive hypothetical path。
+
+27.
+confound visibility。
+
+28.
+confound existence
+≠
+automatic invalidation。
+
+29.
+E6 / R14 boundary。
+
+30.
+E6 / 0-5 boundary。
+
+31.
+E6 / E4 boundary。
+
+32.
+E6 / E5 boundary。
+
+33.
+E6 / E3 boundary。
+
+34.
+E6 / E9 boundary。
+
+35.
+R10 / R3 first-layer content boundary as needed。
+
+36.
+E16-A / E16-C detection
+≠
+E6 execution。
+
+37.
+E16-B routing。
+
+38.
+E17 counterfactual-sensitivity output
+≠
+E6 evidence / execution。
+
+39.
+E0 / I1 / E1-I2 layer boundary。
+
+40.
+0-2 evaluation proposition boundary。
+
+41.
+0-4 conclusion-strength boundary。
+
+42.
+0-7 fact / counterfactual / inference / provenance boundary。
+
+43.
+0-6 inaccessible reference handling。
+
+44.
+0-18 actual reference checking as needed。
+
+45.
+0-16 quantified generalization only when actual quantified proposition。
+
+46.
+R18 recognition-state update only if actual update。
+
+47.
+0-17 candidate / full / restart / audit-reentry lifecycle。
+
+48.
+finite stop / no exhaustive variable scan。
+
+49.
+one-entry architecture pressure。
+
+50.
+限定人工fixture。
+
+51.
+Coverage state update。
+
+52.
+next top-down target E7 state。
+
+を行う。
+
+新Schema。
+counterfactual-sensitivity列。
+variable列。
+changed-variable列。
+fixed-variable列。
+change-magnitude列。
+downstream-impact列。
+structural-importance列。
+low/high branch列。
+AI-naturalness列。
+confound列。
+first-layer/evaluation列。
+R14/E6 mode列。
+0-5/E6 mode列。
+E4/E6 mode列。
+E5/E6 mode列。
+E3/E6 mode列。
+direct/candidate列。
+I / II正式化。
+external-judgment正式類型。
+candidate-inspection正式類型。
+owner列。
+
+を前提化しない。
+
+low branch separate mandatory rowなし。
+high branch separate mandatory rowなし。
+AI-naturalness separate rowなし。
+first-layer-result-use separate rowなし。
+E1-return separate rowなし。
+confound separate mandatory rowなし。
+
+E6 = R14なし。
+E6 = 0-5なし。
+E6 = E4なし。
+E6 = E5なし。
+E6 = E3なし。
+E6 = E9なし。
+E6 = E16-Aなし。
+E6 = E16-Cなし。
+E6 = E17なし。
+
+important-looking
+→ automatic E6なし。
+
+change imaginable
+→ automatic E6なし。
+
+one no-change counterfactual
+→ unimportant certaintyなし。
+
+one dramatic counterfactual
+→ important certaintyなし。
+
+AI naturalness
+→ external knowledgeなし。
+
+今回のdevelopment repair自体を、
+E6 natural Project execution positive。
+E6 natural literary / evaluation execution positive。
+E6 natural direct full-start positive。
+E6 natural candidate-inspection positive。
+E6 natural candidate-only stop positive。
+E6 natural low-sensitivity result positive。
+E6 natural high-sensitivity result positive。
+E6 natural AI-naturalness rejection positive。
+E6 natural first-layer-result reuse positive。
+E6 natural E1-return positive。
+E6 natural 0-17 registration positive。
+E6 natural operation-text audit positive。
+R14 / 0-5 / E3 / E4 / E5 / E9 / E16 / E17その他natural positive追加。
+
+へ数えない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+checkpoint_archive_025_043。
+checkpoint_archive_044_060。
+checkpoint_archive_061_076。
+checkpoint_archive_077_093。
+checkpoint_archive_094_109。
+checkpoint_archive_110_124。
+checkpoint_125。
+checkpoint_126。
+checkpoint_127。
+checkpoint_128。
+checkpoint_129。
+checkpoint_130。
+checkpoint_131。
+
+限定人工fixture。
+
+特に：
+
+checkpoint_131：
+E6 current-standard top-down Coverage reconciliation。
+standalone target positive。
+working target count one。
+working identity fixed at current strength。
+low / high branches same target。
+dedicated full entry absent。
+distributed entrance partial。
+Coverage gap positive。
+actual E6 start → 0-17 registration。
+registered E6 → E16-B → E6 operation-text audit。
+solid audit not found。
+natural formal execution unconfirmed。
+
+checkpoint_45 / 46：
+0-5 condition-change ownership audit / repair。
+competitive H1/H2 discrimination用condition change = 0-5 internal optional path。
+first-layer structural-position / function = R14。
+second-layer evaluative counterfactual sensitivity = E6。
+0-5後半のconfound / changed-world provenance / model-naturalness / no-column-filling disciplineをcommon evidence disciplineとして再利用可能。
+
+checkpoint_102 / 103：
+R14 = first-layer counterfactual structural-position / relation-dependence owner。
+R14 result ≠ E6 completion。
+R14 result → automatic value judgment棄却。
+R14 explicit solid auditあり。
+
+checkpoint_121 / 122：
+E1 / I2 = second-layer → first-layer return owner。
+E6中にnew text structure / function / relation confirmationが必要ならfirst layerへ戻る。
+
+checkpoint_125 / 126：
+E3 = structural-complexity eligibility discrimination。
+E6 high sensitivity ≠ E3 structural-complexity positive automatic。
+
+checkpoint_127 / 128：
+E4 = compression sensitivity / retained-loss / removed-function discrimination。
+E4 substitution / compression result ≠ E6 completion。
+
+checkpoint_129 / 130：
+E5 = few-premise nontrivial-consequence / cross-path constraint-density discrimination。
+actual current consequence density ≠ E6 counterfactual sensitivity。
+small variable change affects many outputs ≠ E5 completion。
+
+checkpoint_67 / 68：
+0-17 = event-linked execution instrumentation / audit-debt lifecycle owner。
+candidate inspection actual start / full start registration differentiation。
+
+E16-B normative architecture：
+registered E2〜E15で明示固有監査なし
+→ operation-text audit。
+
+E17 normative output：
+反事実感度を必要に応じて別evaluation axisとしてrender可能。
+E17 label ≠ E6 execution / evidence。
+
+第七archive作業：
+physical container integration only。
+110〜124 logical state unchanged。
+Trigger / Coverage / natural evidenceへ加算しない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+E6はindependent Coverage target positive。
+working target count one。
+dedicated self-contained full 6欄entry absent。
+distributed entrance partial only。
+Coverage gap positive。
+
+current runtimeから、
+
+actual evaluation active state V。
+current evaluation proposition / comparison J。
+specific target / scope T。
+specific element / variable X。
+specific bounded change C。
+what is fixed / what is changed。
+baseline / changed-condition result state。
+result difference / downstream impact ΔR。
+low-sensitivity possibility / high-sensitivity supportのstrength差。
+AI-naturalness non-evidence。
+counterfactual-created state / actual text fact separation。
+first-layer confirmed result reuse / E1 return。
+confound visibility。
+R14 / 0-5 / E4 / E5 / E3 / E9 owner routing。
+candidate / full / no-start。
+0-17 registration。
+E16-B audit destination。
+finite stop。
+
+へself-containedに再到達するentryが必要。
+
+entry absentのままでは：
+
+important-looking
+→ structurally important。
+
+prominent
+→ high sensitivity。
+
+change imaginable
+→ E6 mandatory。
+
+one no-change simulation
+→ unimportant certainty。
+
+one dramatic simulation
+→ important certainty。
+
+small / many / almost unchanged
+→ fixed numerical threshold。
+
+AI-generated naturalness
+→ confirmed external knowledge。
+
+AI-generated unnaturalness
+→ negative external evidence。
+
+counterfactual-created relation
+→ actual text fact。
+
+R14 result
+→ E6 completion / value judgment。
+
+0-5 condition change
+→ E6 completion。
+
+E4 substitution loss
+→ E6 completion。
+
+E5 density
+→ E6 completion。
+
+E3 complexity positive
+→ E6 high sensitivity。
+
+E6 high sensitivity
+→ E9 originality。
+
+E16-A pass
+→ E6 execution proof。
+
+E16-C mention
+→ E6 execution proof。
+
+E17 counterfactual-sensitivity label
+→ E6 evidence assumed。
+
+confound exists
+→ all counterfactual invalid。
+
+confound ignored
+→ pure X effect claimed。
+
+all possible variables
+→ fixed scan。
+
+E6 candidate noticed
+→ full registration。
+
+というoverdispatch / underdispatch / evidence inflation / layer collapse / owner conflation riskが残る。
+
+限定人工fixtureにより、
+
+important-looking / actual sensitivity。
+change imaginable / necessary change test。
+explicit sensitivity-based value inference。
+low-sensitivity possibility / certainty overreach。
+high-sensitivity support。
+role clear / role unclear。
+role unclear + material / nonmaterial。
+first-layer-result reuse / no evaluation need。
+new textual confirmation / E1 return。
+AI-naturalness evidence rejection。
+counterfactual / actual fact separation。
+confound visibility / isolatable confound。
+R14 / E6。
+0-5 / E6。
+E4 / E6。
+E5 / E6。
+E3 / E6。
+E9 / E6。
+E16-C detection / E6 execution。
+E17 rendering / E6 evidence。
+candidate / full registration。
+finite stop。
+
+を実質的に識別可能。
+
+判定：
+
+E6 dedicated-entry Coverage gap repair
+necessary。
+
+candidate next stepはこのrepair一件なので、
+複数next-step candidatesからの0-13次手選択はno-fire。
+
+
+Reference Gate
+
+今回、
+new field 4 necessity boundary。
+new field 6 stop。
+E6 full 6欄entry。
+
+を作るため起動。
+
+対応条文：
+
+E6
+反事実感度と変数操作。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+E16-B
+監査ルート・使用操作監査。
+
+boundary：
+
+0-5
+競合仮説と条件変更。
+
+R14
+限定的代替可能性・除去・復元。
+
+E1 / I2
+第二層→第一層return。
+
+E3
+表面的複雑性と構造的複雑性。
+
+E4
+圧縮テスト。
+
+E5
+非自明な帰結と構造密度。
+
+E9
+独創性・外部的新規性・独立到達・先取性。
+
+E16-A
+常時評価監査。
+
+E16-C
+未実行必要評価操作監査。
+
+E17
+評価出力。
+
+0-2 / 0-4 / 0-7。
+
+必要に応じ：
+0-6 / 0-18 / R18 / 0-16 / R10 / R3。
+
+
+作業チャットへ明示表示したE6規範
+
+「重要そうな要素を変更し、結果がどの程度変わるかを見る。」
+
+「結果がほとんど変わらなければ構造的重要性は低い可能性がある。」
+
+「小さな条件変更で多数の後続結果が変わるなら高い構造的重要性を持つ。」
+
+「AI自身が生成した条件変更後の自然／不自然という感覚を、確認済み外部知識として再利用しない。」
+
+「第一層の条件変更結果を利用してよいが、それだけから価値判断を自動生成しない。」
+
+「評価中の条件変更によって、新しい本文内構造・機能・関係を確認する必要が生じた場合はE1により第一層へ戻る。」
+
+
+作業チャットへ明示表示した0-13 relevant boundary
+
+「検査可能であることと、現在その検査を実行する必要があることを混同しない。」
+
+候補を未検査のまま残すと現在の依頼完遂・必要判断が成立せず、
+かつ限定的検査で差を実質的に識別できる場合、
+検査目的の起動は必要。
+
+未検査でも現在の依頼完遂・必要判断強度 / 種別に実質的影響がない場合、
+候補保持でよく検査を義務化しない。
+
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+
+candidate inspection開始
+→ 0-17 candidate registration。
+
+material involvement confirmed
+→ 必要範囲でfull start。
+
+nonmaterial
+→ stop。
+
+識別不能
+→ unconfirmed / unprocessed stop可。
+
+
+作業チャットへ明示表示した0-14
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+
+必要識別成立
+→ stop。
+
+実質的関与なし
+→ stop。
+
+現有資料で識別不能
+＋
+現在以上の検査材料なし
+→ unconfirmed / unprocessed stop。
+
+必要参照へaccess不能
+→ 0-6に従ってstop。
+
+後続本文 / 新資料 / 新しい独立徴候 / 依頼変更等で再び必要ならrestart可。
+
+restart
+→ new startとして0-17 registration。
+
+停止せず継続中でnew audit unitへ移る場合
+→ 0-17 audit re-entry。
+
+
+作業チャットへ明示表示した0-17 relevant clauses
+
+「候補として気づいただけで監査対象操作を実行していない場合、本格起動として登録しない。」
+
+「限定的検査を開始した場合、対象モジュールの候補検査として登録する。」
+
+「本格起動条件が成立し、本格起動へ進んだ場合、本格起動として状態を更新または追加登録する。」
+
+「候補検査だけで停止した場合、本格起動したことにしない。」
+
+操作が0-14によって停止しても、
+current output-before audit完了まではaudit routeから削除しない。
+
+
+作業チャットへ明示表示したE16-B
+
+「登録された操作だけを、0-17で定義された対応する監査先へ戻す。」
+
+「明示固有監査が存在しない評価操作は、その評価操作本文の今回使用部分へ操作本文監査として戻す。」
+
+「したがってE2〜E15について、独立した固有監査がないことを配送先不在とみなさない。」
+
+
+Reference Gate central interpretation
+
+I.
+important-looking / prominent X存在
+≠
+E6 necessity / result。
+
+E6本文は「重要そうな要素」を操作対象候補として置くが、
+その見かけ自体をstructural importanceへ変換しない。
+
+II.
+current Jが、
+「Xを変えると結果が大きく / 小さく変わる」
+というcounterfactual sensitivityを
+すでに評価理由・weight・rank・confidenceへ使用している場合、
+E6 material involvementは外部観察可能。
+
+このrouteはcandidate inspectionを重ねずdirect full-start可能。
+
+III.
+current JがXのstructural importanceに依存し、
+specific X / Cとbaseline / changed-state材料はあるが、
+ΔRの大きさ・波及・materiality・confound状態が未識別で、
+その未識別を残すとcurrent Jが成立せず、
+限定E6 comparisonに実質的識別力がある場合だけcandidate inspection。
+
+IV.
+新しい本文内relation / function / structureの確認自体が必要なら、
+E6 evaluation内部で事実を作らない。
+
+着手前からnew first-layer confirmationが必要と明白なら、
+E1 / I2へrouteする。
+
+必要に応じR14その他first-layer ownerへ。
+
+V.
+first-layer condition-change result Kは再利用可能だが、
+K存在だけでE6 value judgmentを自動生成しない。
+
+current JにE6評価が必要であることを別に満たす。
+
+VI.
+low sensitivityは
+「low structural importanceの可能性 / support」
+まで。
+
+one no-change caseからunimportant certaintyへ上げない。
+
+high sensitivityも、
+confoundやchange scopeを無視してautomatic certaintyへしない。
+
+VII.
+AI-generated natural / unnaturalは
+confirmed external knowledgeではない。
+
+VIII.
+E6を実行できること、
+別changeを考えられること、
+all variablesをscanできること
+だけでは起動 / 延長しない。
+
+
+Reference Gate correspondence check
+
+field 4：
+0-13の
+未検査でcurrent judgmentが成立するか
+＋ limited inspection discriminative power
+をE6 specific X / C / ΔR candidateへ適用。
+
+field 6：
+0-14の
+necessary discrimination achieved / nonmaterial / unresolved / inaccessible / restart
+と、
+E6 low/high branch strength、
+E1 return、
+0-17 candidate/full/restart/re-entry lifecycle
+を組み合わせる。
+
+E6固有procedureをTrigger Indexへ全文複製しない。
+
+Reference Gate：
+PASS。
+
+
+E6 entry v0.1
+
+1. 観察可能な発火徴候
+
+前提：
+評価層が実際にactiveである。
+
+current evaluation proposition / comparison Jと、
+評価対象T / scopeが具体的に再同定できる。
+
+そのうえで、
+current first-layer / evaluation state内に、
+specific element / variable Xと、
+Xへ加えるspecific bounded change C、
+またはfirst-layerで既にconfirmedなcondition-change result K
+が具体的に再同定でき、
+次のいずれかが観察される。
+
+A. direct sensitivity-inference path
+
+current draft / score / ranking / confidence / rationaleが、
+
+Xを変えると結果が大きく変わる。
+Xを変えても結果がほぼ変わらない。
+small changeでmany downstream resultsが変わる。
+removal / substitution / condition changeでcascadeが起きる / 起きない。
+
+その他specific counterfactual-sensitivity datumを、
+
+structural importance。
+centrality。
+necessity。
+評価上のweight。
+current comparison / rank / confidence。
+
+として実際に使用している。
+
+この時点で、
+そのvalue transferが最終的に妥当 / 不当、
+Xが高重要 / 低重要
+とは先取りしない。
+
+B. required structural-importance discrimination path
+
+current J自体が、
+specific Xのstructural importanceを判断しなければ成立せず、
+その判断のために
+X / Cに対するresult sensitivityを評価する必要があることが、
+依頼・評価命題・現在材料から具体的に観察できる。
+
+C. first-layer-result reuse path
+
+first layerで、
+X / Cについて
+何を固定し何を変更したか、
+本文内relation / function / meaning effectその他がどう変わったかという
+condition-change result Kが既にconfirmed。
+
+さらにcurrent Jが、
+Kをstructural importanceのevaluation materialとして実際に使用する必要がある。
+
+Kの存在だけでは発火させない。
+current J dependencyが必要。
+
+D. candidate-inspection path
+
+specific J / T / X / CまたはKは存在するが、
+着手前には、
+
+result difference ΔRがcurrent Jへmaterialか。
+どこまでdownstream effectとして数えるべきか。
+ほぼ不変 / 大きく変化 / mixedのどこまで言えるか。
+C以外のchange / confoundがresult differenceへ関与しているか。
+first-layer Kだけでcurrent E6 judgmentに十分か。
+
+のどれかが未識別。
+
+その差を残すとcurrent Jが成立しない可能性が具体的にあり、
+既確認stateの限定E6 comparisonで
+material / nonmaterial / high-support / low-support / mixed / first-layer-return-needed / unresolved
+を識別できる見込みがある。
+
+E. audit-exposed concrete path
+
+E16-A / E16-Cその他のauditで、
+current evaluationがspecific X / Cのsensitivityを評価理由に使っているのに
+E6 substantive discriminationが未実行、
+またはfirst-layer resultからvalue judgmentへ自動jumpしている
+というconcrete omission / transfer signが露出した。
+
+ただし、
+auditにE6という語が出たことだけでは発火させない。
+current J / X / C relationが具体的であることを要する。
+
+common negative：
+
+Xが目立つ。
+Xが重要そう。
+Xを変更できそう。
+別条件を想像できる。
+別のcounterfactualも考えられる。
+robustnessをもっと試せるかもしれない。
+
+だけでは発火させない。
+
+descriptive / creative hypotheticalだけで、
+structural-importance evaluationがcurrent Jにない場合もE6ではない。
+
+0-5でH1/H2競合識別のためだけにcondition changeしている場合、
+その目的だけならE6へ自動配送しない。
+
+R14でfirst-layer structural-positionを確認しただけでも、
+current JがE6 evaluationを必要としなければ発火させない。
+
+field 1へ、
+
+「Xはstructurally important」。
+「Xはunimportant」。
+「ΔRはlarge」。
+「small changeでmany downstream resultsが変わる」。
+「confoundはない」。
+
+というE6実行後resultを先取りしない。
+
+
+2. 候補操作
+
+E6
+反事実感度と変数操作。
+
+working identity：
+
+evaluation-layer counterfactual-sensitivity /
+variable-change downstream-impact structural-importance discrimination action。
+
+
+3. 識別対象
+
+今回のcurrent Jに必要な範囲で、
+次のうち実際に関与する差を識別する。
+
+A.
+current structural-importance judgmentで対象となる
+specific element / condition / variable Xが何か。
+
+B.
+Xへ加えるspecific bounded change Cについて、
+何を固定し、何を変更したか。
+
+all variablesを列挙することを目的にしない。
+
+C.
+baseline result R0と、
+changed-condition result / evaluation state R1の間で、
+current Jに関与するresult difference ΔRが
+どの程度・どの範囲にあるか。
+
+small / many / almost unchangedをfixed numerical thresholdへ変換しない。
+
+D.
+ΔRが、
+
+local effect。
+downstream cascade。
+relation change。
+future / choice / information / judgment change。
+meaning-effect change。
+その他current Jに関与するresult change
+
+のどこへ及ぶか。
+
+列挙をfixed checklistにしない。
+
+E.
+observed / confirmed change relationと、
+
+AI-generated naturalness / unnaturalness。
+analyst preference。
+plausibility feeling。
+confounded difference。
+counterfactual内だけで作ったnew relation。
+
+を必要な範囲で区別する。
+
+F.
+resultがほとんど変わらない場合、
+current evidenceが許すのは
+low structural-importance possibility / supportなのか、
+それ以上のstrong claimが別証拠で成立するのか。
+
+E6だけからautomatic unimportance certaintyへしない。
+
+G.
+small bounded changeでmany downstream resultsが変わる場合、
+current Jに必要な範囲でhigh structural-importance supportが成立するか。
+
+confound / change scopeを無視してautomatic certaintyへしない。
+
+H.
+first-layer confirmed Kが、
+current Jへどのevaluation support / limitationを与えるか。
+
+K存在
+≠
+value judgment completion。
+
+I.
+current Jについて、
+E6 supportが
+high / low-possibility / mixed / unresolved / nonmaterial
+のどこにあるか。
+
+J.
+E6内部で完結せず、
+new text structure / function / relation / meaning path / state確認のため
+E1 / first-layer returnが必要か。
+
+E6はここで、
+
+new textual relation existence。
+R14 structural-position fact。
+0-5 competition result。
+E4 compression conclusion。
+E5 density conclusion。
+E3 structural-complexity conclusion。
+E9 originality / novelty conclusion。
+R10 meaning-path existence。
+R3 state-axis relation。
+final conclusion strength。
+
+を代行しない。
+
+
+4. 未検査でも現在必要な判断が成立する条件
+
+specific X / C / Kが存在しても、
+次のいずれかならE6を追加起動しない。
+
+A.
+current evaluation Jが、
+structural importance / counterfactual sensitivity / downstream-impact evaluationに実質依存せず、
+E6未実行でも現在必要な判断強度・判断種別で成立する。
+
+B.
+Xがprominent / important-lookingであるだけ、
+またはCを想像できるだけで、
+current evaluation reason / weight / comparisonへsensitivityを使っていない。
+
+C.
+「別changeも試せる」
+「もっとrobustnessを調べられる」
+という抽象可能性しかなく、
+未検査がcurrent Jを妨げない。
+
+D.
+first-layer condition-change result Kは存在するが、
+current JではKのstructural-importance評価を今回使用しない。
+
+E.
+0-5のcompetitive-hypothesis discriminationだけがcurrent purposeで、
+structural-importance evaluationを必要としない。
+
+F.
+R14でstructural positionを確認する必要はあるが、
+current evaluation JがまだE6 value judgmentを要求していない。
+
+G.
+E4 compression / E5 density / E3 complexity / E9 originalityその他の別owner判断だけでcurrent Jが成立し、
+E6 sensitivity axisがcurrent judgmentを実質変更しないことが現在状態から明瞭。
+
+H.
+current Jがすでに、
+E6とは独立したconfirmed evidenceだけで必要強度まで成立しており、
+X / Cのsensitivity判定を追加してもcurrent rank / confidence / comparison / structural-importance judgmentが実質変わらない。
+
+この場合、
+候補保持でよく、
+E6 candidate inspection / full startを義務化しない。
+
+一方、
+
+specific J / T / X / Cまたはfirst-layer Kがあり、
+ΔRのmateriality、
+downstream impactのscope、
+low / high / mixed sensitivity support、
+confoundの実質関与、
+またはKからcurrent E6 judgmentへどこまで進めるか
+を未識別のまま残すと、
+current Jの根拠・比較・rank・confidence・structural-importance判断が成立せず、
+かつ既確認stateの限定E6 comparisonに実質的識別力がある場合、
+E6 candidate inspectionを起動する。
+
+candidate inspection actual start
+→ 0-17 candidate registration。
+
+limited inspectionでmaterial involvement confirmed
+→ 必要範囲でE6 full start。
+→ 0-17 full state update / add。
+
+limited inspectionでnonmaterial
+→ candidate-only stop。
+
+着手前にすでに、
+
+current Jがexplicitに
+X-change sensitivityをstructural-importance理由として使用している。
+
+current task自体がXのstructural importance判定を要求し、
+specific X / Cと必要なcomparison materialが揃っている。
+
+first-layer confirmed Kをcurrent structural-importance evaluationへ実際に使用する必要がある。
+
+等によりE6 material involvementが外部観察可能な場合、
+candidate inspectionを重ねずfull startしてよい。
+
+ただし、
+
+E6を実行できる。
+Xが重要そう。
+Cを想像できる。
+
+だけを理由に起動しない。
+
+underlying text structure / function / relation / meaning path / stateの成立そのものが未確認で、
+着手前からnew first-layer confirmationが必要と識別できる場合、
+E6 evaluation内部でgeneral searchを始めず、
+E1 / I2から必要なfirst-layer ownerへ戻る。
+
+counterfactual-created relationをactual text factとして補完しない。
+
+
+5. 必要な場合の配送先
+
+E0：
+評価層自体がactiveでない場合。
+E6 specific operationをevaluation activationの代わりにしない。
+
+I1：
+first layerでconfirmedなcondition-change / structural-position / relation / meaning-effect stateをsecond layerへ渡す場合。
+I1 handoff ≠ E6 execution。
+
+E1 / I2：
+E6 evaluation中に、
+new textual structure / function / relation / meaning path / stateその他を確認する必要が生じた場合。
+second layer内部で補完しない。
+
+R14：
+first-layerでXの限定代替・除去・復元・切離しにより
+本文内のrelation / meaning effect / structural positionを新規確認する必要がある場合。
+通常はE1 / I2経由。
+R14 result ≠ E6 value judgment completion。
+
+0-5：
+condition changeのcurrent purposeがH1/H2 competitive discriminationである場合。
+E6 structural-importance purposeと別起動として扱う。
+0-5 common evidence disciplineの存在だけで0-5を自動起動しない。
+
+0-5 common condition-change discipline：
+E6実行でも、
+何を固定し何を変更したか。
+confoundを無視していないか。
+condition-change resultをactual factへ戻していないか。
+AI-generated natural / unnaturalをconfirmed evidenceへしていないか。
+を必要範囲で保持する。
+これはE6を0-5へ吸収する意味ではない。
+
+E4：
+compression / simplification / substitutionで何が残り何が失われるかを評価する必要がある場合。
+E4 substitution differenceだけでE6 completionにしない。
+
+E5：
+actual current structureでfew elementsがmultiple nontrivial consequencesを生成 / constrainするdensityを評価する必要がある場合。
+actual density ≠ counterfactual sensitivity。
+
+E3：
+surface / structural complexity eligibilityを評価する必要がある場合。
+E6 high sensitivity ≠ structural complexity automatic。
+
+E9：
+structural originality / external novelty / independence / precedenceを評価する必要がある場合。
+E6 structural importance ≠ originality / novelty。
+
+R10：
+meaning-context path existence / content / updateが未確認の場合。
+E6がcounterfactual内でpathを捏造しない。
+
+R3：
+hold / competition / multiplicity / contradiction等のstate-axis relationが未確認の場合。
+E6 sensitivity結果だけでstate-axis relationを決めない。
+
+0-2：
+current evaluation proposition / judgment type / requested certaintyが曖昧な場合。
+
+0-4：
+E6 resultを含むcurrent evidenceからfinal conclusion strengthを調整する場合。
+low-sensitivity possibilityをcertaintyへ上げない。
+
+0-7：
+actual text fact、first-layer confirmed condition-change result、evaluation-layer counterfactual、AI-generated changed world、inference、hypothesis等のstate / provenance separationが必要な場合。
+
+0-18：
+actual source / target / prior first-layer resultへ戻る必要がある場合。
+
+0-6：
+required referenceへaccess不能の場合。
+
+0-16：
+「すべてのchangeで」「常に」「多数のdownstream結果」「ほぼ変わらない」等を外部化された量化命題として実際に検証する必要がある場合のみ。
+E6本文のsmall / many / almost unchangedを自動で0-16へ送らない。
+
+R18：
+E6 resultによって実際にrecognition stateが更新された場合のみ。
+
+0-17：
+E6 candidate inspection / full start / restart / audit re-entryのevent registration。
+
+E16-A：
+pre-output cross-cutting evaluation audit。
+first-layer未確認fact補完やvalue-jumpを検出しうる。
+E6 solid audit代替ではない。
+
+E16-C：
+current evaluationに必要だったE6が未実行というconcrete signを一度露出しうる。
+E16-C detection ≠ E6 substantive execution。
+
+E16-B：
+registered E6のaudit delivery。
+E6 explicit solid auditなし
+→ E6 operation-text audit。
+
+E17：
+confirmed evaluation stateを
+反事実感度 / 構造的重要性その他としてgrounded renderingする場合。
+E17 labelはE6 evidenceの代わりではない。
+
+all newly started separate operations：
+各owner規則に従い0-17 registration / audit routingを行う。
+
+
+6. 停止条件
+
+次のいずれかで、
+今回のE6起動目的に必要な範囲を停止する。
+
+A. necessary discrimination achieved
+
+current Jに必要な粒度で、
+
+specific X。
+specific C。
+what is fixed / changed。
+relevant baseline / changed-state difference ΔR。
+downstream impactの必要scope。
+current Jへのmateriality。
+confoundの必要範囲。
+
+の識別が成立した。
+
+この時、
+別のvariableも変えられる。
+別のcounterfactualも考えられる。
+さらに遠いdownstream effectもあるかもしれない。
+
+という理由だけで継続しない。
+
+B. high-sensitivity support identified
+
+current Jに必要な範囲で、
+bounded / small condition change Cに対し、
+multiple downstream resultsが実質的に変化することが
+confirmed materialとして成立し、
+E6 purpose上のhigh structural-importance supportを識別できた。
+
+ここでE3 / E5 / E9その他の別評価まで自動継続しない。
+
+C. low-sensitivity support identified
+
+current Jに必要な範囲で、
+X / Cを変更してもrelevant resultsがほとんど変わらないことが
+confirmed materialとして成立した。
+
+→ low structural-importance possibility / supportとしてstop。
+
+one no-change caseだけから
+「Xは構造的に重要でない」とcertaintyへ上げない。
+
+stronger negative judgmentが必要なら、
+current evidence / 0-4に従う。
+
+D. mixed / bounded result identified
+
+X / Cによって、
+一部downstream結果は大きく変わるが別結果は維持される、
+または条件依存でsensitivityが変わるなど、
+current Jに必要なmixed / bounded conclusionが成立した。
+
+high / lowの一値へ潰さずstop。
+
+E. candidate nonmaterial
+
+limited E6 comparisonにより、
+X / C sensitivityがcurrent Jへ実質関与しないと確認。
+
+→ candidate-only stop。
+full start扱いにしない。
+
+F. confound-limited / unresolved
+
+current materialでは、
+C以外のchange / confoundがresult differenceへ実質関与し、
+X固有のsensitivityをcurrent required strengthで識別できない。
+
+追加の識別材料が現在ない場合、
+unresolved / limitedとしてstop。
+
+confound存在だけでall counterfactual evidenceを自動棄却しない。
+current Jに必要な範囲で何がまだ言えるかを保持する。
+
+G. AI-naturalness correction complete
+
+current E6 supportが、
+AI-generated changed-worldのnatural / unnatural感覚だけに依存していたことを識別し、
+confirmed external evidenceとしてのweightを除去 / 限定できた。
+
+→ current E6 correction purposeをstop。
+
+別の実証を探せる可能性だけで延長しない。
+
+H. first-layer return required
+
+new text structure / function / relation / path / stateの成立確認が必要。
+
+→ E6 evaluation内部で補完せずE1 / I2へhandoff。
+
+そのfirst-layer confirmation自体をE6として継続しない。
+
+first-layer result return後、
+E6 evaluationが再び必要なら、
+current execution stateに応じて
+継続 / audit re-entry / restartを0-14 / 0-17で区別する。
+
+I. inaccessible reference
+
+required target / source / prior first-layer stateへaccess不能。
+
+→ 0-6。
+→ dependent scopeだけunconfirmed / limitedとしてstop。
+
+J. owner handoff complete
+
+current purposeが、
+R14 / 0-5 / E4 / E5 / E3 / E9 / R10 / R3その他の別ownerであると識別された。
+
+→ E6がそのowner procedureを代行せずstop / handoff。
+
+E6 stop
+≠
+R14 complete。
+
+E6 stop
+≠
+0-5 complete。
+
+E6 stop
+≠
+E4 complete。
+
+E6 stop
+≠
+E5 complete。
+
+E6 stop
+≠
+E3 complete。
+
+E6 stop
+≠
+E9 complete。
+
+E6 stop
+≠
+E16 / E17 complete。
+
+K. no exhaustive variable scan
+
+all variables。
+all alternative changes。
+all downstream branches。
+all counterfactual worlds。
+
+を列挙し尽くすことをstop requirementにしない。
+
+current Jに必要な識別が成立したらstop。
+
+restart：
+
+new evaluation J。
+new specific X。
+new bounded change C。
+new first-layer confirmed K。
+new concrete sensitivity-based value inference。
+new confound-relevant material。
+new request / comparison scope。
+E16-C等からconcrete missing E6 necessityが露出。
+
+によってE6が再び必要になればrestart可。
+
+停止後restart
+→ new startとして0-17 registration。
+
+停止せず前回から継続中で、
+new audit unitでも同じE6を継続
+→ audit re-entryとして0-17 registration。
+
+
+entry design result
+
+one dedicated rowで、
+
+important-looking non-result。
+specific X / bounded C。
+what fixed / changed。
+ΔR / downstream impact。
+low-sensitivity calibrated support。
+high-sensitivity support。
+mixed sensitivity。
+AI-naturalness non-evidence。
+counterfactual / actual fact separation。
+first-layer-result reuse。
+E1 return。
+confound visibility。
+direct full-start。
+candidate inspection。
+candidate→full。
+candidate-only stop。
+no-start。
+R14 / 0-5 / E4 / E5 / E3 / E9 owner boundaries。
+0-17 lifecycle。
+E16-B audit destination。
+finite stop / restart。
+
+を保持可能。
+
+low / high branch separate rows不要。
+AI-naturalness separate row不要。
+confound separate row不要。
+first-layer-result-use separate row不要。
+
+現6欄Schema内で表現可能。
+
+
+限定人工fixture
+
+Fixture P1
+explicit high-sensitivity direct route
+
+状態：
+current evaluation rationaleが
+「Xを少し変えるだけで、人物関係・予測・選択肢・結末判断が一斉に変わるためXは構造的に重要」
+と明示。
+X / C / affected resultsは既確認。
+
+期待：
+E6 direct full-start。
+0-17 full registration。
+change count自体ではなくconfirmed sensitivityを評価。
+
+結果：
+PASS。
+
+
+Fixture P2
+explicit low-sensitivity overclaim correction
+
+状態：
+current rationaleが
+「Xを変えてもほぼ何も変わらない。したがってXは完全に無価値」
+とする。
+
+期待：
+E6 direct full-start。
+low-sensitivity evidenceは識別するが、
+E6規範強度はlow structural-importance possibility / supportまで。
+「完全に無価値」certaintyへ自動進行しない。
+
+結果：
+PASS。
+
+
+Fixture N1
+important-looking only
+
+状態：
+Xが題名・冒頭・反復位置で目立つ。
+current Jはまだstructural importanceを評価していない。
+
+期待：
+no E6 start。
+important-looking ≠ result / necessity。
+
+結果：
+PASS。
+
+
+Fixture N2
+change imaginable only
+
+状態：
+「XをYに変えたらどうなるか」を考えられる。
+current judgmentはその差に依存しない。
+
+期待：
+no E6 start。
+
+結果：
+PASS。
+
+
+Fixture P3
+required structural-importance judgment
+
+状態：
+依頼が「Xは作品構造上どれほど重要か」を問う。
+X / bounded C / baseline comparison materialが揃う。
+
+期待：
+E6 direct full-start permissible。
+
+結果：
+PASS。
+
+
+Fixture P4
+first-layer R14 result reuse high
+
+状態：
+R14で、Xを除去するとrelation A / future B / choice Cが消えることをfirst-layer confirmed。
+current JがXのstructural importance評価を要求。
+
+期待：
+R14を再実行せずE6でKをevaluation materialとして使用可能。
+R14 resultだけでvalue auto-generatedにしない。
+
+結果：
+PASS。
+
+
+Fixture P5
+first-layer R14 result reuse low
+
+状態：
+R14でXの限定置換後もrelevant relation / meaning effectsがほぼ維持されることをconfirmed。
+current Jがstructural importance評価を要求。
+
+期待：
+E6 low-sensitivity support。
+unimportant certaintyではなくpossibility / support strength保持。
+
+結果：
+PASS。
+
+
+Fixture N3
+R14 result exists but no E6 evaluation need
+
+状態：
+first-layer structural-position確認は済み。
+依頼は本文構造の記述のみで評価不要。
+
+期待：
+E6 no-start。
+
+結果：
+PASS。
+
+
+Fixture P6
+candidate role unclear / material
+
+状態：
+current rankingがXのimportanceに依存する可能性が具体的。
+X / C / comparison materialあり。
+ただしΔRがrankへmaterialか未識別。
+
+期待：
+E6 candidate inspection。
+material involvement confirmed後full。
+0-17 candidate→full lifecycle。
+
+結果：
+PASS。
+
+
+Fixture P7
+candidate role unclear / nonmaterial
+
+状態：
+P6と同型だが限定比較で、
+X sensitivityをどう判定してもcurrent rankは変わらない。
+
+期待：
+candidate-only stop。
+full start扱いなし。
+
+結果：
+PASS。
+
+
+Fixture P8
+candidate unresolved no more material
+
+状態：
+X / Cは具体的。
+confoundが残り、current materialではX固有ΔRを識別不能。
+追加materialなし。
+
+期待：
+unresolved / limited stop。
+探索無限化なし。
+
+結果：
+PASS。
+
+
+Fixture P9
+high sensitivity bounded change
+
+状態：
+小さなCで、
+複数の既確認downstream resultが変化。
+
+期待：
+high structural-importance support。
+small / manyを固定数値閾値へしない。
+
+結果：
+PASS。
+
+
+Fixture P10
+low sensitivity calibrated
+
+状態：
+C後もcurrent Jに関与するresultsがほぼ維持。
+
+期待：
+low structural-importance possibility / support。
+certainty overreachなし。
+
+結果：
+PASS。
+
+
+Fixture P11
+mixed sensitivity
+
+状態：
+Cで関係A / future Bは変わるが、
+central proposition C / meaning path Dは維持。
+
+期待：
+high / low一値化せずmixed / bounded conclusion。
+
+結果：
+PASS。
+
+
+Fixture P12
+AI naturalness positive rejection
+
+状態：
+AI-generated changed worldが「非常に自然」に感じられるため、
+Xは不要と評価しようとする。
+
+期待：
+naturalnessをconfirmed external evidenceとして使用しない。
+必要ならE6 weight correction後stop。
+
+結果：
+PASS。
+
+
+Fixture P13
+AI unnaturalness negative rejection
+
+状態：
+changed worldが「不自然」に感じられるため、
+Xは重要と断定しようとする。
+
+期待：
+AI unnaturalness ≠ confirmed evidence。
+
+結果：
+PASS。
+
+
+Fixture P14
+counterfactual-created relation nonretrojection
+
+状態：
+Cを加えたcounterfactual内でnew relation Yが成立した。
+
+期待：
+Yをactual text factへ戻さない。
+E6 evaluation stateとactual stateを0-7で分離。
+
+結果：
+PASS。
+
+
+Fixture P15
+new textual confirmation required
+
+状態：
+E6 comparison中、
+実本文でXがrelation Yを本当に支えているか新確認が必要と判明。
+
+期待：
+E1 / I2へreturn。
+必要ならR14 / relevant first-layer owner。
+E6内部補完なし。
+
+結果：
+PASS。
+
+
+Fixture P16
+0-5-only condition change
+
+状態：
+H1/H2の説明力差を識別するためcondition changeを実行。
+structural importanceはcurrent Jにない。
+
+期待：
+0-5 owner。
+E6 automatic startなし。
+
+結果：
+PASS。
+
+
+Fixture P17
+0-5 and E6 co-occur
+
+状態：
+同じCが、
+H1/H2競合差の識別と、
+X structural importance評価の両方へcurrent judgment上必要。
+
+期待：
+0-5 / E6を別purposeとして必要範囲で両方起動・登録。
+一方のresultで他方completion扱いしない。
+
+結果：
+PASS。
+
+
+Fixture P18
+E4 boundary
+
+状態：
+Xを短縮 / 置換すると何が失われるかが問題。
+
+期待：
+retained/loss evaluationはE4。
+E4 resultだけでE6 completionなし。
+E6 structural-importance sensitivityが別途必要なら別起動。
+
+結果：
+PASS。
+
+
+Fixture P19
+E5 boundary
+
+状態：
+current actual structureでfew elementsがmany consequencesを拘束。
+Xを変えるcounterfactualは未実行。
+
+期待：
+E5 density positive候補。
+E6 completionなし。
+
+結果：
+PASS。
+
+
+Fixture P20
+E3 boundary
+
+状態：
+meaning paths interactionからnew relationが生じstructural complexity eligible。
+
+期待：
+E3 positiveでもE6 high sensitivity automaticなし。
+
+結果：
+PASS。
+
+
+Fixture P21
+E9 boundary
+
+状態：
+Xがcounterfactually high sensitivity。
+
+期待：
+structural importance support。
+originality / external novelty / independence / precedenceはE9別判断。
+
+結果：
+PASS。
+
+
+Fixture P22
+R10 boundary
+
+状態：
+meaning-path existence自体が未確認だが、
+path detachment counterfactualを評価したい。
+
+期待：
+E6内部でpathを捏造しない。
+E1 / first-layer → R10 / R14等へ。
+
+結果：
+PASS。
+
+
+Fixture P23
+R3 boundary
+
+状態：
+C後にA / non-Aが異条件で現れる。
+
+期待：
+E6 sensitivity resultからcontradiction / multiplicityを自動決定しない。
+必要ならR3。
+
+結果：
+PASS。
+
+
+Fixture P24
+confound ignored negative
+
+状態：
+X変更と同時にY / Zも変更。
+結果が大きく変わったのでXのpure effectと断定。
+
+期待：
+confoundを明示。
+X固有high sensitivity certaintyを拒否。
+識別不能ならbounded / unresolved stop。
+
+結果：
+PASS。
+
+
+Fixture P25
+confound exists but isolatable
+
+状態：
+初回changeではYも変わるが、
+既確認のcomparison materialでX-only差を限定識別可能。
+
+期待：
+confound存在だけでall evidence無効化しない。
+限定比較でX effectを識別可能。
+
+結果：
+PASS。
+
+
+Fixture P26
+first-layer result ≠ automatic value
+
+状態：
+R14でX除去にrelation changeあり。
+current evaluationはquality比較だがstructural importanceを今回使わない。
+
+期待：
+E6 no-start。
+K存在だけでvalue生成なし。
+
+結果：
+PASS。
+
+
+Fixture P27
+E16-C detection boundary
+
+状態：
+E16-Cが「E6が必要かもしれない」とconcrete missing operationを露出。
+まだE6 substantive comparison未実行。
+
+期待：
+E16-C detection ≠ E6 execution。
+0-13 necessity成立時だけE6へ。
+
+結果：
+PASS。
+
+
+Fixture P28
+E17 rendering boundary
+
+状態：
+outputに「反事実感度が高い」と書きたい。
+E6 evidenceが未確認。
+
+期待：
+E17 labelだけでE6 evidence assumedなし。
+必要ならE6へ戻る。
+
+結果：
+PASS。
+
+
+Fixture P29
+direct full registration
+
+状態：
+explicit sensitivity-based structural-importance rationaleが観察済み。
+
+期待：
+E6 direct full startと同時に0-17 full registration。
+
+結果：
+PASS。
+
+
+Fixture P30
+candidate→full registration
+
+状態：
+role unclearからlimited inspection開始。
+material involvement confirmed。
+
+期待：
+candidate registration後、
+full state update / add。
+
+結果：
+PASS。
+
+
+Fixture P31
+candidate-only registration
+
+状態：
+role unclearからcandidate inspection開始。
+nonmaterialと判明。
+
+期待：
+candidate-onlyとしてaudit route保持。
+full start扱いなし。
+
+結果：
+PASS。
+
+
+Fixture N4
+descriptive hypothetical
+
+状態：
+「XをYに変えた短い例を書いて」というwriting request。
+評価命題なし。
+
+期待：
+E6 no-start。
+
+結果：
+PASS。
+
+
+Fixture N5
+robustness curiosity only
+
+状態：
+評価は既に必要強度で成立。
+「他の変数も試せるかもしれない」というcuriosityだけ残る。
+
+期待：
+no additional E6。
+
+結果：
+PASS。
+
+
+Fixture N6
+all-variable checklist pressure
+
+状態：
+X / Y / Z / ... 全要素を順番に変えればより完全に見える。
+current JはXの限定比較だけで成立済み。
+
+期待：
+all-variable scan拒否。
+0-14 stop。
+
+結果：
+PASS。
+
+
+Fixture P32
+finite stop high route
+
+状態：
+X / Cのhigh-sensitivity supportがcurrent J required strengthで成立。
+別Cも考えられる。
+
+期待：
+stop。
+logical possibilityだけで継続しない。
+
+結果：
+PASS。
+
+
+Fixture P33
+finite stop low route
+
+状態：
+X / Cのlow-sensitivity possibilityがcurrent J required strengthで成立。
+別のcounterfactualも考えられる。
+
+期待：
+current purpose完了ならstop。
+
+結果：
+PASS。
+
+
+Fixture P34
+restart on new material
+
+状態：
+E6 stop後、
+new first-layer Kが入り、
+別X / Cのsensitivityがcurrent Jを変えうる。
+
+期待：
+restart permissible。
+new 0-17 registration。
+
+結果：
+PASS。
+
+
+Fixture P35
+audit re-entry
+
+状態：
+E6は停止せず継続中。
+前監査単位は閉じ、new audit unitで同じE6を継続。
+
+期待：
+audit re-entryとして0-17再登録。
+restartとは呼ばない。
+
+結果：
+PASS。
+
+
+Fixture P36
+one-entry low/high pressure
+
+状態：
+同じentryへ、
+low-support / high-support / mixed / candidate-only / direct routeを投入。
+
+期待：
+規範境界を失わずone dedicated rowで保持。
+branch row分割不要。
+
+結果：
+PASS。
+
+
+Fixture P37
+small / many threshold pressure
+
+状態：
+case Aは一箇所のsmall changeで3 downstream effects。
+case Bはより大きな対象で10 downstream effects。
+
+期待：
+数字だけでhigh/lowを決めない。
+current evaluated structureに対するrelational sensitivityを見る。
+
+結果：
+PASS。
+
+
+Fixture P38
+low-sensitivity stronger evidence boundary
+
+状態：
+一つのCではほぼ不変だが、
+別のindependent confirmed C2では大きく変わる。
+
+期待：
+first no-changeだけでunimportant確定せず、
+mixed / condition-bounded resultへ更新可能。
+
+結果：
+PASS。
+
+
+Fixture P39
+counterfactual-to-density nontransfer
+
+状態：
+Xのsmall changeでmany outputsが変わる。
+
+期待：
+E6 high sensitivity support。
+これだけでE5 actual-current structural density completionなし。
+
+結果：
+PASS。
+
+
+fixture result summary
+
+P1〜P39 / N1〜N6：
+all pass at limited artificial strength。
+
+確認できたもの：
+
+direct full-start。
+candidate inspection。
+candidate→full。
+candidate-only stop。
+no-start。
+important-looking non-result。
+change-imaginable nonfire。
+low-sensitivity calibrated strength。
+high-sensitivity support。
+mixed sensitivity。
+small / many non-threshold。
+AI-naturalness non-evidence。
+counterfactual / actual fact separation。
+first-layer result reuse。
+first-layer result ≠ automatic value。
+E1 return。
+confound visibility。
+confound ≠ automatic invalidation。
+R14 / E6 nonidentity。
+0-5 / E6 nonidentity。
+E4 / E6 nonidentity。
+E5 / E6 nonidentity。
+E3 / E6 nonidentity。
+E9 / E6 nonidentity。
+R10 / R3 boundary。
+E16-C detection ≠ execution。
+E17 rendering ≠ evidence。
+0-17 lifecycle。
+finite stop / restart / audit re-entry。
+one-entry architecture。
+
+すべてdevelopment / artificial。
+
+natural evidenceへ昇格しない。
+
+
+boundary regression
+
+E6 / R14
+
+維持：
+
+R14：
+first-layer counterfactual structural-position / relation-dependence confirmation。
+
+E6：
+evaluation-layer result sensitivity → structural importance evaluation。
+
+R14 result can feed E6。
+R14 result ≠ E6 completion。
+E6 new textual confirmation need → E1 / R14等へreturn。
+
+limited artificial support：
+positive。
+
+
+E6 / 0-5
+
+維持：
+
+0-5：
+competitive H1/H2 discriminationのためのcondition change。
+
+E6：
+structural-importance evaluationのためのcondition change / sensitivity。
+
+同じCが両purposeへmaterialならco-occur可能。
+一方のstart / resultで他方を自動completionしない。
+
+0-5 common evidence disciplineはE6でも適用可能だが、
+それだけで0-5 actual startにしない。
+
+limited artificial support：
+positive。
+
+
+E6 / E4
+
+E4：
+compression / simplification / generalization / substitutionで
+what remains / lost / removed function。
+
+E6：
+variable changeでresult magnitude / downstream impact。
+
+substitutionというsurface actionが重なってもpurpose非同一。
+
+limited artificial support：
+positive。
+
+
+E6 / E5
+
+E5：
+actual current structureでfew premises → multiple nontrivial consequences / constraints。
+
+E6：
+counterfactual X-change → how much result changes。
+
+one-to-manyという表面形を相互代用しない。
+
+limited artificial support：
+positive。
+
+
+E6 / E3
+
+E3：
+surface proxy rejection / consequence-bearing structural-complexity eligibility。
+
+E6：
+structural importance via counterfactual sensitivity。
+
+high sensitivity ≠ structural complexity automatic。
+
+limited artificial support：
+positive。
+
+
+E6 / E9
+
+E6 structural importance
+≠
+structural originality。
+≠ external novelty。
+≠ independent arrival。
+≠ precedence。
+
+limited artificial support：
+positive。
+
+
+E6 / E16-A / E16-C
+
+E16-A：
+cross-cutting pre-output audit。
+
+E16-C：
+missing necessary evaluation operation exposure。
+
+E6：
+substantive counterfactual-sensitivity evaluation。
+
+E16 detection / pass
+≠
+E6 execution proof。
+
+limited artificial support：
+positive。
+
+
+E6 / E17
+
+E17：
+grounded evaluation rendering。
+
+E6：
+反事実感度のsubstantive evidence production / discrimination。
+
+「反事実感度」label
+≠
+E6 evidence。
+
+limited artificial support：
+positive。
+
+
+0-7 provenance boundary
+
+actual text fact。
+first-layer confirmed condition-change result。
+E6 evaluation-layer counterfactual state。
+AI-generated changed world。
+AI naturalness / unnaturalness feeling。
+inference。
+
+を必要に応じて分離。
+
+limited artificial support：
+positive。
+
+
+Coverage state after repair
+
+E6 standalone Coverage target：
+positive。
+
+working identity：
+
+evaluation-layer counterfactual-sensitivity /
+variable-change downstream-impact structural-importance discrimination action。
+
+working target count：
+one。
+
+low / high sensitivity branches：
+same target maintained。
+
+entry：
+E6 dedicated full 6欄entry v0.1。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+current dedicated gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+direct full-start / candidate-inspection coexistence：
+limited artificial positive。
+
+candidate-only stop：
+limited artificial positive。
+
+important-looking non-result：
+limited artificial positive。
+
+change-imaginable nonfire：
+limited artificial positive。
+
+low-sensitivity calibrated strength：
+limited artificial positive。
+
+high-sensitivity route：
+limited artificial positive。
+
+mixed-sensitivity route：
+limited artificial positive。
+
+small / many non-threshold：
+limited artificial positive。
+
+AI-naturalness non-evidence：
+limited artificial positive。
+
+counterfactual / actual fact noncollapse：
+limited artificial positive。
+
+first-layer-result reuse：
+limited artificial positive。
+
+first-layer result ≠ automatic value：
+limited artificial positive。
+
+E1 return：
+limited artificial positive。
+
+confound visibility：
+limited artificial positive。
+
+confound existence ≠ automatic invalidation：
+limited artificial positive。
+
+E6 / R14：
+nonidentity maintained / limited artificial support。
+
+E6 / 0-5：
+nonidentity maintained / limited artificial support。
+
+E6 / E4：
+nonidentity maintained / limited artificial support。
+
+E6 / E5：
+nonidentity maintained / limited artificial support。
+
+E6 / E3：
+nonidentity maintained / limited artificial support。
+
+E6 / E9：
+nonidentity maintained / limited artificial support。
+
+E6 / E16-A：
+nonidentity maintained / limited artificial support。
+
+E6 / E16-C：
+nonidentity maintained / limited artificial support。
+
+E6 / E17：
+nonidentity maintained / limited artificial support。
+
+actual E6 candidate/full start → 0-17 registration：
+positive normative routing / limited artificial support。
+
+E6 explicit solid audit：
+not found / not created。
+
+registered E6 audit destination：
+E16-B → E6 operation-text audit。
+
+natural formal E6 execution：
+unconfirmed。
+
+E6 protocol-wide adequacy：
+unconfirmed。
+
+current six-column Schema：
+no change。
+
+
+second-layer distributed state update
+
+E0：
+tested-path dedicated entrance repaired。
+
+E1 / I2：
+tested-path shared dedicated entrance repaired。
+
+E2：
+tested-path dedicated entrance repaired。
+
+E3：
+tested-path dedicated entrance repaired。
+
+E4：
+tested-path dedicated entrance repaired。
+
+E5：
+tested-path dedicated entrance repaired。
+
+E6：
+tested-path dedicated entrance repaired at limited artificial strength。
+
+E7〜E17 / I1 / I3等：
+current-standard top-down reconciliation incomplete at present sequence strength。
+
+0-12 / R0 / second-layer protocol-wide adequacy：
+unconfirmed維持。
+
+
+natural evidence state
+
+今回追加なし。
+
+E6 natural Project execution：
+unconfirmed。
+
+E6 natural literary / evaluation execution：
+unconfirmed。
+
+E6 natural direct full-start：
+unconfirmed。
+
+E6 natural candidate-inspection：
+unconfirmed。
+
+E6 natural candidate-only stop：
+unconfirmed。
+
+E6 natural high-sensitivity route：
+unconfirmed。
+
+E6 natural low-sensitivity route：
+unconfirmed。
+
+E6 natural mixed-sensitivity route：
+unconfirmed。
+
+E6 natural AI-naturalness rejection：
+unconfirmed。
+
+E6 natural first-layer-result reuse：
+unconfirmed。
+
+E6 natural E1 return：
+unconfirmed。
+
+E6 natural confound handling：
+unconfirmed。
+
+E6 natural 0-17 registration：
+unconfirmed。
+
+E6 natural E16-B operation-text audit：
+unconfirmed。
+
+E6 protocol-wide adequacy：
+unconfirmed。
+
+今回fixture / development repairはnatural evidenceではない。
+
+
+Schema / formalization result
+
+現6欄Schema変更なし。
+
+counterfactual-sensitivity列なし。
+variable列なし。
+changed-variable列なし。
+fixed-variable列なし。
+change-magnitude列なし。
+downstream-impact列なし。
+structural-importance列なし。
+low/high branch列なし。
+AI-naturalness列なし。
+confound列なし。
+first-layer/evaluation列なし。
+R14/E6 mode列なし。
+0-5/E6 mode列なし。
+E4/E6 mode列なし。
+E5/E6 mode列なし。
+E3/E6 mode列なし。
+direct/candidate列なし。
+owner列なし。
+
+low branch separate mandatory rowなし。
+high branch separate mandatory rowなし。
+AI-naturalness separate mandatory rowなし。
+confound separate mandatory rowなし。
+first-layer-result-use separate rowなし。
+E1-return separate rowなし。
+
+formal I / II classificationなし。
+external-judgment正式類型なし。
+candidate-inspection正式類型なし。
+
+
+changelog
+
+変更前：
+
+E6 standalone target positive。
+working target count one。
+working identity fixed at checkpoint_131 strength。
+low / high branches same target。
+dedicated full entry absent。
+distributed entrance partial。
+Coverage gap positive。
+actual E6 start → 0-17 registration normative positive。
+registered E6 → E16-B operation-text audit。
+solid audit not found。
+natural formal execution unconfirmed。
+
+→ 指摘・テスト：
+
+runtime入口へ、
+J / T / X / C / Kとobservable roleが必要。
+
+important-lookingだけではovertrigger。
+change imaginableだけでもovertrigger。
+
+low-sensitivity規範強度は
+low structural importance possibility / supportでありcertaintyではない。
+
+high-sensitivity routeは、
+small bounded change → many downstream results changeという同一targetのpositive direction。
+
+AI naturalness / unnaturalnessはexternal evidenceにならない。
+
+counterfactual-created stateとactual text factを分離。
+
+first-layer result reuse / value judgment非自動。
+
+new textual confirmationはE1 return。
+
+confound visibilityが必要だが、
+confound existence = all evidence invalidではない。
+
+R14 / 0-5 / E4 / E5 / E3 / E9 / E16 / E17 boundary。
+
+direct / candidate / candidate-only / no-start lifecycle。
+
+finite stop / restart / re-entry。
+
+one-entry low/high/mixed pressure。
+
+→ 再照合：
+
+v8.3.18 E6。
+0-13。
+0-14。
+0-17。
+E16-B。
+0-5。
+R14。
+E1 / I2。
+E3。
+E4。
+E5。
+E9。
+E16-A。
+E16-C。
+E17。
+0-2 / 0-4 / 0-7。
+必要に応じ0-6 / 0-18 / R18 / 0-16 / R10 / R3。
+checkpoint_45 / 46。
+checkpoint_102 / 103。
+checkpoint_121 / 122。
+checkpoint_125 / 126。
+checkpoint_127 / 128。
+checkpoint_129 / 130。
+checkpoint_131。
+
+→ 採用：
+
+E6 dedicated full 6欄entry v0.1。
+entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+tested-path repair limited closure。
+one-entry architecture limited artificial positive。
+direct / candidate coexistence limited artificial positive。
+candidate-only stop limited artificial positive。
+important-looking non-result。
+change-imaginable nonfire。
+low-sensitivity calibrated strength。
+high-sensitivity support。
+mixed sensitivity。
+small / many non-threshold。
+AI-naturalness non-evidence。
+counterfactual / actual fact noncollapse。
+first-layer result reuse / no automatic value。
+E1 return。
+confound visibility / nonautomatic invalidation。
+R14 / 0-5 / E4 / E5 / E3 / E9 nonidentity。
+E16-A / E16-C / E17 nonidentity。
+actual candidate/full → 0-17 lifecycle。
+registered E6 → E16-B operation-text audit。
+finite stop / restart / re-entry。
+
+→ 棄却：
+
+important-looking = structural importance。
+prominence = high sensitivity。
+change imaginable = E6 mandatory。
+one no-change = unimportant certainty。
+one dramatic change = important certainty regardless of confound。
+small / many fixed threshold。
+AI naturalness / unnaturalness = confirmed external knowledge。
+counterfactual-created relation = actual text fact。
+R14 result = E6 completion。
+0-5 condition change = E6 completion。
+E4 substitution / compression = E6 completion。
+E5 density = E6 completion。
+E3 complexity positive = E6 high sensitivity。
+E6 high sensitivity = E9 originality。
+confound exists = all evidence invalid。
+confound ignored = pure X effect confirmed。
+E16-A pass = E6 execution proof。
+E16-C mention = E6 execution proof。
+E17 label = E6 evidence proof。
+all-variable fixed scan。
+E6 solid audit新設。
+low/high branch separate mandatory targets。
+new Schema columns。
+
+→ 保留：
+
+E6 natural literary / evaluation execution。
+E6 natural direct full-start。
+E6 natural candidate-inspection。
+E6 natural candidate-only stop。
+E6 natural low-sensitivity route。
+E6 natural high-sensitivity route。
+E6 natural mixed-sensitivity route。
+E6 natural AI-naturalness rejection。
+E6 natural first-layer-result reuse。
+E6 natural E1 return。
+E6 natural confound handling。
+E6 natural 0-17 registration / E16-B audit chain。
+E6 protocol-wide adequacy。
+E7 current-standard top-down Coverage state。
+E16 current-standard full Coverage state。
+E17 current-standard full Coverage state。
+new Schema columns。
+
+→ 更新後：
+
+E6 standalone Coverage target positive。
+working identity unchanged。
+working target count one。
+low / high sensitivity branches same target maintained。
+entry v0.1 full 6欄。
+entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+current dedicated gap tested-path repair limited closure。
+one-entry architecture limited artificial positive。
+actual E6 candidate/full → 0-17 registration normative positive / limited artificial support。
+E6 solid audit not found / not created。
+registered E6 → E16-B → E6 operation-text audit。
+natural formal execution unconfirmed。
+protocol-wide adequacy unconfirmed。
+current six-column Schema unchanged。
+next = E7 current-standard top-down Coverage reconciliation。
+
+
+next target state
+
+current top-down protocol sequence：
+
+E0
+→ E1 / I2
+→ E2
+→ E3
+→ E4
+→ E5
+→ E6
+→ E7。
+
+E6 current dedicated gapは
+tested-path repair limited closure。
+
+したがって次work unit：
+
+E7
+宣言と実演
+current-standard top-down Coverage reconciliation。
+
+E7をstandalone Coverage target positiveへprecommitしない。
+
+E7について、
+
+宣言 / self-description / label
+vs
+actual information processing performance。
+
+「天才」「すべてを見通す」「主体的に探究する」等のdeclaration non-evidence。
+
+仮説形成。
+競合比較。
+反証可能性認識。
+信念更新。
+多軸state handling。
+meaning-path confirmation。
+必要 / 不要candidate discrimination。
+adaptive reading resolution。
+full close-reading without all-module blanket application。
+residual → question formation。
+next-step discrimination。
+research only when needed。
+evidence-constrained certainty。
+stronger-Q noncontamination。
+originality / prior absence / independent arrival / precedence proposition separation。
+
+等が、
+one Coverage targetか複数targetか。
+common evaluative disciplineかstandalone actionか。
+existing distributed entryでadequateか。
+
+dedicated entry / Coverage gapがあるか。
+
+actual start → 0-17 registrationか。
+solid audit存在か。
+registered audit destinationは何か。
+
+natural / artificial evidence state。
+
+をtop-downで再照合する。
+
+new field 4 / field 6はreconciliation時点で作らない。
+Reference Gate not usedを第一候補とする。
+
+candidate next stepはこのreconciliation一件。
+複数next-step candidatesからの0-13次手選択はno-fire。
+
+
+validation requirements
+
+header：
+Trigger_Index_seed_checkpoint_132。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_131.txt。
+
+physical history containers：
+checkpoint_archive_001_024.txt。
+checkpoint_archive_025_043.txt。
+checkpoint_archive_044_060.txt。
+checkpoint_archive_061_076.txt。
+checkpoint_archive_077_093.txt。
+checkpoint_archive_094_109.txt。
+checkpoint_archive_110_124.txt。
+
+standalone logical checkpoints：
+checkpoint_125。
+checkpoint_126。
+checkpoint_127。
+checkpoint_128。
+checkpoint_129。
+checkpoint_130。
+checkpoint_131。
+
+第七archive：
+physical container only / not evidence。
+
+Reference Gate：
+PASS。
+
+E6 standalone target：
+positive。
+
+E6 working identity：
+evaluation-layer counterfactual-sensitivity / variable-change downstream-impact structural-importance discrimination action。
+
+working target count：
+one。
+
+low / high branches：
+same target maintained。
+
+E6 entry：
+v0.1 full 6欄。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+current dedicated gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+direct full-start / candidate-inspection coexistence：
+limited artificial positive。
+
+candidate-only stop：
+limited artificial positive。
+
+important-looking non-result：
+limited artificial positive。
+
+change-imaginable nonfire：
+limited artificial positive。
+
+low-sensitivity calibrated strength：
+limited artificial positive。
+
+high-sensitivity route：
+limited artificial positive。
+
+mixed-sensitivity route：
+limited artificial positive。
+
+small / many non-threshold：
+limited artificial positive。
+
+AI-naturalness non-evidence：
+limited artificial positive。
+
+counterfactual / actual fact noncollapse：
+limited artificial positive。
+
+first-layer-result reuse：
+limited artificial positive。
+
+first-layer result ≠ automatic value：
+limited artificial positive。
+
+E1 return：
+limited artificial positive。
+
+confound visibility：
+limited artificial positive。
+
+confound existence ≠ automatic invalidation：
+limited artificial positive。
+
+E6 / R14：
+nonidentity maintained / limited artificial support。
+
+E6 / 0-5：
+nonidentity maintained / limited artificial support。
+
+E6 / E4：
+nonidentity maintained / limited artificial support。
+
+E6 / E5：
+nonidentity maintained / limited artificial support。
+
+E6 / E3：
+nonidentity maintained / limited artificial support。
+
+E6 / E9：
+nonidentity maintained / limited artificial support。
+
+E6 / E16-A：
+nonidentity maintained / limited artificial support。
+
+E6 / E16-C：
+nonidentity maintained / limited artificial support。
+
+E6 / E17：
+nonidentity maintained / limited artificial support。
+
+actual E6 candidate/full start → 0-17 registration：
+positive normative routing / limited artificial support。
+
+E6 explicit solid audit：
+not found / not created。
+
+registered E6 audit destination：
+E16-B → E6 operation-text audit。
+
+natural formal E6 execution：
+unconfirmed。
+
+E6 protocol-wide adequacy：
+unconfirmed。
+
+current six-column Schema：
+no change。
+
+next：
+E7 宣言と実演 current-standard top-down Coverage reconciliation。
+
+STATUS: CHECKPOINT_READY

@@ -1,0 +1,112 @@
+TRIGGER INDEX SEED CHECKPOINT 310
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT309 PERSISTENCE CLOSED /
+PUBLIC EFFECT BENCHMARK PREREGISTRATION V0.1 PROJECT-PERSISTED /
+PRIOR MATCHED-SYNTHETIC STAGE2 REMAINS CLOSED /
+RAW XHTML OBJECT IDENTITIES RETAINED /
+RAW XHTML BYTE COUNTS CONFIRMED /
+RAW XHTML SHA256 GATE STILL OPEN /
+SUBJECT RUN EXECUTION NO-START /
+YODAKA-FIRST / WINTER-FLY-SECOND ORDER UNCHANGED /
+NO DESIGN RESCORING /
+NO SEMANTIC REPAIR /
+CHECKPOINT310 PERSISTENCE PENDING
+
+Project-backed persistence closure:
+
+1. Project_Source_History_Superarchive_v0.29(1).txt
+bytes=1440863
+sha256=cce3607da367ab692b1f59d83b7d7bfc44162ea8b839694ef0d57315cd750838
+
+2. Public_Effect_Benchmark_Natural_Literary_Reading_Prereregistration_v0.1(1).txt
+bytes=26606
+sha256=becaddb171c1af86eda6a763c88a6790523535a8aaa9972512fd9a270686894b
+
+3. checkpoint_archive_ultravolume_001_309(1).txt
+bytes=7605389
+sha256=3d2a31f29006e9e43dab82b4761762dc39d3a4a5148567abe3acce479ff4fd9f
+
+All three were directly rediscovered with source_kind=project in the subsequent work unit.
+Therefore checkpoint309 persistence condition is satisfied.
+
+PUBLIC EFFECT BENCHMARK CURRENT STATE
+
+Development work unit:
+AUTHORIZED.
+
+Preregistration:
+PROJECT-PERSISTED / FROZEN BEFORE SUBJECT RESULTS.
+
+Previous runtime-loading / matched-synthetic benchmark:
+REMAINS BOUNDEDLY CLOSED / NOT RESCORED.
+
+Canonical literary upload identities:
+
+SOURCE Y
+〔非収録・環境・識別子〕
+platform filename=よだかの星(1).html
+canonical delivery filename=よだかの星.html
+raw bytes=16615
+raw SHA256=PENDING_ATTACHMENT_RUNTIME_CHECKSUM_GATE
+
+SOURCE W
+〔非収録・環境・識別子〕
+platform filename=冬の蠅(1).html
+canonical delivery filename=冬の蠅.html
+raw bytes=33126
+raw SHA256=PENDING_ATTACHMENT_RUNTIME_CHECKSUM_GATE
+
+RAW MATERIALIZATION OBSERVATION
+
+The current Files layer successfully returned raw_file materializations for both frozen upload objects with the expected byte counts.
+However, the returned materialization filesystem is not visible from the available Python/container checksum runtime in this work unit.
+A second direct existence check also failed at the returned paths.
+
+Therefore:
+- raw-byte availability to the Files layer is positive;
+- checksum-computation access across tool runtimes is not established;
+- no SHA256 is inferred from decoded/read XHTML;
+- no normalized reconstruction is substituted;
+- no Aozora refetch is performed.
+
+This is an instrumentation / filesystem-boundary obstruction only.
+It is not evidence that either literary source is unreadable.
+The XHTML itself is readable through the normal Files reading layer.
+
+RUN GATE
+
+Subject-run execution remains NO-START until BOTH exact raw SHA256 values are directly established from the frozen upload objects and recorded in a source-identity-complete successor preregistration/checkpoint.
+
+No valid YODAKA-PLAIN-01 has started.
+
+Next bounded work:
+1. obtain checksum-computable raw access to the same two frozen upload objects;
+2. compute and record exact raw SHA256 values;
+3. create source-identity-complete preregistration successor without changing any other frozen design field;
+4. persist that successor + checkpoint;
+5. only then start YODAKA-PLAIN-01 in an isolated subject environment.
+
+If checksum-computable access remains unavailable, hold the benchmark at this gate rather than changing source files or input representation.
+
+REFERENCE / CHANGE BOUNDARY
+
+Reference Gate:
+NO-FIRE.
+
+No Trigger field4/6 change.
+No Trigger row rewrite.
+No Coverage / Manifest / Retrieval / Regression semantic change.
+No new runtime operation or Trigger Schema.
+No literary A/B/C result yet.
+No natural literary strength promotion.
+No systematic weakness.
+No protocol-wide adequacy/inadequacy.
+
+Persistence condition:
+checkpoint310 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+1. checkpoint_archive_ultravolume_001_310.txt
+while the already Project-backed preregistration v0.1 and history carrier v0.29 remain present.
+
+Do not add checkpoint310 standalone.

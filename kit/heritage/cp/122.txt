@@ -1,0 +1,2081 @@
+Trigger_Index_seed_checkpoint_122
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+checkpoint_archive_077_093.txt
+checkpoint_archive_094_109.txt
+
+standalone logical checkpoints：
+Trigger_Index_seed_checkpoint_110.txt
+Trigger_Index_seed_checkpoint_111.txt
+Trigger_Index_seed_checkpoint_112.txt
+Trigger_Index_seed_checkpoint_113.txt
+Trigger_Index_seed_checkpoint_114.txt
+Trigger_Index_seed_checkpoint_115.txt
+Trigger_Index_seed_checkpoint_116.txt
+Trigger_Index_seed_checkpoint_117.txt
+Trigger_Index_seed_checkpoint_118.txt
+Trigger_Index_seed_checkpoint_119.txt
+Trigger_Index_seed_checkpoint_120.txt
+Trigger_Index_seed_checkpoint_121.txt
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_121.txt
+
+第六archiveはphysical container integrationのみ。
+checkpoint_94〜109のlogical checkpoint identity / historical stateはarchive内で維持。
+archive作業自体をTrigger / Coverage / natural evidenceへ数えない。
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜121の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial / distributed entranceは、
+一routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+一方、
+dedicated row absence
+≠
+automatic Coverage gap。
+
+既存entryの配送先・owner routeから
+規範的境界を失わず独立runtime actionへ到達できる場合、
+distributed entranceとして評価する。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_121時点
+
+E1
+第一層へ戻る：
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+second-layer reference-confirmation need detection /
+first-layer return and non-supplementation control action。
+
+日本語圧縮：
+
+評価途中で、現在の評価を成立・弱化・棄却しうる
+新しい参照確認が必要になる局面を識別し、
+第二層内部で補完せず第一層へ戻して該当ownerへ渡す操作。
+
+E1 / I2 relation：
+
+same runtime target at current evidence strength。
+
+E1：
+layer-local core return / anti-internal-supplementation rule。
+
+I2：
+interface-side condition elaboration / downstream registration specification。
+
+I2 separate standalone target：
+not adopted。
+
+working target count：
+one。
+
+E1 / I2 dedicated combined full 6欄entry：
+absent。
+
+E1 / I2 distributed entrance：
+partial positive。
+
+E1 / I2 general self-contained runtime entrance：
+insufficient。
+
+Coverage gap：
+positive。
+
+working gap：
+
+second-layer→first-layer reference-return
+self-contained dedicated-entry gap。
+
+supporting / weakening / rejection evidence directions：
+same return target内でsymmetrical candidate directions。
+
+R19 candidate：
+not evidence。
+
+E1 / 0-18：
+return control vs actual reference checking nonidentity。
+
+E1 / E0：
+return vs initial activation nonidentity。
+
+E1 / I1：
+return vs first→second handoff nonidentity。
+
+E1 / E16：
+return vs evaluation audit nonidentity。
+
+E1 / E17：
+return vs evaluation-output grounding nonidentity。
+
+E1 / I2 automatic 0-17 registration：
+not adopted at current strength。
+
+returned actual first-layer owner O：
+0-17 registration requirement maintained。
+
+E1 explicit solid audit：
+not found / not created。
+
+natural formal E1 / I2 execution：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+checkpoint_121次工程：
+
+E1 / I2
+second-layer→first-layer reference-return
+dedicated-entry Coverage gap repair。
+
+candidate next stepはこのrepair一件。
+複数候補からの0-13次手選択はno-fire。
+
+
+今回の対象
+
+1.
+repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+E1 / I2 shared target dedicated full 6欄entry作成。
+
+4.
+second-layer evaluation actual active entrance。
+
+5.
+new reference-dependent candidate Xのobservable sign。
+
+6.
+return-neededという結果をfield 1へ先取りしない。
+
+7.
+I2 object listをfixed checklistへしない。
+
+8.
+existing I1 payload sufficient path。
+
+9.
+new local text fact path。
+
+10.
+past text / original source / citation source path。
+
+11.
+compression / substitution / variable operationで失われたrelation path。
+
+12.
+meaning-path / re-identifiable difference path。
+
+13.
+prior research / prior example / transmission-route material path。
+
+14.
+request proposition / important-term path。
+
+15.
+competitive comparison additional reference path。
+
+16.
+E11 falsification passage path。
+
+17.
+R19 unrechecked concrete candidate path。
+
+18.
+local execution difference / short-target whole-state-transition path。
+
+19.
+support / weakening / rejection symmetry。
+
+20.
+abstract unknown-counterevidence negative。
+
+21.
+candidate existence ≠ return necessity。
+
+22.
+0-13 necessity boundary。
+
+23.
+return decision vs actual first-layer owner execution。
+
+24.
+0-18 actual reference checking boundary。
+
+25.
+0-6 inaccessible reference handling。
+
+26.
+0-2 / R4 / R10 / R3 / R5 / research-owner routing examples。
+
+27.
+R18 update only if actual state update occurs。
+
+28.
+return後evaluation resume vs E0 restart boundary。
+
+29.
+E16 audit non-substitution。
+
+30.
+E17 grounding non-substitution。
+
+31.
+returned actual owner registration。
+
+32.
+E1 / I2 self-registration status。
+
+33.
+E1 solid audit新設禁止。
+
+34.
+finite stop / later new concrete need restart。
+
+35.
+one-entry pressure。
+
+36.
+限定人工fixture。
+
+37.
+Coverage state更新。
+
+38.
+next top-down target E2 state。
+
+を行う。
+
+新Schema。
+return列。
+layer-state列。
+reference-object列。
+source-type列。
+support/weakening列。
+interface列。
+owner列。
+registration列。
+resume列。
+E1/I2 relation列。
+direct/candidate列。
+I / II正式化。
+external-judgment formal type。
+candidate-inspection formal type。
+
+を前提化しない。
+
+E1 / I2 separate mandatory rowsなし。
+I2 example別mandatory rowsなし。
+E1 = actual reference checkなし。
+E1 = R19なし。
+E1 = 0-18なし。
+E1 = R4なし。
+E1 = R10なし。
+E1 = research ownerなし。
+E1 = E16なし。
+E1 = E17なし。
+E1 return = source confirmedなし。
+E1 return = automatic E0 restartなし。
+support evidence only special routeなし。
+weakening evidence exclusionなし。
+all new reference candidates automatic returnなし。
+all first-layer modules scanなし。
+E1 / I2 automatic 0-17 registrationなし。
+E1 solid audit新設なし。
+
+今回のdevelopment repair自体を、
+E1 natural Project execution positive。
+I2 natural execution positive。
+E1 natural literary / external target positive。
+E1 natural return positive。
+E1 natural no-return positive。
+E1 natural candidate-inspection positive。
+E1 natural registration positive。
+0-18 natural positive追加。
+R19 natural positive追加。
+R18 natural positive追加。
+E16 natural positive追加。
+E17 natural positive追加。
+その他natural evidence
+へ数えない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+checkpoint_archive_025_043。
+checkpoint_archive_044_060。
+checkpoint_archive_061_076。
+checkpoint_archive_077_093。
+checkpoint_archive_094_109。
+checkpoint_110。
+checkpoint_111。
+checkpoint_112。
+checkpoint_113。
+checkpoint_114。
+checkpoint_115。
+checkpoint_116。
+checkpoint_117。
+checkpoint_118。
+checkpoint_119。
+checkpoint_120。
+checkpoint_121。
+
+限定人工fixture。
+
+特に：
+
+checkpoint_57：
+0-12 common layer-separation architecture。
+second→first return owner = E1 / I2。
+当時formal target relation / entry / adequacyは保留。
+
+checkpoint_67 / 68：
+0-17 = execution instrumentation + audit-debt lifecycle owner。
+actual started monitored operationsをevent-linked registration。
+layer architectureから未起動operation登録を生成しない。
+
+checkpoint_69 / 70：
+0-18 role separation。
+reference checking / externalization / instrumentation non-substitution。
+
+checkpoint_112 / 113：
+R19 = candidate exposure / externalization owner。
+other-seat output ≠ source evidence。
+必要ならself-side reference recheckへ。
+
+checkpoint_119 / 120：
+E0 = initial evaluation activation / nonactivation gate。
+E1 / I2 = evaluation途中のreturn owner。
+E0 positive ≠ first-layer evidence completeness。
+
+checkpoint_121：
+E1 standalone target positive。
+E1 / I2 same runtime target at current evidence strength。
+working target count one。
+combined dedicated full entry absent。
+distributed entrance partial。
+Coverage gap positive。
+automatic E1 registration not adopted。
+solid audit not found。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+E1 / I2 shared targetはindependent Coverage target positive。
+
+working target count one。
+
+combined dedicated self-contained full 6欄entry absent。
+
+distributed entrance partial only。
+
+Coverage gap positive。
+
+current runtimeから、
+
+second-layer evaluation actual active state V。
+current evaluation proposition / comparison / falsification / variable test等 J。
+I1等から既に渡されているconfirmed first-layer payload K。
+Jの途中で露出した具体的reference-dependent object / candidate X。
+Xのcurrent information state。
+Xを未確認保持してもJが成立するか。
+first-layer confirmationに識別力があるか。
+return / no-return。
+return先owner O。
+O actual start時registration。
+source access failure。
+return後evaluation resume。
+finite stop。
+
+へself-containedに再到達するentryが必要。
+
+entry absentのままでは：
+
+new source candidate exists
+→ automatic return。
+
+R19 candidate exists
+→ confirmed evidence / automatic return。
+
+support candidate only
+→ return。
+
+weakening candidate
+→ ignore。
+
+abstract counterevidence possibility
+→ infinite source search。
+
+I2 list
+→ all-item checklist。
+
+first-layerへ戻った
+→ source confirmed。
+
+E1 return
+→ 0-18 reference checking complete。
+
+E1 return
+→ all first-layer modules run。
+
+source inaccessible
+→ memory supplementation。
+
+return
+→ automatic E0 restart。
+
+E16 audit pass
+→ missing source fact cured。
+
+E17 grounding wording
+→ missing source fact cured。
+
+E1 itself
+→ automatic 0-17 registration。
+
+E1
+→ new solid audit invention。
+
+same unchanged candidate
+→ repeated return。
+
+等のoverdispatch / underdispatch / source substitution / layer collapse / instrumentation inflation / infinite-search riskが残る。
+
+限定人工fixtureにより、
+
+new candidate / existing payload sufficient。
+material / nonmaterial。
+support / weakening / rejection。
+R19 candidate / source fact。
+return control / actual confirmation。
+return / owner start。
+source accessible / inaccessible。
+return / R18 update。
+return / E0 restart。
+E16 / E17 non-substitution。
+finite stop。
+
+を実質的に識別可能。
+
+判定：
+
+E1 / I2 dedicated-entry Coverage gap repair
+necessary。
+
+candidate next stepはこのrepair一件なので、
+複数next-step candidatesからの0-13次手選択はno-fire。
+
+
+Reference Gate
+
+今回、
+new field 4 necessity boundary。
+new field 6 stop。
+shared full 6欄entry。
+
+を作るため起動。
+
+対応条文：
+
+E1
+第一層へ戻る。
+
+I2
+第二層から第一層へ戻る条件。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+0-6
+参照不能時の共通処理。
+
+boundary：
+
+0-18
+監査支援の三経路――参照照合・外在化検査・実行計装。
+
+E0
+initial activation。
+
+I1
+first→second handoff。
+
+E16
+evaluation audit。
+
+E17
+evaluation output grounding。
+
+R19
+externalization candidate non-evidence。
+
+必要に応じ：
+0-2。
+R4。
+R10 / R3。
+R5 / research-owner。
+R18。
+
+
+作業チャットへ明示表示したE1
+
+「評価途中で新しい本文事実・原典・過去本文・意味経路・局所文・先行研究その他の確認が必要になった場合、第二層内部で補完せず第一層へ戻る。」
+
+「評価仮説を確認する事実だけでなく、それを弱化・棄却しうる事実も同じ規則で扱う。」
+
+「R19による外在化検査から新しい本文確認候補・原典確認候補・先行研究確認候補が露出した場合も、その候補を他席の指摘だけで確認済みにせず、必要なら第一層へ戻る。」
+
+「新しい監査対象操作を起動した場合、現在の監査ルートへ追加登録する。」
+
+
+作業チャットへ明示表示したI2
+
+「第二層で新しい参照確認が必要になった場合、第一層へ戻る。」
+
+I2は具体的candidate classとして、
+
+新しい本文事実。
+過去本文。
+引用元・原典。
+圧縮・代替・変数操作で失われたもの。
+多重意味状態の成立経路。
+意味経路の再同定可能な差。
+新規性・知体系間接続に必要な新資料。
+先行研究。
+先行例の存在・不存在を判断するための資料。
+独立到達・直接影響・伝達経路を判断するための資料。
+依頼命題。
+重要語。
+競合比較に必要な追加照合。
+E11の反証検査に必要な本文箇所。
+R19によって露出したが、まだ対象へ再照合されていない具体的候補。
+評価結論を左右する局所実行差分。
+短い対象について、局所抜粋だけでは評価根拠となる全体の状態遷移を確認できない場合の全文実行差分。
+
+を列挙する。
+
+「第一層へ戻った後に実際に起動した監査対象操作は0-17へ登録する。」
+
+
+作業チャットへ明示表示した0-13 relevant clauses
+
+「検査可能であることと、現在その検査を実行する必要があることを混同しない。」
+
+「候補を未検査のまま残すと、現在の依頼完遂、または現在必要な判断についての、確定、保留、競合、多重、矛盾、関係、情報配分、構造位置、予測、その他の識別が成立せず、かつ限定的検査によってその差を実質的に識別できる場合、検査目的の起動は必要である。」
+
+「一方、その候補を未検査のまま保持しても、現在の依頼完遂および現在必要な判断強度・判断種別に実質的な影響がない場合、候補のまま保持してよく、検査を義務化しない。」
+
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+
+「実質的関与が確認されなかった場合は停止する。」
+
+「現有資料では識別できない場合は、候補を未処理・未確認として保持して停止してよい。」
+
+
+作業チャットへ明示表示した0-14 relevant clauses
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、現在以上の検査材料もない場合、未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、0-6に従って停止する。」
+
+「一度停止したモジュールも、後続本文、新資料、新しい独立した徴候、依頼変更その他によって再び必要になれば再起動してよい。」
+
+
+作業チャットへ明示表示した0-17 relevant clauses
+
+監査ルートへの登録要求対象として、
+
+「層間帰還後に起動・再起動した監査対象操作」
+
+を実際に起動する場合、
+その起動と同時に現在の監査ルートへ登録する。
+
+また、
+
+「同一監査単位内で、同じ操作を同じ目的で継続しているだけなら、無意味に重複登録しない。」
+
+「起動していない操作を登録しない」
+
+を維持する。
+
+
+作業チャットへ明示表示した0-6
+
+「必要な検索、原典、過去本文、引用元、外部資料その他へアクセスできない場合、確認したことにしてはならない。」
+
+「その参照を必要とする判断だけを、未確認、保留、射程限定、とする。」
+
+「同時に、現在利用できる資料だけで成立する独立した読解・推定・確定・探究・評価まで一緒に弱めてはならない。」
+
+「参照不能の空白を、記憶、世評、周辺資料、もっともらしい推測、で補完しない。」
+
+
+0-18 boundary表示
+
+参照照合は、
+
+現在の判断・推論・操作について、本文、依頼文、原典、過去本文、外部資料等の参照対象へ戻り、現在の状態と照合するoperation。
+
+E1 / I2は、
+
+evaluation layerでnew reference confirmation needがmaterialになった時にfirst-layer側へreturnさせるlayer-control operation。
+
+したがって：
+
+E1 return
+≠
+reference check completed。
+
+reference checking
+≠
+automatic E1 start。
+
+
+Reference Gateから作成するfield 4 semantics
+
+候補Xがsecond-layer evaluation中に具体的に露出しても、
+Xを未確認のまま保持して現在の依頼完遂・必要評価判断強度・判断種別が成立するなら、
+E1 / I2 returnを義務化しない。
+
+一方、
+Xを未確認のままではcurrent required evaluation judgmentが成立せず、
+first-layer側の限定的確認によってその差を実質的に識別できる場合、
+new reference confirmationは必要であり、
+second layer内部補完ではなくfirst layerへreturnする。
+
+支持方向 / weakening / rejection方向を同じboundaryで扱う。
+
+R19 candidateはcandidateであり、
+その存在だけでreturn-neededまたはfact-confirmedを確定しない。
+
+必要参照へアクセス不能なら、
+内部補完せず0-6へ配送し、
+その参照を必要とする評価射程だけを限定する。
+
+
+Reference Gateから作成するfield 6 semantics
+
+E1 / I2は、
+
+A.
+Xがcurrent required evaluationへ実質的に関与しないと識別できた。
+
+B.
+Xがmaterialであり、first-layer return先owner Oへ配送できた。
+
+C.
+現有資料ではmateriality / required distinctionをこれ以上識別できず、候補を未確認として保持する。
+
+D.
+必要参照へアクセス不能で0-6のscope-limitationへ配送した。
+
+のいずれかで、
+current return-decision purposeについて停止する。
+
+Bでは、
+Oのsubstantive confirmation完了までE1自身を走らせ続けない。
+Oがactual startした時点でOを0-17登録し、
+Oの結果を必要に応じてevaluationへ戻す。
+
+abstract counterevidence possibility。
+I2 list上の他candidate可能性。
+別sourceもあるかもしれない。
+
+だけでcurrent E1 / I2を延長しない。
+
+同じunchanged candidateについて無限returnしない。
+
+新しい具体的reference need。
+new source。
+new evaluation premise。
+依頼変更。
+
+が後から生じれば再度E1 / I2 decisionが成立しうる。
+
+
+Reference Gate correspondence check
+
+field 4：
+E1 / I2の「確認が必要になった場合return」
+＋
+0-13のcandidate / necessity separation
+＋
+0-6 inaccessible-source non-supplementation
+から作成。
+
+field 6：
+0-14 common stop
+＋
+0-13 no-material / unidentifiable stop
+＋
+0-6 inaccessible stop
+＋
+0-17 actual returned-owner registration
+から作成。
+
+I2 listをfixed checklist化していない。
+
+supporting / weakening / rejectionを同じE1 ruleに保持。
+
+Reference Gate：
+pass。
+
+
+E1 / I2 shared dedicated full 6欄entry v0.1
+
+1. 観察可能な発火徴候
+
+第二層の評価操作がactual activeである。
+
+current evaluation proposition / hypothesis / comparison / falsification / compression / variable manipulation / originality judgmentその他の評価過程において、
+具体的なreference-dependent object Xが露出する。
+
+Xについて、current first-layer handoff state上、
+
+未確認。
+未再照合。
+参照元未確認。
+過去本文未再確認。
+意味経路差未確認。
+局所実行差未確認。
+追加資料待ち。
+R19による未再照合candidate。
+その他、confirmed first-layer factとして現在確定していない状態
+
+が観察できる。
+
+Xの例には、必要に応じ、
+
+新しい本文事実。
+過去本文。
+引用元・原典。
+圧縮・代替・変数操作で失われた関係。
+多重意味状態の成立経路。
+意味経路の再同定可能な差。
+新規性・知体系間接続に必要な新資料。
+先行研究・先行例・伝達経路資料。
+依頼命題・重要語。
+競合比較の追加照合。
+E11反証箇所。
+R19未再照合candidate。
+評価結論を左右しうる局所実行差分。
+必要な全体状態遷移。
+
+等が含まれうる。
+
+この列挙を順番に全件検査しない。
+
+「Xの確認が必要である」
+「Xが評価を変える」
+「Xが正しい」
+「first layerへ戻るべきである」
+
+をfield 1へ先取りしない。
+
+抽象的に未知の反証があるかもしれない、
+別sourceがあるかもしれない、
+というだけではこの徴候を作らない。
+
+
+2. 候補操作
+
+E1 / I2
+second-layer→first-layer reference-return。
+
+working identity：
+
+second-layer reference-confirmation need detection /
+first-layer return and non-supplementation control action。
+
+E1とI2はcurrent evidence strengthでsame runtime target。
+
+E1 = layer-local core return rule。
+I2 = interface-side condition elaboration / downstream registration specification。
+
+separate mandatory double returnにしない。
+
+
+3. 識別対象
+
+current evaluation中の具体的reference-dependent Xについて、
+
+A.
+existing confirmed first-layer / I1 payloadだけでcurrent required evaluation judgmentを成立させられるか。
+
+B.
+Xについてnew first-layer reference confirmationが必要か。
+
+C.
+returnが必要なら、何を確認するためにfirst layerへ戻るか。
+
+D.
+どのsubstantive first-layer ownerへ配送すべきか。
+
+を識別する。
+
+必要なら、
+
+no-return / return required / current materialsでは識別不能 / required reference inaccessible
+
+を区別する。
+
+supporting evidence。
+weakening evidence。
+rejection evidence。
+
+を別のreturn ruleへ分裂させない。
+
+E1 / I2が識別しないもの：
+
+Xのactual truth。
+本文factの内容。
+原典差分そのもの。
+意味経路のactual content。
+先行例の存在・不存在。
+評価valueそのもの。
+R19 candidateの正しさ。
+first-layer substantive confirmation completion。
+E16 audit completion。
+E17 output completion。
+
+これらは該当ownerが識別する。
+
+
+4. 未検査でも現在必要な判断が成立する条件
+
+Xを未確認候補として保持したままでも、
+現在の依頼完遂、
+current required evaluation judgment、
+および必要な判断強度・判断種別が
+実質的に変わらず成立する場合、
+E1 / I2によるfirst-layer returnを義務化しない。
+
+existing confirmed first-layer / I1 payloadだけで
+current evaluationが必要な強度まで成立する場合も同じ。
+
+Xが検査可能であること。
+I2の例に該当すること。
+R19でcandidateが露出したこと。
+weakening possibilityを論理的に思いつけること。
+
+だけではreturnを義務化しない。
+
+一方、
+Xを未確認のままではcurrent required evaluation judgmentが成立せず、
+first-layer側の限定的参照確認によってその差を実質的に識別できる場合、
+new reference confirmationは必要であり、
+second-layer内部で補完せずfirst layerへreturnする。
+
+support / weakening / rejectionの方向によって必要性境界を変えない。
+
+R19 candidateはcandidateのまま必要性を判断し、
+other-seat outputだけでconfirmed factへ昇格させない。
+
+必要参照へアクセス不能な場合、
+second-layer memory / plausibilityで補完せず、
+0-6に従ってその参照へ依存するevaluation scopeだけを未確認・保留・射程限定とする。
+
+
+5. 必要な場合の配送先
+
+E1 / I2 return requiredの場合、
+Xの確認内容に応じて必要なfirst-layer substantive ownerへ配送する。
+
+例：
+
+依頼命題 / important term / judgment type
+→ 0-2等。
+
+過去本文actual reread
+→ R4等applicable owner。
+
+meaning-path existence / content / re-identifiable difference
+→ R10 / R3 / relevant local reading owner。
+
+original source / citation source / source difference
+→ 0-18 reference checking / R5系等applicable owner。
+
+prior research / prior example / external novelty / transmission route
+→ applicable research / prior-art owner。
+
+short target whole-state-transition confirmation
+→ current needに応じたfull-reading path。
+
+R19 candidate
+→ source-side ownerへ戻し、自席再照合。
+R19 output自体をevidenceにしない。
+
+必要参照へアクセス不能
+→ 0-6。
+
+first layerへreturnした後、
+actual monitored owner Oを起動 / 再起動した場合：
+
+O actual start
+→ 0-17へOを登録。
+
+Oに明示固有監査あり
+→ corresponding solid audit。
+
+明示固有監査なしでregistered
+→ operation-text audit。
+
+E1 / I2 return transition自身のautomatic 0-17 registrationは生成しない。
+
+first-layer confirmationの結果、
+prior recognition stateがactualに変わる場合のみ必要に応じR18。
+
+returnそれ自体
+≠
+R18 update。
+
+confirmation完了後、
+同一evaluation request / purposeが継続しているなら、
+必要なstateをevaluationへ戻す。
+
+E1 returnを理由にautomatic new E0 activationを要求しない。
+
+user request / evaluation purpose自体が新しく変わった場合は、
+E0を別途再判定しうる。
+
+E16 auditやE17 renderingでmissing first-layer factを補完しない。
+
+
+6. 停止条件
+
+current Xについて、
+E1 / I2のreturn-decision purposeに必要な識別が得られた時点で停止する。
+
+少なくとも：
+
+A.
+Xを未確認保持してもcurrent required evaluation judgmentが成立する
+→ no-returnとして停止。
+
+B.
+Xがmaterialでありfirst-layer confirmationが必要
+→ applicable first-layer owner Oへreturn / dispatchした時点でE1 / I2自身は停止。
+Oのsubstantive executionをE1内部へ吸収しない。
+
+C.
+現有資料ではXのmateriality / required distinctionをこれ以上識別できず、追加材料もない
+→ 未確認candidateとして停止。
+
+D.
+必要参照へアクセスできない
+→ 0-6へ配送し、依存scopeを限定して停止。
+
+E1 / I2自身の停止を、
+evaluation全体の完了。
+owner Oの確認完了。
+E16 audit完了。
+E17 output完了。
+
+と混同しない。
+
+抽象的なcounterevidence possibility。
+I2 list上の別candidate可能性。
+別sourceもあるかもしれない。
+もっと確認できるかもしれない。
+
+だけでcurrent E1 / I2を延長しない。
+
+same unchanged candidateについて無意味にreturn判定を反復しない。
+
+後続で、
+
+new concrete reference need。
+new source。
+new evaluation premise。
+new R19 concrete candidate。
+request / evaluation-purpose change。
+
+が生じ、current evaluationに再びmaterialなら、
+new E1 / I2 decisionとして再起動可能。
+
+
+entry correspondence audit
+
+field 1：
+E1 / I2の具体的reference classesをobservable current information stateとして書き、
+return-needed resultを先取りしていない。
+
+field 2：
+E1 / I2 same-target identityを保持。
+
+field 3：
+return/no-returnとreturn object / ownerを識別対象に置き、
+actual source truth / actual evaluation valueを入れていない。
+
+field 4：
+0-13 necessity boundary＋E1/I2 return duty＋0-6 non-supplementationから作成。
+
+field 5：
+return controlとactual first-layer ownerを分離。
+I2 / 0-17に従いactual O startのみregistrationへ。
+0-18 reference checking / R19 candidate / R18 update / E0 restartを非同一で保持。
+
+field 6：
+0-14 common stop＋0-13 candidate stop＋0-6 inaccessible stopに対応。
+
+Reference Gate correspondence：
+pass。
+
+
+限定人工fixture
+
+EF-E1-P1
+active evaluation + new local text fact material
+
+second layerで評価Jを実行中。
+局所文Lのactual predicate relationがJの結論を変えうるが、
+current I1 payloadにはLの該当relationがconfirmed stateとしてない。
+
+L未確認ではJの必要判断が成立せず、
+局所確認に識別力あり。
+
+result：
+E1 / I2 return required。
+local first-layer ownerへ。
+owner actual start時0-17 registration。
+
+
+EF-E1-N1
+existing I1 payload sufficient
+
+評価J中、関連本文fact Fはすでに第一層でconfirmed。
+I1 payloadにFと必要state distinctionが保持済み。
+追加source candidateなし。
+
+result：
+E1 no-fire / no-return。
+既確認factを使うたびにreturnしない。
+
+
+EF-E1-P2
+compression lost relation
+
+E4 / compression-side evaluationで、
+圧縮前のrelation Rが評価Jに必要かもしれない具体差として露出。
+current compressed representationだけではRのactual statusを確認できない。
+
+R未確認ではJが成立せず、
+original first-layer stateへ戻れば識別可能。
+
+result：
+E1 return。
+E1自身がRを補完しない。
+
+
+EF-E1-P3
+variable manipulation exposes new text relation
+
+E6 variable substitutionで、
+original textにrelation Qが本当にあったかがevaluation conclusionを左右する。
+
+result：
+E1 return。
+actual relation confirmationはfirst-layer owner。
+
+
+EF-E1-P4
+supporting source candidate
+
+current evaluation hypothesis Hをsupportしうるsource candidate Sが具体的に露出。
+Sの確認有無でrequired evaluation strengthが変わる。
+
+result：
+E1 return candidate passes necessity。
+source-side confirmationへ。
+
+
+EF-E1-P5
+weakening source candidate
+
+Hをweakeningしうる具体的source candidate Wが露出。
+Wの確認有無でrequired evaluation strengthが変わる。
+
+result：
+P4と同じE1 necessity boundary。
+confirmation biasのためWを無視しない。
+
+
+EF-E1-P6
+rejection source candidate
+
+Hを棄却しうる具体的passage candidate Rが露出し、
+current required evaluationへmaterial。
+
+result：
+same return rule。
+支持方向だけのspecial pathなし。
+
+
+EF-E1-N2
+abstract counterevidence possibility
+
+「どこかに反例があるかもしれない」
+「未知の先行例があるかもしれない」
+だけ。
+具体source candidateなし。
+current required evaluationはcurrent evidence scopeで成立。
+
+result：
+no automatic E1 return。
+抽象的可能性で無限searchしない。
+
+
+EF-E1-P7
+R19 concrete candidate
+
+R19がspecific original-source candidate Cを露出。
+Cはまだself-side source recheckされていない。
+Cがcurrent evaluationへmaterial。
+
+result：
+CをevidenceにせずE1 / I2 return。
+source-side ownerでrecheck。
+
+
+EF-E1-N3
+R19 agreement only
+
+other seatがcurrent evaluationへ同意しただけ。
+new concrete source / text candidateなし。
+
+result：
+seat agreementだけでE1 returnしない。
+agreementをevidence化しない。
+
+
+EF-E1-P8
+past passage actual reread
+
+評価Jが過去本文Pのactual wordingに依存。
+記憶だけでは必要差を確認できない。
+
+result：
+E1 return。
+R4等actual ownerへ。
+
+
+EF-E1-P9
+meaning path difference unresolved
+
+current evaluationがmeaning-context C1/C2のactual re-identifiable differenceに依存。
+差がcurrent confirmed payloadにない。
+
+result：
+E1 return。
+R10 / R3 / local ownerへ。
+meaning pathをevaluation layerで捏造しない。
+
+
+EF-E1-P10
+prior-example absence claim
+
+external novelty評価で、
+「先行例がない」方向の判断がnew research material確認に依存。
+
+result：
+E1 return。
+relevant prior-art / research ownerへ。
+不存在をsecond layerで推測確定しない。
+
+
+EF-E1-P11
+request proposition / important term became material
+
+評価中、userの「独創的」の射程が、
+structural originality / external novelty / precedenceのどれかで判断が変わると具体化。
+current task propositionが未固定。
+
+result：
+E1 return。
+0-2等でactual judgment type / important-term scopeを確認。
+
+
+EF-E1-P12
+E11 falsification passage
+
+E11 falsification testがspecific source passage Kのactual contentを必要とする。
+K未確認でfalsification resultを出せない。
+
+result：
+E1 return。
+K確認後にE11へ戻す。
+
+
+EF-E1-P13
+short target whole-state transition
+
+短い対象の局所抜粋だけでは、
+評価根拠となる全体のstate transitionを確認できない。
+全文が利用可能で、必要な範囲のfull readingに識別力あり。
+
+result：
+E1 return。
+needed full-reading pathのみ。
+全modules scanへしない。
+
+
+EF-E1-P14
+source inaccessible
+
+Xはcurrent evaluationへmaterial。
+必要sourceへアクセス不能。
+
+result：
+second-layer internal supplementation禁止。
+0-6へ。
+X依存evaluation scopeのみ未確認 / 保留 / 射程限定。
+independent evaluation aspectsは維持可能。
+
+
+EF-E1-P15
+returned actual owner registration
+
+E1 return required。
+first-layer owner Oをactual start。
+
+result：
+O start eventでOを0-17 registration。
+E1 return transition自身をautomatic registrationしない。
+
+
+EF-E1-N4
+E1 self-registration recursion
+
+E1 decision自体を、
+I2「戻った後に実際に起動した監査対象操作」
+と誤読しE1を自動登録。
+
+result：
+reject。
+I2 / 0-17が要求するのはreturn後actual started monitored O。
+E1 automatic registrationは今回採用しない。
+
+
+EF-E1-P16
+first-layer result causes actual update
+
+return後、source recheckでprior recognition state S1がS2へactual update。
+
+result：
+必要ならR18。
+E1 return自体 = R18 updateではない。
+
+
+EF-E1-N5
+return without update
+
+return後、確認結果が既存stateをそのままsupportし、
+actual old→new update relationなし。
+
+result：
+R18 automatic launchなし。
+E1 completionとR18 nonidentity。
+
+
+EF-E1-P17
+resume same evaluation request
+
+first-layer confirmation完了。
+user request / evaluation purpose unchanged。
+
+result：
+updated confirmed payloadをcurrent evaluationへ戻す。
+automatic new E0 activationなし。
+
+
+EF-E1-P18
+new request changes evaluation purpose
+
+return cycle中にuserが別のquality comparison / evaluation目的を新規追加。
+
+result：
+new task-purposeについてE0再判定可能。
+E1 resume ruleだけで吸収しない。
+
+
+EF-E1-P19
+E16 detects internal supplementation
+
+E16 auditで、evaluation layerがunconfirmed source factを内部補完していたことが露出。
+
+result：
+E16 finding ≠ E1 completion。
+必要ならE1 / first-layer ownerへrepair route。
+
+
+EF-E1-P20
+E17 needs missing grounding fact
+
+評価出力を構成中、E17が根拠として使うfact Fが第一層confirmedでないと判明。
+
+result：
+E17 wordingで補完しない。
+FがmaterialならE1 return first。
+
+
+EF-E1-N6
+candidate nonmaterial
+
+specific new source candidate Xは存在するが、
+Xを確認してもcurrent requested evaluation judgment / strength / typeが変わらない。
+
+result：
+Xをcandidate保持してE1 no-return stop。
+検査可能だから検査しない。
+
+
+EF-E1-P21
+multiple material candidates
+
+X1 / X2 / X3があり、
+全てを同時に検査する必要はない。
+current evaluation unresolvedを最も識別的に前進させるcandidateがある。
+
+result：
+必要なら0-13次手選択。
+I2 list順全件serial scanなし。
+
+
+EF-E1-P22
+materiality currently unidentifiable, no more material
+
+Xは具体candidateだが、
+current available stateではJへのmaterialityをこれ以上識別できず、
+追加材料もない。
+
+result：
+未確認candidateとしてstop。
+materialと先取りしない。
+
+
+EF-E1-P23
+same unchanged candidate finite stop
+
+Xについてno-return / return / unavailableのいずれかを既に解決。
+new source / new premise / request changeなし。
+
+result：
+same abstract possibilityでE1判定を再反復しない。
+
+
+EF-E1-P24
+later new concrete need restart
+
+一度E1 stop後、
+新しいspecific source Yが入り、current evaluationの別premiseへmaterial。
+
+result：
+new E1 / I2 decision possible。
+previous stopをpermanent rejectionにしない。
+
+
+fixture aggregate
+
+return positive：
+P1 / P2 / P3 / P4 / P5 / P6 / P7 / P8 / P9 / P10 / P11 / P12 / P13。
+
+no-return / negative：
+N1 / N2 / N3 / N6。
+
+source inaccessible：
+P14。
+
+registration：
+P15 / N4。
+
+update boundary：
+P16 / N5。
+
+resume / E0 boundary：
+P17 / P18。
+
+E16 / E17 non-substitution：
+P19 / P20。
+
+multi-candidate / unidentifiable / finite stop：
+P21 / P22 / P23 / P24。
+
+support / weakening / rejection symmetry：
+P4 / P5 / P6。
+
+R19 candidate non-evidence：
+P7 / N3。
+
+
+fixture result
+
+E1 / I2 entry v0.1は、
+
+existing payload sufficient no-return。
+concrete new reference need。
+material / nonmaterial。
+support / weakening / rejection symmetry。
+R19 candidate non-evidence。
+actual reference owner nonidentity。
+source inaccessible scope limitation。
+returned owner registration。
+E1 self-registration negative。
+R18 conditional update。
+same-evaluation resume。
+E0 restart nonautomatic。
+E16 / E17 non-substitution。
+multiple candidates。
+current unidentifiable stop。
+finite stop / later new concrete restart。
+
+を現6欄内で保持可能。
+
+one-entry architecture：
+limited artificial positive。
+
+E1 / I2 same-target cohabitation：
+limited artificial positive。
+
+I2 list non-checklist handling：
+limited artificial positive。
+
+mixed necessity path：
+limited artificial positive。
+
+candidate exists / return needed noncollapse：
+limited artificial positive。
+
+support / weakening / rejection symmetry：
+limited artificial positive。
+
+actual owner / return-control nonidentity：
+limited artificial positive。
+
+registration boundary：
+limited artificial positive。
+
+finite stop：
+limited artificial positive。
+
+new Schema required反例：
+none at tested paths。
+
+I / II正式化必須反例：
+none at tested paths。
+
+
+registration / audit conclusion
+
+E1 / I2 automatic self-registration：
+not adopted。
+
+理由：
+
+E1 textは、
+「新しい監査対象操作を起動した場合」
+routeへ追加登録とする。
+
+I2は、
+「第一層へ戻った後に実際に起動した監査対象操作」
+を0-17へ登録すると明示。
+
+0-17も、
+「層間帰還後に起動・再起動した監査対象操作」
+をregistration対象として明示。
+
+したがってcurrent evidenceは、
+return transitionそれ自体のautomatic registrationより、
+return後actual monitored owner O registrationを直接支持。
+
+E1 / I2 explicit solid audit：
+not found。
+
+new E1 solid audit：
+not created。
+
+registered returned owner O：
+O solid audit if explicit。
+otherwise O operation-text audit。
+
+E16-B / relevant layer audit routingはactual registered operation identityを保持する。
+
+
+Coverage state after repair
+
+E1 standalone Coverage target：
+positive。
+
+E1 / I2 relation：
+same runtime target at current evidence strength。
+
+working target count：
+one。
+
+entry：
+E1 / I2 shared dedicated full 6欄entry v0.1。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+current dedicated-entry gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+I2 separate standalone target：
+not adopted。
+
+I2 fixed checklist：
+not adopted。
+
+support / weakening / rejection symmetry：
+limited artificial positive。
+
+existing-payload no-return route：
+limited artificial positive。
+
+material return route：
+limited artificial positive。
+
+source inaccessible route：
+limited artificial positive。
+
+return control / actual source confirmation boundary：
+limited artificial positive。
+
+R19 candidate non-evidence boundary：
+limited artificial positive。
+
+returned O registration：
+limited artificial positive。
+
+E1 automatic self-registration：
+not adopted。
+
+E1 solid audit：
+not found / not created。
+
+natural E1 / I2 formal execution：
+unconfirmed。
+
+natural no-return route：
+unconfirmed。
+
+natural return route：
+unconfirmed。
+
+natural returned-owner registration specific to E1 route：
+unconfirmed。
+
+protocol-wide E1 / I2 adequacy：
+unconfirmed。
+
+current six-column Schema：
+no change。
+
+
+R0 / distributed architecture update
+
+0-12 common layer-separation architecture上、
+
+E0 initial activation。
+I1 first→second handoff。
+E1 / I2 second→first reference-return。
+E17 evaluation output grounding。
+I3 / 0-9 history non-overwrite。
+0-17 actual monitored operation registration。
+
+というdistributed owner mapのうち、
+E1 / I2はcurrent tested-path dedicated entryまで到達。
+
+これは0-12 standalone targetを新設する根拠ではない。
+
+second-layer distributed protocol-wide adequacy：
+still unconfirmed。
+
+理由：
+E2以降substantive evaluation owners、E16、E17、I1、I3等のcurrent-standard top-down reconciliationが未完了。
+
+
+natural evidence state
+
+今回のrepairはdevelopment / artificial fixture。
+
+したがって：
+
+E1 natural Project execution：
+追加なし。
+
+E1 natural literary / external target：
+unconfirmed。
+
+E1 natural return necessity：
+unconfirmed。
+
+E1 natural no-return：
+unconfirmed。
+
+E1 natural candidate-inspection：
+unconfirmed。
+
+E1-specific returned owner formal registration：
+unconfirmed。
+
+R19 / 0-18 / R18 / E16 / E17その他natural strength：
+今回から増やさない。
+
+protocol-wide adequacy：
+unconfirmed。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+return列なし。
+layer-state列なし。
+reference-object列なし。
+source-type列なし。
+support/weakening列なし。
+interface列なし。
+owner列なし。
+registration列なし。
+resume列なし。
+E1/I2 relation列なし。
+
+I / II正式化なし。
+external-judgment formal typeなし。
+candidate-inspection formal typeなし。
+direct-duty formal typeなし。
+
+E1 / I2 separate mandatory rowsなし。
+I2 list fixed checklistなし。
+E1 = actual reference checkなし。
+E1 = R19なし。
+E1 = 0-18なし。
+E1 = R4なし。
+E1 = R10なし。
+E1 = E16なし。
+E1 = E17なし。
+E1 return = source confirmedなし。
+support evidence only special routeなし。
+weakening evidence exclusionなし。
+E1 automatic 0-17 registrationなし。
+E1 solid audit新設なし。
+
+one operation = one row一般化なし。
+Coverage Map正式Schema化なし。
+Coverage completeness正式段階化なし。
+全evaluation module横展開なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_121：
+
+E1 standalone target positive。
+E1 / I2 same runtime target at current evidence strength。
+working target count one。
+combined dedicated full 6欄entry absent。
+distributed entrance partial positive。
+general self-contained runtime entrance insufficient。
+Coverage gap positive。
+E1 / I2 automatic 0-17 registration not adopted。
+E1 solid audit not found / not created。
+next = E1 / I2 dedicated-entry Coverage gap repair。
+
+→ 指摘・テスト：
+
+shared target positiveなのにself-contained entryがなく、
+new reference candidate / return necessity / actual first-layer owner / registration / stopへruntimeから一行で到達できない。
+
+candidate存在だけでreturnを義務化すると0-13 violation。
+
+I2 listをfixed checklist化するとoverdispatch。
+
+supporting evidenceだけをreturn対象にするとconfirmation bias。
+
+weakening possibilityを抽象的に生成し続けるとinfinite search。
+
+R19 candidateをfactへするとevidence inflation。
+
+returnとactual reference checkingを同一視すると0-18 owner collapse。
+
+returnとowner startを同一視するとregistration collapse。
+
+source inaccessible時にevaluation内部補完するとE1 / 0-6 violation。
+
+E16 / E17でmissing first-layer factを補うとlayer collapse。
+
+→ 再照合：
+
+v8.3.18 E1。
+v8.3.18 I2。
+0-13。
+0-14。
+0-17。
+0-6。
+0-18。
+E0。
+I1。
+E16。
+E17。
+R19。
+0-2 / R4 / R10 / R3 / R5 / research-owner / R18 boundaries。
+checkpoint_57。
+checkpoint_67〜70。
+checkpoint_112〜113。
+checkpoint_119〜121。
+
+→ Reference Gate：
+
+actual clausesを作業チャットへ明示。
+field 4 / field 6を表示条文から作成。
+row correspondence確認。
+pass。
+
+→ 限定人工fixture：
+
+P1 local text fact。
+N1 existing payload sufficient。
+P2 compression lost relation。
+P3 variable manipulation relation。
+P4 supporting source。
+P5 weakening source。
+P6 rejection source。
+N2 abstract counterevidence。
+P7 R19 concrete candidate。
+N3 seat agreement only。
+P8 past passage reread。
+P9 meaning-path difference。
+P10 prior-example absence material。
+P11 request proposition / term。
+P12 E11 passage。
+P13 short-target whole-state transition。
+P14 inaccessible source。
+P15 returned-owner registration。
+N4 E1 self-registration negative。
+P16 actual update。
+N5 no update。
+P17 same evaluation resume。
+P18 new evaluation purpose。
+P19 E16 internal-supplementation detection。
+P20 E17 missing grounding fact。
+N6 candidate nonmaterial。
+P21 multiple candidates。
+P22 materiality currently unidentifiable。
+P23 finite same-candidate stop。
+P24 later new concrete need restart。
+
+→ 採用：
+
+E1 / I2 shared dedicated full 6欄entry v0.1。
+entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+current dedicated gap tested-path repair limited closure。
+one-entry architecture limited artificial positive。
+E1 / I2 same-target cohabitation limited artificial positive。
+I2 list non-checklist handling limited artificial positive。
+candidate exists / return-needed noncollapse limited artificial positive。
+support / weakening / rejection symmetry limited artificial positive。
+existing payload sufficient no-return limited artificial positive。
+material return limited artificial positive。
+source inaccessible route limited artificial positive。
+return control / actual owner nonidentity limited artificial positive。
+actual returned owner O registration maintained。
+E1 automatic self-registration not adopted維持。
+solid audit not found / not created維持。
+finite stop / later new concrete restart support。
+
+→ 棄却：
+
+E1 / I2 separate mandatory targets。
+E1 then I2 duplicate return。
+I2 fixed checklist。
+I2 example別mandatory rows。
+new source candidate = automatic return。
+R19 candidate = confirmed evidence。
+seat agreement = E1 return。
+supporting evidence only return。
+weakening / rejection evidence ignore。
+abstract counterevidence = source search。
+E1 = actual 0-18 reference check。
+first-layer return = source confirmed。
+return = all first-layer modules scan。
+source inaccessible = memory completion。
+return = automatic R18 update。
+return = automatic E0 restart。
+E16 pass = E1 complete。
+E17 wording = missing fact cure。
+E1 automatic 0-17 registration。
+E1 dedicated solid audit新設。
+same candidate infinite return。
+
+→ 保留：
+
+natural E1 / I2 routes。
+natural no-return route。
+natural return route。
+natural returned-owner registration route。
+protocol-wide E1 / I2 adequacy。
+formal external-judgment type。
+formal candidate-inspection type。
+I / II formalization。
+I1 current-standard Coverage state。
+E16 current-standard Coverage state。
+E17 current-standard Coverage state。
+second-layer distributed protocol-wide adequacy。
+new Schema columns。
+
+→ 更新後：
+
+E1 standalone Coverage target positive。
+E1 / I2 same runtime target at current evidence strength。
+working target count one。
+entry v0.1。
+entry existence limited artificial positive。
+tested-path Coverage adequacy limited artificial positive。
+current dedicated gap tested-path repair limited closure。
+I2 separate standalone target not adopted。
+I2 fixed checklist not adopted。
+E1 automatic 0-17 registration not adopted。
+returned actual owner O registration maintained。
+E1 solid audit not found / not created。
+natural formal execution unconfirmed。
+protocol-wide adequacy unconfirmed。
+
+
+next target state
+
+current top-down protocol sequence：
+
+E0
+→ E1
+→ E2。
+
+E1 / I2 repairのtested-path gapがlimited closureしたため、
+次targetは：
+
+E2
+対象と世評を切断する
+current-standard top-down Coverage reconciliation。
+
+E2をstandalone target positiveへprecommitしない。
+
+E2について、
+new field 4 / field 6 / full entry / repairをprecommitしない。
+
+candidate next stepはE2 reconciliation一件。
+
+複数next-step candidatesからの0-13次手選択はno-fire。
+
+
+validation requirements
+
+header：
+Trigger_Index_seed_checkpoint_122。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_121.txt。
+
+physical history containers：
+checkpoint_archive_001_024.txt。
+checkpoint_archive_025_043.txt。
+checkpoint_archive_044_060.txt。
+checkpoint_archive_061_076.txt。
+checkpoint_archive_077_093.txt。
+checkpoint_archive_094_109.txt。
+
+standalone logical checkpoints：
+checkpoint_110。
+checkpoint_111。
+checkpoint_112。
+checkpoint_113。
+checkpoint_114。
+checkpoint_115。
+checkpoint_116。
+checkpoint_117。
+checkpoint_118。
+checkpoint_119。
+checkpoint_120。
+checkpoint_121。
+
+Reference Gate：
+pass。
+
+E1 standalone target：
+positive。
+
+E1 working identity：
+second-layer reference-confirmation need detection / first-layer return and non-supplementation control action。
+
+E1 / I2 relation：
+same runtime target at current evidence strength。
+
+working target count：
+one。
+
+E1 / I2 entry：
+v0.1 full 6欄。
+
+entry existence：
+limited artificial positive。
+
+tested-path adequacy：
+limited artificial positive。
+
+current dedicated gap：
+tested-path repair limited closure。
+
+I2 separate target：
+not adopted。
+
+I2 list fixed checklist：
+not adopted。
+
+candidate exists / return necessity separation：
+limited artificial positive。
+
+existing payload sufficient no-return：
+limited artificial positive。
+
+support / weakening / rejection symmetry：
+limited artificial positive。
+
+R19 candidate non-evidence：
+limited artificial positive。
+
+E1 / 0-18 nonidentity：
+maintained。
+
+source inaccessible / 0-6：
+limited artificial positive。
+
+actual returned owner O registration：
+maintained / limited artificial support。
+
+E1 automatic self-registration：
+not adopted。
+
+E1 explicit solid audit：
+not found / not created。
+
+R18 update nonautomatic：
+maintained。
+
+E0 restart nonautomatic：
+maintained。
+
+E16 / E17 non-substitution：
+maintained。
+
+finite stop / later concrete restart：
+limited artificial positive。
+
+natural formal execution：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+current six-column Schema：
+no change。
+
+next：
+E2 対象と世評を切断する current-standard top-down Coverage reconciliation。
+
+STATUS: CHECKPOINT_READY

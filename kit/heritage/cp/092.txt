@@ -1,0 +1,2456 @@
+Trigger_Index_seed_checkpoint_92
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+
+standalone logical checkpoints：
+checkpoint_77〜91。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_91.txt
+
+archive作業自体を
+Trigger / Coverage / natural evidenceへ数えない。
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜91の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_91時点
+
+R8
+対立・選択・未来拘束：
+
+entry v0.1。
+
+standalone Coverage target：
+positive。
+
+working target count：
+one。
+
+choice / future-closure
+＋
+debt / prior-state causal-binding：
+
+same targetへのtwo substantive subpaths。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+dedicated-entry gap：
+tested-path repair limited closure。
+
+one-entry architecture：
+limited artificial positive。
+
+mixed-path necessity：
+entry-level limited artificial positive。
+
+R8 solid audit：
+positive。
+
+natural R8 execution：
+unconfirmed。
+
+R8 protocol-wide adequacy：
+unconfirmed。
+
+checkpoint_91次工程：
+
+R9
+リズム――予測可能な未来
+
+top-down Coverage reconciliation。
+
+checkpoint_91でcandidate next stepは
+このreconciliation一件へ確定済み。
+
+複数next-step candidatesからの
+0-13次手選択はno-fire。
+
+
+今回の対象
+
+1.
+R9全文再照合。
+
+2.
+定義由来と操作体系の帰属境界。
+
+3.
+heading / operation identity。
+
+4.
+standalone Coverage target identification。
+
+5.
+working target count。
+
+6.
+future object range。
+
+7.
+current configuration → predictable next state。
+
+8.
+predictability ≠ certainty。
+
+9.
+predictable future present-effect。
+
+10.
+multiple future noncompression。
+
+11.
+unrealized future preservation。
+
+12.
+future-state dynamics：
+発生 / 接近 / 遠隔化 / 延期 / 強化 / 弱化 /
+競合 / 中断 / 再開 / 閉鎖 / 成就 / 変形成就。
+
+13.
+character future / reader future。
+
+14.
+syntactic future / narrative future。
+
+15.
+local future / global future。
+
+16.
+repetition path。
+
+17.
+sentence-internal future path。
+
+18.
+length / speed anti-mechanization。
+
+19.
+event-count / speed anti-mechanization。
+
+20.
+scene-transition future continuity。
+
+21.
+likely ≠ ought requirement boundary。
+
+22.
+R8 boundary。
+
+23.
+R13 boundary。
+
+24.
+R17 boundary。
+
+25.
+0-9 / R18 history boundary。
+
+26.
+R10 boundary。
+
+27.
+R3 boundary。
+
+28.
+R2 boundary。
+
+29.
+R1 boundary。
+
+30.
+R14 boundary。
+
+31.
+R5-D predictive handoff。
+
+32.
+0-3 prediction-role boundary。
+
+33.
+R5-C provenance boundary as needed。
+
+34.
+0-16 quantified claim boundary as needed。
+
+35.
+0-17 / R20-B routing。
+
+36.
+R9 solid audit。
+
+37.
+legacy / current entry existence audit。
+
+38.
+Coverage adequacy / gap。
+
+39.
+natural / artificial evidence strength。
+
+40.
+R0 distributed adequacy update。
+
+41.
+next repair state。
+
+をtop-downで監査する。
+
+今回、
+新しいfield 4 necessity boundary。
+新しいfield 6 stop。
+full 6欄entry。
+
+は作成しない。
+
+したがってReference Gateは起動しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+checkpoint_archive_025_043。
+checkpoint_archive_044_060。
+checkpoint_archive_061_076。
+checkpoint_77〜91。
+
+特に：
+
+checkpoint_41：
+0-3 prediction clauseは新規予測生成operationではなく、
+その時点で開かれていた予測状態を後知恵で消さないrole discipline。
+具体的予測操作はR9等へ。
+
+checkpoint_84：
+R5-Dからspecific discriminative future predictionがactualに生じた場合、
+R9 / R13 / R17へhandoffする規範境界。
+handoff ≠ downstream execution completion。
+natural R9 execution追加なし。
+
+checkpoint_90：
+R8 / R9 strong top-down operation nonidentity。
+R8 = prior-state causal constraint。
+R9 = current configurationからpredictable futureが現在へ及ぼす作用。
+
+checkpoint_91：
+R8 entry-level fixtureでR9 / R8 nonidentity support追加。
+P16ではR8 debtとR9 predictabilityのco-occurrenceを保持。
+R9 current-standard top-down Coverageはpendingのまま。
+
+新人工fixtureなし。
+
+新自然対象本文実行なし。
+
+今回のCoverage / operation-identity audit自体を、
+
+R9 natural Project positive。
+R9 natural literary positive。
+R8 natural positive追加。
+R10 natural positive。
+R13 natural positive。
+R17 natural positive追加。
+R18 natural positive追加。
+R3 natural positive追加。
+R2 natural positive追加。
+R1 natural positive追加。
+R14 natural positive追加。
+R5-D natural positive追加。
+0-17 natural positive追加。
+
+その他natural evidence
+へ数えない。
+
+
+Reference Gate status
+
+今回扱うのは：
+
+operation identity。
+Coverage target identification。
+working target count。
+ownership / boundary。
+registration status。
+audit destination。
+entry existence。
+Coverage gap。
+natural / artificial evidence state。
+next target。
+
+新necessity boundary / stopなし。
+
+したがって：
+
+Reference Gate
+not used。
+
+
+R9規範再照合
+
+見出し：
+
+R9
+リズム――予測可能な未来。
+
+定義由来：
+
+「小説におけるリズムとは、予測可能な未来である」
+という佐々木寛から伝達された定義を基礎とする。
+
+同時に：
+
+以下の操作体系全体まで
+佐々木寛自身が同じ形で体系化したものとして扱ってはならない。
+
+このprovenance boundaryを維持する。
+
+未来の候補範囲：
+
+音。
+文字。
+語。
+句。
+構文要素。
+文。
+反復。
+改行。
+場面。
+発話。
+身体動作。
+行動。
+出来事。
+物語状態。
+
+central clause：
+
+「現在の配置から次状態が予測可能になった時、その未来は現在へ作用し始める。」
+
+「予測可能であることと確定していることを混同しない。」
+
+「複数の未来が異なる意味文脈の経路から同時に予測可能になっている場合、一つの代表未来へ圧縮しない。」
+
+「実現しなかった未来も消さない。」
+
+それが予測可能だった時間に生じた：
+
+緊張。
+期待。
+恐怖。
+速度感。
+注意。
+選択圧。
+待機。
+その他。
+
+を読む。
+
+必要に応じて：
+
+発生。
+接近。
+遠隔化。
+延期。
+強化。
+弱化。
+競合。
+中断。
+再開。
+閉鎖。
+成就。
+変形成就。
+
+を見る。
+
+noncollapse：
+
+人物にとっての未来
+≠
+読者にとっての未来。
+
+構文上の未来
+≠
+物語上の未来。
+
+局所的未来
+≠
+大域的未来。
+
+反復：
+
+単に同じものが複数回存在することではない。
+
+先行配置によって次の到来が予測可能になり、
+その予測可能性が
+維持 / 強化 / 変形 / 延期 / 破断 / 再開
+される過程として読む。
+
+回数だけをリズムの説明にしない。
+
+文内部の未来：
+
+未完の構文。
+対応語を要求する構造。
+並列。
+対句。
+反復句。
+係り受け。
+定型表現。
+その他。
+
+が後続要素を予測可能にすることがある。
+
+長短と速度：
+
+短文 = 速い。
+長文 = 遅い。
+
+を機械化しない。
+
+問うのは：
+
+何の到来までの距離がどう変化したか。
+
+事件数と速度：
+
+事件数が多い
+=
+リズムが速い
+
+へ自動変換しない。
+
+速度は必要に応じ、
+予測可能な未来との距離が
+どのような速度で変化しているか
+として読む。
+
+場面転換：
+
+場面転換 / 章切り
+=
+直前まで開かれていた未来の自動消去
+
+ではない。
+
+保持 / 延期 / 切替 / 競合 / 閉鎖
+を見る。
+
+最後に：
+
+「Aが起こりそうだ」
+を
+「Aを起こすべきだ」
+へ変えない。
+
+
+R9固有監査
+
+positive。
+
+明示監査：
+
+「予測可能性と確定を混同していないか。」
+
+「実現しなかった未来を履歴から消していないか。」
+
+「人物の未来と読者の未来、局所と大域を潰していないか。」
+
+「複数経路から生じる未来を一つへ早期圧縮していないか。」
+
+「反復回数だけをリズムの説明にしていないか。」
+
+「短文＝速い、長文＝遅いと機械的に判断していないか。」
+
+「事件数をそのまま速度へ変換していないか。」
+
+「場面転換だけで未来を自動閉鎖していないか。」
+
+「『起こりそう』を『起こすべき』へ変換していないか。」
+
+したがって：
+
+registered R9
+→
+R9 solid audit。
+
+
+central observation 1
+R9 is an independent substantive operation
+
+R9は、
+
+未来らしい語がある。
+反復がある。
+短文が続く。
+事件が多い。
+章が切り替わる。
+
+というsurface feature collectionではない。
+
+specific runtime objectは：
+
+current configuration C
+→
+next state Fがpredictableになるrelation。
+
+そのpredictabilityがcurrent timeへ
+どのようなeffect Eを及ぼすか。
+
+predictabilityがtime / position progressionに応じて
+どう変化するか。
+
+である。
+
+さらに：
+
+predictable ≠ certain。
+
+unrealized futureも
+past predictive-state historyから消さない。
+
+character / reader。
+syntax / narrative。
+local / global。
+
+をnoncollapse。
+
+explicit solid auditあり。
+
+したがって：
+
+R9 standalone substantive Coverage target
+positive。
+
+
+central observation 2
+working operation identity
+
+R9中心objectは、
+
+現在の配置が
+どの次状態を予測可能にし、
+
+その予測可能な未来が
+現在の緊張 / 期待 / 恐怖 / 速度感 / 注意 / 選択圧 / 待機等へ
+どう作用し、
+
+そのfuture relationが
+発生 / 接近 / 遠隔化 / 延期 / 強化 / 弱化 /
+競合 / 中断 / 再開 / 閉鎖 / 成就 / 変形成就
+としてどう変化するか
+
+を読むこと。
+
+working identity：
+
+predictable-future / anticipation-state dynamics
+and present-effect discrimination action。
+
+日本語圧縮：
+
+現在の配置から予測可能になる次状態を捉え、
+その未来が現在へ生む緊張・期待・速度・注意等の作用と、
+接近・延期・破断・再開・成就など予測可能性の時間変化を、
+人物／読者・構文／物語・局所／大域を潰さず識別する操作。
+
+
+central observation 3
+working target count = one
+
+R9内部には少なくとも：
+
+A.
+general predictable-future / present-effect path。
+
+B.
+repetition dynamics path。
+
+C.
+sentence-internal syntactic-future path。
+
+D.
+speed / future-distance path。
+
+E.
+scene-transition / future-continuity path。
+
+がある。
+
+これらはruntime surfaceも
+local objectも異なる。
+
+しかしv8.3.18では：
+
+すべて
+current arrangementからnext arrival / next stateが
+predictableになるrelation
+
+と
+
+そのpredictabilityのdynamic change / current effect
+
+として一つのR9へ統合されている。
+
+solid auditも一つ。
+
+別registrationを要求する条文なし。
+
+反復。
+文内部future。
+速度。
+scene transition。
+
+を独立moduleへ分ける規範なし。
+
+したがってcurrent top-down working stateでは：
+
+working target count
+=
+one。
+
+各pathはsame targetへのsubstantive application domainsとして保持。
+
+一方のpathを起動したら全pathを必ず検査する
+という意味ではない。
+
+one operation = one row一般則
+をここから導かない。
+
+次repairでone-entry preservationを圧力試験する必要あり。
+
+
+central observation 4
+future object range is broad but not indiscriminate
+
+R9が明示するfuture objectは
+物語出来事だけではない。
+
+音 / 文字 / 語 / 句 / 構文要素 / 文 / 反復 / 改行 /
+場面 / 発話 / 身体動作 / 行動 / 出来事 / 物語状態
+まで含みうる。
+
+したがって：
+
+future = plot event only
+
+ではない。
+
+一方：
+
+上記objectが存在するだけで
+R9 startではない。
+
+R9 centerは：
+
+current configurationによって
+specific next state / arrivalがpredictableになり、
+そのpredictabilityがcurrent readingへ作用するrelation。
+
+object listはfixed checklistではない。
+
+
+central observation 5
+predictability is not certainty
+
+R9明示：
+
+predictable
+≠
+certain。
+
+したがって：
+
+strong expectation。
+pattern completion pressure。
+syntactic completion likelihood。
+scene-level likely event。
+
+がR9 objectになっても、
+
+future F will certainly occur
+
+とはしない。
+
+future later unrealizedでも、
+当時predictableだったこと自体は
+retroactively falseにしない。
+
+このhistory relationは0-9 / R18とも接続するが、
+R9 identification object自体に
+past predictive-stateのpreservationが含まれる。
+
+
+central observation 6
+predictable future acts before realization
+
+R9 distinctive centerは：
+
+future Fがactualに起きる前から、
+Fのpredictabilityがcurrent stateへ作用すること。
+
+したがってR9は：
+
+future event result analysis
+
+だけではない。
+
+current t0で：
+
+Fが予測可能。
+
+その時点で：
+
+tension。
+expectation。
+fear。
+speed sense。
+attention。
+choice pressure。
+waiting。
+
+等が生じる。
+
+later F realizationは
+R9の必要条件ではない。
+
+
+central observation 7
+unrealized future is a real historical R9 state
+
+R9は：
+
+実現しなかった未来も消さない。
+
+したがって：
+
+t0：F predictable。
+t1：F does not occur。
+
+でも、
+
+t0のpredictive effectは
+後知恵で抹消しない。
+
+これは：
+
+possible but never textually predictable future
+
+を新規作成して保存することとは別。
+
+保持対象は：
+
+その時点の配置からactualにpredictableだったfuture state。
+
+
+central observation 8
+multiple futures and meaning-context routes
+
+R9は：
+
+異なる意味文脈の経路から
+multiple futuresがsimultaneously predictable
+
+になりうるとする。
+
+一つのrepresentative futureへ圧縮しない。
+
+したがって：
+
+F1 predictable from path C1。
+F2 predictable from path C2。
+
+が同時成立しうる。
+
+ここで：
+
+multiple futures exists
+→
+automatic R3 multiplicity
+
+とはしない。
+
+R9自身がpredictive-future noncompressionを所有。
+
+R3が別途必要なのは、
+
+hold / competition / multiplicity / contradiction
+というstate-axis relationそのものがcurrent Jへmaterialな場合。
+
+R9 multiple future preservation
+≠
+R3 state-axis analysis completed。
+
+
+central observation 9
+future dynamics is more than occurrence / nonoccurrence
+
+R9 future relationは：
+
+occurs / does not occur
+
+の二値だけではない。
+
+発生。
+接近。
+遠隔化。
+延期。
+強化。
+弱化。
+競合。
+中断。
+再開。
+閉鎖。
+成就。
+変形成就。
+
+というtime-varying relationを必要に応じて読む。
+
+したがって：
+
+F finally occurred
+
+だけでは
+R9 historyを圧縮しすぎる場合がある。
+
+例えば：
+
+predictable
+→ delayed
+→ weakened
+→ interrupted
+→ resumed
+→ transformed fulfillment
+
+の途中状態がcurrent readingへmaterialなら保持。
+
+
+central observation 10
+character future and reader future
+
+R9はmodule内部で明示的に：
+
+人物にとっての未来
+と
+読者にとっての未来
+を混同しない。
+
+したがって：
+
+reader can predict F
+≠
+character can predict F。
+
+character expects F
+≠
+reader expects F。
+
+R2はgeneral character-relative inside/outside state comparison owner。
+
+R9はpredictive-future objectについて
+このrelative axisを自身の固有procedureで保持する。
+
+R9内で必要なcharacter / reader future差を読むだけなら、
+same distinctionをR2 standaloneとしてduplicate startしない可能性がある。
+
+一方、
+character internal-state vs outside-text stateのgeneral comparisonが
+separately current Jへ必要ならR2候補。
+
+current boundary：
+working top-down positive。
+
+新fixtureなし。
+
+
+central observation 11
+syntactic future and narrative future
+
+R9は：
+
+構文上の未来
+≠
+物語上の未来。
+
+未完構文 / paired form / parallelism / dependency / formula等が
+sentence-internal next elementをpredictableにしうる。
+
+このpathは：
+
+plot predictionだけをR9とする読み
+を棄却する。
+
+一方：
+
+local syntax fact itself
+=
+R9 result
+
+ではない。
+
+R1がlocal wording / syntax / predicate relationの識別を所有する場合でも、
+R9はそのconfigurationがnext elementをpredictableにするeffectを所有。
+
+R1 local syntax identification
+≠
+R9 predictive-future effect。
+
+current R1 boundary：
+working top-down provisional。
+
+
+central observation 12
+local and global future
+
+R9は：
+
+local future
+≠
+global future。
+
+例えば：
+
+sentence completion F_local。
+next utterance F_scene。
+next event F_plot。
+work-scale state F_global。
+
+が同時に別scaleでpredictableになりうる。
+
+local prediction成立
+→
+global prediction成立
+
+ではない。
+
+global pattern成立
+→
+local sentence future完成
+
+でもない。
+
+scaleを潰さない。
+
+
+central observation 13
+repetition is prediction dynamics, not count
+
+R9の反復pathは：
+
+same token appears n times
+
+をcountすることではない。
+
+重要差：
+
+prior arrangementによって
+next arrivalがpredictableになる。
+
+そのpredictabilityが：
+
+maintained。
+strengthened。
+transformed。
+delayed。
+broken。
+resumed。
+
+する。
+
+したがって：
+
+repetition count
+≠
+rhythm result。
+
+R10が反復間隔 / sound / typography / form自体のmeaning effectを読む場合と
+co-occurしうるが、
+
+R10 formal element operation
+≠
+R9 predictive-arrival dynamics。
+
+same repetition fact
+→
+automatic dual start
+ではない。
+
+current R10 boundary：
+working top-down positive / exact entry-level closure pending R10 scan。
+
+
+central observation 14
+sentence-internal future is a genuine R9 path
+
+一文内部でもfutureが成立しうる。
+
+例えば：
+
+unfinished clause invites completion。
+paired construction predicts counterpart。
+parallel structure predicts next member。
+repetitive phrase predicts continuation。
+syntactic dependency predicts required element。
+fixed expression predicts completion。
+
+R9は：
+
+what comes next?
+
+のmere semantic guessではなく、
+current structureによってnext elementがpredictableになるrelationを読む。
+
+このpathをplot-level futureへ吸収しない。
+
+ただし別Coverage targetへも現時点で分割しない。
+
+
+central observation 15
+length does not mechanically equal speed
+
+R9明示：
+
+short sentence
+≠
+automatically fast。
+
+long sentence
+≠
+automatically slow。
+
+owner question：
+
+何の到来までの距離がどう変化したか。
+
+したがってspeedは：
+
+physical word count。
+characters per sentence。
+reading-time proxy。
+
+だけではなく、
+
+predictable future Fとのdistance / waiting / repetition / interruption
+のstructureに依存しうる。
+
+
+central observation 16
+event count does not mechanically equal speed
+
+many events
+≠
+fast rhythm。
+
+few events
+≠
+slow rhythm。
+
+future distanceがrapidly変われば
+事件数が少なくてもspeed effectはありうる。
+
+many eventsでも
+same futureが延々延期されるなら
+R9 speedは単純加速ではない。
+
+したがって：
+
+event density
+≠
+rhythm speed。
+
+
+central observation 17
+scene transition does not automatically close future
+
+R9明示：
+
+scene change / chapter break
+≠
+automatic future closure。
+
+future relationは：
+
+held。
+delayed。
+switched。
+competing。
+closed。
+
+のいずれか、または必要な複合stateになりうる。
+
+したがって：
+
+new scene begins
+→
+old prediction deleted
+
+を棄却。
+
+これはR8 choice-based future closureとも別。
+
+R8：
+prior choice / stateによるcausal closure / binding。
+
+R9：
+opened predictive futureのrhythmic persistence / change。
+
+
+central observation 18
+likely is not requirement
+
+R9末尾：
+
+「Aが起こりそうだ」
+≠
+「Aを起こすべきだ」。
+
+R13：
+requirementは単なる予測ではない。
+
+R13 requirementは：
+current unresolved constraint / incomplete structureが
+later textへresponseを必要とさせるstate。
+
+R9は：
+current arrangementによるpredictability。
+
+したがって：
+
+F is likely / expected
+≠
+text requires F。
+
+同じfutureが：
+
+predictable
+＋
+response-required
+
+の両axisを持つ場合はありうるが、
+各owner必要性を別判定。
+
+R9だけでR13 requirement completed扱いしない。
+
+R13だけでR9 rhythm analysis completed扱いしない。
+
+R9 / R13 boundary：
+strong normative nonidentity。
+
+
+central observation 19
+R9 / R8
+
+R8：
+
+prior choice / promise / institution / bodily state / relation
+→
+later causal constraint / future closure / binding。
+
+R9：
+
+current arrangement
+→
+predictable next state
+→
+current anticipation / rhythm effect。
+
+したがって：
+
+future F predictable
+≠
+F causally bound by prior state。
+
+future F causally constrained
+≠
+F necessarily rhythmically predictable in current configuration。
+
+same F can be both。
+
+checkpoint_91 P16 artificial fixtureで：
+
+R8 debt
+＋
+R9 candidate
+
+co-occurrence preservation済み。
+
+R8 / R9 nonidentity：
+entry-level limited artificial support。
+
+R9側top-down stateからも再確認。
+
+
+central observation 20
+R9 / R17
+
+R17台帳は：
+
+future prediction。
+rhythm state。
+
+を必要に応じて保存可能。
+
+R9は：
+
+prediction / rhythm stateを識別するsubstantive operation。
+
+R17は：
+
+後続判断へ必要なstateを保存 / retrieval可能にするowner。
+
+したがって：
+
+R9 future exists
+→
+automatic R17 full start
+
+ではない。
+
+ただしR9固有規範は：
+
+unrealized futureも消さない。
+
+このhistory needが
+future retrieval / persistenceを跨いでmaterialになれば
+R17必要性が別途成立しうる。
+
+R9 execution
+≠
+R17 ledger execution。
+
+R17 ledger entry
+≠
+R9 rhythm analysis executed。
+
+boundary：
+working top-down positive。
+
+
+central observation 21
+R9 / 0-9 / R18
+
+R9：
+
+at t0どのfutureがpredictableで、
+そのpredictabilityがどう作用したか。
+
+0-9：
+
+later stateからold historical stateをretroactively overwriteしない。
+
+R18：
+
+new textによるrecognition / reading updateをhistory-preservingに処理。
+
+R18固有監査も：
+
+後知恵によって過去の予測を改変していないか。
+
+を明示。
+
+したがって：
+
+R9
+=
+predictive-state identification / dynamics。
+
+0-9 / R18
+=
+そのstateがlater evidenceで更新された時のhistory management。
+
+unrealized future preservationはinteractionするが、
+operation identityは非同一。
+
+current boundary：
+working top-down positive。
+
+
+central observation 22
+R9 / R10
+
+R10：
+
+文字 / 音 / 配置 / 表示形式自体がexecution elementになっている場合、
+文長 / punctuation / line break / spacing / repetition interval /
+orthography / ruby / phonology / ending / page layout等を見る。
+
+R9：
+
+same form配置から
+next state / arrivalがpredictableになり、
+そのfuture distance / expectation / rhythm effectがどう変化するか。
+
+したがって：
+
+short sentence fact
+→ R10 candidate possible。
+
+short sentenceから
+arrival Fまでのpredictable distanceが変化
+→ R9 candidate possible。
+
+しかし：
+
+R10 form effect established
+≠
+R9 future prediction established。
+
+R9 repetition dynamics established
+≠
+R10 multiple meaning / formal effect completed。
+
+same textual form can support both, but no automatic co-start。
+
+current boundary：
+working top-down positive。
+
+R10 top-down current-standard exact stateは次以降pending。
+
+
+central observation 23
+R9 / R2
+
+R9自身が：
+
+character future
+vs
+reader future
+
+を区別する。
+
+R2：
+
+character internal / external / reader-relative state differenceのgeneral owner。
+
+したがって：
+
+R9 future-axisだけのrelative distinctionは
+R9内蔵procedureで処理可能。
+
+R2をduplicate startする必要はない可能性がある。
+
+ただし：
+
+character belief / knowledge / perceptionとoutside-text stateのdifferenceそのものが
+current JへmaterialならR2 separate owner。
+
+boundary：
+working top-down provisional-positive。
+
+
+central observation 24
+R9 / R3
+
+R9はmultiple predictable futuresを
+one representativeへcompressしない。
+
+R3は：
+
+hold / competition / multiplicity / contradiction
+multi-axis relation discrimination owner。
+
+R9でF1 / F2を複数保持すること
+≠
+R3 multiplicity established。
+
+R9本文が「競合」というfuture dynamicを含む場合も、
+R9内ではpredictive future relationの競合 / changeとして読める。
+
+R3が別途必要なのは、
+そのstate relationをR3固有axisで識別する必要がcurrent Jへある場合。
+
+current boundary：
+working top-down positive。
+
+
+central observation 25
+R9 / R1
+
+R1はlocal textual / syntactic / predicate / actuality等のowner。
+
+R9 sentence-internal future pathは、
+local structure factを出発点にすることがある。
+
+例えば：
+
+paired construction exists。
+unfinished dependency exists。
+
+というlocal syntax factと、
+
+therefore next element X is predictable now
+
+というR9 effectは非同一。
+
+local fact確認が未成立でcurrent R9 Jがblockedなら
+R1 candidateが別途必要になりうる。
+
+automatic R1 startなし。
+
+boundary：
+working top-down provisional。
+
+
+central observation 26
+R9 / R14
+
+R14：
+
+limited alternative / removal / restoration
+counterfactual structural-position test。
+
+R9：
+
+actual current configurationから
+actualにpredictableだったfutureを読む。
+
+unrealized future Fを保持することは、
+
+analyst-created counterfactual future
+
+を生成することではない。
+
+したがって：
+
+R9 unrealized future
+≠
+automatic R14 alternative test。
+
+R14 may be separately needed if
+remove / replace / restore configuration to test structural effect。
+
+boundary：
+working top-down positive。
+
+
+central observation 27
+R9 / R5-D
+
+R5-D規範：
+
+research historyから
+textについてdiscriminative future predictionがactualに生じる場合、
+background explanationだけで閉じず
+R9 / R13 / R17へ渡す。
+
+したがって：
+
+R5-D research finding
+≠
+R9 execution completed。
+
+specific prediction actual
+＋
+R9-owned relationがcurrent Jへmaterial
+→
+R9 candidate。
+
+R5-D handoff support：
+limited artificial positive。
+
+natural R9 execution追加なし。
+
+
+central observation 28
+0-3 prediction role is not duplicate R9
+
+checkpoint_41：
+
+0-3 prediction clauseは
+その時点で開かれていたfutureを保存し、
+作品への義務にしないrole discipline。
+
+具体的prediction operationはR9等へ。
+
+したがって：
+
+0-3 prediction role
+≠
+R9 predictable-future analysis。
+
+0-3自体に新しいR9 targetを重複作成しない。
+
+R9 prediction stateを後知恵で消さないという
+common role boundaryを補強する。
+
+
+central observation 29
+R9 definition provenance / R5-C boundary
+
+R9は：
+
+「小説におけるリズムとは、予測可能な未来である」
+という定義を
+佐々木寛から伝達されたものとして明示。
+
+同時に：
+
+R9以下のexpanded operation system全体を
+佐々木寛本人の同一体系として帰属させない。
+
+これはR9仕様内のprovenance guard。
+
+R9を実行するたびに
+R5-Cをautomatic startする必要はない。
+
+ただし：
+
+source / medium / transmission relation自体が
+current JへmaterialならR5-C separate owner。
+
+このboundaryはworking top-down positive。
+
+
+central observation 30
+0-16 quantified claim boundary
+
+R9 local executionから：
+
+この作品では常に短文が未来を近づける。
+
+全反復が同じpredictive functionを持つ。
+
+すべての章切りでfutureが延期される。
+
+never a counterexample。
+
+等のquantified claimを
+自動確定しない。
+
+current conclusionが
+all / always / never / only / no counterexample等を要求するなら
+0-16 separate owner。
+
+R9 local / sampled rhythm analysis
+≠
+quantified whole-work claim。
+
+
+central observation 31
+0-17 / R20-B routing
+
+R9 actual startは
+0-13 generic lifecycleに従って0-17 registration対象。
+
+candidate inspection actual start
+→
+R9 candidate inspection registration。
+
+candidate→full
+→
+R9 fullへstate update / add。
+
+direct full start
+→
+start時点でR9 registration。
+
+R9にはexplicit solid auditあり。
+
+したがって：
+
+registered R9
+→
+R9 solid audit。
+
+candidate-onlyの場合：
+actual candidate-use範囲だけaudit。
+
+ただし今回、
+R9専用field 4 / field 6は作成しない。
+
+route detailsは次repairでReference Gate後にexact entry化する。
+
+
+central observation 32
+entry existence audit
+
+canonical Project filesを検索。
+
+current-standard R9 dedicated full 6欄entry。
+R9 entry v0.x。
+R9 seed full entry。
+
+は見つからない。
+
+存在するのは主に：
+
+checkpoint_41：
+0-3 prediction role → R9 substantive owner pointer。
+
+checkpoint_84：
+R5-D predictive handoff boundary。
+
+checkpoint_90：
+R8 / R9 top-down nonidentity。
+
+checkpoint_91：
+R8 full-entry fixture上のR9 boundary / co-occurrence support。
+
+これらは：
+
+R9 boundary / routing / handoff historical support
+
+であり、
+
+R9 self-contained full 6欄entry
+
+ではない。
+
+したがって：
+
+current dedicated full 6欄entry：
+absent。
+
+current entry existence：
+negative。
+
+legacy R9-specific full entry artifact：
+not found。
+
+legacy boundary / handoff artifact：
+positive / limited artificial or development support。
+
+
+central observation 33
+Coverage gap
+
+R9 standalone target positive。
+
+working target count one。
+
+explicit solid audit positive。
+
+current dedicated full 6欄entry absent。
+
+actual R9 startには：
+
+observable runtime sign。
+current J dependency。
+candidate / full necessity resolution。
+subpath-specific discrimination。
+owner boundaries。
+registration。
+solid-audit route。
+stop / restart。
+
+をruntimeからself-containedに取得できるentryが必要。
+
+現時点ではそのentryがない。
+
+したがって：
+
+current Coverage gap
+=
+positive。
+
+working gap：
+
+R9 predictable-future / anticipation-state dynamics
+and present-effect discrimination
+
+dedicated-entry gap。
+
+entry absentのままでは少なくとも：
+
+future word appears
+→ automatic R9。
+
+repetition exists
+→ automatic rhythm。
+
+repetition count
+→ rhythm explanation completed。
+
+short sentence
+→ fast rhythm。
+
+long sentence
+→ slow rhythm。
+
+many events
+→ fast rhythm。
+
+few events
+→ slow rhythm。
+
+scene break
+→ prior future closed。
+
+likely future
+→ certain future。
+
+later unrealized
+→ past prediction never existed。
+
+reader prediction
+→ character prediction。
+
+sentence future
+→ plot future。
+
+local future
+→ global future。
+
+multiple predictions
+→ one representative prediction。
+
+multiple predictions
+→ automatic R3 multiplicity。
+
+predictability
+→ R8 debt / R13 requirement。
+
+R8 debt
+→ R9 completed。
+
+R5-D prediction handoff
+→ R9 executed扱い。
+
+R9 future record
+→ automatic R17 full start。
+
+unrealized future
+→ automatic R14 counterfactual。
+
+R9 expanded system
+→ 佐々木寛のoriginal system attribution。
+
+all repetitions / always fast
+→ local R9 checkだけでquantified conclusion。
+
+等のoverdispatch / conflation / overclaim / provenance-error riskが残る。
+
+
+central observation 34
+natural / artificial evidence strength
+
+R9 natural Project execution：
+unconfirmed。
+
+R9 natural literary execution：
+unconfirmed。
+
+natural candidate inspection：
+unconfirmed。
+
+natural direct full start：
+unconfirmed。
+
+natural formal 0-17 registration：
+unconfirmed。
+
+natural R9 solid audit：
+unconfirmed。
+
+artificial / development support：
+
+checkpoint_41：
+R9 substantive prediction owner pointer。
+
+checkpoint_84：
+R5-D → R9 handoff preservation limited artificial support。
+
+checkpoint_90：
+R8 / R9 top-down nonidentity strong development support。
+
+checkpoint_91：
+R8 entry fixtures P16 etc.でR8 debt / R9 prediction co-occurrence separation limited artificial support。
+
+今回checkpoint_92：
+R9 top-down development reconciliation only。
+
+したがって：
+
+R9 natural positiveへは使わない。
+
+R9 dedicated entry existence positiveへは使わない。
+
+protocol-wide adequacyへは使わない。
+
+R9 protocol-wide adequacy：
+unconfirmed。
+
+
+central observation 35
+R0 distributed adequacy update
+
+R0 distributed owner map：
+
+local textual operation
+→ R1。
+
+character-relative inside/outside difference
+→ R2。
+
+multi-axis state relation
+→ R3。
+
+serial past-text historical support
+→ R4。
+
+quotation / source / transmission / genealogy
+→ R5-A〜E。
+
+narrative source / focalization /
+information distribution / external position
+→ R6。
+
+embodied action / spoken-position relation /
+body-only enacted choice /
+residual-other-voice influence
+→ R7。
+
+alternative futures / choice closure /
+prior-state causal binding / debt
+→ R8。
+
+predictable future / anticipation-state dynamics /
+present rhythmic effect
+→ R9。
+
+R9をdistributed owner mapへ追加。
+
+ただし：
+
+R9 dedicated full entry absent。
+R10以降current-standard top-down scan未完了。
+R13自身のexact current state未監査。
+
+R0 protocol-wide adequacy：
+unconfirmed維持。
+
+
+R9 reconciliation result
+
+R9
+リズム――予測可能な未来：
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+predictable-future / anticipation-state dynamics
+and present-effect discrimination action。
+
+日本語圧縮：
+
+現在の配置から予測可能になる次状態を捉え、
+その未来が現在へ生む緊張・期待・速度・注意等の作用と、
+接近・延期・破断・再開・成就など予測可能性の時間変化を、
+人物／読者・構文／物語・局所／大域を潰さず識別する操作。
+
+working target count：
+one。
+
+same target application domains：
+
+general predictable future。
+repetition dynamics。
+sentence-internal future。
+speed / future distance。
+scene-transition future continuity。
+
+これらをautomatic separate targets / rowsへ分割しない。
+
+R9 solid audit：
+positive。
+
+registered R9
+→
+R9 solid audit。
+
+current dedicated full 6欄entry：
+absent。
+
+current entry existence：
+negative。
+
+legacy R9 full entry：
+not found。
+
+legacy boundary / handoff support：
+positive / limited development-artificial support。
+
+Coverage gap：
+positive。
+
+working gap：
+
+R9 predictable-future / anticipation-state dynamics
+and present-effect discrimination dedicated-entry gap。
+
+R8 boundary：
+entry-level limited artificial support＋top-down strong nonidentity。
+
+R13 boundary：
+strong normative nonidentity。
+
+R17 boundary：
+working top-down positive。
+
+0-9 / R18 boundary：
+working top-down positive。
+
+R10 boundary：
+working top-down positive;
+R10 own current-standard top-down reconciliation pending。
+
+R3 boundary：
+working top-down positive。
+
+R2 boundary：
+working top-down provisional-positive。
+
+R1 boundary：
+working top-down provisional。
+
+R14 boundary：
+working top-down positive。
+
+R5-D handoff：
+limited artificial positive。
+
+0-3 prediction-role boundary：
+development support positive。
+
+R5-C provenance boundary：
+working top-down positive。
+
+0-16 quantified boundary：
+working top-down positive。
+
+natural execution：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+future列なし。
+predictability列なし。
+certainty列なし。
+rhythm-effect列なし。
+repetition列なし。
+syntax-future列なし。
+speed列なし。
+scene-transition列なし。
+character/reader列なし。
+local/global列なし。
+route-mode列なし。
+direct/candidate列なし。
+owner列なし。
+
+repetition separate rowなし。
+
+sentence-internal future separate rowなし。
+
+speed separate rowなし。
+
+scene-transition separate rowなし。
+
+automatic R9 from future wordingなし。
+
+automatic R9 from repetitionなし。
+
+automatic fast from short sentenceなし。
+
+automatic slow from long sentenceなし。
+
+automatic speed from event countなし。
+
+automatic closure from scene breakなし。
+
+automatic certainty from predictabilityなし。
+
+automatic character prediction from reader predictionなし。
+
+automatic plot future from syntactic futureなし。
+
+automatic global future from local futureなし。
+
+automatic R3 from multiple predictionsなし。
+
+automatic R8 from R9なし。
+
+automatic R13 from R9なし。
+
+automatic R17 from R9なし。
+
+automatic R14 from unrealized futureなし。
+
+automatic R9 completion from R5-D handoffなし。
+
+automatic attribution of full R9 system to Sasaki Hiroshiなし。
+
+automatic 0-16 whole-work generalizationなし。
+
+automatic natural positiveなし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_91：
+
+R8 entry v0.1。
+R8 tested-path gap limited closure。
+
+R9について：
+
+R8 / R9 operation nonidentity supportあり。
+R5-D predictive handoff supportあり。
+0-3 prediction roleからsubstantive owner pointerあり。
+
+しかしcurrent-standard：
+
+exact identity。
+standalone target。
+target count。
+entry existence。
+Coverage gap。
+solid audit。
+R8 / R10 / R13 / R17 boundary。
+legacy / natural evidence state。
+
+未reconciliation。
+
+next work = R9 top-down Coverage reconciliation。
+
+→ 指摘・テスト：
+
+R9本文は：
+
+broad future object range。
+current configuration → predictable next state。
+predictability ≠ certainty。
+present effect before realization。
+unrealized future preservation。
+multiple future noncompression。
+future dynamics。
+character / reader distinction。
+syntax / narrative distinction。
+local / global distinction。
+repetition as prediction dynamics。
+sentence-internal future。
+future-distance speed。
+event-count anti-equation。
+scene-transition persistence。
+likely ≠ ought。
+
+を一つの連続operationとして持つ。
+
+一方、
+反復 / 文内部 / speed / scene transitionはsurfaceが大きく異なり、
+separate target候補になりうる。
+
+canonical checkpointsに
+R9 dedicated full entryは見つからない。
+
+→ 再照合：
+
+v8.3.18 R9全文＋固有監査。
+
+R8 prediction/debt nonidentity。
+R13 prediction/requirement nonidentity。
+R17 future prediction / rhythm state ledger role。
+0-9 / R18 past prediction history preservation。
+R10 form / repetition / layout operation。
+R3 multi-axis state relation。
+R2 character-relative distinction。
+R1 local syntax operation。
+R14 counterfactual operation。
+R5-D predictive handoff。
+checkpoint_41 0-3 prediction role。
+R5-C provenance relation。
+0-16 quantified claims。
+0-17 / R20-B routing。
+
+→ 採用：
+
+R9 standalone Coverage target positive。
+
+working identity：
+
+predictable-future / anticipation-state dynamics
+and present-effect discrimination action。
+
+working target count one。
+
+repetition / sentence-internal / speed / scene-transitionは
+same target application domains。
+
+R9 solid audit positive。
+
+registered R9 → R9 solid audit。
+
+current dedicated full 6欄entry absent。
+
+entry existence negative。
+
+legacy R9 full entry not found。
+
+legacy boundary / handoff support positive at limited strength。
+
+Coverage gap positive。
+
+working gap：
+R9 predictable-future / anticipation-state dynamics
+and present-effect discrimination dedicated-entry gap。
+
+R8 nonidentity support維持・R9側から再確認。
+
+R13 strong normative nonidentity。
+
+R17 / 0-9 / R18 / R10 / R3 / R2 / R1 / R14 /
+R5-D / 0-3 / R5-C / 0-16 boundariesを
+current strengthsで確定。
+
+R0 distributed owner mapへR9追加。
+
+→ 棄却：
+
+future wording = automatic R9。
+
+repetition exists = automatic R9 completed。
+
+repetition count = rhythm explanation。
+
+short sentence = fast。
+
+long sentence = slow。
+
+many events = fast。
+
+few events = slow。
+
+scene break = old future closed。
+
+predictable = certain。
+
+unrealized later = never predicted earlier。
+
+reader future = character future。
+
+syntax future = narrative future。
+
+local future = global future。
+
+multiple predictions = one representative future。
+
+multiple predictions = automatic R3 multiplicity。
+
+R9 = R8。
+
+R9 = R13。
+
+R9 future state = automatic R17 full start。
+
+R9 unrealized future = R14 counterfactual test。
+
+R5-D handoff = R9 execution completion。
+
+R9 expanded system = 佐々木寛本人のoriginal formulation。
+
+local R9 result = whole-work quantified conclusion。
+
+repetition / syntax / speed / scene-transition automatic separate targets / rows。
+
+development reconciliation as natural evidence。
+
+→ 保留：
+
+R9 field 1 exact observable signs under current schema。
+
+R9 field 3 exact identification compression。
+
+R9 field 4 current necessity boundary。
+
+R9 field 5 full routing specification。
+
+R9 field 6 stop current form。
+
+R9 one-entry tested adequacy。
+
+R9 mixed direct / candidate necessity architecture。
+
+subpath-specific no-fire / candidate / direct conditions。
+
+R10 current-standard top-down exact Coverage state。
+
+R13 current-standard top-down exact Coverage state beyond normative boundary。
+
+R1 / R2 exact boundary closure beyond current top-down state。
+
+all natural R9 Project / literary execution。
+
+natural candidate inspection。
+
+natural direct full start。
+
+natural formal registration。
+
+natural solid audit。
+
+R9 protocol-wide adequacy。
+
+→ 更新後：
+
+R9：
+
+standalone target positive。
+
+working target count one。
+
+working identity fixed at current strength。
+
+same target application domains：
+general / repetition / sentence-internal / speed / scene-transition。
+
+solid audit positive。
+
+current dedicated full entry absent。
+
+entry existence negative。
+
+Coverage gap positive。
+
+legacy full entry not found。
+
+legacy boundary / handoff support limited。
+
+natural execution unconfirmed。
+
+protocol-wide adequacy unconfirmed。
+
+
+next repair state
+
+R9 top-down reconciliationはcurrent scopeで完了。
+
+current unresolved：
+
+R9 standalone target positive。
+
+working target count one。
+
+current dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+R9 solid audit positive。
+
+legacy boundary / handoff artifactsはあるが、
+current self-contained full entryを代替しない。
+
+したがって次work unit：
+
+R9 dedicated-entry
+Coverage gap repair。
+
+次work unitでは：
+
+1.
+repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R9 full 6欄entry v0.1。
+
+4.
+observable predictable-future signs。
+
+5.
+predictability result-preemption禁止。
+
+6.
+future wording / repetition / short-long / event-count / scene-break overfire negatives。
+
+7.
+general predictable future path。
+
+8.
+multiple future path。
+
+9.
+unrealized future history path。
+
+10.
+repetition dynamics path。
+
+11.
+sentence-internal future path。
+
+12.
+speed / future-distance path。
+
+13.
+scene-transition path。
+
+14.
+character / reader boundary。
+
+15.
+syntax / narrative boundary。
+
+16.
+local / global boundary。
+
+17.
+direct full-start path。
+
+18.
+candidate-inspection path。
+
+19.
+candidate→full transition。
+
+20.
+candidate-only stop。
+
+21.
+R8 boundary。
+
+22.
+R13 boundary。
+
+23.
+R17 boundary。
+
+24.
+0-9 / R18 boundary。
+
+25.
+R10 boundary。
+
+26.
+R3 / R2 / R1 boundary。
+
+27.
+R14 boundary。
+
+28.
+R5-D handoff boundary。
+
+29.
+0-3 prediction role boundary。
+
+30.
+R5-C provenance boundary。
+
+31.
+0-6 access failure。
+
+32.
+0-16 quantified claim boundary。
+
+33.
+0-17 registration。
+
+34.
+R9 solid audit routing。
+
+35.
+one-entry pressure across R9 application domains。
+
+36.
+限定人工fixture。
+
+37.
+Coverage state更新。
+
+38.
+next top-down target R10 state。
+
+を行う。
+
+新Schemaは前提化しない。
+
+Reference Gateはfield 4 / field 6作成時に必須。
+
+candidate next stepはこのrepair一件。
+
+複数next-step candidatesからの
+0-13次手選択はno-fire。
+
+
+STATUS: CHECKPOINT_READY

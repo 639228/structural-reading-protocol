@@ -1,0 +1,1977 @@
+Trigger_Index_seed_checkpoint_51
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+
+checkpoint_44〜50：
+standalone logical checkpoints。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_50.txt
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜50の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_50時点
+
+0-7
+provenance-preserving information-state separation：
+
+Coverage target identification：
+positive。
+
+entry v0.1。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+Reference Gate：
+pass。
+
+internal paths：
+
+A.
+evidence / derivation-state separation。
+
+B.
+meaning-path / meaning-proposition separation。
+
+C.
+question-origin / formation-source separation。
+
+三pathを一entryへ保持できる限定人工supportあり。
+
+direct correction routeあり。
+
+candidate-inspection routeあり。
+
+ただしformal Schema属性化なし。
+
+0-7 natural Project execution：
+unconfirmed。
+
+0-7 natural target：
+unconfirmed。
+
+formal direct-full-start 0-17 execution：
+unconfirmed。
+
+candidate-inspection natural execution：
+unconfirmed。
+
+protocol-wide Coverage adequacy：
+未確定。
+
+次確認対象：
+
+0-8
+参照対象と代理物を混同しない。
+
+
+今回の対象
+
+0-8について、
+
+1.
+operation identity。
+
+2.
+Coverage target identification。
+
+3.
+independent runtime action
+と
+common non-substitution constraint
+の関係。
+
+4.
+current reference-object identity。
+
+5.
+proxy / primary role discrimination。
+
+6.
+「何として扱われてきたのか」
+というhistorical treated-as role。
+
+7.
+誤認によって機能していた時間の保持。
+
+8.
+0-1 / 0-6 / 0-7 / 0-9 / 0-18 / R17 / R18とのboundary。
+
+9.
+explicit entry existence。
+
+10.
+Coverage gap。
+
+11.
+次target選択。
+
+をtop-down Coverage側から監査する。
+
+新しいnecessity boundary。
+新しいstop。
+
+は今回書かない。
+
+0-8 full 6欄entryは今回作成しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+
+checkpoint_archive_025_043。
+
+Trigger_Index_seed_checkpoint_44〜50。
+
+特にcheckpoint_42の
+0-3 misreading micro-audit。
+
+新人工fixtureなし。
+
+新自然対象実行なし。
+
+今回のCoverage / operation-identity audit自体を、
+
+0-8 natural positive。
+0-9 natural positive。
+R17 / R18 natural positive。
+0-17新独立positive。
+
+へ数えない。
+
+
+Reference Gate status
+
+今回、
+
+operation identity。
+Coverage target identification。
+entry existence。
+ownership / boundary。
+next target selection。
+
+まで。
+
+新しいnecessity boundary。
+新しいstop。
+
+を作成・変更しない。
+
+したがってReference Gateなし。
+
+
+0-8規範再照合
+
+0-8
+参照対象と代理物を混同しない：
+
+少なくとも、
+
+要約。
+台帳。
+記憶。
+理論解説。
+検索断片。
+他席の読み。
+外在化した自分の要約。
+内部言い換え。
+
+等を
+元参照対象そのものの代わりにしない。
+
+ただし、
+
+補助物の姿で現れたものが、
+
+その情報について
+実際の一次資料である場合がある。
+
+したがって、
+
+固定カテゴリ名だけから
+primary / proxyを決めない。
+
+本文は、
+
+「これは実際に何なのか。」
+
+「何として扱われてきたのか。」
+
+を問う。
+
+さらに、
+
+「誤認によって機能していた時間があるなら、
+その機能も対象の事実として保持する。」
+
+と明示する。
+
+
+重要な含意
+
+0-8は、
+
+「要約だから必ず捨てる」
+「記憶だから必ず無価値」
+「検索断片だから絶対に一次資料ではない」
+
+という形式カテゴリ判定ではない。
+
+現在判断Pについて、
+
+Xが実際に何か。
+
+XがPに対して
+primary evidenceなのか
+proxy / index / summary / derivative representationなのか。
+
+Xが何として扱われてきたか。
+
+その扱いが誤認だった場合、
+その誤認によって対象内・認識状態・実行状態等に
+実際にどの機能が成立したか。
+
+を必要範囲で分ける。
+
+
+checkpoint_42との再照合
+
+checkpoint_42は、
+
+0-3
+「誤読は捨てない。
+誤読によって何が成立したかを読む。」
+
+について、
+
+standalone Coverage target negative。
+
+一般読解
+＋
+context-sensitive routing
+
+と判定。
+
+その際0-8を、
+
+参照対象 / 代理物誤認の
+具体的instantiation
+
+として利用した。
+
+さらに、
+
+0-8は
+
+誤認されていた事実。
+
+誤認によって対象内で実際に成立した機能。
+
+を区別して保持する経路を持つ
+
+と再照合済み。
+
+ただしcheckpoint_42は、
+
+0-8 Coverage target。
+0-8 entry。
+0-8 adequacy。
+
+を先取りしない
+
+と明示していた。
+
+今回の監査は、
+その保留を維持したまま
+0-8自身のoperation identityを初めて正式監査する。
+
+
+operation identity候補
+
+候補A：
+
+0-8は
+0-1 / 0-7 / 0-18等へ埋め込まれた
+common non-substitution constraintだけ。
+
+専用runtime targetなし。
+
+
+候補B：
+
+0-8は
+独立runtime targetだけ。
+
+common constraintではない。
+
+
+候補C：
+
+0-8は
+
+independent runtime
+reference-object / proxy-role discrimination
+
+＋
+
+common non-substitution / non-retroactive-role constraint。
+
+
+判定：
+
+C採用。
+
+
+independent runtime purpose
+
+現在の判断・読解・推論・評価・探究・研究・監査等で
+具体的に使用される参照物Xについて、
+
+1.
+Xが
+実際には何なのか。
+
+2.
+現在判断Pに対して
+Xがどの役割を持つか。
+
+例：
+
+primary target。
+primary evidence。
+proxy。
+summary。
+index。
+ledger。
+memory representation。
+search snippet。
+other-seat reading。
+internal paraphrase。
+derivative representation。
+その他。
+
+3.
+見た目上のカテゴリ名だけでなく、
+現在Pとの関係で
+本当にprimary / proxyのどちらとして扱うべきか。
+
+4.
+Xが
+何として扱われてきたか。
+
+5.
+actual identityと
+treated-as roleが違う場合、
+
+どの誤認が存在したか。
+
+6.
+その誤認によって
+対象内・認識状態・実行状態その他に
+実際に成立した機能がある場合、
+
+「誤認だったから何も成立していなかった」
+へ遡及変換せず、
+
+その機能を対象の事実として必要範囲で保持する。
+
+7.
+一方、
+誤認されたroleを
+actual identityへ昇格しない。
+
+という
+reference-object / role identity processing。
+
+
+positive理由
+
+1.
+0-8は単なる禁止文ではなく、
+
+「これは実際に何なのか。」
+
+「何として扱われてきたのか。」
+
+という
+明示的な識別問いを持つ。
+
+2.
+補助物の姿で現れたものが
+その情報について実際の一次資料である場合を認める。
+
+したがって、
+
+summary / ledger / memory / snippet / other-seat
+という表面カテゴリだけで
+proxy判定できない。
+
+runtimeで
+actual role discriminationが必要。
+
+3.
+proxyをprimaryへ置換すると
+現在判断の証拠射程・直接性・参照対象identityが変わる。
+
+4.
+逆に、
+実際にはその問いの一次資料であるXを
+「補助物に見える」
+という理由だけでproxyへ落とすことも
+誤分類になりうる。
+
+5.
+0-1は
+現在どの参照対象が判断を拘束するかを固定するが、
+
+Xそのものの
+actual object / proxy / treated-as roleの識別を
+自動代行しない。
+
+6.
+0-7は
+Xから得た情報Sのprovenance / stateを分離するが、
+
+X自体が何であるか
+というobject role identityを
+自動代行しない。
+
+7.
+0-18は
+現在判断をactual referenceへ戻して照合するが、
+
+「戻っているXがprimaryかproxyか」
+のidentity correctionを
+自動代行しない。
+
+8.
+checkpoint_42で
+0-8が
+参照対象 / 代理物誤認の具体instantiation
+として既に再同定されている。
+
+ただし今回初めて
+Coverage target statusを正式判定。
+
+
+common constraint側
+
+0-8は同時に、
+
+第一層。
+第二層。
+研究。
+評価。
+監査。
+履歴管理。
+外在化。
+検索。
+その他
+
+で、
+
+要約を本文へ。
+台帳を本文へ。
+記憶を原典へ。
+検索断片を検索元全文へ。
+他席の読みを対象本文へ。
+内部言い換えを元文言へ。
+
+無断で置換しない
+
+という
+common non-substitution constraintとして働く。
+
+また、
+
+誤認が訂正された後に
+
+「最初から正しく扱われていた」
+
+へ遡及変換しない
+
+という
+reference-role-specific non-retroactive constraintも持つ。
+
+したがって、
+
+common constraintである
+=
+独立runtime targetがない
+
+とはしない。
+
+
+internal path identity audit
+
+0-8本文には少なくとも、
+
+A.
+current object identity / primary-proxy role discrimination。
+
+B.
+historical treated-as role / misrecognition-function retention。
+
+がある。
+
+
+A path
+
+現在のXについて、
+
+「これは実際に何なのか。」
+
+を識別。
+
+Xが
+
+本文そのもの。
+原典。
+一次資料。
+要約。
+台帳。
+検索断片。
+記憶。
+他席読み。
+内部言い換え。
+その他
+
+の何なのか。
+
+さらに、
+現在Pとの関係で
+
+primaryなのか。
+proxyなのか。
+indexなのか。
+別目的ではprimaryだが今回Pではproxyなのか。
+
+等を識別する。
+
+
+B path
+
+Xが過去に
+
+実際とは異なるYとして扱われていた
+
+ことが具体的に成立する場合、
+
+「何として扱われてきたのか。」
+
+を保持。
+
+その誤認が、
+
+対象内の関係。
+人物判断。
+読者判断。
+分析状態。
+研究経路。
+評価。
+実行経路。
+その他
+
+に
+実際の機能を成立させたなら、
+
+誤認内容を真にすることなく、
+その機能を対象事実として保持する。
+
+
+二pathのrelation
+
+現時点では
+A / Bを別Coverage targetへ分離しない。
+
+理由：
+
+Bは
+reference-role identityの時間差版として読める。
+
+actual identity。
+
+treated-as role。
+
+misrecognition-derived function。
+
+を分けることは、
+
+「Xが何なのか／何として扱われたのか」
+
+という同一reference-role identity purposeへ収束する。
+
+ただし、
+
+0-8 heading = one row
+
+を確定しない。
+
+次gap repairで
+A / Bを一つの6欄entryへ保持可能か
+人工fixtureで圧力試験する。
+
+別row必須反例が出れば再分離する。
+
+
+boundary 1
+0-1
+
+0-1：
+
+後続操作前に、
+
+現在判断を拘束する
+参照対象X。
+
+複数参照の役割。
+
+必要最小のactual statement。
+
+を固定する。
+
+
+0-8：
+
+固定候補Xが
+
+実際には何なのか。
+
+primary / proxy / index / derivativeの
+どのreference roleか。
+
+何として扱われてきたか。
+
+を識別する。
+
+
+例：
+
+ユーザーが
+「この要約Sが何を主張しているか」
+と問う。
+
+0-1：
+
+現在の参照対象として
+Sを固定。
+
+0-8：
+
+この問いではS自身が
+「Sの主張」を確認するprimary targetになりうる。
+
+Sが要約である
+という形式だけから
+元原典Oへ置換しない。
+
+
+別例：
+
+ユーザーが
+「原典Oは何と述べているか」
+と問う。
+
+現在手元にSしかない。
+
+0-1：
+
+Oが拘束参照対象。
+Sは利用可能補助物。
+
+0-8：
+
+SをOそのものへ置換しない。
+
+したがって、
+
+current binding target fixation
+≠
+actual object / proxy-role discrimination。
+
+co-occurrence可能。
+
+
+boundary 2
+0-6
+
+0-8で、
+
+現在必要なprimary Xが
+実際には手元proxy Yでは代替できない
+
+と識別された後、
+
+Xへアクセス不能なら
+0-6候補になりうる。
+
+ただし、
+
+0-8
+→
+0-6
+
+を固定順序にしない。
+
+access failureが
+別経路から既に成立する場合もある。
+
+0-8：
+
+what is this object / role。
+
+0-6：
+
+required reference inaccessible
+under current judgment。
+
+
+boundary 3
+0-7
+
+0-7：
+
+Xから得られた情報Sが、
+
+本文確認。
+外部確認。
+証言。
+推論。
+仮説。
+未確認。
+その他
+
+のどのstate / provenanceかを分離。
+
+0-8：
+
+X自体が
+
+primary。
+proxy。
+summary。
+ledger。
+memory。
+snippet。
+other-seat reading。
+その他
+
+の何なのかを分離。
+
+したがって、
+
+information-state provenance
+≠
+reference-object / proxy-role identity。
+
+co-occurrence可能。
+
+一方を他方へ吸収しない。
+
+
+boundary 4
+0-9
+
+0-9：
+
+後からS2が得られても、
+以前のS1を
+
+「最初からS2だった」
+
+へ上書きしない。
+
+誤認を履歴対象に含む。
+
+S2から見てS1に不足があること
+と
+S1で何も成立していなかったこと
+を混同しない。
+
+
+0-8：
+
+reference/proxy領域で、
+
+actual X。
+
+treated-as Y。
+
+misrecognition-derived function F。
+
+を識別する。
+
+
+したがって、
+
+0-8 =
+reference-role-specific identity / misrecognition function。
+
+0-9 =
+general history non-overwrite discipline。
+
+0-8で
+actual / treated-as差が成立した場合も、
+
+過去状態を一般的にどう保存するかは0-9に従う。
+
+0-9があるから
+0-8 target不要とはしない。
+
+
+boundary 5
+0-18
+
+0-18：
+
+現在判断・推論・操作を
+拘束参照対象へ実際に戻って照合する。
+
+0-8：
+
+現在戻ろうとしているX、
+または現在使っているXが
+
+実際に何なのか。
+
+元参照そのものかproxyか。
+
+を識別。
+
+
+例：
+
+検索snippet Sへ戻った。
+
+Sは実際に検索結果断片。
+
+原ページO本文ではない。
+
+Sへ戻ったこと
+≠
+Oへ戻ったこと。
+
+0-18は
+O照合をしたことにできない。
+
+一方、
+
+現在判断が
+「検索結果画面で何が表示されたか」
+
+ならS自体が
+その命題のprimary objectになりうる。
+
+0-8は
+問い／命題とのrole relationを識別。
+
+
+boundary 6
+R17
+
+R17：
+
+後続判断で必要な
+
+本文。
+参照位置。
+状態差。
+意味経路。
+問い根拠。
+更新理由。
+
+等へ
+必要判別力で再到達できるよう
+保存・索引・再取得を管理。
+
+
+0-8：
+
+保存物Xが
+
+本文そのものなのか。
+索引なのか。
+要約なのか。
+proxyなのか。
+
+を混同しない。
+
+R17 ledgerは
+本文へ戻るための索引であり、
+本文の代わりではない。
+
+したがって、
+
+persistence / retrieval guarantee
+≠
+reference-role identity。
+
+
+誤認作用Fを
+後続判断でも再利用する必要があり、
+
+現状では再到達保証がない場合は
+R17候補になりうる。
+
+しかし、
+
+Fが何だったかを初回識別すること
+=
+R17
+
+ではない。
+
+
+boundary 7
+R18
+
+R18：
+
+旧状態S1。
+更新契機E。
+新状態S2。
+
+のupdate relationを成立させる。
+
+
+0-8：
+
+reference/proxyについて、
+
+actual X。
+treated-as Y。
+misrecognition-derived function F。
+
+を現在必要範囲で識別。
+
+
+例：
+
+t1：
+Sを原典Oそのものと誤認。
+
+t2：
+Sは要約だと判明。
+
+現在判断で
+
+旧誤認状態。
+訂正契機。
+更新後role。
+
+を更新履歴として扱う必要
+→ R18。
+
+Sが何だったか、
+何として扱われていたか、
+その誤認が何を機能させたか
+→ 0-8。
+
+
+したがって、
+
+role discrimination
+≠
+state update management。
+
+
+R18 occurrence
+⇒
+0-8
+ではない。
+
+0-8 occurrence
+⇒
+R18
+でもない。
+
+current stateだけで
+actual/proxy roleを識別する場合、
+update eventがなければR18非発火。
+
+
+0-3 misreading clauseとのboundary維持
+
+0-3一般誤読
+=
+0-8
+
+とはしない。
+
+0-8は、
+
+reference / proxy / primary-source role
+という具体領域でのmisrecognition。
+
+語り。
+焦点化。
+因果。
+人物認識。
+意味経路。
+その他の誤読
+
+は
+該当読解operationへ。
+
+checkpoint_42のdistributed routingを維持。
+
+
+Coverage target identification
+
+判定：
+
+positive。
+
+
+target identity：
+
+0-8
+reference-object / proxy-role discrimination。
+
+
+より具体的には：
+
+現在使用される参照物Xについて、
+
+actual object identity。
+
+current propositionに対するreference role。
+
+primary / proxy / index / derivative relation。
+
+historical treated-as role。
+
+misrecognition-derived actual function。
+
+を必要範囲で区別し、
+
+proxyをprimaryへ遡及置換せず、
+
+逆に
+その問いで実際にprimaryである対象を
+表面カテゴリだけでproxy扱いせず、
+
+誤認訂正後も
+誤認によって実際に成立した機能を消さないこと。
+
+
+entry existence監査
+
+canonical Project sourcesについて、
+
+0-8 entry。
+0-8 entry v0.x。
+0-8 full 6欄entry。
+候補操作 0-8。
+参照対象と代理物を混同しない。
+proxy。
+primary。
+reference object。
+何として扱われてきたか。
+誤認によって機能。
+validation fixture。
+Coverage adequacy。
+
+等で検索。
+
+
+確認できたもの：
+
+v8.3.18 0-8本文。
+
+checkpoint_42：
+0-3 misreadingとの関係。
+0-8をreference/proxy misrecognitionの具体instantiationとして再照合。
+ただし0-8 target / entry adequacyを先取りしないと明示。
+
+checkpoint_49 / 50：
+0-7とのboundary。
+reference-object / proxy identity
+≠
+information-state provenance。
+
+0-1 entry：
+参照対象固定と役割分離の近接support。
+
+R17：
+ledger / index
+≠
+text。
+
+0-18：
+reference checking
+≠
+proxy identity。
+
+
+確認できなかったもの：
+
+0-8 dedicated full 6欄Trigger entry。
+
+0-8 entry v0.x。
+
+0-8 dedicated validation fixture。
+
+0-8 Coverage adequacy audit。
+
+
+したがって、
+
+0-8
+reference-object / proxy-role discrimination：
+
+Coverage target identification：
+positive。
+
+explicit entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+
+重要な限定
+
+1.
+checkpoint_42で
+0-8がmisreading具体例として使われたこと
+=
+0-8 entry存在
+ではない。
+
+2.
+0-7 boundaryに0-8が現れたこと
+=
+0-8 adequacy positive
+ではない。
+
+3.
+0-1が参照対象を固定できること
+=
+0-8 proxy-role discriminationをcovered
+ではない。
+
+4.
+R17台帳が本文ではないと規定すること
+=
+0-8 dedicated runtime entrance存在
+ではない。
+
+5.
+今回のoperation identity auditを
+0-8 natural execution positiveへ数えない。
+
+
+次手候補
+
+A.
+0-8 Coverage gap repair。
+
+B.
+0-9 top-down scan。
+
+
+0-13次手選択 restart
+
+0-17 runtime registration：
+
+operation：
+0-13 次手選択。
+
+event：
+再起動。
+
+timing：
+0-8 repair / 0-9 scanの実質比較前。
+
+audit destination：
+0-13操作本文監査。
+
+purpose：
+0-8 targetとentry gapが確定した状態で、
+0-8 repairを先に行うか、
+0-9 scanへ進むかを選ぶ。
+
+
+比較
+
+0-8：
+
+Coverage target identity positive。
+
+internal paths：
+
+A.
+current object / primary-proxy role。
+
+B.
+historical treated-as / misrecognition-function。
+
+を同一purposeへ暫定収束。
+
+0-1 / 0-6 / 0-7 / 0-9 / 0-18 / R17 / R18 boundary
+限定整理済み。
+
+explicit entry absence confirmed。
+
+Coverage gap positive。
+
+したがって
+repair architectureを
+直接圧力試験できる状態。
+
+
+0-9：
+
+次のtop-down targetとして重要。
+
+0-8 historical treated-as pathとの
+boundaryも今回限定整理できた。
+
+ただし、
+0-8のclean gapを残したまま0-9へ進んでも、
+
+proxy substitution correction。
+
+primary/proxy逆誤認防止。
+
+historical treated-as role。
+
+misrecognition-derived function。
+
+へのruntime entranceは未修復のまま。
+
+
+選定：
+
+A.
+0-8 Coverage gap repair。
+
+
+選定理由
+
+番号順だからではない。
+
+0-8は、
+
+target identity。
+internal path。
+major boundary。
+entry absence。
+
+が現在十分に明確。
+
+しかも
+0-1 / 0-7 / 0-18 / R17等との近接が強く、
+
+entryなしでは
+runtimeで
+「どの参照物を何として扱うか」
+の誤置換を独立に修正できない。
+
+したがって
+次の識別力ある一手は
+0-8 entry architecture圧力試験。
+
+
+0-13操作本文監査
+
+1.
+複数候補を固定順に消化していない。
+pass。
+
+2.
+番号順だから0-8 repairを選んでいない。
+pass。
+
+3.
+0-9を否定していない。
+次のtop-down targetとして保持。
+pass。
+
+4.
+0-8 heading = one row
+を先取りしていない。
+pass。
+
+5.
+historical treated-as pathを
+0-9 / R18から奪っていない。
+pass。
+
+6.
+R17を0-8へ吸収していない。
+pass。
+
+7.
+0-1 / 0-7 / 0-18近接supportを
+0-8 entry存在／adequacyへ昇格していない。
+pass。
+
+8.
+repair結果を先取りしていない。
+pass。
+
+結果：
+pass。
+
+
+0-17への含意
+
+今回の0-13次手選択は、
+
+既存restart instrumentationのreplication。
+
+新しい独立natural positive数へ水増ししない。
+
+audit reentry。
+candidate inspection。
+candidate→full。
+derived start。
+audit-closure generated operation。
+
+等の未確認eventへ一般化しない。
+
+
+Reference Gate
+
+今回未起動。
+
+理由：
+
+0-8の
+
+operation identity。
+Coverage target。
+entry absence。
+boundary。
+next target。
+
+まで。
+
+necessity boundary。
+stop。
+
+を新規作成／変更していない。
+
+
+Coverage current after checkpoint_51
+
+0-8
+reference-object / proxy-role discrimination：
+
+Coverage target identification：
+positive。
+
+explicit entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+operation identity：
+
+independent runtime
+reference-object / proxy-role discrimination
+
+＋
+
+common non-substitution / non-retroactive-role constraint。
+
+
+internal paths：
+
+A.
+current object identity / primary-proxy discrimination。
+
+B.
+historical treated-as role / misrecognition-function retention。
+
+二pathの別Coverage target化：
+not adopted。
+
+一entry統合可能性：
+pending repair pressure test。
+
+
+0-1 boundary：
+
+current binding reference fixation
+≠
+actual object / proxy-role identity。
+
+
+0-6 boundary：
+
+required-reference access failure
+≠
+reference-object role discrimination。
+
+
+0-7 boundary：
+
+information-state provenance
+≠
+reference-object / proxy-role identity。
+
+
+0-9 boundary：
+
+general history non-overwrite
+≠
+reference-role-specific identity / misrecognition function。
+
+
+0-18 boundary：
+
+reference checking
+≠
+reference-object identity / proxy correction。
+
+
+R17 boundary：
+
+persistence / retrieval / indexing
+≠
+reference-role identity。
+
+
+R18 boundary：
+
+state update relation
+≠
+reference-role discrimination。
+
+
+0-3 misreading boundary：
+
+general misreading
+≠
+0-8 only。
+
+0-8は
+reference/proxy domainの具体instantiation。
+
+
+natural Project execution：
+unconfirmed。
+
+natural target：
+unconfirmed。
+
+formal 0-17 execution：
+unconfirmed。
+
+protocol-wide Coverage adequacy：
+未確定。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+reference-role列なし。
+
+proxy/primary列なし。
+
+treated-as列なし。
+
+misrecognition-function列なし。
+
+history-role列なし。
+
+0-8 heading one-row化確定なし。
+
+0-1吸収なし。
+
+0-7吸収なし。
+
+0-9吸収なし。
+
+0-18吸収なし。
+
+R17吸収なし。
+
+R18吸収なし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+Coverage completeness正式段階化なし。
+
+全モジュール横展開なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_50：
+
+0-7 Coverage gap repair限定閉包。
+
+次確認対象：
+
+0-8
+参照対象と代理物を混同しない。
+
+検査予定：
+
+A.
+独立runtime target。
+
+B.
+common non-substitution constraintだけ。
+
+C.
+両方。
+
+さらに、
+
+「これは実際に何なのか。」
+
+「何として扱われてきたのか。」
+
+「誤認によって機能していた時間があるなら、
+その機能も対象の事実として保持する。」
+
+が、
+
+current object identity。
+
+historical treated-as / misrecognition preservation。
+
+という一runtime purposeへ収束するかを監査。
+
+checkpoint_42で
+0-8 targetを先取りしなかった状態を維持。
+
+
+→ 規範再照合：
+
+0-8本文。
+
+checkpoint_42
+0-3 misreading micro-audit。
+
+0-1。
+
+0-6。
+
+0-7。
+
+0-9。
+
+0-18。
+
+R17。
+
+R18。
+
+
+→ 発見：
+
+0-8は、
+
+補助物を単にproxyと決める固定分類ではなく、
+
+Xが実際に何か。
+
+現在Pに対して
+どのreference roleか。
+
+何として扱われてきたか。
+
+誤認が何を実際に機能させたか。
+
+を識別する
+独立runtime purposeを持つ。
+
+
+→ operation identity：
+
+C採用。
+
+independent runtime
+reference-object / proxy-role discrimination
+
+＋
+
+common non-substitution / non-retroactive-role constraint。
+
+
+→ internal paths：
+
+A.
+current identity / primary-proxy role。
+
+B.
+historical treated-as / misrecognition function。
+
+を同一purposeへ暫定収束。
+
+
+→ boundary：
+
+0-1
+current reference fixation。
+
+0-6
+access failure。
+
+0-7
+information provenance。
+
+0-9
+general history non-overwrite。
+
+0-18
+reference checking。
+
+R17
+persistence / retrieval。
+
+R18
+state update。
+
+からpurpose分離。
+
+
+→ entry search：
+
+dedicated full 6欄entry未発見。
+
+entry v0.x未発見。
+
+dedicated fixture未発見。
+
+Coverage adequacy audit未発見。
+
+
+→ 採用：
+
+0-8 Coverage target identification
+positive。
+
+explicit entry existence
+negative。
+
+Coverage gap
+positive。
+
+
+→ 棄却：
+
+0-8をcommon warningだけとする。
+
+0-8を0-1へ吸収。
+
+0-8を0-7へ吸収。
+
+0-8を0-18へ吸収。
+
+historical treated-as roleを
+0-9だけへ吸収して
+0-8から削除。
+
+誤認作用分析をR17へ吸収。
+
+誤認訂正があれば
+0-8 = R18とする。
+
+要約だから常にproxy。
+
+検索断片だから常にproxy。
+
+他席読みだから常に無価値。
+
+補助物は絶対に一次資料にならない。
+
+誤認だったから
+その期間に成立した機能は存在しなかった。
+
+誤認による機能が存在したから
+誤認内容自体が真だった。
+
+
+→ 保留：
+
+0-8 full 6欄entry architecture。
+
+0-8 necessity boundary。
+
+0-8 stop。
+
+A / B pathを一entryへ保持できるか。
+
+direct correction / candidate inspectionの有無。
+
+0-8 natural Project positive。
+
+0-8 natural target。
+
+0-8 formal 0-17 execution。
+
+0-8 protocol-wide Coverage adequacy。
+
+0-9 target正式監査。
+
+
+→ 次手選択：
+
+0-8 repair
+vs
+0-9 scan。
+
+
+→ 採用：
+
+次target =
+0-8 Coverage gap repair。
+
+
+→ 維持：
+
+現6欄Schema。
+
+Trigger Index / Coverage Map分離。
+
+target identification / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+row-unit working principle。
+
+Reference Gate規則。
+
+0-13 necessity discipline。
+
+0-17 registration evidence discipline。
+
+one operation = one row未採用。
+
+全モジュール横展開なし。
+
+
+次工程
+
+0-8
+reference-object / proxy-role discrimination
+Coverage gap repair。
+
+次work unit冒頭でReference Gate。
+
+少なくとも明示表示・再照合する条文：
+
+0-8
+参照対象と代理物を混同しない。
+
+0-13
+necessity discipline。
+
+0-14
+common stop。
+
+0-17
+registration / routing。
+
+boundary：
+
+0-1
+参照対象固定。
+
+0-6
+参照不能。
+
+0-7
+情報状態 / provenance。
+
+0-9
+履歴非上書き。
+
+0-18
+参照照合。
+
+R17
+保存・再取得。
+
+R18
+更新。
+
+
+repair時の検査一点
+
+0-8 entryを、
+
+1.
+具体的参照物Xが
+現在の判断・推論・出力・探究等に
+実際に使用される。
+
+2.
+Xが
+
+元参照そのもの。
+primary source。
+proxy。
+summary。
+ledger。
+memory。
+snippet。
+other-seat reading。
+internal paraphrase。
+その他
+
+のどのroleかが
+現在判断を実質的に変えるpath。
+
+3.
+表面カテゴリだけではroleを決められず、
+
+「これは実際に何なのか。」
+
+の限定確認が必要なpath。
+
+4.
+現在下書きで
+proxyをprimaryとして扱う、
+またはprimaryをproxyへ落とす
+concrete misuseが既観察のdirect correction path。
+
+5.
+「何として扱われてきたのか」
+というhistorical treated-as path。
+
+6.
+誤認訂正後も
+misrecognition-derived functionを
+対象事実として保持するpath。
+
+7.
+ただし誤認内容そのものを真にしないpath。
+
+8.
+0-9 / R18へ
+history/updateを吸収しすぎないboundary。
+
+9.
+0-1 / 0-7 / 0-18と
+近接しながらpurposeを保持するpath。
+
+10.
+現在判断にrole差が影響しない場合のnonfire / no-inspection。
+
+11.
+必要primaryへアクセス不能なら0-6。
+
+12.
+後続保存必要ならR17。
+
+13.
+新資料でactual roleが変わる／訂正される場合のR18とのinteraction。
+
+として
+一entry内に保持できるか圧力試験する。
+
+特にfield 4で、
+
+具体的Xについて
+proxy / primary roleの候補差があるだけで
+0-8検査を義務化しない。
+
+一方、
+
+現在判断が
+Xのactual roleに依存し、
+
+未識別では判断が成立せず、
+
+限定確認に識別力がある場合に
+candidate inspectionが成立するか。
+
+また、
+
+proxy→primary等の
+concrete misuseが既観察なら
+direct correctionへ進めるか。
+
+をReference Gate後に判定する。
+
+external / candidate。
+direct / inspection。
+boundary mode。
+
+を先にformalizeしない。
+
+新necessity boundary / stopは
+Reference Gate後にのみ作成。
+
+
+STATUS: CHECKPOINT_READY

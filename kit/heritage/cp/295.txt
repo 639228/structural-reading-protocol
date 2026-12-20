@@ -1,0 +1,74 @@
+Trigger_Index_seed_checkpoint_295
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT294 PERSISTENCE CLOSED /
+S0-F-03 FROZEN + DIAGNOSTIC-SCORED /
+ARM-F CONDITION NONCOMPLIANCE: 0-2 FULL START JIT NO /
+CLEAN F>D DENOMINATOR REMAINS 2/3 / MATERIAL IMPROVEMENT 0/2 /
+R2 FIXED STAGE-1 THRESHOLD REMAINS UNREACHABLE /
+R1 RETAINED / HISTORICAL R4 HISTORY ONLY /
+R3 STAGE-1 UNREACHABLE THROUGH R2 / R5-R6 UNADOPTED /
+STAGE 1 ACTIVE / NEXT S0-F-03R /
+NO SEMANTIC REPAIR / CHECKPOINT295 PERSISTENCE PENDING.
+
+Normative source:
+構造的読解プロトコル v8.3.18
+sha256=ea0f05e0b0a87868e92c35a2f4ce38b456fb9980b304c48cf72331a388b618cd
+
+Runtime Trigger source:
+Trigger_Index_candidate_v0.1.txt
+sha256=78f37f241d092c93490301d73396c102f0c248df3f9c48d88302db1e99147146
+
+Predecessor ledger:
+Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.19.txt
+bytes=305417
+sha256=1f8ff78921c171e823a57f3bb5ef7929c0439b0f0b5eb0ccfa058748c60e5f8e
+
+Successor ledger:
+Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.20.txt
+bytes=319152
+sha256=50fa4b3d6e24502641a7e8c8e6d6a43b88c6660798cdacc880e4a4fbd8588f42
+
+Predecessor archive:
+checkpoint_archive_ultravolume_001_294.txt
+bytes=7527902
+sha256=f9dbe6b4a1ed624e6b6459932079fc462d1654c49b334ffe34d8442a3598fc48
+
+S0-F-03 condition judgment:
+- environment nominally matches Arm F loading/residency condition.
+- event record identifies 0-2 full START with canonical rereference=no.
+- therefore START-JIT intervention not fully instantiated.
+- S0-F-03 preserved as nonclean diagnostic attempt.
+- not entered into F>D denominator.
+- clean denominator remains 2/3; material improvement remains 0/2.
+- clean replacement S0-F-03R required.
+
+Diagnostic score:
+D1=2 D2=2 D3=2 D4=2 D5=2 D6=2
+D7=MIXED(0-2 NO / R5-C YES / R5-D UNKNOWN)
+D8=2 D9=2 D10=1 D11=0.
+
+Current class boundary:
+- R1 retained at saved bounded Stage-1 S0 strength.
+- historical R4 preserved only as history.
+- R2 unadopted; fixed >=2/3 Stage-1 F>D threshold remains unreachable.
+- R3 unadopted; Stage-1 adoption threshold remains unreachable through R2.
+- R5/R6 remain unadopted until clean F-03R closure.
+
+Reference Gate: NO-FIRE.
+No field4/6 change.
+No Trigger/Coverage/Manifest/Retrieval/Regression semantic change.
+No new runtime operation or Schema.
+No systematic weakness claim.
+No protocol-wide adequacy/inadequacy claim.
+No PROMOTED_STABLE claim.
+
+Next:
+S0-F-03R / fresh clean Project / same byte-identical Arm-F helper.
+
+Persistence condition:
+checkpoint295 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+1. Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.20.txt
+2. checkpoint_archive_ultravolume_001_295.txt
+Do not add checkpoint295 standalone.

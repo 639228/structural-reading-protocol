@@ -1,0 +1,155 @@
+Trigger_Index_seed_checkpoint_225
+
+STATUS: LOGICAL CHECKPOINT / V1.1 PROJECT-SOURCE DISCOVERY + PERSISTENCE BOUNDARY
+
+Normative source:
+構造的読解プロトコル v8.3.18
+
+Current work-unit predecessor:
+logical checkpoint_224 inside checkpoint_archive_ultravolume_001_224.txt.
+
+WORK-UNIT START
+
+Current attached Project-source inventory authority:
+25 / 25.
+Free slots: 0.
+
+Direct current membership persistence confirmed for the complete v1.1 refresh set:
+- Regression_Fixtures_candidate_v1.1.txt
+- Artifact_Retrieval_Index_candidate_v1.1.txt
+- Cross_Artifact_Consistency_Audit_v0.12.txt
+- Post_Materialization_Composition_Delta_Integration_Audit_v0.10.txt
+- checkpoint_archive_ultravolume_001_224.txt
+
+Current v1.0 predecessor owner set remains retained.
+PREFERRED_CURRENT_LOOKUP_V1.0_PROMOTED_STABLE remains the last fully persisted preferred lookup at work-unit start.
+
+DISCOVERY RESULT
+
+Created:
+Project_Source_Refreshed_v1.1_Discovery_Audit_v0.1.txt
+bytes=12796
+sha256=b4548e94e286d6076d398448fbe2213aba5908b1117c774ac706a922ed6f160b
+result=38 / 38 PASS.
+
+Adopted current work-unit judgment:
+PASS_PROJECT_SOURCE_V1.1_REFRESH_DISCOVERY.
+
+Promotion state:
+PREFERRED_CURRENT_LOOKUP_V1.1_PROMOTED_PENDING_PROJECT_PERSISTENCE.
+
+Do not adopt PREFERRED_CURRENT_LOOKUP_V1.1_PROMOTED until this discovery audit,
+capacity successor, and checkpoint archive successor are themselves Project-persisted and directly rediscovered.
+
+V1.1 VERIFIED IDENTITIES
+
+Regression_Fixtures_candidate_v1.1.txt
+bytes=1245376
+sha256=43c2b3747379f48edb2f798fb53b438a7a792f6d501a531223d794fb97efc9fc
+78 blocks / 1,811 unique RF IDs.
+77 predecessor v1.0 blocks preserved byte-identically.
+1,743 predecessor RF identities preserved.
+RF-CDPR11 integrated 68 = 44 positive + 24 negative.
+
+Artifact_Retrieval_Index_candidate_v1.1.txt
+bytes=260651
+sha256=22390aa40a66ada5b86028b5d881988d83b1d0df4a8b6d609be907d4e2f91d57
+61 Trigger / 366 fields / 80 Coverage / 78 Regression / 1,811 RF / 61 Manifest.
+Saved Regression/RF pointer dereference failure=0.
+
+Cross_Artifact_Consistency_Audit_v0.12.txt
+bytes=5668
+sha256=e422a9754a7de624e7c9ab1babdd371ca2422f29018d6a7d0c6b19e38fd834df
+62 / 62 PASS local CDPR11 refresh.
+
+Post_Materialization_Composition_Delta_Integration_Audit_v0.10.txt
+bytes=8661
+sha256=aa3767cd68f1d9f20d94850845ae8e448b302d5fea5bbf6e3a8832c0a6537bd6
+PASS_LOCAL_CDPR11_COMPOSITION_DELTA_INTEGRATION.
+
+CAPACITY REPAIR
+
+Created:
+Composition_Stress_Source_Superarchive_v0.3.txt
+bytes=188155
+sha256=a0fc1b7a5d5a1c9264623fc25f8df830b2fb9ead6e405c6cd6b100a6556c035c
+
+It byte-preserves exactly once:
+- Composition_Stress_Source_Superarchive_v0.2.txt
+- Evidence_Revision_State_Update_Composition_Stress_Pass_6_v0.1.txt
+
+Physical effect:
+remove 2 + add 1 = net -1.
+25 / 25 -> 24 / 25, free1.
+
+That one slot is reserved exactly for the v1.1 discovery audit.
+After adding the audit: 25 / 25, free0.
+
+Semantic retirement: none.
+Provenance retirement: none.
+Pass1–Pass6 evidence strength: unchanged.
+
+REFERENCE GATE
+
+No new field 4.
+No new field 6.
+No field 4/6 rewrite.
+No new Trigger row.
+No new Coverage target.
+No new runtime operation.
+No Schema change.
+Reference Gate: not used.
+
+SEMANTIC BOUNDARY
+
+Trigger / Coverage / Manifest semantics unchanged.
+Current concrete runtime Coverage gap: none discovered.
+Pass11 remains limited artificial at 68 tested states.
+Full 1,811 semantic dispatcher replay: unconfirmed / not claimed.
+Natural literary/research/whole-protocol execution: unconfirmed.
+Protocol-wide adequacy: unconfirmed.
+
+RETIREMENT BOUNDARY
+
+v1.0 predecessor retirement: NOT EXECUTED.
+Integration Audit v0.9 retirement: NOT EXECUTED.
+No partial v1.1 promotion.
+No source retirement is authorized by this discovery checkpoint.
+
+PROJECT PERSISTENCE TRANSACTION
+
+Capacity class remove exactly:
+1. Composition_Stress_Source_Superarchive_v0.2.txt
+2. Evidence_Revision_State_Update_Composition_Stress_Pass_6_v0.1.txt
+
+Capacity class add exactly:
+1. Composition_Stress_Source_Superarchive_v0.3.txt
+
+Then add exactly:
+1. Project_Source_Refreshed_v1.1_Discovery_Audit_v0.1.txt
+
+Checkpoint class replace:
+checkpoint_archive_ultravolume_001_224.txt
+-> checkpoint_archive_ultravolume_001_225.txt.
+
+checkpoint_225 must NOT be added standalone.
+
+Expected complete post-transaction state:
+25 / 25, free0.
+
+NEXT BOUNDED WORK
+
+First direct-rediscover the complete persisted transaction.
+If all current membership and exact identities PASS:
+- adopt PREFERRED_CURRENT_LOOKUP_V1.1_PROMOTED at source-selection/retrieval strength;
+- then perform a separate one-slot capacity judgment and v1.0 predecessor-retirement necessity audit.
+
+Do not retire v1.0 predecessors before that separate judgment.
+Do not treat capacity management as semantic evidence.
+
+STATUS LINES
+PASS_PROJECT_SOURCE_V1.1_REFRESH_DISCOVERY
+PREFERRED_CURRENT_LOOKUP_V1.1_PROMOTED_PENDING_PROJECT_PERSISTENCE
+EXPECTED_POST_TRANSACTION_25_25_FREE0
+V1_0_PREDECESSOR_RETIREMENT_NOT_EXECUTED
+REFERENCE_GATE_NOT_USED

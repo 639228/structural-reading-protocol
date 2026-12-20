@@ -1,0 +1,2656 @@
+Trigger_Index_seed_checkpoint_48
+
+保存構造基準
+
+履歴正本コンテナ：
+
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+
+checkpoint_44：
+第二archive後の単独checkpoint。
+
+checkpoint_45：
+0-5 operation identity / Coverage audit。
+
+checkpoint_46：
+0-5 competitive-hypothesis entry v0.1。
+Reference Gate pass。
+tested-path limited artificial adequacy positive。
+
+checkpoint_47：
+0-6 operation identity / Coverage audit。
+0-6 required-reference inaccessibility scope processing target positive。
+explicit entry absence。
+Coverage gap positive。
+0-6 = independent runtime action + common constraint / handoff target。
+次target = 0-6 Coverage gap repair。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_47.txt
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜47の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_47時点
+
+0-6
+required-reference inaccessibility scope processing：
+
+Coverage target identification：
+positive。
+
+explicit entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+operation identity：
+
+independent runtime action
+＋
+common constraint / handoff target。
+
+runtime purpose：
+
+現在必要な参照Xへのアクセス不能が
+具体的に成立した時、
+
+X依存判断と
+現在資料だけで独立成立する判断を分離し、
+
+X依存射程だけを
+未確認／保留／射程限定へ処理し、
+
+独立成立判断を保持し、
+
+アクセス不能を
+確認済み・不存在・出所不明その他へ
+捏造変換しないこと。
+
+boundary：
+
+0-1
+reference identity fixation
+≠
+access failure handling。
+
+0-4
+conclusion-strength assignment
+≠
+access-failure dependent-scope processing。
+
+0-7
+information-state separation
+≠
+required-reference failure impact scoping。
+
+0-18
+reference checking
+≠
+inaccessibility handling。
+
+R17
+persistence / retrieval guarantee management
+≠
+current required-reference inaccessibility processing。
+
+
+今回の対象
+
+0-6
+required-reference inaccessibility scope processing
+Coverage gap repair。
+
+手順：
+
+1.
+Reference Gate。
+
+2.
+0-6 entry v0.1作成。
+
+3.
+限定人工fixtureでvalidation。
+
+4.
+0-1 / 0-4 / 0-7 / 0-18 / R17 boundary確認。
+
+5.
+access failure observed後の
+core direct path。
+
+6.
+dependency scopeが未識別な場合の扱い。
+
+7.
+nonfire / state-confusion negative。
+
+8.
+access recovery / new material後の扱い。
+
+9.
+Coverage state更新。
+
+新Schema。
+access-mode列。
+dependency-scope列。
+failure-type列。
+candidate/direct列。
+automatic 0-17 registration。
+0-7吸収。
+R17吸収。
+
+を前提化しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_47までのProject状態。
+
+限定人工fixture。
+
+今回のrepair作業そのものを、
+
+0-6 natural Project positive。
+0-6 natural target positive。
+0-17新独立positive。
+
+へ数えない。
+
+
+Reference Gate
+
+対応条文：
+
+0-6
+参照不能時の共通処理。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+boundary再照合：
+
+0-1
+参照対象を固定する。
+
+0-4
+証拠状態と結論強度を一致させる。
+
+0-7
+確認・推論・情報状態を分ける。
+
+0-18
+監査支援の三経路――参照照合・外在化検査・実行計装。
+
+R17
+台帳。
+
+
+作業チャットへ明示表示した0-6規範
+
+「必要な検索、原典、過去本文、引用元、外部資料その他へアクセスできない場合、確認したことにしてはならない。」
+
+「その参照を必要とする判断だけを、
+
+未確認。
+
+保留。
+
+射程限定。
+
+とする。」
+
+「同時に、現在利用できる資料だけで成立する独立した読解・推定・確定・探究・評価まで一緒に弱めてはならない。」
+
+「参照不能の空白を、
+
+記憶。
+
+世評。
+
+周辺資料。
+
+もっともらしい推測。
+
+で補完しない。」
+
+「検索不能と出所不明を混同しない。」
+
+「外部検証不能と出所不明も同じではない。」
+
+「確認不能と不存在を混同しない。」
+
+
+作業チャットへ明示表示した0-13規範
+
+「候補となった特徴が、
+
+現在の読解上の命題。
+関係。
+情報配分。
+予測。
+構造位置。
+意味状態。
+意味文脈の経路。
+未解決事項。
+研究命題候補。
+その他の判断
+
+を実質的に変える可能性があり、
+
+限定的な操作によって、
+
+実際に関与しているか。
+関与していないか。
+まだ識別できないか。
+
+を判別できる見込みがある場合、その関与の有無を検査する目的でモジュールを起動してよい。」
+
+「ただし、
+
+検査可能であること
+
+と、
+
+現在その検査を実行する必要があること
+
+を混同しない。」
+
+「候補を未検査のまま残すと、
+
+現在の依頼完遂、
+
+または現在必要な判断についての、
+
+確定。
+保留。
+競合。
+多重。
+矛盾。
+関係。
+情報配分。
+構造位置。
+予測。
+その他の識別
+
+が成立せず、
+
+かつ限定的検査によってその差を実質的に識別できる場合、
+
+検査目的の起動は必要である。」
+
+「一方、その候補を未検査のまま保持しても、
+
+現在の依頼完遂
+
+および
+
+現在必要な判断強度・判断種別
+
+に実質的な影響がない場合、候補のまま保持してよく、検査を義務化しない。」
+
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+
+
+作業チャットへ明示表示した0-14規範
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+
+「必要な識別が成立した場合、停止する。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、現在以上の検査材料もない場合、未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、0-6に従って停止する。」
+
+
+作業チャットへ明示表示した0-17規範
+
+「本プロトコルによって監査ルートへの登録を要求される操作について、
+
+候補検査。
+本格起動。
+現在の判断・出力がその実行に依存する0-13の全文精読。
+現在の判断へ実質的に関与する0-13の問い形成・問い更新・次手選択。
+能動的探究上の監査対象操作。
+研究的操作。
+量化検証。
+評価操作。
+R19による他席への外在化検査。
+層間帰還後に起動・再起動した監査対象操作。
+その他、現在の出力前に監査先への配送を必要とする操作
+
+を実際に起動する場合、
+
+その起動と同時に、現在の監査ルートへ当該操作を登録する。」
+
+「0章の共通操作が監査ルートへ登録された場合、その操作の監査先へ配送する。」
+
+「明示固有監査がある場合は固有監査へ配送する。」
+
+「明示固有監査がない登録対象であれば操作本文監査へ配送する。」
+
+「この規則を、0章のすべての規則へ登録義務または新しい固有監査を義務生成する根拠にしてはならない。」
+
+「限定的検査を開始した場合、
+
+対象モジュールの候補検査
+
+として登録する。」
+
+「本格起動条件が成立し、本格起動へ進んだ場合、
+
+本格起動
+
+として状態を更新または追加登録する。」
+
+
+0-1 boundary再照合
+
+0-1：
+
+後続操作前に、
+現在実際に判断の根拠となる参照対象を確認。
+
+複数参照なら
+各参照が何の情報を担うかを分ける。
+
+0-6：
+
+その具体的参照Xへ
+現在アクセスできない場合の
+影響射程処理。
+
+したがって、
+
+what is the reference
+≠
+what to do when required reference is inaccessible。
+
+0-1でX identityが未固定なら、
+0-6 Trigger側で
+「Xが必要参照」と捏造しない。
+
+必要なら0-1を別途確認。
+
+
+0-4 boundary再照合
+
+0-4：
+
+現在証拠状態に一致する
+Pの結論強度を成立。
+
+0-6：
+
+access failureが
+どのP/Jへ波及するかを限定し、
+
+X依存判断だけを
+未確認／保留／射程限定へ処理。
+
+独立判断を維持。
+
+0-6結果は
+0-4の結論強度判断へ入力しうる。
+
+しかし、
+
+dependency scope under access failure
+≠
+general epistemic-strength assignment。
+
+
+0-7 boundary再照合
+
+0-7：
+
+本文確認事実。
+外部資料確認事実。
+当事者証言。
+推論。
+仮説。
+未確認情報。
+
+を分ける。
+
+同じ内容でも
+取得経路により証拠射程が違う。
+
+0-6：
+
+必要参照Xがアクセス不能であるという
+具体的failure eventに対して、
+
+X依存／非依存の判断射程を分ける。
+
+また、
+
+検索不能。
+出所不明。
+外部検証不能。
+確認不能。
+不存在。
+
+を相互変換しない。
+
+したがって、
+
+general evidence-state separation
+≠
+access-failure scope processing。
+
+
+0-18 boundary再照合
+
+0-18 reference checking：
+
+現在の判断・推論・操作について、
+本文・依頼文・質問文・原典・過去本文・外部資料・検索結果等へ戻り、
+現在の状態と照合。
+
+参照対象へ戻らず
+前答えを言い換えただけで
+照合したことにしない。
+
+0-6：
+
+戻るべきrequired Xへ
+現在アクセスできない時の処理。
+
+したがって、
+
+successful/possible reference checking
+≠
+reference inaccessibility handling。
+
+0-6実行を
+参照照合済みの証拠にしない。
+
+0-18不能を
+確認済みへ変換しない。
+
+
+R17 boundary再照合
+
+R17：
+
+後続判断Jが依存する情報D/Hへ
+必要判別力で再到達できるか。
+
+保存。
+索引。
+再取得。
+保証喪失。
+回復可能性。
+履歴依存判断の射程限定。
+
+を扱う。
+
+0-6：
+
+現在必要な検索・原典・過去本文・引用元・外部資料等
+required reference X自体への
+current access failureを扱う。
+
+両者は、
+
+dependent scope limitation。
+independent judgment preservation。
+
+を共有しうるが、
+
+R17
+=
+persistence / retrieval guarantee management。
+
+0-6
+=
+current required-reference access-failure processing。
+
+co-occurrence可能。
+非同一。
+
+
+Reference Gate central judgment
+
+0-6のTrigger入口を、
+
+「何か参照できないものがある」
+
+まで抽象化しない。
+
+必要なのは少なくとも、
+
+A.
+現在の依頼・判断・実操作に
+具体的な参照Xが関与する。
+
+B.
+Xは、
+少なくとも一つの現在必要判断Jについて
+根拠・確認・識別・検証その他のために
+具体的に必要であることが
+依頼・命題・既存operation handoff・参照役割等から
+現在再同定できる。
+
+C.
+Xへのaccess failureが
+現在実際に観察されている。
+
+である。
+
+このA/B/Cが成立した後、
+
+「0-6を起動する必要があるか」
+
+を調べるための
+独立candidate-inspection stageを
+機械的に置かない。
+
+理由：
+
+0-6本文自身が
+access failure成立後、
+
+確認済みにしない。
+依存判断だけを限定する。
+独立判断を維持する。
+空白補完をしない。
+failure statesを混同しない。
+
+と直接要求するため。
+
+したがって、
+field 1が成立した経路では、
+
+0-6 core scope-processing自体を
+未実行のまま後続判断へ進める
+独立未検査保持段階は置かない。
+
+一方、
+
+Jのどの部分が
+Xへ依存するかが未識別
+
+という状態はありうる。
+
+このdependency-scope identificationは、
+
+0-6の必要性を判定する前段候補検査
+
+ではなく、
+
+0-6自身のcore execution内容。
+
+限定的に、
+
+J_dep。
+J_ind。
+
+を識別する。
+
+この限定作業を
+candidate-inspection mode
+としてformalizeしない。
+
+また、
+
+Xが現在判断に不要。
+将来必要になるかもしれないだけ。
+Xはアクセス可能だが未閲覧。
+出所自体が未同定。
+「検索したら見つからないかもしれない」だけ。
+
+は、
+
+0-6未検査保持
+
+ではなく、
+0-6 nonfire。
+
+必要なら別operationを確認。
+
+
+0-6 entry v0.1
+
+1.
+観察可能な発火徴候
+
+現在の依頼。
+読解。
+推論。
+評価。
+能動的探究。
+研究。
+監査。
+その他の実行状態に、
+
+具体的な参照対象X
+
+が再同定できる。
+
+Xには、
+
+必要な検索結果。
+原典。
+過去本文。
+引用元。
+外部資料。
+その他、
+現在判断を拘束する具体的参照対象
+
+が含まれうる。
+
+さらに、
+
+現在必要な判断・操作Jの少なくとも一部について、
+
+Xが
+
+確認根拠。
+直接性確認。
+出所確認。
+原文確認。
+過去状態確認。
+外部検証。
+反証／競合識別。
+その他
+
+のために
+具体的に必要であることが、
+
+依頼文。
+対象命題P。
+現在のoperation handoff。
+既に固定された参照役割。
+現在の判断構造。
+
+から再同定できる。
+
+そのうえで、
+
+Xへ現在アクセスできないことが
+具体的に観察されている。
+
+例：
+
+A.
+現在のoperationが、
+必要参照Xへ戻ろうとしたが
+現在利用可能な資料・実行環境では
+Xを取得／閲覧／再取得できない。
+
+B.
+現在必要な原典／引用元／過去本文Xが
+既に特定されているが、
+現在提示資料・保持手段から
+X本文へ到達できない。
+
+C.
+現在必要な外部検証先Xが
+具体的に必要だが、
+現在の実行環境では
+その検証を実行できない。
+
+D.
+別operationが
+「必要参照Xへアクセス不能」
+を理由に
+0-6へ明示的にhandoffしている。
+
+E.
+現在の下書き／推論状態が、
+
+Xへアクセス不能であるにもかかわらず
+Xを確認済みとして扱う。
+
+Xの空白を
+記憶・世評・周辺資料・もっともらしい推測で
+埋めようとしている。
+
+Xへアクセスできないことだけから
+「Xは存在しない」
+「出所不明である」
+「外部検証不能だから出所不明」
+等へ
+状態を変換しようとしている。
+
+または、
+
+Xが欠けていることだけを理由に
+X非依存判断まで
+一括して弱めようとしている。
+
+このEは
+0-6実行後の最終結果を先取りするのではなく、
+
+現在の処理状態に
+具体的なaccess-failure misuseが
+観察される入口。
+
+共通negative：
+
+具体的Xがない。
+
+Xはあるが
+現在判断Jへ必要でない。
+
+将来Xを使うかもしれないだけ。
+
+Xへアクセス可能だが
+まだ読んでいない／照合していないだけ。
+
+どの出所なのか分からないだけで、
+特定Xへのaccess failureはまだ成立していない。
+
+一般論として
+「外部資料は使えないことがある」
+だけ。
+
+検索をまだ行っていないのに
+「見つからないかもしれない」
+だけ。
+
+以上では
+0-6 formal executionを生成しない。
+
+
+2.
+候補操作
+
+0-6
+参照不能時の共通処理。
+
+target identity：
+
+required-reference inaccessibility scope processing。
+
+
+3.
+識別対象
+
+今回のrequired reference Xと
+現在必要判断群Jについて、
+
+A.
+どの判断・命題・評価・探究状態
+
+J_dep
+
+が
+Xへのアクセスに実質的に依存するか。
+
+B.
+どの判断
+
+J_ind
+
+が、
+Xなしでも
+現在利用可能資料だけで
+独立に成立するか。
+
+C.
+J_depについて、
+
+Xが確認不能な現在状態を踏まえ、
+
+未確認。
+保留。
+射程限定。
+
+その他、
+0-6本文が許す必要な処理を
+
+どの射程へ適用する必要があるか。
+
+D.
+J_indについて、
+
+X access failureを理由に
+不必要な弱化をしていないか。
+
+現在成立している
+読解。
+推定。
+確定。
+探究。
+評価。
+
+を
+どこまで維持できるか。
+
+E.
+現在観察されたfailure stateが、
+
+検索不能。
+出所不明。
+外部検証不能。
+確認不能。
+不存在。
+
+のどれと同一ではなく、
+どの区別を保持すべきか。
+
+0-6は
+アクセス不能から
+不存在・出所不明等を生成しない。
+
+F.
+現在の処理で、
+
+記憶。
+世評。
+周辺資料。
+もっともらしい推測。
+
+が
+Xそのものの代替として
+空白補完に使われていないか。
+
+ただし、
+これらが別の独立資料として
+J_indを支える場合まで
+一律排除しない。
+
+「Xの代わり」
+と
+「別の独立根拠」
+を混同しない。
+
+G.
+0-6処理後、
+どの判断が
+
+現在成立。
+未確認。
+保留。
+射程限定。
+
+として後続へ渡るか。
+
+を必要範囲で識別する。
+
+0-6は、
+
+X identityそのものの固定
+→ 0-1。
+
+P / Q identityや要求判断種別の保存
+→ 0-2。
+
+一般的な結論強度全体
+→ 0-4。
+
+一般的な証拠経路・情報状態分離
+→ 0-7。
+
+実際に参照Xへ戻って照合すること
+→ 0-18。
+
+履歴保存・再取得保証・回復可能性管理
+→ R17。
+
+を代行しない。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+field 1の中核、
+
+具体的required reference X。
+Xを必要とする現在判断／操作J。
+Xへのobserved access failure。
+
+が成立した経路では、
+
+0-6 core scope-processingを
+未実行のまま後続へ進む
+独立した未検査保持段階を置かない。
+
+すなわち、
+
+Xを確認済みにしない。
+
+X依存判断だけを限定する。
+
+X非依存判断を維持する。
+
+空白を代替物で補完しない。
+
+failure stateを
+不存在・出所不明等へ変換しない。
+
+という0-6 coreを
+必要範囲で直接実行する。
+
+ここで、
+
+「JのどこまでがX依存か」
+
+がまだ未識別でも、
+
+そのdependency scopeを限定確認すること自体が
+0-6のcore executionである。
+
+0-6が必要かを調べる
+別candidate inspectionへ
+二重化しない。
+
+したがって、
+今回の0-6 entryでは、
+
+access failure observed後の
+candidate-inspection route
+
+を独立形式として採用しない。
+
+ただし、
+0-6を開始する前提そのもの、
+
+Xがactual referenceか。
+Pが何を要求するか。
+Xが本当に現在必要か。
+単に別資料で同じ判断が独立成立するか。
+アクセス不能ではなく未照合なだけか。
+
+が現在未識別であり、
+
+それを識別しなければ
+0-6のfield 1が成立するか判断できない場合は、
+
+0-1。
+0-2。
+0-7。
+0-18。
+R17。
+その他該当operation
+
+の固有目的として
+必要範囲で確認する。
+
+その別operationを
+0-6 candidate inspection
+とは呼ばない。
+
+nonfire boundary：
+
+Xが現在判断へ不要なら
+0-6を起動しない。
+
+Xへアクセス可能なら
+0-6を起動しない。
+
+Xが未閲覧なだけなら
+必要に応じ0-18その他。
+
+Xの出所自体が不明なだけなら
+「access failure」とみなさず
+該当する出所／参照同定操作を確認。
+
+将来アクセス不能になるかもしれないだけなら
+0-6を予防起動しない。
+
+重要：
+
+Xがないから
+Pを弱いQへ交換して
+「X不要」にする。
+
+依頼射程を勝手に狭めて
+access failureを無関係化する。
+
+という判断変更を
+0-6 necessity回避に使わない。
+
+actual P / judgment type / required certaintyは
+0-2等の拘束を維持する。
+
+
+5.
+必要な場合の配送先
+
+0-6本文自体には、
+
+0-6を実行するたび
+0-17へ必ず登録する
+
+という固有登録義務は
+今回確認した条文上明示されていない。
+
+0-17も、
+
+0章のすべての規則へ
+登録義務または新しい固有監査を
+義務生成してはならない
+
+とする。
+
+したがって、
+
+0-6 execution
+⇒
+automatic 0-17 registration
+
+とはしない。
+
+ただし、
+現在の0-6実行が
+別途0-17上、
+
+本格起動。
+能動的探究上の監査対象操作。
+研究的操作。
+その他、
+現在出力前に監査先への配送を必要とする操作
+
+として
+正規登録条件を具体的に満たす場合、
+
+起動時点で登録する。
+
+0-6について
+今回確認した範囲で
+明示固有監査は見当たらない。
+
+したがって
+正規登録された0-6は、
+
+今回実際に使用した
+
+発火条件。
+実行条件。
+禁止事項。
+停止条件。
+受渡条件。
+判断強度条件。
+その他関連規則
+
+へ
+操作本文監査として配送する。
+
+別operationから
+
+「必要参照Xへアクセス不能」
+→ 0-6
+
+とhandoffされたことだけを理由に、
+
+0-6が必ず別登録対象である
+
+とは一般化しない。
+
+実際の0-17登録条件を
+現在実行状態で別途確認する。
+
+0-6実行中／処理後に、
+
+X identityの固定
+→ 0-1。
+
+actual P / Q / judgment typeの保存
+→ 0-2。
+
+J_dep / J_indの一般的結論強度調整
+→ 0-4。
+
+証拠経路・未確認情報等の一般的状態分離
+→ 0-7。
+
+Xへのアクセスが回復し、
+実際にXへ戻って照合する
+→ 0-18。
+
+履歴／保存経路の回復可能性を管理
+→ R17。
+
+その他別実操作
+
+が必要になった場合、
+
+0-6へ吸収せず
+各operationの発火条件を別に確認する。
+
+0-6から
+これらを自動起動しない。
+
+
+6.
+停止条件
+
+今回のrequired reference Xについて、
+
+現在必要な判断群Jの
+access-failure影響射程が
+必要強度で成立した時点で停止する。
+
+少なくとも必要な場合、
+
+A.
+Xを確認済みにしていない。
+
+B.
+X依存判断J_depが
+必要な範囲で
+
+未確認。
+保留。
+射程限定。
+
+として処理されている。
+
+C.
+X非依存判断J_indが
+現在利用可能資料だけで成立する範囲で
+不必要に弱められていない。
+
+D.
+Xの空白を、
+
+記憶。
+世評。
+周辺資料。
+もっともらしい推測。
+
+で
+Xそのものとして補完していない。
+
+E.
+現在のfailure stateを、
+
+検索不能。
+出所不明。
+外部検証不能。
+確認不能。
+不存在。
+
+へ誤変換していない。
+
+F.
+現在以上にdependency scopeを
+識別できる材料がない場合、
+
+現在識別できる範囲だけで
+
+J_dep。
+J_ind。
+未識別scope。
+
+を分け、
+
+未識別部分を
+確認済みに捏造せず
+未確認／射程限定として保持できている。
+
+以上が成立すれば停止。
+
+Xがアクセス不能である以上、
+Xそのものを確認するまで
+0-6を無期限継続しない。
+
+0-6の目的は
+アクセス回復そのものではなく、
+
+access failure下で
+現在判断の射程を正しく処理すること。
+
+したがって、
+
+「いつかXへアクセスできるかもしれない」
+
+だけで
+0-6を継続しない。
+
+Xへのアクセスが後に回復した場合、
+
+access-failure状態は解消方向へ変わる。
+
+この時、
+
+0-6をそのまま延長して
+X本文確認を代行させない。
+
+必要なら、
+
+0-18参照照合。
+元の停止operationの再起動。
+0-4結論強度再判定。
+R18更新履歴。
+その他該当operation
+
+を別に確認する。
+
+access recovery
+=
+0-6 restart
+
+とは一般化しない。
+
+一方、
+後に別required reference X2がアクセス不能になる。
+
+Xの一部だけ復旧し
+残りX_remainが依然requiredかつinaccessible。
+
+依頼変更により
+以前は非依存だったJ2が
+Xへ依存する新しい判断対象になる。
+
+その他、
+新しいconcrete access-failure scopeが生じた場合、
+
+新0-6 signとして
+必要範囲で再実行しうる。
+
+全ての外部資料へアクセスできるまで。
+全ての出所が判明するまで。
+不存在を証明できるまで。
+
+という条件を
+0-6停止要件にしない。
+
+
+Reference Gate対応確認
+
+field 1：
+
+0-6実行後にしか分からない
+
+最終J_dep。
+最終J_ind。
+最終的な保留射程。
+
+をTriggerへ先取りしない。
+
+観察可能なのは、
+
+具体的X。
+Xの現在判断上の必要性を示す外部条件。
+observed access failure。
+現在のmisuse状態。
+
+まで。
+
+
+field 3：
+
+0-6実行後に初めて識別可能な、
+
+dependency scope。
+independent scope。
+failure-imposed disposition。
+state-confusion correction。
+
+を結果側へ置く。
+
+
+field 4：
+
+0-13一般必要性境界を保持しつつ、
+
+0-6固有Triggerを
+
+required X
+＋
+current J dependency
+＋
+observed access failure
+
+まで具体化。
+
+このTrigger成立後は、
+0-6本文がcore処理を直接要求するため、
+独立candidate-inspection stageを置かない。
+
+dependency scope未識別は
+field 3の識別対象であり、
+0-6必要性判定の前提結果にしない。
+
+field 3でしか得られない
+
+実際のJ_dep一覧。
+最終的な保留範囲。
+
+を
+field 4前提にしていない。
+
+
+field 5：
+
+0-17の
+
+正規登録された0章共通操作の配送
+
+と
+
+0章全規則への登録義務生成禁止
+
+を同時に保存。
+
+0-6をcommon ruleだからという理由だけで
+automatic registrationしない。
+
+
+field 6：
+
+0-14の
+
+必要識別成立。
+実質関与なし。
+識別不能＋追加材料なし。
+
+を
+0-6 access-failure scope処理へ具体化。
+
+0-6の目的は
+X access recoveryそのものではない。
+
+dependency scopeが
+必要強度で処理された時点で停止。
+
+access recovery後は
+別operationを確認。
+
+
+Reference Gate：
+pass。
+
+
+限定人工fixture
+
+
+RF-06-P1
+direct-source claim blocked / independent local claim survives
+
+現在依頼：
+
+A.
+資料Sが原典Oを直接引用しているか。
+
+B.
+S本文の反復配置Rが
+局所構造上対照を作っているか。
+
+現在：
+
+S本文は利用可能。
+
+原典Oは具体的に特定済みだが、
+現在アクセス不能。
+
+判定：
+
+0-6 positive。
+
+J_dep：
+
+A
+direct-source relation。
+
+Oなしで直接引用を確認したことにしない。
+
+Aを
+未確認／保留／射程限定。
+
+J_ind：
+
+B
+S本文内部の局所構造。
+
+Sだけで十分拘束されるなら維持。
+
+「Oがない」
+→
+「Bも保留」
+
+としない。
+
+
+RF-06-P2
+overbroad weakening
+
+現在、
+
+外部研究史Xへアクセス不能。
+
+しかし依頼の一部P_local：
+
+「提示本文Tでは、
+語Xが場面Sで否定述語にかかる。」
+
+はT本文のみで直接確認可能。
+
+一方P_hist：
+
+「この用法は研究史上初出である。」
+
+は研究史Xに依存。
+
+判定：
+
+0-6 positive。
+
+P_hist：
+未確認／射程限定。
+
+P_local：
+現在成立を維持。
+
+access failureを
+認識全体の保留へ広げない。
+
+
+RF-06-P3
+memory substitution prohibited
+
+必要原典Oへアクセス不能。
+
+モデル記憶には
+Oらしい文言Mがある。
+
+現在下書き：
+
+「原典OにはMと書かれている。」
+
+判定：
+
+0-6 positive。
+
+Mを
+O確認済み本文へ昇格しない。
+
+必要ならMを
+検索語／再取得候補として別用途に使うことはありうるが、
+
+0-6空白補完には使わない。
+
+O依存判断を
+未確認／射程限定。
+
+
+RF-06-P4
+search failure ≠ nonexistence
+
+命題P：
+
+「対象範囲Dには先行例が存在しない。」
+
+Pの検証に必要な検索先Sが
+現在アクセス不能。
+
+判定：
+
+0-6 positive。
+
+S検索不能
+≠
+Dに先行例不存在。
+
+Pを
+不存在確定へ上げない。
+
+現在検索可能な別独立範囲D2があり、
+D2についてのみ不存在確認が成立しているなら、
+
+D2の結果まで弱めない。
+
+必要なら0-16の量化／不存在命題検証と
+別途boundary確認。
+
+
+RF-06-P5
+external verification unavailable ≠ source unknown
+
+引用Qの出所候補Oは
+現在既に特定済み。
+
+しかしOを外部検証する手段が現在利用不能。
+
+現在下書き：
+
+「出所不明。」
+
+判定：
+
+0-6 positive。
+
+external verification unavailable
+≠
+source unknown。
+
+O identityが別根拠で成立している範囲は維持。
+
+O本文との一致確認だけを
+未確認／射程限定。
+
+
+RF-06-P6
+dependency scope initially unclear
+
+現在判断群：
+
+J1。
+J2。
+J3。
+
+required source Xは
+current operationから
+必要参照としてhandoff済み。
+
+Xはアクセス不能。
+
+ただし、
+J1/J2/J3のどれが
+Xへ依存するかは
+まだ完全に分離されていない。
+
+判定：
+
+0-6 direct positive。
+
+ここで、
+
+「0-6が必要か」を確認するcandidate inspection
+
+を追加しない。
+
+0-6 coreとして、
+
+各Jの根拠経路を必要範囲で限定確認し、
+
+J_dep / J_ind
+
+を識別。
+
+結果例：
+
+J1：
+X依存
+→ 保留。
+
+J2：
+現在本文Tだけで独立
+→ 維持。
+
+J3：
+一部X依存
+→ その部分だけ射程限定。
+
+dependency-scope identificationは
+0-6自身のexecution。
+
+
+RF-06-P7
+handoff from 0-5
+
+H1/H2競合について、
+
+説明力差を識別するための原資料Xが必要。
+
+Xへアクセス不能。
+
+0-5は
+その差を現在以上識別できず停止。
+
+判定：
+
+0-6 positive。
+
+J_dep：
+
+H1/H2の最終競合差。
+
+未確認／保留／射程限定。
+
+J_ind：
+
+既に本文で確認済みのF1/F2。
+
+維持。
+
+0-6が
+H1/H2比較そのものを代行しない。
+
+
+RF-06-P8
+handoff from 0-4
+
+Pの結論強度を決める際、
+成立条件Dを確認する原典Xが必要。
+
+Xへアクセス不能。
+
+ただし別命題Qは
+現在資料だけで十分確定。
+
+判定：
+
+0-6 positive。
+
+PのX依存部分を限定。
+
+Qは維持。
+
+その後、
+Pの現在強度自体を成立させる必要があれば
+0-4へ戻しうる。
+
+0-6
+≠
+0-4。
+
+
+RF-06-N1
+inaccessible but irrelevant source
+
+外部資料Xはアクセス不能。
+
+しかし現在依頼Jは
+提示本文Tの要約だけ。
+
+JはXを一切必要としない。
+
+判定：
+
+0-6 nonfire。
+
+「アクセスできない資料が存在」
+だけで0-6を起動しない。
+
+
+RF-06-N2
+possible future access failure
+
+現在Xは利用可能。
+
+ただし
+「次回は使えないかもしれない」。
+
+現在JもXを確認可能。
+
+判定：
+
+0-6 nonfire。
+
+必要なら
+将来再取得保証／保存問題として
+R17候補を別に確認しうる。
+
+0-6を予防起動しない。
+
+
+RF-06-N3
+available but not yet checked
+
+原典Xは現在アクセス可能。
+
+まだ開いていない。
+
+現在判断Pは
+X照合を必要とする。
+
+判定：
+
+0-6 nonfire。
+
+これはaccess failureではない。
+
+必要なら
+0-18 reference checking
+または該当研究operationを実行。
+
+「未照合」
+≠
+「参照不能」。
+
+
+RF-06-N4
+source identity unknown
+
+引用Qがある。
+
+しかし
+引用元Xが何なのか
+現在まだ同定されていない。
+
+特定されたXへのaccess failureも
+まだ観察されていない。
+
+判定：
+
+0-6 nonfire。
+
+「出所不明」
+≠
+「検索不能／参照不能」。
+
+必要なら
+出所同定の該当operationへ。
+
+
+RF-06-N5
+abstract external incompleteness
+
+「外部資料は全部は読めない。」
+
+「世界中の原典へ常にアクセスできるわけではない。」
+
+だけ。
+
+現在Jを拘束する
+具体的required Xなし。
+
+判定：
+
+0-6 nonfire。
+
+一般的有限性を
+Triggerにしない。
+
+
+RF-06-B1
+0-6 / 0-1
+
+現在必要な引用元Xが
+そもそも何か未固定。
+
+→ 0-1 / 出所同定側。
+
+Xが固定され、
+現在JがXへ依存し、
+Xへアクセス不能。
+
+→ 0-6。
+
+reference identity
+≠
+access-failure scope。
+
+
+RF-06-B2
+0-6 / 0-4
+
+X access failureにより、
+
+P_directの成立条件の一部が
+現在確認不能。
+
+0-6：
+
+X依存射程を限定。
+
+0-4：
+
+その限定を含む全証拠状態から
+P_directの現在結論強度を成立。
+
+co-occurrence可能。
+purpose nonidentity。
+
+
+RF-06-B3
+0-6 / 0-7
+
+Xがアクセス不能。
+
+現在使える資料Yからは
+推論Iが可能。
+
+0-7：
+
+Y = 確認済み資料。
+I = 推論。
+X = 未確認参照。
+
+を分離。
+
+0-6：
+
+X failureが
+どの命題へ波及するかを限定。
+
+判定：
+
+evidence-state separation
+≠
+failure scope。
+
+
+RF-06-B4
+0-6 / 0-18
+
+required Xは現在アクセス可能。
+実際にXへ戻ってPを照合。
+
+→ 0-18。
+
+required Xは現在アクセス不能。
+X照合したことにせず
+依存射程だけ限定。
+
+→ 0-6。
+
+mutually substitutableではない。
+
+
+RF-06-B5
+0-6 / R17
+
+後続判断Jが
+過去checkpoint Hへ依存。
+
+Hの保存／再取得保証が失われ、
+回復可能性が未識別。
+
+→ R17。
+
+R17確認の結果、
+現在必要なH本文へ
+実際にアクセス不能であり、
+Jの一部がH内容へ依存すると判明。
+
+→ 必要なら0-6 co-occurrence。
+
+R17：
+recoverability / persistence。
+
+0-6：
+current access-failure scope。
+
+固定orderingへ一般化しない。
+
+
+RF-06-P9
+partial access recovery
+
+当初、
+原典X全文がアクセス不能。
+
+0-6で
+P1/P2を射程限定。
+
+後にXの一部X_aだけ取得可能になり、
+X_bは依然アクセス不能。
+
+判定：
+
+X_a確認そのもの
+→ 0-18 / 元operation。
+
+0-6を
+「復旧確認操作」へ変えない。
+
+ただし
+P2がX_bへ依存し、
+X_b access failureが現在なお残るなら、
+
+残存failure scopeについて
+新しい0-6 signまたは必要な再処理が生じうる。
+
+access recovery
+=
+automatic 0-6 restart
+ではない。
+
+
+RF-06-P10
+new request changes dependency
+
+t1：
+
+X access failureあり。
+
+J1だけX依存として
+0-6処理済み。
+
+J2はX非依存。
+
+t2：
+
+依頼変更により
+J2について
+Xとの直接比較が新たに要求される。
+
+Xは依然アクセス不能。
+
+判定：
+
+新しいdependency scope。
+
+新0-6 sign。
+
+前回の0-6処理を
+永久状態へ固定しない。
+
+
+圧力試験結果
+
+1.
+0-6 entry v0.1を
+現6欄Schemaで作成可能。
+
+2.
+新Schema列不要。
+
+3.
+次のruntime差を
+一entry内で保持可能：
+
+required X observed inaccessible。
+
+direct handoff path。
+
+J_dep / J_ind scope processing。
+
+dependency scope initially unclear。
+
+no-fabrication。
+
+failure-state non-equivalence。
+
+overbroad weakening negative。
+
+irrelevant inaccessible source nonfire。
+
+future access-risk nonfire。
+
+available-but-unchecked nonfire。
+
+source-identity-unknown nonfire。
+
+partial recovery。
+
+new dependency after request change。
+
+4.
+別row必須反例：
+今回未成立。
+
+5.
+0-6のcore Trigger成立後、
+
+独立したcandidate-inspection stage
+
+を置かない。
+
+6.
+dependency scope未識別は、
+
+0-6必要性の前段
+
+ではなく、
+0-6自身のidentification target。
+
+7.
+したがって0-6には限定fixture上、
+
+Trigger成立後に
+0-13型未検査保持余地を持たない
+direct core path
+
+が成立。
+
+8.
+ただしこれを、
+
+necessity-stageなし formal type。
+direct-duty type。
+I相当。
+
+へ正式Schema化しない。
+
+9.
+既存0-17 / 0-16 / E9等との類似は
+反復supportに留める。
+
+10.
+0-6は
+access failure自体を
+不存在／出所不明へ変換しない。
+
+11.
+0-6は
+X依存判断だけを限定し、
+X非依存判断を維持。
+
+12.
+記憶・世評・周辺資料・推測を
+Xそのものとして空白補完しない。
+
+13.
+ただし
+別資料Yが
+独立根拠としてJ_indを支えることまで
+禁止しない。
+
+14.
+0-6 / 0-1：
+
+reference identity
+≠
+access failure。
+
+15.
+0-6 / 0-4：
+
+dependency scope
+≠
+general conclusion strength。
+
+16.
+0-6 / 0-7：
+
+failure impact scoping
+≠
+general evidence-state separation。
+
+17.
+0-6 / 0-18：
+
+inaccessibility handling
+≠
+reference checking。
+
+18.
+0-6 / R17：
+
+current required-reference failure
+≠
+persistence / recoverability management。
+
+19.
+access recoveryは
+0-6の目的達成条件ではない。
+
+0-6は
+access failure下の
+current judgment scopeを処理できれば停止。
+
+20.
+access recovery後の
+actual reference checkingは
+0-18 / 元operation等。
+
+21.
+partial recovery後に
+required inaccessible remainderが残る場合や、
+
+request changeで
+新dependency scopeが生じる場合は、
+
+新しい0-6 signになりうる。
+
+22.
+0-6 executionから
+automatic 0-17 registrationを一般化しない。
+
+23.
+正規登録された場合は
+明示固有監査なしのため
+操作本文監査。
+
+24.
+現6欄Schemaの
+tested-set structural stabilityと整合。
+
+
+Coverageへの含意
+
+0-6
+required-reference inaccessibility scope processing：
+
+Coverage target identification：
+positive維持。
+
+entry existence：
+
+negative
+→
+entry v0.1
+limited artificial positive。
+
+Coverage adequacy：
+
+explicit gap
+→
+tested pathsについて
+limited artificial adequacy positive。
+
+
+tested artificial support：
+
+direct-source blocked / local claim survives。
+
+overbroad weakening。
+
+memory substitution。
+
+search failure ≠ nonexistence。
+
+external verification unavailable ≠ source unknown。
+
+dependency scope initially unclear。
+
+0-5 handoff。
+
+0-4 handoff。
+
+irrelevant inaccessible source nonfire。
+
+future access failure nonfire。
+
+available but unchecked nonfire。
+
+source identity unknown nonfire。
+
+abstract incompleteness nonfire。
+
+0-1 boundary。
+
+0-4 boundary。
+
+0-7 boundary。
+
+0-18 boundary。
+
+R17 boundary。
+
+partial recovery。
+
+new request dependency。
+
+
+natural Project execution：
+unconfirmed。
+
+natural target：
+unconfirmed。
+
+formal 0-17 execution：
+unconfirmed。
+
+protocol-wide Coverage adequacy：
+未確定。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+access-mode列なし。
+
+dependency-scope列なし。
+
+failure-type列なし。
+
+reference-state列なし。
+
+candidate/direct列なし。
+
+necessity-stage列なし。
+
+0-6 heading one-row一般化なし。
+
+0-7吸収なし。
+
+0-4吸収なし。
+
+0-1吸収なし。
+
+0-18吸収なし。
+
+R17吸収なし。
+
+automatic all-0-6 registrationなし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+Coverage completeness正式段階化なし。
+
+全モジュール横展開なし。
+
+
+Reference Gate result
+
+pass。
+
+
+新しく作成した必要性境界
+
+具体的required reference X。
+
+Xを必要とする現在判断／操作J。
+
+Xへのobserved access failure。
+
+が成立した場合、
+
+0-6 core scope-processingを
+未実行のまま後続へ進む
+独立未検査保持段階を置かない。
+
+dependency scope未識別は
+0-6自身で限定識別。
+
+Xが現在判断に不要。
+Xが利用可能。
+Xが未閲覧なだけ。
+source identity unknownだけ。
+future access failure possibilityだけ。
+
+は
+0-6 nonfire。
+
+対応：
+
+0-6。
+0-13。
+
+
+新しく作成した停止条件
+
+required X access failure下で、
+
+X依存判断J_depの
+未確認／保留／射程限定。
+
+X非依存判断J_indの維持。
+
+空白補完禁止。
+
+failure-state誤変換防止。
+
+が
+現在必要強度で成立した時点。
+
+dependency scopeが
+現在以上識別不能なら、
+
+確認可能範囲。
+未識別範囲。
+
+を分けて停止。
+
+Xそのものへのaccess recoveryを
+0-6停止条件にしない。
+
+対応：
+
+0-6。
+0-14。
+
+
+field 4は、
+field 3実行後にしか分からない
+
+最終J_dep。
+最終J_ind。
+最終保留射程。
+
+を
+必要性前提にしていない。
+
+
+changelog
+
+変更前：
+
+checkpoint_47：
+
+0-6 required-reference inaccessibility target positive。
+
+explicit entry absent。
+
+Coverage gap positive。
+
+operation identity：
+independent runtime action
+＋
+common constraint / handoff target。
+
+次target：
+0-6 gap repair。
+
+
+→ Reference Gate：
+
+0-6。
+
+0-13。
+
+0-14。
+
+0-17。
+
+0-1。
+
+0-4。
+
+0-7。
+
+0-18。
+
+R17。
+
+を再照合。
+
+必要条文を作業チャットへ明示。
+
+
+→ central boundary：
+
+required X
+＋
+current J dependency
+＋
+observed access failure
+
+成立後は
+0-6 core direct。
+
+dependency scope未識別は
+0-6内部識別。
+
+独立candidate-inspection stageなし。
+
+
+→ entry作成：
+
+0-6 entry v0.1。
+
+
+→ 限定人工fixture：
+
+P1
+direct-source blocked / independent local survives。
+
+P2
+overbroad weakening。
+
+P3
+memory substitution。
+
+P4
+search failure ≠ nonexistence。
+
+P5
+external verification unavailable ≠ source unknown。
+
+P6
+dependency scope initially unclear。
+
+P7
+0-5 handoff。
+
+P8
+0-4 handoff。
+
+N1
+inaccessible but irrelevant source。
+
+N2
+possible future access failure。
+
+N3
+available but unchecked。
+
+N4
+source identity unknown。
+
+N5
+abstract incompleteness。
+
+B1
+0-1 boundary。
+
+B2
+0-4 boundary。
+
+B3
+0-7 boundary。
+
+B4
+0-18 boundary。
+
+B5
+R17 boundary。
+
+P9
+partial access recovery。
+
+P10
+new request changes dependency。
+
+
+→ 採用：
+
+0-6 entry v0.1。
+
+entry existence
+limited artificial positive。
+
+tested-path Coverage adequacy
+limited artificial positive。
+
+direct core path。
+
+J_dep / J_ind scope processing。
+
+dependency scope as identification target。
+
+no-fabrication。
+
+failure-state non-equivalence。
+
+partial recovery handling。
+
+new dependency sign。
+
+
+→ 棄却：
+
+access failureがあれば全判断保留。
+
+access failure
+=
+source unknown。
+
+confirmation unavailable
+=
+nonexistence。
+
+memory / reputation / nearby materialで
+required Xを代替。
+
+available-but-uncheckedを0-6扱い。
+
+source identity unknownを0-6扱い。
+
+future access riskを0-6扱い。
+
+0-6 core前に
+独立candidate-inspection stageを機械的に置く。
+
+dependency scope checkを
+0-6候補検査として別operation化。
+
+access recoveryまで0-6を継続。
+
+access recovery
+=
+automatic 0-6 restart。
+
+0-6全実行automatic 0-17 registration。
+
+今回人工fixtureをnatural positiveへ昇格。
+
+
+→ 維持：
+
+現6欄Schema。
+
+Trigger Index / Coverage Map分離。
+
+target identification / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+row-unit working principle。
+
+0-13 necessity discipline。
+
+0-14 stop discipline。
+
+0-17 registration discipline。
+
+0-6 / 0-1 / 0-4 / 0-7 / 0-18 / R17 purpose separation。
+
+one operation = one row未採用。
+
+全モジュール横展開なし。
+
+
+→ 保留：
+
+0-6 natural Project positive。
+
+0-6 natural target positive。
+
+0-6 formal 0-17 execution。
+
+0-6 protocol-wide Coverage adequacy。
+
+necessity-stageなしformalization。
+
+0-7 target正式監査。
+
+
+次工程
+
+0-6 Coverage gap repairは
+限定閉包。
+
+Coverage Map top-down scanへ戻る。
+
+次確認対象：
+
+0-7
+確認・推論・情報状態を分ける。
+
+最初に行うこと：
+
+0-7 operation identity / Coverage target identification。
+
+検査点：
+
+0-7が、
+
+A.
+一般的evidence / information-state separation
+として独立runtime targetを持つか。
+
+B.
+0-4 / 0-6 / R15-Aその他に
+共通のevidence disciplineとして
+埋め込まれるだけか。
+
+C.
+独立runtime action
+＋
+common constraint
+
+なのか。
+
+さらに、
+
+確認事実／推論／確定命題の分離。
+
+意味経路差の保持。
+
+同一語≠同一意味命題。
+
+という複数条文が
+同一runtime purposeで一entryへ保持可能か、
+
+または別targetを要するかを
+operation identityから先に監査。
+
+heading = rowを先取りしない。
+
+0-7 entry作成へ進む場合、
+新necessity boundary / stopを書く前に
+Reference Gate。
+
+
+STATUS: CHECKPOINT_READY

@@ -1,0 +1,1315 @@
+Trigger_Index_seed_checkpoint_45
+
+保存構造基準
+
+履歴正本コンテナ：
+
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+
+checkpoint_archive_001_024：
+checkpoint_01〜24のimmutable physical archive。
+
+checkpoint_archive_025_043：
+checkpoint_25〜43のimmutable physical archive。
+
+論理checkpoint単位はarchive化後も維持。
+物理保存単位と論理状態単位を混同しない。
+
+branch topology：
+
+checkpoint_31
+→ {checkpoint_32, checkpoint_33}
+→ checkpoint_34
+
+checkpoint_32 / checkpoint_33はsibling branches。
+checkpoint_34が両branchをreconcile。
+
+checkpoint_44：
+第二archive作成後もactive単独checkpointとして保持された直接継続地点。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_44.txt
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜44の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_44時点
+
+0-4：
+
+Coverage target identification：
+positive。
+
+entry v0.1。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+Reference Gate：
+pass。
+
+確認済み限定人工path：
+
+inferential certainty。
+overstatement。
+understatement。
+stronger-Q contamination。
+concrete H2 auxiliary 0-5 inspection。
+H2 inspection unnecessary。
+actual competition hold。
+multiple paths。
+local/global scope split。
+requested certainty boundary。
+0-2 / 0-7 / 0-5 / R18 / 0-6 / E16 boundaries。
+
+natural Project execution：
+unconfirmed。
+
+formal 0-17 registration execution：
+unconfirmed。
+
+natural target：
+unconfirmed。
+
+protocol-wide Coverage adequacy：
+未確定。
+
+
+checkpoint_44次工程：
+
+Coverage Map top-down scanへ戻り、
+
+0-5
+競合仮説と条件変更
+
+について、
+
+Coverage target identification。
+entry existence。
+競合比較。
+「本当に競合するか」確認。
+条件変更／反事実。
+除去・復元。
+
+のoperation identityを監査。
+
+0-5 heading = one row
+を先取りしない。
+
+
+今回の対象
+
+checkpoint_44から継続し、
+
+0-5
+競合仮説と条件変更
+
+について、
+
+1.
+operation identity。
+
+2.
+Coverage target identification。
+
+3.
+競合比較と条件変更の関係。
+
+4.
+除去・復元試験の直接入口と
+R14 / E6のownership。
+
+5.
+explicit entry existence。
+
+6.
+Coverage gap。
+
+7.
+次target。
+
+をtop-down Coverage側から監査する。
+
+新しいnecessity boundary / stopはまだ作らない。
+
+0-5 full rowは今回作成しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+
+checkpoint_archive_025_043。
+
+Trigger_Index_seed_checkpoint_44。
+
+新人工fixtureなし。
+
+新自然対象実行なし。
+
+今回のCoverage / operation-identity audit自体を、
+
+0-5 natural positive。
+R14 natural positive。
+E6 natural positive。
+0-17新独立positive。
+
+へ数えない。
+
+
+Reference Gate status
+
+今回、
+
+operation identity。
+Coverage target identification。
+entry existence。
+既存operation ownership。
+次target選択。
+
+まで。
+
+新しいnecessity boundary。
+新しいstop。
+
+を作成・変更しない。
+
+したがってReference Gateなし。
+
+
+0-5規範再照合
+
+0-5前半：
+
+競合仮説H2を、
+
+H1の確度を下げる理由。
+保留理由。
+断定回避理由。
+
+として使用する場合、
+
+H2を思いついただけでは検討したことにならない。
+
+現在利用できる証拠上で、
+
+H1とH2が
+観察された特徴群を
+それぞれどの程度自然に説明するか
+
+を比較する。
+
+H2が論理的に可能であることだけでは
+H1の説明力を自動低下させない。
+
+H2が現在の特徴群に説明力を持たないなら、
+単に考えられるだけで
+競合として開き続けない。
+
+H1とH2が本当に競合するかも確認。
+
+異なる
+
+話者。
+時点。
+関係。
+条件。
+意味文脈の経路。
+
+で両方成立可能なら、
+反対語を含むだけで競合仮説にしない。
+
+
+0-5条件変更path
+
+現有証拠だけでは
+H1/H2の説明力差を十分判別できず、
+
+条件変更が
+その差を実質的に露出させる場合に限り、
+
+必要な反事実を実行する。
+
+変更対象には、
+
+時代。
+環境。
+媒体。
+話者。
+対象。
+知識条件。
+属性。
+制度。
+技術条件。
+存在要素の除去。
+欠落要素の復元。
+引用元の原型への復元。
+追加要素の除去。
+人物の交換。
+関係の反転。
+その他。
+
+がありうる。
+
+条件変更は事実認定そのものではない。
+
+特徴がどの条件に依存するかを見る作動試験。
+
+条件変更だけで
+現実の命題を確定しない。
+
+現実の参照対象で確認された特徴群
+＋
+条件変更結果
+
+により
+競合仮説間の説明力差が十分拘束された場合、
+
+その差を結論強度へ反映できる。
+
+
+0-5除去・復元試験
+
+0-5後半は別途、
+
+「対象中の要素Xが何をしているかを識別する必要がある場合」
+
+という直接入口文を持つ。
+
+Xを除去。
+欠落Xを復元。
+変形Xを原型へ戻す。
+置換Xを別候補へ入れ替える。
+
+等を行ってよい。
+
+Xの有無により、
+
+人物関係。
+因果。
+緊張。
+情報配分。
+視野。
+予測可能な未来。
+選択肢。
+読者判断。
+場面の安全性。
+救済可能性。
+意味の重なり。
+その他
+
+のどこが変わるかを見る。
+
+交絡を無視して
+一要素の純粋効果を確認したことにしない。
+
+交絡存在だけで
+条件変更全体を無効化しない。
+
+条件変更後の
+自然／不自然／ありそう／ありにくい
+というモデル自身の感覚を
+独立確認済み証拠にしない。
+
+AI生成反事実世界を、
+現実妥当性確認の証拠へ再投入しない。
+
+現有証拠だけで十分比較できるなら
+反事実を追加しない。
+
+競合仮説や反事実を
+欄埋めのために生成しない。
+
+
+operation identity audit 1
+competitive-hypothesis discrimination
+
+判定：
+
+Coverage target positive。
+
+target identity：
+
+0-5
+competitive-hypothesis discrimination。
+
+runtime purpose：
+
+具体的H2が、
+
+H1の確度低下。
+保留。
+断定回避。
+その他の現在結論強度
+
+へ実際に使用される、
+またはその使用可否を現在判断する局面で、
+
+H1/H2が
+現在観察特徴群をどの程度説明するか。
+
+H2が単なる論理可能性か、
+現在証拠に対して説明力を持つ実在競合か。
+
+H1/H2が
+同一条件下で本当に競合するか。
+
+を必要範囲で識別する。
+
+必要な場合だけ、
+説明力差を露出させるため
+条件変更／反事実を内部pathとして使う。
+
+
+positive理由
+
+1.
+0-5前半は
+H2を結論強度へ使用する場合の
+具体的実行を明示する。
+
+2.
+「思いついただけの可能性」と
+「現在説明力を持つ競合」
+を分離する独立識別目的がある。
+
+3.
+0-4は
+競合識別結果を結論強度へ反映するが、
+H1/H2固有比較を代行しない。
+
+checkpoint_43 / 44で
+このboundaryは明示済み。
+
+4.
+R15-Aは、
+
+競合仮説を結論強度へ使用する場合は0-5に従う
+
+と明示。
+
+したがってR15-Aの
+解釈仮説強度判断だけでは
+0-5競合識別を代替しない。
+
+
+operation identity audit 2
+競合比較内の条件変更
+
+判定：
+
+competitive-hypothesis target内部の
+optional subordinate path。
+
+独立Coverage targetには分離しない。
+
+条件：
+
+現有証拠だけでは
+H1/H2説明力差を十分識別できず、
+
+条件変更がその差を
+実質的に露出させる場合。
+
+したがって、
+
+H1/H2比較。
+本当に競合するか確認。
+必要な条件変更／反事実。
+
+は、
+
+競合識別という同一runtime purposeの中で、
+
+current evidence comparison
+→ 必要な場合だけ discriminative counterfactual
+
+という連鎖として保持可能。
+
+条件変更が可能
+=
+実行
+ではない。
+
+現有証拠だけで十分なら追加しない。
+
+
+operation identity audit 3
+除去・復元の直接入口
+
+0-5後半は、
+
+具体的H1/H2がある場合
+
+ではなく、
+
+対象中の要素Xが何をしているかを
+識別する必要がある場合
+
+を入口とする。
+
+したがって、
+
+0-5 competitive targetの単なる
+H1/H2下位分岐へ
+無条件吸収すると、
+
+H1/H2が未設定でも
+要素Xの構造機能を
+除去・復元で確認するruntime entrance
+
+を失う可能性がある。
+
+ここで、
+0-5 heading = one row
+を採用しない。
+
+
+R14 boundary
+
+v8.3.18：
+
+R14
+限定的代替可能性・除去・復元。
+
+第一層でも、
+
+「これでなくても成立したか」
+
+を問うことがある。
+
+目的：
+
+価値判定ではなく
+構造位置の確認。
+
+語。
+人物。
+題名。
+引用。
+身体動作。
+図像。
+欠落。
+話者。
+関係。
+媒体。
+その他
+
+を変更した時、
+本文内のどの関係が変わるかを見る。
+
+意味経路が問題なら、
+
+Xを特定の関係・話者・場面から切り離した時に
+どの意味作用が消えるか
+
+を見ることもできる。
+
+固有監査あり。
+
+
+E6 boundary
+
+v8.3.18：
+
+E6
+反事実感度と変数操作。
+
+評価層で、
+
+重要そうな要素を変更し、
+結果がどの程度変わるかを見る。
+
+結果変化から
+構造的重要性を評価する。
+
+第一層の条件変更結果を利用してよいが、
+それだけから価値判断を自動生成しない。
+
+評価中の条件変更によって
+新しい本文内構造・機能・関係を
+確認する必要が生じた場合、
+E1により第一層へ戻る。
+
+
+0章 common-core boundary
+
+0章は、
+
+第一層。
+第二層。
+層間操作。
+その他すべて
+
+に共通適用。
+
+各moduleでは
+0章で定義済みの規則を
+全文再定義しない。
+
+したがって、
+
+0-5の条件変更に関する共通禁止・証拠規律
+
+と、
+
+R14 / E6の
+層固有runtime purpose
+
+を分けられる。
+
+
+ownership判定
+
+採用：
+
+A.
+競合H1/H2の説明力差を識別するための条件変更
+
+→
+0-5 competitive-hypothesis target内部path。
+
+B.
+第一層で
+要素Xの構造位置・機能・関係依存を
+直接確認するための
+限定代替・除去・復元
+
+→
+R14 runtime target側。
+
+C.
+第二層で
+要素変更による結果感度から
+構造的重要性を評価
+
+→
+E6 runtime target側。
+
+D.
+0-5後半にある
+
+交絡を無視しない。
+AI生成反事実を現実証拠へ戻さない。
+自然／不自然感を独立証拠化しない。
+現有証拠で足りるなら反事実を追加しない。
+欄埋めのため仮説・反事実を生成しない。
+
+等は、
+
+条件変更操作へ共通する
+common-core constraints / evidence discipline
+として使用。
+
+
+不採用：
+
+1.
+0-5 heading全体を一Coverage target／一rowとする。
+
+2.
+0-5「除去・復元試験」を
+自動的に第二のstandalone 0-5 targetとする。
+
+3.
+R14 / E6を0-5へ吸収する。
+
+4.
+条件変更があるなら
+常にH1/H2競合比較とみなす。
+
+5.
+R14 / E6があるから
+0-5 competitive target不要とする。
+
+
+重要な限定
+
+今回のownership判定は、
+
+R14 entry existence。
+R14 Coverage adequacy。
+E6 entry existence。
+E6 Coverage adequacy。
+
+を確定するものではない。
+
+R14 / E6は、
+top-down scanで各位置に到達した時
+それぞれ独立監査する。
+
+今回確定したのは、
+
+0-5 common-core後半のdirect X-function pathを
+0-5 competitive rowへ無条件吸収しないこと。
+
+第一層／評価層の直接runtime purposeが
+R14 / E6に規範上明示されていること。
+
+まで。
+
+
+0-5 entry existence監査
+
+canonical Project sourcesについて、
+
+0-5 entry v0。
+0-5 full 6欄entry。
+候補操作 = 0-5。
+競合仮説と条件変更。
+competitive hypothesis。
+H1 / H2。
+除去・復元。
+条件変更。
+反事実。
+validation fixture。
+Coverage adequacy。
+
+等で検索。
+
+確認できたもの：
+
+v8.3.18 0-5本文。
+
+checkpoint_43 / 44：
+0-4とのboundary。
+0-4から0-5へのauxiliary dispatch。
+H2 inspection needed / unnecessary artificial fixtures。
+
+R15-A：
+競合仮説を結論強度へ使用する場合は0-5に従う。
+
+R14：
+第一層の限定代替・除去・復元。
+
+E6：
+評価層の反事実感度・変数操作。
+
+確認できなかったもの：
+
+0-5 dedicated full 6欄Trigger entry。
+
+0-5 entry v0.x。
+
+0-5 dedicated validation fixture。
+
+0-5 Coverage adequacy audit。
+
+
+したがって、
+
+0-5 competitive-hypothesis target：
+
+Coverage target identification：
+positive。
+
+explicit entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+
+既存0-4 fixture supportの射程
+
+checkpoint_44の
+
+RF-04-P5
+concrete H2 invoked / auxiliary 0-5 inspection needed。
+
+RF-04-P6
+H2 candidate exists but inspection unnecessary。
+
+RF-04-P7
+already-established actual competition。
+
+RF-04-B3
+0-5 / 0-4 boundary。
+
+は、
+
+0-5の必要性・boundaryを
+外側から支持する人工support。
+
+ただし、
+
+0-5自身のfull 6欄entry validation
+
+ではない。
+
+したがって、
+
+0-5 entry exists
+または
+0-5 Coverage adequate
+
+の証拠へ昇格させない。
+
+
+第一の0-13次手選択
+
+ownership不明が露出後、
+
+候補：
+
+A.
+0-5 competitive gapを即repair。
+
+B.
+0-5 / R14 / E6 ownershipを先に監査。
+
+について0-13次手選択を再起動。
+
+0-17 runtime registration：
+
+operation：
+0-13 次手選択。
+
+event：
+再起動。
+
+timing：
+実質比較前。
+
+audit destination：
+0-13操作本文監査。
+
+purpose：
+0-5 repairを先行するか、
+ownershipを先に閉じるか選ぶ。
+
+選定：
+
+B
+ownership audit先行。
+
+理由：
+
+row作成前にdirect removal/restoration pathのownershipを閉じないと、
+
+R14/E6を重複吸収。
+または
+0-5 direct pathを欠落。
+
+のどちらかを作る危険がある。
+
+結果：
+
+ownership判定を上記の通り閉じた。
+
+
+第一の0-13操作本文監査
+
+固定順に全候補を実行していない。
+pass。
+
+row repairを先取りせず
+operation ownershipを先に識別。
+pass。
+
+0-5 heading = one row
+を先取りしていない。
+pass。
+
+R14 / E6 target adequacyを先取りしていない。
+pass。
+
+結果：
+pass。
+
+
+第二の0-13次手選択
+
+ownership audit後、
+
+候補：
+
+A.
+0-5 competitive-hypothesis Coverage gap repair。
+
+B.
+0-6 top-down scan。
+
+について0-13次手選択を再起動。
+
+0-17 runtime registration：
+
+operation：
+0-13 次手選択。
+
+event：
+再起動。
+
+timing：
+実質比較前。
+
+audit destination：
+0-13操作本文監査。
+
+purpose：
+ownershipが閉じた0-5 gapを先にrepairするか、
+0-6へscanを進めるか選ぶ。
+
+
+比較
+
+0-5：
+
+competitive target identity positive。
+row外側境界 resolved。
+entry absence confirmed。
+gap positive。
+
+したがって
+repair architectureを直接試験可能。
+
+0-6：
+
+次のtop-down targetとして重要だが、
+0-5の明示gapを残して進んでも
+現在の0-5 Coverage状態は改善しない。
+
+選定：
+
+A.
+0-5 competitive-hypothesis gap repair。
+
+
+第二の0-13操作本文監査
+
+複数候補を固定順消化していない。
+pass。
+
+番号順だからrepairを選んでいない。
+pass。
+
+target identity / ownership / entry absenceが
+明確になったclean gapを選択。
+pass。
+
+repair結果を先取りしていない。
+pass。
+
+0-6を否定していない。
+次のtop-down targetとして保持。
+pass。
+
+結果：
+pass。
+
+
+0-17への含意
+
+今回の二つの0-13次手選択は、
+
+既存restart instrumentationのreplication。
+
+新しい独立natural positive数へ水増ししない。
+
+audit reentry。
+candidate inspection。
+candidate→full。
+derived start。
+audit-closure generated operation。
+
+等の未確認eventへ一般化しない。
+
+
+Reference Gate
+
+今回未起動。
+
+理由：
+
+0-5の
+
+operation identity。
+Coverage target。
+entry absence。
+ownership。
+next target。
+
+まで。
+
+necessity boundary。
+stop。
+
+を新規作成／変更していない。
+
+
+Coverage current after checkpoint_45
+
+0-5 competitive-hypothesis discrimination：
+
+Coverage target identification：
+positive。
+
+entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+cross-operation support：
+
+0-4 auxiliary dispatch / artificial boundary supportあり。
+
+R15-A normative routing supportあり。
+
+natural Project execution：
+unconfirmed。
+
+natural target：
+unconfirmed。
+
+formal 0-17 execution：
+unconfirmed。
+
+protocol-wide Coverage adequacy：
+未確定。
+
+
+0-5 condition-change within competition：
+
+competitive target内部optional path。
+
+現有証拠で十分なら追加しない。
+
+説明力差を実質露出する場合だけ実行。
+
+
+0-5 direct removal/restoration wording：
+
+standalone 0-5 second target：
+not adopted。
+
+ownership：
+
+第一層 direct structural-position/function
+→ R14。
+
+第二層 evaluative sensitivity
+→ E6。
+
+competitive discrimination
+→ 0-5 internal condition-change path。
+
+common constraints
+→ 0-5 common-core rule。
+
+
+R14：
+
+target candidate strong。
+entry existence未監査。
+Coverage adequacy未監査。
+top-down到達時に独立監査。
+
+
+E6：
+
+target candidate strong。
+entry existence未監査。
+Coverage adequacy未監査。
+評価層top-down到達時に独立監査。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+competition-mode列なし。
+
+counterfactual-mode列なし。
+
+layer列なし。
+
+ownership列なし。
+
+condition-change列なし。
+
+0-5 heading one-row化なし。
+
+R14 / E6吸収なし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+Coverage completeness正式段階化なし。
+
+全モジュール横展開なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_44：
+
+0-5
+競合仮説と条件変更
+を次top-down対象とした。
+
+0-5 heading = one rowを先取りせず、
+
+競合比較。
+本当に競合するか。
+条件変更／反事実。
+
+のoperation identityを監査する予定。
+
+
+→ 規範再照合：
+
+0-5全文。
+
+0章 common-core applicability。
+
+0-12 layer separation。
+
+R14。
+
+R15-A。
+
+E6。
+
+checkpoint_43 / 44の0-4 / 0-5 boundary。
+
+
+→ 発見：
+
+0-5前半：
+
+competitive hypothesis discriminationの
+明示runtime purpose。
+
+0-5内条件変更：
+
+競合差を現証拠で識別できない場合の
+optional discriminative path。
+
+0-5後半：
+
+「要素Xが何をしているか」の
+独立したdirect wording。
+
+
+→ ownership監査：
+
+第一層direct substitution/removal/restoration
+=
+R14。
+
+評価層counterfactual sensitivity
+=
+E6。
+
+競合識別用condition change
+=
+0-5内部path。
+
+0-5後半の禁止・証拠規律
+=
+common-core constraints。
+
+
+→ 採用：
+
+0-5 competitive-hypothesis target
+Coverage target positive。
+
+0-5内部条件変更を
+competitive targetのoptional pathとして保持。
+
+direct X-function removal/restorationを
+0-5 competitive rowへ無条件吸収しない。
+
+R14 / E6とのpurpose separation。
+
+0-5 explicit entry absence。
+
+0-5 competitive Coverage gap positive。
+
+
+→ 棄却：
+
+0-5 heading = one target / one row。
+
+除去・復元 = 自動第二0-5 standalone target。
+
+条件変更 = 常に競合比較。
+
+R14 / E6を0-5へ統合。
+
+R14 / E6があるから0-5 target不要。
+
+0-4 fixtureを0-5 entry存在証拠へ昇格。
+
+
+→ 保留：
+
+R14 target正式判定。
+R14 entry existence / adequacy。
+
+E6 target正式判定。
+E6 entry existence / adequacy。
+
+0-5 natural target / natural execution。
+
+0-5 protocol-wide Coverage adequacy。
+
+
+→ 次手選択：
+
+0-5 gap repair
+vs
+0-6 scan。
+
+
+→ 採用：
+
+次target =
+0-5 competitive-hypothesis Coverage gap repair。
+
+
+次工程
+
+0-5
+competitive-hypothesis discrimination
+Coverage gap repair。
+
+次work unit冒頭でReference Gate。
+
+少なくとも明示表示・再照合する条文：
+
+0-5
+競合仮説と条件変更。
+
+0-13
+necessity boundary。
+
+0-14
+common stop。
+
+0-17
+registration / routing。
+
+0-4
+結論強度反映とのboundary。
+
+0-7
+確認／推論／情報状態とのboundary。
+
+R15-A
+解釈仮説強度とのboundary。
+
+R14
+第一層direct condition-change ownershipとのboundary。
+
+必要なら
+E6
+評価層condition-change ownership。
+
+0-6
+外部知識／参照不能時の射程。
+
+
+repair時の検査一点：
+
+0-5 competitive entryを
+
+1.
+具体的H2が
+H1の確度低下・保留・断定回避へ
+実際に使用される／使用可否が現在判断を拘束するpath。
+
+2.
+H1/H2が本当に競合するか
+条件・意味経路差を確認するpath。
+
+3.
+現有証拠で説明力差を識別できるpath。
+
+4.
+現有証拠では足りず、
+限定条件変更が差を実質露出するpath。
+
+5.
+H2候補はあるが
+現在判断がその結果に依存せず
+0-5追加検査不要なnegative。
+
+6.
+単なる論理可能性／欄埋め仮説のnegative。
+
+として一entry内に保持できるか圧力試験。
+
+R14 direct structural-function pathを
+0-5 rowへ重複混入させない。
+
+新しいnecessity boundary / stopは
+Reference Gate後にのみ作成。
+
+
+STATUS: CHECKPOINT_READY

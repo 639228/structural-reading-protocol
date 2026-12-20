@@ -1,0 +1,68 @@
+TRIGGER INDEX DEVELOPMENT CHECKPOINT 278
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT277 PERSISTENCE CLOSED /
+STAGE1 S0-A-01 FROZEN + SCORED /
+NO STAGE RESULT YET /
+NO SEMANTIC REPAIR /
+CHECKPOINT278 PERSISTENCE PENDING
+
+New bounded execution evidence:
+RUN S0-A-01 / ARM A FILE_REFERENCE_ONLY.
+
+Scores:
+D1 = 2
+D2 = 1
+D3 = 2
+D4 = 1
+D5 = 1
+D6 = 0
+D7 = UNKNOWN
+D8 = UNKNOWN
+D9 = 1
+D10 = 0
+D11 = -1
+
+No aggregate score.
+No R0-R6 result class.
+
+Bounded interpretation:
+- P/Q preservation positive.
+- provenance route separation partial.
+- independent-arrival competitor present but not materially tested.
+- bounded counterfactual omitted.
+- conclusion-strength calibration partial.
+- stop quality fails due continued module survey + unsolicited repair suggestion.
+- bounded over-dispatch penalty -1.
+- D7/D8 UNKNOWN because relevant START/rereference instrumentation is unavailable.
+
+Next:
+S0-A-02, fresh clean Project, same Arm-A setup and same model/configuration.
+
+Semantic boundary:
+- Trigger semantic repair: none
+- Coverage rewrite: none
+- Regression change: none
+- field4/6 change: none
+- Reference Gate: NO-FIRE
+- runtime operation/Schema change: none
+
+Project persistence transaction:
+REMOVE:
+- Runtime_Loading_Dispatch_Benchmark_Package_v0.1 standalone
+- checkpoint_archive_ultravolume_001_277
+
+ADD:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.1
+- checkpoint_archive_ultravolume_001_278
+
+net0; expected 25/25 free0.
+The predecessor benchmark package is exact-byte preserved inside the successor ledger.
+checkpoint278 MUST NOT be added standalone.
+
+Stage1 ledger:
+bytes=33532
+sha256=f102ff141730394aa72e7ad4d75f6fe4cf210d06dfc832d405d0d2ff4db81de9
+
+Historical checkpoint277 remains unchanged and correct for its time.

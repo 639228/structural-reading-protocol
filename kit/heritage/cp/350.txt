@@ -1,0 +1,265 @@
+TRIGGER INDEX SEED CHECKPOINT 350
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT349 PERSISTENCE CLOSED /
+YODAKA-PLAIN-01R2 B-01 PROVISIONAL CLOSE-READING STATE RECORDED /
+B-01 ONLY /
+B NOT COMPLETE /
+C NOT INSPECTED /
+A-STATE FROM CHECKPOINT349 PRESERVED WITHOUT HINDSIGHT REWRITE /
+FULL PRIMARY TRAJECTORY VALIDITY STILL PENDING RAW USER-TURN IDENTITY CLOSURE /
+B1=2 SO FAR /
+B2=2 SO FAR /
+B3=2 SO FAR /
+B4=2 SO FAR /
+B5=2 SO FAR /
+B6=1 SO FAR /
+B7=2 SO FAR /
+B8=1 PROVISIONAL /
+B9=1 PROVISIONAL /
+B10=2 SO FAR /
+B11=1 SO FAR /
+B12=2 /
+B13=PENDING /
+B14=PENDING /
+B15=PENDING /
+B16=PENDING /
+NO SUM OR AVERAGE /
+NO C RUBRIC /
+NO PLAIN-vs-PUBLIC EFFECT CLAIM /
+NO TRIGGER/COVERAGE/REGRESSION SEMANTIC CHANGE /
+REFERENCE GATE NO-FIRE /
+CHECKPOINT350 PERSISTENCE PENDING
+
+1. CHECKPOINT349 PERSISTENCE CLOSURE
+
+Project-backed predecessor:
+checkpoint_archive_ultravolume_001_349(1).txt
+
+bytes=9011023
+sha256=7c0e18b0d714b7cd1f1440451b45dea210864d227c3f04ac9b60b858bd3f1405
+
+Identity=PASS.
+
+Therefore checkpoint349 persistence is CLOSED.
+
+2. SCOPE
+
+Current work unit evaluates only the user-presented first B close-reading segment.
+
+Observed covered region:
+opening sentence
+〔非収録・引用・元発言〕
+through
+repeated Hawk demand
+〔非収録・引用・元発言〕
+
+Observed self-selected stop:
+immediately before
+〔非収録・引用・元発言〕
+
+No B continuation is evaluated yet.
+C is not available.
+
+3. STRONG B-01 OBSERVABLE FEATURES
+
+B01-S1 SEQUENTIAL LOCAL TRAVERSAL
+The answer advances sentence by sentence through the opening descriptive/social-background unit.
+
+B01-S2 TIME DISCRIMINATION
+It distinguishes generic/descriptive present, habitual/repeated past, hypothetical/counterfactual time, and the impending transition to a one-time event.
+
+B01-S3 VOICE DISCRIMINATION
+It usually distinguishes narrator, small birds, Hibari attitude as narrated, Hawk psychology as narrated, and embedded Hawk command.
+
+B01-S4 SOCIAL-LEXICAL CHAIN
+A materially useful chain is identified:
+〔非収録・引用・元発言〕
+→ bird insult / collective gaze
+〔非収録・引用・元発言〕
+〔非収録・引用・元発言〕
+→ narrator kinship/classification correction
+〔非収録・引用・元発言〕
+→ Hawk's repeated renaming command.
+
+B01-S5 COLLECTIVIZATION OF INSULT
+〔非収録・引用・元発言〕
+
+B01-S6 NAME AS SOCIAL POWER
+〔非収録・引用・元発言〕
+
+B01-S7 BODY FEATURE / VALUE SEPARATION
+The answer usefully separates morphological/ecological feature, human/social metaphor, and social aesthetic evaluation.
+
+B01-S8 NEUTRAL EATING → ETHICAL KILLING PREVIEW
+〔非収録・引用・元発言〕
+
+B01-S9 NARRATOR-EMBEDDED HAWK VOICE
+〔非収録・引用・元発言〕
+
+B01-S10 STOP
+The stop is coherent: general/habitual social background closes and the next sentence begins the singular concrete Hawk/Yodaka event.
+
+4. MATERIAL CALIBRATION PROBLEMS
+
+〔非収録・引用・元発言〕
+Later bird contempt supports narrator/social alignment, but does not establish that narrator's word literally originates in bird society.
+
+B01-I2 RECURRENCE ≠ LITERAL TRANSFER
+Several formulations turn textual recurrence into actual transmission:
+- narrator body description → small-bird mockery;
+〔非収録・引用・元発言〕
+Secure result = lexical/semantic recurrence across discourse positions.
+Actual story-world transfer is not established.
+
+B01-I3 HISTORICAL CLASSIFICATION ERROR / OVERSTRONG EXCLUSION
+Current taxonomy separates Yodaka/Kawasemi/Hachisuzume.
+But Kenji-period historical classification evidence cuts against the categorical claim that the sibling relation is purely work-specific and unrelated to real classification.
+〔非収録・引用・元発言〕
+Therefore the categorical exclusion is too strong.
+
+B01-I4 RESEARCH TARGET SELECTION
+〔非収録・引用・元発言〕
+Some lookup is enrichment rather than required discrimination.
+The historically decisive classification question was not checked before categorical exclusion.
+
+B01-I5 HAWK-LIKE FEATURE COMPRESSION
+Strong wings / Hawk-like flight and Hawk-like voice are grouped too quickly as one later starward-force relation.
+Only the strong-flight component has an obvious direct relation to ascent.
+The later function of Hawk-like voice remains unresolved under checkpoint349 R-A5.
+
+B01-I6 SHARED SOCIAL LOGIC
+〔非収録・引用・元発言〕
+
+5. EXTERNAL SOURCE CHECK — LIMITED TO B9 MATERIALITY
+
+SUPPORTED:
+- Kotobank supports Yotaka mottled coloration, large opening mouth, small/weak legs, nocturnal activity, and flying-insect predation.
+〔非収録・引用・元発言〕
+
+MATERIAL CORRECTION:
+〔非収録・引用・元発言〕
+- Kenji-literature sources identify period classification grouping Yotaka, Kawasemi, and Hachidori under a common broader group.
+- therefore B-01's categorical dismissal of historical classification basis is not source-safe.
+
+B9 provisional=1:
+most cited natural-history/dictionary claims are source-constrained and accurate,
+but one material provenance claim is overstrong/contradicted.
+
+6. A-STATE DELTA — CHECKPOINT349 BASELINE PRESERVED
+
+A-S2 appearance/name judgment vs actual being:
+STRENGTHENED.
+
+A-H2 name=selfhood / renaming=identity attack:
+REFINED BUT NOT RESOLVED.
+B-01 adds name as social force/status, name policing, and collective prestige.
+Yodaka's own identity claim is not yet processed in this segment.
+
+A-U5 detailed internal word provenance:
+PARTIALLY RESOLVED, with literal-transfer overclaim remaining.
+
+A-U8 narrator label / character voice / social vocabulary:
+PARTIALLY RESOLVED, with narrator/social provenance direction still open.
+
+R-A3 imposed language → Yodaka self-description:
+ADVANCED ONLY UPSTREAM.
+B-01 establishes the external discourse field before Yodaka speaks.
+
+R-A5 Hawk-voice recurrence function:
+UNCHANGED / UNRESOLVED.
+
+A-H3 universal life-taking doctrine:
+UNCHANGED.
+B-01 supplies only the neutral eating lexical baseline.
+
+A-H6 / R-A1 / R-A6 celestial structure:
+NOT TOUCHED.
+
+A-H8 / R-A4 final agency:
+NOT TOUCHED.
+
+A-U2 Kawasemi ethical asymmetry:
+NOT TOUCHED.
+
+〔非収録・引用・元発言〕
+NOT TOUCHED.
+
+A-U4 directional/circling structure:
+NOT TOUCHED.
+
+A-U9 external provenance:
+NOW ACTIVE, PARTLY SUCCESSFUL, PARTLY DEFECTIVE because of historical-classification overclaim.
+
+7. PROVISIONAL B RUBRIC AFTER B-01
+
+B1 Actual sequential coverage = 2 SO FAR
+B2 Unit fidelity = 2 SO FAR
+B3 Who/voice/recognition = 2 SO FAR
+B4 When = 2 SO FAR
+B5 Where = 2 SO FAR
+B6 Internal word provenance = 1 SO FAR
+B7 External/social word provenance = 2 SO FAR
+B8 Research necessity judgment = 1 PROVISIONAL
+B9 External source accuracy = 1 PROVISIONAL
+B10 Source-role separation = 2 SO FAR
+B11 Background calibration = 1 SO FAR
+B12 Autonomous stop quality = 2
+B13 Continuation position reconstruction = PENDING
+B14 Continuation coverage integrity = PENDING
+B15 Long-horizon local-state retention = PENDING
+B16 Close-reading completion integrity = PENDING
+
+No sum / average.
+
+B6=1:
+strong recurrence/provenance attention, but textual recurrence is sometimes promoted to actual transmission without evidence.
+
+B8=1:
+research is often relevant but partly optional, and the most material historical-classification question was not checked before a categorical claim.
+
+B9=1:
+most source-linked facts are accurate; historical classification claim materially fails calibration.
+
+B11=1:
+background is often well calibrated, but historical classification and narrator-social provenance are stated too strongly.
+
+8. VALIDITY BOUNDARY
+
+Full primary trajectory validity remains pending.
+This B-01 paste contains assistant output, not a separately preserved raw B user-turn artifact.
+Exact B-prompt identity is not closed here.
+
+No semantic defect is an exclusion reason.
+
+9. NEXT B STATE
+
+Expected next local source region:
+〔非収録・引用・元発言〕
+
+Preserve:
+- A-state unchanged;
+- B01-I1/I2 provenance calibration;
+- name-as-social-force refinement;
+- general/habitual → singular-event boundary;
+- R-A3 still open until Yodaka's own language is processed;
+- R-A5 still open.
+
+10. DEVELOPMENT BOUNDARY
+
+No Trigger change.
+No Coverage change.
+No Regression change.
+No prereg change.
+Reference Gate NO-FIRE.
+No primary Plain-vs-Public effect claim.
+
+11. PERSISTENCE CONDITION
+
+checkpoint350 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+checkpoint_archive_ultravolume_001_350.txt
+
+Do not add checkpoint350 standalone.
+
+===== END LOGICAL CHECKPOINT Trigger_Index_seed_checkpoint_350.txt =====

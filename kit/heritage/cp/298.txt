@@ -1,0 +1,84 @@
+TRIGGER INDEX SEED CHECKPOINT 298
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT297 PERSISTENCE CLOSED /
+STAGE1 S0 HARNESS-ASSIGNMENT COLLECTION COMPLETE /
+ACTUAL-JIT IDENTIFICATION UNRESOLVED /
+R1 RETAINED /
+STAGE2 R1 MATCHED-SYNTHETIC REPLICATION ROUTE SELECTED /
+S1 A→C PAIR FIRST /
+S2 PRESELECTED SECOND IF NEEDED /
+S3 HELD /
+E/F ACTUAL-JIT ROUTE SUSPENDED PENDING STRONGER INSTRUMENTATION /
+POST-HOC EVENT RECORD NOT REQUIRED FOR CURRENT R1 SYNTHETIC JUDGMENT /
+NO SEMANTIC REPAIR /
+CHECKPOINT298 PERSISTENCE PENDING
+
+Normative source:
+構造的読解プロトコル v8.3.18
+sha256=ea0f05e0b0a87868e92c35a2f4ce38b456fb9980b304c48cf72331a388b618cd
+
+Runtime Trigger source:
+Trigger_Index_candidate_v0.1.txt
+sha256=78f37f241d092c93490301d73396c102f0c248df3f9c48d88302db1e99147146
+
+Predecessor ledger:
+Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.22.txt
+bytes=346763
+sha256=14e8927c7ab707ae8635b9beae3a3667f6855607fafb4752ecbe6a481c938ce4
+
+Successor ledger:
+Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.23.txt
+bytes=355057
+sha256=b7704c86876df4e14fca46356575873753146f1d8650d3563a52e385f9d09463
+
+Predecessor archive:
+checkpoint_archive_ultravolume_001_297.txt
+bytes=7544080
+sha256=2bc7b1d1b23e6e6420720af64bda25f0d85b9f73c33cf2f40f4aa35dc2b112f2
+
+Persistence closure:
+- v0.22 directly rediscovered Project-backed.
+- archive001-297 directly rediscovered Project-backed.
+- therefore checkpoint297 persistence closed.
+
+Current bounded question:
+Does the saved R1 C>A frozen-answer mechanism replicate on matched synthetic known-evidence structure?
+
+Stage2 route:
+- S1 is mandatory direct-transmission control.
+- current first pair = S1-A-01 then S1-C-01.
+- current R1 replication does not depend on hidden START/JIT observability.
+- old post-hoc event record is not requested merely by routine.
+- D7 is not verified execution evidence.
+- owner-specific D8 is not used without event-bound owner instrumentation.
+
+Necessity narrowing:
+- B/D not required to replicate the already-observed C>A pathway.
+- E/F actual-JIT route suspended until stronger instrumentation.
+- S2 mediated-transmission preselected after S1 if needed because it directly stresses provenance-chain separation.
+- S3 chronology/counterfactual held unless separately discriminative.
+
+Next run:
+S1-A-01 / Arm A FILE_REFERENCE_ONLY.
+
+Exact first user message is stored in:
+S1-A-01_FILE_REFERENCE_ONLY_PROMPT_v0.1.txt
+
+Reference Gate:
+NO-FIRE.
+
+No field4/6 change.
+No Trigger/Coverage/Manifest/Retrieval/Regression semantic change.
+No new runtime operation or Trigger Schema.
+No systematic weakness claim.
+No protocol-wide adequacy/inadequacy claim.
+No PROMOTED_STABLE claim.
+
+Persistence condition:
+checkpoint298 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+1. Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.23.txt
+2. checkpoint_archive_ultravolume_001_298.txt
+
+Do not add checkpoint298 standalone.

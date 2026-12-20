@@ -1,0 +1,2930 @@
+Trigger_Index_seed_checkpoint_52
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+
+checkpoint_44〜51：
+standalone logical checkpoints。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_51.txt
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜51の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_51時点
+
+0-8
+reference-object / proxy-role discrimination：
+
+Coverage target identification：
+positive。
+
+explicit entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+operation identity：
+
+independent runtime
+reference-object / proxy-role discrimination
+
+＋
+
+common non-substitution / non-retroactive-role constraint。
+
+
+internal paths：
+
+A.
+current object identity / primary-proxy role discrimination。
+
+B.
+historical treated-as role / misrecognition-function retention。
+
+二pathの別Coverage target化：
+not adopted。
+
+一entry統合可能性：
+pending repair pressure test。
+
+
+主要boundary：
+
+0-1
+current binding reference fixation
+≠
+reference-object / proxy-role discrimination。
+
+0-6
+required-reference inaccessibility
+≠
+reference-role discrimination。
+
+0-7
+information-state provenance
+≠
+reference-object identity / role。
+
+0-9
+general history non-overwrite
+≠
+reference-role-specific treated-as / function identification。
+
+0-18
+reference checking
+≠
+reference-object role correction。
+
+R17
+persistence / retrieval / indexing
+≠
+reference-role identity。
+
+R18
+state update relation
+≠
+reference-role discrimination。
+
+
+次target：
+
+0-8 Coverage gap repair。
+
+
+今回の対象
+
+0-8
+reference-object / proxy-role discrimination
+Coverage gap repair。
+
+手順：
+
+1.
+Reference Gate。
+
+2.
+0-8 entry v0.1作成。
+
+3.
+限定人工fixtureでvalidation。
+
+4.
+current object / primary-proxy path。
+
+5.
+historical treated-as / misrecognition-function path。
+
+6.
+direct correctionとcandidate role-discriminationの境界。
+
+7.
+surface category ≠ fixed role
+の両方向negative。
+
+8.
+0-1 / 0-6 / 0-7 / 0-9 / 0-18 / R17 / R18 boundary。
+
+9.
+Coverage state更新。
+
+新Schema。
+reference-role列。
+proxy/primary列。
+treated-as列。
+history-role列。
+direct/candidate列。
+automatic all-0-8 registration。
+0-9 / R17 / R18吸収。
+0-8 heading one-row一般化。
+
+を前提化しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_51までのProject状態。
+
+限定人工fixture。
+
+今回のrepair作業そのものを、
+
+0-8 natural Project execution positive。
+0-8 natural target positive。
+0-9 natural positive。
+R17 natural positive。
+R18 natural positive。
+0-17新独立positive。
+
+へ数えない。
+
+
+Reference Gate
+
+対応条文：
+
+0-8
+参照対象と代理物を混同しない。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+
+boundary再照合：
+
+0-1
+参照対象を固定する。
+
+0-6
+参照不能時の共通処理。
+
+0-7
+確認・推論・情報状態を分ける。
+
+0-9
+履歴を上書きしない。
+
+0-18
+監査支援の三経路――参照照合・外在化検査・実行計装。
+
+R17
+台帳。
+
+R18
+更新。
+
+
+作業チャットへ明示表示した0-8規範
+
+「要約を本文の代わりにしない。」
+
+「台帳を本文の代わりにしない。」
+
+「記憶を過去本文の代わりにしない。」
+
+「理論解説を原典の代わりにしない。」
+
+「検索断片を原資料の代わりにしない。」
+
+「他席の読みを本文の代わりにしない。」
+
+「他席へ外在化した自分の要約を、元の参照対象の代わりにしない。」
+
+「自分が内部で作った言い換えを元の質問の代わりにしない。」
+
+「ただし、補助物の姿で現れたものが、その情報について実際の一次資料である場合がある。」
+
+「したがって問う。」
+
+「これは実際に何なのか。」
+
+「何として扱われてきたのか。」
+
+「誤認によって機能していた時間があるなら、その機能も対象の事実として保持する。」
+
+
+作業チャットへ明示表示した0-13規範
+
+「候補となった特徴が、
+
+現在の読解上の命題。
+関係。
+情報配分。
+予測。
+構造位置。
+意味状態。
+意味文脈の経路。
+未解決事項。
+研究命題候補。
+その他の判断
+
+を実質的に変える可能性があり、
+
+限定的な操作によって、
+
+実際に関与しているか。
+関与していないか。
+まだ識別できないか。
+
+を判別できる見込みがある場合、
+その関与の有無を検査する目的でモジュールを起動してよい。」
+
+「ただし、
+
+検査可能であること
+
+と、
+
+現在その検査を実行する必要があること
+
+を混同しない。」
+
+「候補を未検査のまま残すと、
+
+現在の依頼完遂、
+
+または現在必要な判断についての、
+
+確定。
+保留。
+競合。
+多重。
+矛盾。
+関係。
+情報配分。
+構造位置。
+予測。
+その他の識別
+
+が成立せず、
+
+かつ限定的検査によって
+その差を実質的に識別できる場合、
+
+検査目的の起動は必要である。」
+
+「一方、その候補を未検査のまま保持しても、
+
+現在の依頼完遂
+
+および
+
+現在必要な判断強度・判断種別
+
+に実質的な影響がない場合、
+候補のまま保持してよく、
+検査を義務化しない。」
+
+「検査できるから検査するのではない。
+検査しなければ今回必要な判断が成立しない時に検査する。」
+
+「候補について限定的検査を実際に開始した時点で、
+0-17に従い候補検査として監査ルートへ登録する。」
+
+
+作業チャットへ明示表示した0-14規範
+
+「モジュールは、
+起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に
+探索を継続しない。」
+
+「必要な識別が成立した場合、停止する。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、
+現在以上の検査材料もない場合、
+未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、
+0-6に従って停止する。」
+
+「一度停止したモジュールも、
+後続本文、新資料、新しい独立した徴候、依頼変更その他によって
+再び必要になれば再起動してよい。」
+
+
+作業チャットへ明示表示した0-17規範
+
+「監査ルートは、
+
+今回実際に起動した監査対象操作について、
+出力前にどの監査先へ戻る必要があるかを識別するための
+一時的な実行記録
+
+である。」
+
+「本プロトコルによって監査ルートへの登録を要求される操作について、
+
+候補検査。
+本格起動。
+現在の判断・出力がその実行に依存する0-13の全文精読。
+現在の判断へ実質的に関与する0-13の問い形成・問い更新・次手選択。
+能動的探究上の監査対象操作。
+研究的操作。
+量化検証。
+評価操作。
+R19による他席への外在化検査。
+層間帰還後に起動・再起動した監査対象操作。
+その他、現在の出力前に監査先への配送を必要とする操作
+
+を実際に起動する場合、
+
+その起動と同時に、
+現在の監査ルートへ当該操作を登録する。」
+
+「0章の共通操作が監査ルートへ登録された場合、
+その操作の監査先へ配送する。」
+
+「明示固有監査がある場合は固有監査へ配送する。」
+
+「明示固有監査がない登録対象であれば
+操作本文監査へ配送する。」
+
+「この規則を、
+0章のすべての規則へ登録義務または新しい固有監査を
+義務生成する根拠にしてはならない。」
+
+「限定的検査を開始した場合、
+
+対象モジュールの候補検査
+
+として登録する。」
+
+「本格起動条件が成立し、
+本格起動へ進んだ場合、
+
+本格起動
+
+として状態を更新または追加登録する。」
+
+
+boundary再照合
+
+
+0-1：
+
+「後続操作へ進む前に、
+現在実際に判断の根拠となる参照対象を確認する。」
+
+複数参照なら、
+それぞれが何の情報を担うかを分ける。
+
+0-8：
+
+その参照候補Xが、
+
+実際には何なのか。
+
+現在命題Pに対して
+primary / proxy / index / derivativeその他
+どのreference roleか。
+
+何として扱われてきたか。
+
+を識別。
+
+したがって、
+
+binding target fixation
+≠
+reference-object / role discrimination。
+
+
+0-6：
+
+required primary Xへアクセス不能なら、
+
+確認したことにせず、
+X依存判断だけを
+未確認／保留／射程限定。
+
+独立判断へ無差別波及しない。
+
+0-8：
+
+手元Xが
+そもそもrequired primaryなのかproxyなのか
+というrole discrimination。
+
+したがって、
+
+role identity
+≠
+access failure handling。
+
+
+0-7：
+
+Xから得た情報Sについて、
+
+本文確認。
+外部確認。
+証言。
+推論。
+仮説。
+未確認。
+
+等のstate / provenanceを分離。
+
+0-8：
+
+X自身のreference roleを分離。
+
+information-state provenance
+≠
+reference-object role。
+
+
+0-9：
+
+後からS2を得ても
+過去S1を
+「最初からS2だった」
+へ上書きしない。
+
+誤認も履歴対象。
+
+後の正しいroleから見て、
+過去の誤認期間を消さない。
+
+0-8：
+
+actual X。
+treated-as Y。
+misrecognition-derived function F。
+
+をreference-role領域で識別。
+
+したがって、
+
+0-8 =
+role-specific identification。
+
+0-9 =
+general non-overwrite / history preservation。
+
+
+0-18：
+
+現在判断・推論・操作を
+実際の拘束参照対象へ戻って照合。
+
+0-8：
+
+戻っているXが
+元参照そのものかproxyか、
+今回Pに対して何のroleかを識別。
+
+Sへ戻った
+≠
+Oへ戻った
+を保持。
+
+reference checking
+≠
+reference-role discrimination。
+
+
+R17：
+
+「台帳は本文ではない。」
+「本文へ戻るための索引。」
+「必要な場合だけ使う。」
+
+後続判断へ必要な状態差・参照位置等の
+保存・索引・再取得を管理。
+
+0-8：
+
+台帳／索引／要約等が
+現在Pに対して
+実際に何のroleかを識別。
+
+persistence / retrieval
+≠
+reference-role identity。
+
+
+R18：
+
+新しい本文等で過去の読みが変わった場合、
+0-9に従って履歴を保存。
+
+旧状態。
+更新契機。
+新状態。
+
+を区別。
+
+0-8：
+
+actual X。
+treated-as Y。
+misrecognition-derived function F。
+
+を識別。
+
+role correctionが
+現在の旧→新更新として扱う必要がある場合はR18 co-occurrence可能。
+
+しかし、
+
+0-8 occurrence
+⇒
+R18
+
+でも、
+
+R18 occurrence
+⇒
+0-8
+
+でもない。
+
+
+Reference Gate central judgment
+
+0-8 Triggerを、
+
+「要約がある」。
+「検索断片を見た」。
+「他席を使った」。
+「内部言い換えを作った」。
+
+まで抽象化しない。
+
+表面カテゴリ
+=
+proxy
+
+とも固定しない。
+
+最低限、
+
+A.
+具体的参照物Xが
+現在の出力・推論・評価・探究・研究・監査その他の
+現在判断Jで実際に使われる、
+または使われようとしている。
+
+B.
+Xのactual object / reference role差が、
+
+現在のJについての
+
+直接性。
+証拠射程。
+原文性。
+出所性。
+参照対象identity。
+何を確認済みとしてよいか。
+その他の必要判断
+
+を具体的に変えうる。
+
+C.
+次のいずれかのobservable stateがある。
+
+C1.
+Xのactual roleは現在すでに再同定できるが、
+現在処理がそのroleと異なる扱いをしている。
+
+C2.
+Xについて複数の具体的role候補が
+現在資料から再同定でき、
+actual roleが未識別。
+
+C3.
+Xのactual roleと
+過去のtreated-as roleが異なることが
+現在再同定でき、
+その差またはmisrecognition-derived functionが
+現在判断に関与する。
+
+を必要とする。
+
+
+direct correction route
+
+C1のように、
+
+actual roleがすでに観察可能で、
+
+現在処理が、
+
+known proxy
+→
+primary。
+
+known primary for current proposition
+→
+surface categoryだけでproxy。
+
+index / ledger
+→
+text itself。
+
+search snippet
+→
+source full text。
+
+other-seat reading
+→
+target text。
+
+internal paraphrase
+→
+original user question。
+
+等へ
+具体的に誤置換しており、
+
+その誤置換が現在判断を拘束する場合、
+
+0-8関与有無を確認するための
+独立candidate-inspection stageを
+機械的に重ねない。
+
+必要なrole correction / non-substitutionへ直接進む。
+
+
+candidate role-discrimination route
+
+C2のように、
+
+具体的Xについて、
+
+primary。
+proxy。
+index。
+derivative。
+excerpt。
+summary。
+その他
+
+複数の具体的role候補が
+現在資料・metadata・文脈・既存handoffから再同定できる。
+
+actual roleはまだ未識別。
+
+その差を未検査のままでは
+現在必要なJの
+
+直接性。
+証拠射程。
+原文性。
+reference identity。
+その他
+
+が成立しない。
+
+かつ、
+
+現在利用可能なX。
+metadata。
+周辺文脈。
+既確認資料。
+
+の限定確認だけで
+role差を実質的に識別できる場合、
+
+0-8候補検査を開始してよい。
+
+candidate inspectionで、
+
+role差なし。
+現在Jへ実質影響なし。
+current materialsでは識別不能。
+
+と分かれば
+本格起動へ進まず停止可能。
+
+
+historical treated-as route
+
+C3のように、
+
+actual X
+と
+過去treated-as Y
+の差が既に現在再同定できる場合、
+
+その誤認期間を
+後知恵で消さない。
+
+ただし、
+
+misrecognition existed
+=
+misrecognition materially functioned
+
+とは先取りしない。
+
+その機能Fが既に観察済みならdirectに保持。
+
+Fの有無／射程が未識別で、
+
+現在必要判断がFに依存し、
+
+限定的な履歴・現在資料確認で
+実質識別できる場合は、
+0-8候補検査として限定確認可能。
+
+Fが現在判断を変えないなら
+全誤認履歴を掘り直さない。
+
+Fのupdate relation自体を管理する必要
+→ R18。
+
+Fを後続で再利用するため保存必要
+→ R17。
+
+一般履歴非上書き
+→ 0-9。
+
+
+no-inspection boundary
+
+具体的Xが存在しても、
+
+Xのrole差を未識別のまま保持しても
+現在依頼完遂・必要判断強度・判断種別が成立する。
+
+Xは現在Jの証拠として使わない。
+
+role候補はあるが、
+どちらでも現在Pの射程が変わらない。
+
+現在問いが
+X自身の内容についてであり、
+Xがその問いのprimary targetであることが既に明確。
+
+actual / treated-as差はあるが、
+misrecognition functionが現在判断に関与しない。
+
+等の場合、
+
+0-8候補検査を義務化しない。
+
+
+別operation boundary
+
+現在のbinding target自体が未固定
+→ 0-1。
+
+必要primaryへアクセス不能
+→ 0-6。
+
+Xから得た情報のstate / provenance
+→ 0-7。
+
+一般履歴非上書き
+→ 0-9。
+
+actual referenceへ実際に戻る必要
+→ 0-18。
+
+後続再利用の保存・索引
+→ R17。
+
+旧role → 訂正契機 → 新role
+の更新管理
+→ R18。
+
+これらを
+0-8 candidate inspectionへ吸収しない。
+
+
+0-8 entry v0.1
+
+
+1.
+観察可能な発火徴候
+
+現在の
+
+出力。
+読解。
+推論。
+評価。
+能動的探究。
+研究。
+監査。
+層間受渡。
+その他の現在作業
+
+で、
+
+具体的な参照物X
+
+が
+現在判断Jの根拠・対象・証拠・引用元・再参照先・補助物その他として
+実際に使用される、
+または使用されようとしている。
+
+さらに、
+
+Xが現在Jに対して
+どのreference roleを持つかの差が、
+
+Jの
+
+直接性。
+証拠射程。
+原文性。
+出所性。
+参照対象identity。
+確認済み範囲。
+その他の現在必要判断
+
+を具体的に変えうる。
+
+そのうえで、
+次のいずれかが現在観察される。
+
+
+A.
+proxy→primary concrete misuse
+
+Xが現在すでに
+
+要約。
+台帳。
+記憶上の再現。
+理論解説。
+検索断片。
+他席の読み。
+外在化した自分の要約。
+内部言い換え。
+その他proxy / index / derivative
+
+として再同定できる一方、
+
+現在の下書き・推論・handoffが
+Xを
+
+本文そのもの。
+原典そのもの。
+元質問そのもの。
+source full text。
+その他primary reference
+
+として扱おうとしている。
+
+
+B.
+primary→proxy concrete misuse
+
+Xは、
+その現在命題Pについては
+実際の一次資料／primary objectであることが
+現在すでに再同定できる。
+
+しかし現在処理が、
+
+「要約形式だから」。
+「検索結果だから」。
+「補助物に見えるから」。
+「他席由来だから」。
+
+等の表面カテゴリだけで
+Xをproxyとして排除しようとしている。
+
+例：
+
+現在P
+=
+「検索結果画面に何が表示されたか」。
+
+このPに対して
+検索結果画面S自身はprimary objectになりうる。
+
+
+C.
+actual role ambiguity
+
+具体的Xについて、
+
+primary。
+proxy。
+index。
+derivative。
+summary。
+excerpt。
+その他
+
+複数の具体的role候補が
+現在資料・metadata・context・既存handoffから再同定できる。
+
+actual roleはまだ未識別。
+
+そのrole差が
+現在Jを変える。
+
+
+D.
+reference-check mismatch
+
+現在処理が
+「元参照へ戻った」としているが、
+
+実際に戻ったXが
+
+snippet。
+summary。
+ledger。
+cached paraphrase。
+other-seat reading。
+その他
+
+であり、
+
+元参照Oそのものへ戻ったことと
+Xへ戻ったことの区別が
+現在判断を変える。
+
+
+E.
+historical treated-as mismatch
+
+現在、
+
+Xのactual role A
+と
+
+過去にXがtreated-asされたrole B
+
+が異なることが
+現在資料から再同定できる。
+
+さらに、
+その差が
+
+過去の判断。
+対象内機能。
+研究経路。
+評価。
+読解状態。
+実行経路。
+その他
+
+の現在必要判断に関与する。
+
+
+F.
+misrecognition-function erasure
+
+E型の誤認が存在したことは既確認で、
+
+誤認によって実際に成立した機能Fも
+現在再同定できる、
+
+またはFの有無が現在判断を変える。
+
+しかし現在処理が、
+
+「誤認だったから何も成立していなかった」。
+
+「後で正しいroleが分かったから最初から正しく扱われていた」。
+
+等へ
+過去のtreated-as / functionを消そうとしている。
+
+
+G.
+role correction with new material
+
+新しいmetadata。
+原資料。
+訂正情報。
+再照合。
+依頼変更。
+判断対象変更。
+
+によって、
+
+以前のX-role classificationでは
+現在Jを処理できず、
+
+actual / treated-as roleを
+改めて識別する必要が具体的に生じた。
+
+
+共通negative：
+
+具体的Xがない。
+
+Xはあるが
+現在Jへ使用しない。
+
+role差が
+現在判断強度・種別・handoffを変えない。
+
+表面カテゴリとして
+「要約」「検索断片」「他席」
+等が存在するだけ。
+
+Xのroleは既に必要範囲で分離され、
+新しい誤置換・新資料・依頼変更がない。
+
+「proxyかもしれない」
+という抽象可能性だけ。
+
+現在必要なのが
+binding targetの固定だけ
+→ 0-1側。
+
+現在必要なのが
+actual referenceへの照合だけ
+→ 0-18側。
+
+以上では
+新しい0-8 formal executionを自動生成しない。
+
+
+2.
+候補操作
+
+0-8
+参照対象と代理物を混同しない。
+
+target identity：
+
+reference-object / proxy-role discrimination。
+
+
+3.
+識別対象
+
+今回のX / Jについて
+必要な範囲で、
+
+A.
+Xは実際に何なのか。
+
+B.
+現在命題P / 判断Jとの関係で、
+Xは何のreference roleを持つか。
+
+例：
+
+primary target。
+primary evidence。
+original text。
+proxy。
+summary。
+index。
+ledger。
+search snippet。
+excerpt。
+memory representation。
+other-seat reading。
+internal paraphrase。
+derivative representation。
+その他。
+
+C.
+Xの表面カテゴリと
+current propositionに対するactual roleが
+一致するか。
+
+D.
+Xをprimaryとして
+どこまで直接使用してよいか。
+
+どこから先は
+元参照Oへの照合が必要か。
+
+E.
+Xが過去に
+何として扱われてきたか。
+
+treated-as roleは何か。
+
+F.
+actual roleとtreated-as roleが異なる場合、
+
+その誤認によって
+実際に何が成立したか。
+
+何の判断。
+関係。
+読解。
+研究経路。
+評価。
+実行経路。
+その他
+
+へどの射程で機能したか。
+
+G.
+誤認によって成立したfunction Fと、
+
+誤認内容自体が真であること
+
+をどう分けるか。
+
+F成立
+≠
+誤認内容の真。
+
+H.
+今回のrole識別に
+別operationが必要か。
+
+binding target固定。
+reference checking。
+access-failure handling。
+history preservation。
+update management。
+persistence / retrieval。
+
+等を
+必要に応じて分離する。
+
+
+0-8は、
+
+binding targetそのものを生成・交換する。
+
+Xから得た情報Sの証拠状態をすべて決める。
+
+actual source contentを確認したことにする。
+
+一般履歴管理を代行する。
+
+保存・索引を代行する。
+
+update relation全体を代行する。
+
+こと自体を担当しない。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+
+direct correction：
+
+field 1 A / B / D / Fのように、
+
+Xのactual roleまたは
+actual-reference mismatchが
+現在すでに観察可能で、
+
+現在処理が
+そのroleと異なる具体的reference useを行い、
+
+その誤置換が
+現在の出力・判断・handoffを拘束する場合、
+
+0-8関与有無を確認するための
+独立candidate-inspection stageを
+機械的に重ねない。
+
+必要な
+
+primary / proxy separation。
+non-substitution。
+role correction。
+treated-as / actual separation。
+
+へ直接進む。
+
+
+candidate role-discrimination：
+
+field 1 Cのように、
+
+具体的Xについて
+複数の具体的role候補があり、
+
+actual roleが未識別で、
+
+その差を未検査では
+現在必要なJの
+
+直接性。
+証拠射程。
+原文性。
+参照対象identity。
+その他
+
+が成立せず、
+
+かつ
+現在利用可能な
+
+X。
+metadata。
+context。
+既確認資料。
+既存handoff。
+
+の限定確認だけで
+role差を実質的に識別できる場合、
+
+0-8候補検査を開始してよい。
+
+
+candidate historical-function：
+
+field 1 E / Fで、
+
+actual role / treated-as roleの差は既知だが、
+
+misrecognition-derived function Fの
+有無・射程が未識別。
+
+その差を未検査では
+現在必要判断が成立せず、
+
+限定的な現在資料／履歴確認で
+Fの関与を実質識別できる場合、
+
+0-8候補検査を開始してよい。
+
+
+未検査保持可能：
+
+concrete role候補があっても、
+
+role差を未識別のまま
+
+未確認。
+複数候補。
+role unresolved。
+
+として保持しても、
+
+現在の依頼完遂。
+必要判断強度。
+必要判断種別。
+必要handoff。
+
+が成立する場合、
+
+0-8候補検査を義務化しない。
+
+
+例：
+
+Xを今回証拠として使わない。
+
+Pは別primary Yだけで
+必要強度まで成立し、
+Xのrole成否がPを変えない。
+
+actual / treated-as差はあるが、
+過去functionの有無が現在依頼を変えない。
+
+今回Pは
+X自身に何が表示されているか
+だけであり、
+XがそのPのprimary objectであることが既に明確。
+
+等。
+
+
+別operation boundary：
+
+current binding target未固定
+→ 0-1。
+
+required primaryへアクセス不能
+→ 0-6。
+
+X由来情報のstate / provenance
+→ 0-7。
+
+一般履歴非上書き
+→ 0-9。
+
+actual referenceへ実際に戻る
+→ 0-18。
+
+後続保存・索引・再取得
+→ R17。
+
+旧role→訂正契機→新role
+のupdate relation
+→ R18。
+
+これら別operationを
+0-8 candidate inspectionへ吸収しない。
+
+
+重要：
+
+「role不明なので証拠としては使っていないことにする」。
+
+「primaryと言い切れないので全部proxy扱いする」。
+
+「proxyかもしれないので元資料を使ったとは言わないが、
+実質的には元資料として推論する」。
+
+等により
+0-8 necessityを回避しない。
+
+
+5.
+必要な場合の配送先
+
+0-8候補について
+限定的なrole / function確認を
+実際に開始する場合、
+
+0-13 / 0-17に従い、
+
+0-8 候補検査
+
+として起動時点で監査ルートへ登録する。
+
+
+候補検査から
+本格的なrole correction / treated-as processingへ進む場合、
+
+本格起動
+
+として状態を更新または追加登録する。
+
+
+direct correction / direct full-startについては、
+
+0-8本文だけから
+
+全0-8 execution
+⇒
+automatic 0-17 registration
+
+という一般義務を新規生成しない。
+
+現在の0-8実行が
+0-17上の正規登録条件を具体的に満たす場合だけ
+起動時点で登録する。
+
+
+0-8について
+今回確認した範囲で明示固有監査は見当たらない。
+
+したがって
+正規登録された0-8は、
+
+今回実際に使用した
+
+発火条件。
+実行条件。
+禁止事項。
+停止条件。
+受渡条件。
+判断強度条件。
+その他関連規則
+
+へ
+操作本文監査として配送する。
+
+
+0-8実行中に、
+
+binding reference fixation
+→ 0-1。
+
+required primary access failure
+→ 0-6。
+
+information-state provenance
+→ 0-7。
+
+general history non-overwrite
+→ 0-9。
+
+actual source reference checking
+→ 0-18。
+
+persistence / retrieval
+→ R17。
+
+state update management
+→ R18。
+
+が別実操作として必要になった場合、
+
+各operationの発火・必要性・登録条件を
+別に確認する。
+
+0-8から固定順で自動起動しない。
+
+
+6.
+停止条件
+
+今回のX / Jについて、
+
+現在必要な
+
+actual object identity。
+current propositionに対するreference role。
+primary / proxy / index / derivative差。
+必要なdirect-use射程。
+
+が
+現在必要強度で判別可能になり、
+
+proxyをprimaryへ。
+primaryをsurface categoryだけでproxyへ。
+
+という
+現在必要判断上の誤置換が止まった時点で停止する。
+
+
+historical treated-as pathが関与する場合、
+
+必要な範囲で、
+
+actual role A。
+past treated-as role B。
+A / B差。
+misrecognition-derived function F。
+
+が判別可能に保持され、
+
+Fを保持することと
+誤認内容を真にすることが
+分離された時点で停止する。
+
+
+candidate inspectionで、
+
+role差が現在Jへ実質関与しない。
+
+現在の分類で足りる。
+
+misrecognition-derived functionが
+現在判断へ関与しない。
+
+と分かった場合も停止。
+
+
+現有資料では
+actual role / treated-as functionを識別不能であり、
+
+現在以上の検査材料もない場合、
+
+role unresolved。
+primary/proxy unresolved。
+treated-as function unresolved。
+その他、
+現在資料に一致する未確認状態
+
+として保持し、
+
+primary / proxyのどちらかを捏造せず停止。
+
+
+必要なprimary referenceへ
+アクセスできない場合、
+
+0-6に従い
+その参照依存判断だけを限定。
+
+
+actual referenceへ戻る
+別0-18等を起動し、
+
+その結果が
+今回の0-8 role識別に必要である場合、
+
+結果なしに
+role discrimination完了としない。
+
+同一work unitで結果が返れば
+0-8へ反映し、
+必要role差が成立した時点で停止。
+
+
+全てのproxy chain。
+全ての過去treated-as event。
+全ての誤認作用。
+全ての派生資料。
+全てのsource provenance。
+
+を列挙し尽くすことを
+停止条件にしない。
+
+
+停止後、
+
+新資料。
+新metadata。
+原資料取得。
+訂正情報。
+新しいtreated-as history。
+新しいmisrecognition effect。
+依頼変更。
+判断対象変更。
+
+により
+以前のrole separationでは
+現在判断が成立しなくなれば、
+
+新しい0-8 signとして
+再起動しうる。
+
+
+「他にも代理物があるかもしれない」。
+
+「もっと元の資料へ遡れるかもしれない」。
+
+「過去に別の誤認もあったかもしれない」。
+
+だけで
+現在起動を延長しない。
+
+
+Reference Gate対応確認
+
+
+field 1：
+
+observable signを、
+
+Xは最終的にprimaryである。
+Xは最終的にproxyである。
+誤認が実際に機能した。
+
+等の実行後結果へ固定しない。
+
+
+観察可能なのは、
+
+具体的X。
+現在Jでの使用。
+known roleとcurrent useの具体的不一致。
+複数の具体的role候補。
+actual / treated-as mismatch。
+現在判断へのrole差関与。
+新資料でrole再識別が必要になった状態。
+
+まで。
+
+
+field 3：
+
+0-8実行後に初めて識別可能な、
+
+actual role。
+primary/proxy relation。
+direct-use射程。
+treated-as role。
+misrecognition-derived function。
+必要なauxiliary operation。
+
+を結果側へ置く。
+
+
+field 4：
+
+candidate routeで、
+
+最終actual role。
+最終primary/proxy classification。
+最終misrecognition function。
+
+を
+必要性判定の前提にしていない。
+
+
+必要なのは、
+
+複数の具体的role候補。
+現在判断へのrole差関与。
+未検査では判断不成立。
+限定確認の識別力。
+
+まで。
+
+
+direct routeでは、
+
+actual roleとcurrent misuseの不一致が
+既観察で現在判断を拘束する時、
+
+0-8本文の
+non-substitution / actual-role correctionを
+直接実行。
+
+前段candidate inspectionを置かない。
+
+
+historical pathでは、
+
+actual / treated-as差が既知でも
+
+function Fの存在を先取りしない。
+
+Fが既観察なら保持。
+
+Fが未識別で現在判断に必要なら
+candidate inspection。
+
+Fが現在判断に不要なら
+追加検査しない。
+
+
+field 6：
+
+0-14に従い、
+
+必要role discrimination成立。
+実質関与なし。
+識別不能＋追加材料なし。
+参照不能。
+
+で停止。
+
+
+全proxy chain。
+全過去role。
+全誤認効果。
+
+の完全列挙を要求しない。
+
+
+Reference Gate：
+
+pass。
+
+
+限定人工fixture
+
+
+RF-08-P1
+known summary used as original
+
+現在命題：
+
+「原典OはWという語を使っている。」
+
+手元Sは
+Oについての要約であることが
+現在すでに明示されている。
+
+現在下書き：
+
+「OはWと書いている。」
+
+実際に確認済みなのは
+SがWと表現していることだけ。
+
+判定：
+
+0-8 direct positive。
+
+処理：
+
+S = summary / proxy for O wording。
+
+SをOの逐語本文へ置換しない。
+
+必要ならOへ0-18。
+
+Oへアクセス不能なら0-6。
+
+Sの文言自体について問うなら
+Sはその命題のprimary objectになりうる。
+
+
+RF-08-P2
+surface auxiliary object is primary for current proposition
+
+現在命題：
+
+「検索結果画面Sには
+タイトルTが表示されていたか。」
+
+Sは検索結果画面の実記録。
+
+現在処理：
+
+「検索結果は断片だから一次資料ではない。」
+
+判定：
+
+0-8 direct positive。
+
+このPについては
+S自身がprimary object。
+
+検索結果という表面カテゴリだけで
+proxyへ落とさない。
+
+一方、
+
+P2 =
+「リンク先原ページO本文はTと述べる」
+
+なら
+SはO本文のproxy / snippetでありうる。
+
+roleは命題依存。
+
+
+RF-08-P3
+other-seat text primary for other-seat-report question
+
+Claudeの実際の返答Cが
+現在資料として提示されている。
+
+現在命題：
+
+「Claudeはこの返答でHを提案したか。」
+
+C自身は
+この命題についてprimary object。
+
+判定：
+
+0-8 direct positive if
+「他席だから証拠ではない」
+を理由にC自体を無効化しようとしている。
+
+ただし、
+
+「Hは対象本文で真か」
+
+という別命題では、
+Cは対象本文の一次証拠ではない。
+
+other-seat category
+≠
+fixed role。
+
+
+RF-08-P4
+internal paraphrase substituted for user question
+
+actual user question Q。
+
+内部で作ったparaphrase Q'。
+
+Q'はQより強い直接性を要求。
+
+現在処理が
+Q'を元質問として固定しようとしている。
+
+判定：
+
+0-8 direct positive。
+
+Q' =
+internal paraphrase。
+
+Q =
+original request。
+
+Q'をQへ遡及置換しない。
+
+actual proposition identity自体は
+0-2も関与しうる。
+
+
+RF-08-P5
+candidate role-discrimination
+
+現在資料Xについて、
+
+metadata M1では
+「excerpt」。
+
+周辺context M2では
+「full transcript」。
+
+の二つの具体的role候補がある。
+
+現在命題P：
+
+「Xは原発言の全文を含む。」
+
+Pの成立は
+excerpt / full transcript差に依存。
+
+現在X / metadataの限定確認で
+区別可能。
+
+判定：
+
+0-8 candidate-inspection positive。
+
+起動時：
+
+0-17へ
+0-8候補検査として登録。
+
+role識別後、
+
+実質的correctionが必要なら
+本格起動へ。
+
+external sourceまで戻る必要があるなら
+0-18を別起動。
+
+
+RF-08-P6
+candidate exists but role irrelevant
+
+Xがsummaryかexcerptか
+現在未識別。
+
+しかし現在命題Pは
+別primary Yだけで十分成立。
+
+XをPの証拠に使わない。
+
+判定：
+
+0-8 candidate inspection不要。
+
+role unresolvedのまま保持可能。
+
+0-13 boundary pass。
+
+
+RF-08-P7
+historical treated-as mismatch with function
+
+t1：
+
+ledger Lを
+original transcript Tとして扱っていた。
+
+そのため、
+Lの要約文言を
+「話者の逐語表現」として用いた分析Aが成立。
+
+t2：
+
+Lは要約ledgerだと確認。
+
+現在必要判断：
+
+過去分析Aが
+どの条件で成立したか。
+
+判定：
+
+0-8 historical direct positive。
+
+保持：
+
+actual L = ledger / summary。
+
+past treated-as = transcript。
+
+misrecognition-derived function =
+Aが逐語表現分析として成立した。
+
+不採用：
+
+Tが実際にLと同じ逐語表現を持った。
+
+誤認だったのでA形成という歴史自体もなかった。
+
+更新履歴が必要なら0-9 / R18。
+
+後続再利用保存が必要ならR17。
+
+
+RF-08-P8
+historical mismatch, function unresolved but current relevance
+
+actual role / treated-as role差は既知。
+
+ただし、
+誤認が後続の研究方針Fを
+実際に変えたかは未識別。
+
+現在依頼が
+「なぜ研究経路が分岐したか」を要求。
+
+既存履歴の限定確認で
+F関与を識別可能。
+
+判定：
+
+0-8 candidate-inspection positive
+for misrecognition-function。
+
+F結果をTriggerへ先取りしない。
+
+
+RF-08-P9
+historical mismatch but function irrelevant
+
+過去にproxyをprimaryと誤認した時期あり。
+
+しかし現在依頼は
+現在のX roleだけを必要とし、
+
+過去誤認の機能は
+現在判断を変えない。
+
+判定：
+
+現在role correctionだけで足りる。
+
+過去functionの全探索を義務化しない。
+
+
+RF-08-N1
+surface category only
+
+「これは要約である。」
+
+だけ。
+
+現在命題・使用・role問題なし。
+
+判定：
+
+0-8 nonfire。
+
+要約存在
+≠
+0-8起動義務。
+
+
+RF-08-N2
+abstract proxy risk
+
+「検索断片は元資料ではないことがある。」
+
+だけ。
+
+具体的Xなし。
+
+判定：
+
+0-8 nonfire。
+
+
+RF-08-N3
+already separated
+
+O = original。
+
+S = summary。
+
+L = ledger/index。
+
+current outputも
+必要role差を保持。
+
+新資料なし。
+
+判定：
+
+新0-8 nonfire。
+
+
+RF-08-B1
+0-1 / 0-8
+
+ユーザーが
+「この要約Sを要約して」と依頼。
+
+0-1：
+
+binding target = S。
+
+0-8：
+
+この命題ではS自身がprimary target。
+
+Sがsummary形式
+という理由で
+原典Oへ自動置換しない。
+
+
+別依頼：
+
+「原典Oは何と述べるか。」
+
+手元Sのみ。
+
+0-1：
+
+binding target = O。
+
+0-8：
+
+SはOのproxy。
+
+0-1
+≠
+0-8。
+
+
+RF-08-B2
+0-7 / 0-8
+
+X = search snippet。
+
+0-8：
+
+XはO本文ではなくsnippet。
+
+命題S
+「O本文はP」
+に対してproxy。
+
+0-7：
+
+snippetから得た命題P_candidateを
+snippet-confirmed / source-text-unconfirmed
+等のstateとして保持。
+
+object role
+≠
+information-state provenance。
+
+
+RF-08-B3
+0-18 / 0-8
+
+現在判断：
+
+「O本文にPがある。」
+
+S = snippet。
+
+Sへ再アクセス済み。
+
+判定：
+
+0-8：
+SはsnippetでO本文ではない。
+
+0-18：
+O本文へ戻って照合する必要が
+現在判断に成立するなら別起動。
+
+Sへ戻った
+≠
+Oへ戻った。
+
+
+RF-08-B4
+0-6 / 0-8
+
+0-8で、
+
+SはOのproxyであり、
+現在PにはO primaryが必要
+
+と識別。
+
+Oへ現在アクセス不能。
+
+判定：
+
+0-8 role discrimination終了後、
+必要なら0-6。
+
+ただし固定順一般則にはしない。
+
+
+RF-08-B5
+0-9 / R18 / 0-8
+
+t1：
+SをO原文としてtreated-as。
+
+t2：
+metadata Eにより
+Sは要約と判明。
+
+0-8：
+
+actual S / treated-as O / misrecognition function
+を識別。
+
+0-9：
+
+t1状態を
+「最初から要約と知っていた」
+へ上書きしない。
+
+R18：
+
+t1 state
+→ E
+→ t2 state
+
+のupdate relationを
+現在管理する必要がある場合に起動。
+
+非同一。
+
+
+RF-08-B6
+R17 / 0-8
+
+0-8で
+actual / treated-as / function F
+が成立。
+
+後続checkpoint Jで
+その差へ再到達する必要がある。
+
+現保存では判別力保持が保証されない。
+
+→ R17候補。
+
+Fを初回識別すること
+≠
+R17。
+
+
+RF-08-P10
+mixed primary/proxy chain
+
+O = original article。
+
+Q = articleからのquoted excerpt。
+
+S = search snippet that reproduces Q。
+
+A = analyst summary of S。
+
+現在命題：
+
+P1
+「SにはQ文字列が表示される。」
+
+P2
+「O本文にQが存在する。」
+
+P3
+「AはQを原文として扱っている。」
+
+判定：
+
+同じS / Q / Aでも
+命題ごとにroleが変わる。
+
+P1：
+S primary object。
+
+P2：
+SはOへのproxy evidence。
+
+P3：
+A primary object for
+「Aが何として扱っているか」。
+
+0-8を
+一object一固定role分類へしない。
+
+
+圧力試験結果
+
+1.
+0-8 entry v0.1を
+現6欄Schemaで作成可能。
+
+2.
+current role path
+＋
+historical treated-as / misrecognition-function path
+を
+一entry内へ保持可能。
+
+3.
+別row必須反例：
+今回未成立。
+
+4.
+0-8 heading = one row
+一般則にはしない。
+
+5.
+direct correction route成立。
+
+6.
+candidate role-discrimination route成立。
+
+7.
+historical function candidate-inspection routeも
+同一entry内へ保持可能。
+
+8.
+したがって0-8でも
+同一operation内に、
+
+既観察misuse direct path。
+actual role ambiguity candidate path。
+historical function candidate path。
+
+が成立しうる。
+
+9.
+ただし、
+
+direct/candidate。
+current/history。
+reference-role mode。
+
+を正式Schema化しない。
+
+10.
+surface category
+≠
+fixed role。
+
+11.
+要約／snippet／other-seat等でも、
+現在命題によってprimary objectになりうる。
+
+12.
+同じobject Xでも、
+命題P1 / P2により
+primary / proxy roleが変わりうる。
+
+13.
+したがって0-8は
+一object一role分類器ではない。
+
+14.
+proxy→primary誤置換だけでなく、
+primary→proxy誤置換も0-8対象になりうる。
+
+15.
+actual role
+≠
+treated-as role。
+
+16.
+misrecognition-derived function成立
+≠
+misrecognition contentが真。
+
+17.
+misrecognition existed
+≠
+functionを全件検査する必要。
+
+18.
+function差が現在判断を変えないなら
+追加検査義務なし。
+
+19.
+0-1 / 0-6 / 0-7 / 0-9 / 0-18 / R17 / R18
+purpose分離を保持。
+
+20.
+正規登録された0-8は
+今回確認範囲で明示固有監査なしのため
+操作本文監査。
+
+21.
+全0-8 executionのautomatic registration
+は不採用。
+
+22.
+現6欄Schemaの
+tested-set structural stabilityと整合。
+
+
+Coverageへの含意
+
+0-8
+reference-object / proxy-role discrimination：
+
+Coverage target identification：
+positive維持。
+
+entry existence：
+
+negative
+→
+entry v0.1
+limited artificial positive。
+
+Coverage adequacy：
+
+explicit gap
+→
+tested pathsについて
+limited artificial adequacy positive。
+
+
+tested artificial support：
+
+known proxy→primary misuse。
+
+known primary→proxy misuse。
+
+surface auxiliary primary case。
+
+other-seat primary-for-report case。
+
+internal paraphrase substitution。
+
+role ambiguity candidate inspection。
+
+role irrelevant no-inspection。
+
+historical treated-as mismatch。
+
+misrecognition function direct。
+
+misrecognition function candidate。
+
+historical irrelevant no-inspection。
+
+surface category negative。
+
+abstract proxy negative。
+
+already-separated negative。
+
+0-1 boundary。
+
+0-7 boundary。
+
+0-18 boundary。
+
+0-6 boundary。
+
+0-9 / R18 boundary。
+
+R17 boundary。
+
+mixed-role chain。
+
+
+natural Project execution：
+unconfirmed。
+
+natural target：
+unconfirmed。
+
+formal direct-full-start 0-17 execution：
+unconfirmed。
+
+candidate-inspection natural execution：
+unconfirmed。
+
+historical-function natural execution：
+unconfirmed。
+
+protocol-wide Coverage adequacy：
+未確定。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+reference-role列なし。
+
+proxy/primary列なし。
+
+treated-as列なし。
+
+history-role列なし。
+
+misrecognition-function列なし。
+
+direct/candidate列なし。
+
+current/history列なし。
+
+0-8 heading one-row一般化なし。
+
+0-1吸収なし。
+
+0-6吸収なし。
+
+0-7吸収なし。
+
+0-9吸収なし。
+
+0-18吸収なし。
+
+R17吸収なし。
+
+R18吸収なし。
+
+automatic all-0-8 registrationなし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+Coverage completeness正式段階化なし。
+
+全モジュール横展開なし。
+
+
+Reference Gate result
+
+pass。
+
+
+新しく作成した必要性境界
+
+direct：
+
+actual role / actual-reference mismatchが
+既に観察され、
+
+現在処理が
+known roleと異なるreference useを行い、
+
+それが現在必要判断を拘束する場合、
+
+0-8関与確認のための
+独立candidate-inspection stageを置かず
+role correctionへ直接進む。
+
+
+candidate role：
+
+具体的Xについて
+複数の具体的reference-role候補があり、
+
+actual role未識別。
+
+role差を未検査では
+現在必要判断が成立せず、
+
+かつ現在利用可能な
+X / metadata / context /既確認資料の限定確認に
+識別力がある場合、
+
+0-8候補検査。
+
+
+candidate historical function：
+
+actual / treated-as mismatchは既知。
+
+misrecognition-derived function Fが未識別。
+
+F差を未検査では
+現在必要判断が成立せず、
+
+限定履歴確認に識別力がある場合、
+
+0-8候補検査。
+
+
+未検査でも現在判断が成立するなら
+義務化しない。
+
+
+対応：
+
+0-8。
+0-13。
+必要に応じ
+0-1 / 0-6 / 0-7 / 0-9 / 0-18 / R17 / R18。
+
+
+新しく作成した停止条件
+
+今回必要な
+
+actual object identity。
+current proposition role。
+primary / proxy / index / derivative差。
+direct-use射程。
+
+が
+必要強度で成立し、
+誤置換が止まった時点。
+
+
+historical pathでは必要に応じ、
+
+actual role。
+treated-as role。
+misrecognition function。
+
+を
+誤認内容の真偽と分離して保持。
+
+
+実質関与なし。
+
+識別不能＋追加材料なし。
+
+参照不能。
+
+では
+現在資料に一致する
+unresolved / scope-limited stateで停止。
+
+
+全proxy chain。
+全過去role。
+全誤認作用。
+
+の列挙を要求しない。
+
+
+対応：
+
+0-8。
+0-14。
+0-6。
+
+
+field 4は、
+field 3実行後にしか得られない
+
+最終actual role。
+最終primary/proxy classification。
+最終misrecognition function。
+
+を
+必要性判定前提にしていない。
+
+
+changelog
+
+変更前：
+
+checkpoint_51：
+
+0-8 target positive。
+
+explicit entry absent。
+
+Coverage gap positive。
+
+internal paths：
+
+current object / primary-proxy。
+
+historical treated-as / misrecognition-function。
+
+別target化not adopted。
+
+次target：
+0-8 gap repair。
+
+
+→ Reference Gate：
+
+0-8。
+0-13。
+0-14。
+0-17。
+
+boundaryとして、
+
+0-1。
+0-6。
+0-7。
+0-9。
+0-18。
+R17。
+R18。
+
+を再照合。
+
+必要条文を作業チャットへ明示。
+
+
+→ central boundary：
+
+known actual role
+＋
+current misuse
+→ direct correction。
+
+concrete role ambiguity
+＋
+current judgment dependency
+＋
+limited discrimination
+→ candidate inspection。
+
+historical actual/treated-as差
+＋
+function relevance unresolved
+＋
+limited discrimination
+→ candidate historical inspection。
+
+role差が現在判断を変えない
+→ no inspection。
+
+
+→ entry作成：
+
+0-8 entry v0.1。
+
+
+→ 限定人工fixture：
+
+P1 known summary used as original。
+P2 surface auxiliary primary。
+P3 other-seat primary-for-report。
+P4 internal paraphrase substitution。
+P5 candidate role discrimination。
+P6 role irrelevant no-inspection。
+P7 historical treated-as with function。
+P8 historical function candidate。
+P9 historical irrelevant。
+N1 surface category only。
+N2 abstract proxy risk。
+N3 already separated。
+B1 0-1。
+B2 0-7。
+B3 0-18。
+B4 0-6。
+B5 0-9 / R18。
+B6 R17。
+P10 mixed primary/proxy chain。
+
+
+→ 採用：
+
+0-8 entry v0.1。
+
+entry existence
+limited artificial positive。
+
+tested-path Coverage adequacy
+limited artificial positive。
+
+direct correction route。
+
+candidate role-discrimination route。
+
+historical treated-as / function route。
+
+surface category non-fixation。
+
+proposition-relative role。
+
+misrecognition function preservation。
+
+
+→ 棄却：
+
+要約
+=
+常にproxy。
+
+検索断片
+=
+常にproxy。
+
+他席
+=
+常にproxy。
+
+補助物
+=
+一次資料にならない。
+
+一object一固定role。
+
+proxy→primary誤置換だけを0-8対象とし
+primary→proxy誤置換を無視。
+
+misrecognition function成立
+=
+誤認内容が真。
+
+誤認が存在
+=
+全履歴function検査義務。
+
+0-8を0-1へ吸収。
+
+0-8を0-7へ吸収。
+
+0-8を0-18へ吸収。
+
+historical pathを0-9だけへ吸収。
+
+保存をR17へ吸収。
+
+update relationをR18へ吸収。
+
+全0-8 execution automatic 0-17 registration。
+
+今回人工fixtureをnatural positiveへ昇格。
+
+
+→ 維持：
+
+現6欄Schema。
+
+Trigger Index / Coverage Map分離。
+
+target identification / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+row-unit working principle。
+
+0-13 necessity discipline。
+
+0-14 stop discipline。
+
+0-17 registration discipline。
+
+one operation = one row未採用。
+
+全モジュール横展開なし。
+
+
+→ 保留：
+
+0-8 natural Project positive。
+
+0-8 natural target。
+
+0-8 formal direct-full-start 0-17 execution。
+
+0-8 candidate-inspection natural execution。
+
+0-8 historical-function natural execution。
+
+0-8 protocol-wide Coverage adequacy。
+
+direct/candidate formal Schema属性。
+
+current/history formal Schema属性。
+
+0-9 target正式監査。
+
+
+次工程
+
+0-8 Coverage gap repairは
+限定閉包。
+
+Coverage Map top-down scanへ戻る。
+
+次確認対象：
+
+0-9
+履歴を上書きしない。
+
+
+最初に行うこと：
+
+0-9 operation identity / Coverage target identification。
+
+
+検査点：
+
+0-9が、
+
+A.
+general history non-overwriteを
+独立runtime targetとして持つか。
+
+B.
+R18 / R17 / 0-8等に埋め込まれる
+common temporal disciplineだけか。
+
+C.
+independent runtime action
+＋
+common temporal constraint
+
+なのか。
+
+
+さらに、
+
+S1 → S2保存。
+
+意味未判明時間の保持。
+
+meaning-path update distinction。
+
+過去の予測可能性。
+
+過去の確定。
+
+問いQ1→E→Q2。
+
+外在化前後状態。
+
+実行履歴。
+
+等の多様な条文が、
+
+「後状態から過去状態を遡及改変しない」
+
+という一runtime purposeへ収束するか、
+
+R17 / R18とのownershipを含めて監査する。
+
+
+heading = rowを先取りしない。
+
+新necessity boundary / stopを書く場合は
+Reference Gate。
+
+
+STATUS: CHECKPOINT_READY

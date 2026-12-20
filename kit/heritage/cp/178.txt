@@ -1,0 +1,280 @@
+Trigger_Index_seed_checkpoint_178
+
+保存構造基準
+
+current normative source:
+構造的読解プロトコル v8.3.18。
+
+current immutable physical checkpoint history:
+checkpoint_archive_supervolume_001_151.txt
+checkpoint_archive_volume_152_175.txt
+
+current standalone predecessor:
+Trigger_Index_seed_checkpoint_177.txt。
+
+checkpoint logical historyを後知恵で上書きしない。
+physical archive / source-management archiveをruntime / natural evidenceへ数えない。
+search hit / ranking / recencyをcanonicalityへ昇格しない。
+
+work-unit start Project state
+
+current Project source count:
+25 / 25。
+free slots:
+0。
+
+latest Project-indexed development checkpoint at work-unit start:
+Trigger_Index_seed_checkpoint_177.txt。
+checkpoint_178 or later at work-unit start:
+not found。
+
+checkpoint_177 identity:
+bytes 12185。
+SHA-256 ee53576cedc8cd7849c9c5d5eda3449d4031ad1d78e4acf513cbae9179f6f9dc。
+
+complete v0.4 refresh set direct Project-source membership:
+positive。
+
+Regression_Fixtures_candidate_v0.4.txt:
+bytes 1098262。
+SHA-256 c3d0a0ea237738209924b57c67a5e469888af4dbc21467f3a4ab91f76e9f6639。
+
+Artifact_Retrieval_Index_candidate_v0.4.txt:
+bytes 198350。
+SHA-256 c8a2174d70b8d33d627e6f96c1582267fa9d9add4d5e5dac7df19eb4650820ed。
+
+Cross_Artifact_Consistency_Audit_v0.5.txt:
+bytes 3887。
+SHA-256 b771432b56f42589e580cdb4c1aded9e641c7c153b64b2d682199b084a1b57b6。
+43 / 43 PASS at saved local artifact-refresh strength。
+
+Post_Materialization_Composition_Delta_Integration_Audit_v0.3.txt:
+bytes 7307。
+SHA-256 9f5b450f6e2e58d19491805f9684c0eae5a403e6abe06f3c83134e4e5a0a1472。
+PASS_LOCAL_SL4_COMPOSITION_DELTA_INTEGRATION。
+
+Reference Gate
+
+new field 4: none。
+new field 6: none。
+existing field 4 / field 6 rewrite: none。
+new Trigger row: none。
+new Coverage target: none。
+new runtime operation: none。
+new Schema: none。
+Reference Gate: not used。
+
+v0.4 subsequent Project-source discovery audit
+
+created:
+Project_Source_Refreshed_v0.4_Discovery_Audit_v0.1.txt。
+bytes 10205。
+SHA-256 b1885692ec4285cb2f8f2cafa45a634ce57a3709275e8bbe0e145e3921b030b6。
+
+required discovery classes:
+11 / 11 PASS。
+
+1. checkpoint_177 direct rediscovery / latest selection PASS。
+2. capacity-repair archive direct rediscovery PASS。
+3. Regression v0.4 direct discovery PASS。
+4. Retrieval v0.4 direct discovery PASS。
+5. Cross v0.5 / Integration Audit v0.3 direct rediscovery PASS。
+6. RF-SL4-P26 exact semantic + structural retrieval PASS。
+7. RF-SL4-N22 exact semantic + structural retrieval PASS。
+8. predecessor / older fixture continuity PASS。
+9. current v0.4 count / hash / pointer consistency PASS。
+10. v0.3 predecessor hit / v0.4 current source-role discrimination PASS。
+11. Project-source indexing / preferred lookup promotion judgment PASS。
+
+Representative new SL4 retrieval
+
+RF-SL4-P26:
+Regression semantic body recoverable。
+Retrieval pointer line 56009 / byte 1087964。
+parent COMPOSITION:short-form literary semantic-path/inquiry→evaluation pass 4。
+source checkpoint_176。
+
+RF-SL4-N22:
+Regression semantic body recoverable。
+Retrieval pointer line 56275 / byte 1094220。
+parent COMPOSITION:short-form literary semantic-path/inquiry→evaluation pass 4。
+source checkpoint_176。
+
+Representative predecessor continuity
+
+RF-01-P1 semantic body recoverable from Regression v0.4。
+RF-WP-N18 line 54846 / byte 1029870 / checkpoint_158。
+RF-LC1-P20 line 55008 / byte 1038038 / checkpoint_164。
+RF-LC2-P22 line 55266 / byte 1053656 / checkpoint_165。
+RF-LC3-P25 line 55552 / byte 1071166 / checkpoint_169。
+RF-LC3-N22 line 55686 / byte 1078153 / checkpoint_169。
+
+v0.4 promotion judgment
+
+previous Project-persisted preferred lookup:
+PREFERRED_CURRENT_LOOKUP_V0.3_PROMOTED。
+
+current work-unit adoption judgment:
+PREFERRED_CURRENT_LOOKUP_V0.4_PROMOTED
+at Project-source retrieval / source-selection strength。
+
+Current information-role owner map under this judgment:
+- normative / Reference Gate -> 構造的読解プロトコル v8.3.18。
+- Trigger semantic body -> Trigger_Index_candidate_v0.1.txt。
+- Trigger structural location -> Artifact_Retrieval_Index_candidate_v0.4.txt。
+- Coverage semantic state -> Coverage_Map_candidate_v0.1.txt。
+- Coverage structural location -> Artifact_Retrieval_Index_candidate_v0.4.txt。
+- Regression semantic fixture body -> Regression_Fixtures_candidate_v0.4.txt。
+- Regression / RF structural location -> Artifact_Retrieval_Index_candidate_v0.4.txt。
+- row provenance / Reference Gate provenance -> Materialization_Source_Manifest_v0.1.txt linked through Retrieval v0.4。
+- current refresh consistency -> Cross_Artifact_Consistency_Audit_v0.5.txt。
+- current composition-delta integration provenance -> Post_Materialization_Composition_Delta_Integration_Audit_v0.3.txt。
+- source-level composition lineage -> LC1 / LC2 / LC3 / SL4 stress artifacts。
+- current promotion evidence -> Project_Source_Refreshed_v0.4_Discovery_Audit_v0.1.txt once Project-indexed。
+
+semantic / evidence state
+
+current discoverable Regression v0.4:
+71 blocks = 64 standard + 6 composition + 1 provenance。
+1,401 / 1,401 unique RF IDs。
+
+current discoverable Retrieval v0.4:
+61 Trigger rows / 366 fields / 80 Coverage blocks / 71 Regression blocks / 1,401 RF pointers / 61 Manifest pointers。
+pointer dereference PASS。
+
+current concrete runtime Coverage gap:
+none discovered。
+
+six-column Schema:
+unchanged。
+
+pass 4:
+limited artificial composition positive 48 / 48 at saved strength。
+
+natural literary execution:
+unconfirmed。
+natural whole-protocol execution:
+unconfirmed。
+protocol-wide adequacy:
+unconfirmed。
+full 1,401 semantic dispatcher replay:
+unconfirmed / held。
+
+v0.3 predecessor physical files:
+not automatically retired by promotion。
+separate retirement judgment required。
+
+Project persistence boundary
+
+This checkpoint and v0.4 discovery audit are local outputs until Project-indexed。
+Current source count before saving them:
+25 / 25。
+Required net free slots:
+2。
+
+capacity repair generated
+
+Project_Source_Historical_Audit_Superarchive_v0.1.txt。
+bytes 80249。
+SHA-256 8916363fc6bee80a52068aaecc253e77e2a23859cd9a46cc620465507ffa7d5b。
+
+opaque embedded complete sources:
+1. Project_Source_Historical_Audit_Archive_v0.1.txt
+   bytes 49205
+   SHA-256 3f4332866d83870515ae398c1900bfb4d52453a3b94c9c2b9472cd021305790c
+2. Project_Source_Refreshed_v0.3_Discovery_Audit_v0.1.txt
+   bytes 14744
+   SHA-256 742932d06f56a3cbe5e886a01f6d859dbebabd766d8f950099bc7799f90df280
+3. Project_Source_Post_Retirement_Stability_Audit_v0.1.txt
+   bytes 12789
+   SHA-256 581e0e9e4771112f25a1cfd700e9a456d89b62ec11d18bddafcac9250a1a4293
+
+mechanical re-extraction:
+3 / 3 raw-byte equality PASS。
+3 / 3 SHA equality PASS。
+missing 0。
+duplicate 0。
+body rewrite 0。
+
+capacity effect after actual swap:
+25 - 3 + 1 = 23 / 25。
+free slots 2。
+
+Then add:
+Project_Source_Refreshed_v0.4_Discovery_Audit_v0.1.txt
+Trigger_Index_seed_checkpoint_178.txt
+
+Expected post-persistence source count:
+25 / 25。
+
+This physical consolidation is not Trigger / Coverage / fixture replay / natural / protocol-wide adequacy / dispatcher replay evidence and is not semantic/provenance retirement。
+
+changelog
+
+変更前:
+complete v0.4 refresh set materialized in Project sources。
+preferred current lookup Project-persisted state = v0.3。
+v0.4 subsequent discovery untested。
+source count 25 / 25。
+
+→ test:
+direct v0.4 Regression / Retrieval / Cross / Integration rediscovery。
+RF-SL4-P26 / N22 semantic + pointer retrieval。
+old standard / WP / LC1 / LC2 / LC3 continuity。
+current count/hash/pointer consistency。
+v0.3 coexistence source-role discrimination。
+
+→ result:
+11 / 11 PASS。
+current v0.4 set independently rediscoverable。
+new and predecessor fixture families reachable。
+current runtime Coverage gap none。
+Reference Gate no-fire。
+Schema unchanged。
+
+→ 採用:
+PREFERRED_CURRENT_LOOKUP_V0.4_PROMOTED
+at Project-source retrieval / source-selection strength as current work-unit judgment。
+
+→ 棄却:
+search ranking = canonical。
+v0.3 source presence = current owner。
+v0.4 promotion = natural evidence。
+v0.4 promotion = full 1,401 replay。
+v0.4 promotion = protocol-wide adequacy。
+promotion = automatic predecessor retirement。
+
+→ 保留:
+Project persistence of this adoption judgment until audit + checkpoint_178 indexing。
+v0.3 predecessor retirement。
+natural literary execution。
+natural whole-protocol execution。
+protocol-wide adequacy。
+full 1,401 semantic dispatcher replay。
+other unseen compositions。
+
+next required work unit after Project persistence
+
+First verify direct Project-source rediscovery of:
+- Project_Source_Historical_Audit_Superarchive_v0.1.txt
+- Project_Source_Refreshed_v0.4_Discovery_Audit_v0.1.txt
+- Trigger_Index_seed_checkpoint_178.txt
+
+and absence of the three replaced standalone historical source-management files as standalone members。
+
+If PASS:
+current Project-persisted preferred lookup = PREFERRED_CURRENT_LOOKUP_V0.4_PROMOTED。
+
+Then select:
+V0.3_ERA_PREDECESSOR_RETIREMENT_AUDIT。
+
+bounded first candidate set:
+- Regression_Fixtures_candidate_v0.3.txt
+- Artifact_Retrieval_Index_candidate_v0.3.txt
+- Cross_Artifact_Consistency_Audit_v0.4.txt
+
+Do not pre-remove them。
+Post_Materialization_Composition_Delta_Integration_Audit_v0.2.txt remains outside the first retirement candidate set。
+No new semantic stress frontier before source-role / capacity stability is closed。
+
+STATUS: CHECKPOINT_READY_PENDING_PROJECT_PERSISTENCE

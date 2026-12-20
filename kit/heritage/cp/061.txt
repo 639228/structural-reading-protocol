@@ -1,0 +1,2820 @@
+Trigger_Index_seed_checkpoint_61
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+
+checkpoint_44〜60：
+standalone logical checkpoints。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_60.txt
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜60の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_60時点
+
+0-13 全文精読：
+
+Coverage target identification：
+positive。
+
+entry v0.1。
+
+entry existence：
+limited artificial positive。
+
+tested-path Coverage adequacy：
+limited artificial positive。
+
+natural Project execution：
+unconfirmed。
+
+natural literary target：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+
+0-13 問い更新：
+
+entry v0.2。
+
+limited artificial adequacy positive。
+
+
+0-13 次手選択：
+
+entry v0.1。
+
+limited artificial adequacy positive。
+
+existing natural Project operation occurrence：
+positive。
+
+0-17 registration / routing support：
+positive。
+
+
+0-13 局所問い形成：
+
+Coverage target identification：
+positive。
+
+dedicated full 6欄entry：
+absent。
+
+Coverage gap：
+positive。
+
+seed fixture support：
+limited artificial。
+
+natural clean positive：
+unconfirmed。
+
+
+残る0-13 dedicated-entry gap：
+
+局所問い形成のみ。
+
+
+checkpoint_60の次工程：
+
+0-13 局所問い形成 Coverage gap repair
+のnecessityを
+current reconciliation closure上で判断。
+
+candidate next stepが一つしかないため、
+
+複数候補から選ぶ
+0-13次手選択は原則no-fire。
+
+
+今回の対象
+
+1.
+0-13 局所問い形成repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+0-13 局所問い形成 full 6欄entry v0.1。
+
+4.
+限定人工fixture。
+
+5.
+新規問い形成 / 問い更新の境界。
+
+6.
+既存問いで処理可能 / 問い形成不要のnegative。
+
+7.
+unresolved存在 / question-needed非同一。
+
+8.
+問い形成 / 次手選択 / 実確認の非同一。
+
+9.
+0-2 元依頼・問い保存。
+
+10.
+0-7 question-origin。
+
+11.
+R15-C 局所問い / 後続管理境界。
+
+12.
+0-11 explanation ≠ execution。
+
+13.
+0-17 registration。
+
+14.
+R20-B operation-text audit。
+
+15.
+Coverage reconciliation closure。
+
+を行う。
+
+
+新Schema。
+question-mode列。
+question-origin列。
+local/unresolved列。
+question-depth列。
+research-question列。
+automatic R15-C。
+automatic next-step selection。
+automatic inquiry continuation。
+automatic natural positive。
+
+を前提化しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+
+checkpoint_archive_025_043。
+
+checkpoint_44〜60。
+
+限定人工fixture。
+
+
+今回のrepair作業そのものを、
+
+0-13局所問い形成 natural Project positive。
+natural literary target positive。
+0-17 natural event positive。
+
+へ数えない。
+
+
+substantive necessity judgment
+
+current unresolved：
+
+0-13 top-down reconciliation上、
+独立runtime target positiveである
+局所問い形成だけが
+
+dedicated full 6欄entry absent
+
+のまま残る。
+
+
+current development judgment：
+
+0-13の四targetについて
+Trigger Index / Coverage Mapの
+現在reconciliation stateを閉じる。
+
+
+この判断は、
+
+局所問い形成entryを未作成のままでは
+「四targetのうち一つだけruntime入口未修復」
+
+という具体的Coverage gapを残す。
+
+
+既にv8.3.18に
+
+局所問い形成の明示runtime operation。
+0-17 registration。
+R20-B audit routing。
+
+が存在し、
+
+checkpoint_04 / checkpoint_58で
+target positive / gap positiveが再確認済み。
+
+
+したがって、
+
+repairを未実行のままでは
+current 0-13 reconciliation closureが成立しない。
+
+
+限定人工fixtureにより
+
+question-needed / no-question-needed。
+formation / update。
+0-13 / R15-C。
+question / next-step。
+question / confirmation。
+
+等を実質的に識別可能。
+
+
+判定：
+
+0-13 局所問い形成 Coverage gap repair
+necessary。
+
+
+candidateが一つしかないため、
+0-13次手選択は起動しない。
+
+
+Reference Gate
+
+新field 4 necessity boundary。
+新field 6 stop。
+
+を作るため起動。
+
+
+対応条文：
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+特に：
+
+能動的探究の起動。
+
+0-13とR15-Cの境界。
+
+探究上の問いの形成。
+
+
+0-14
+モジュールの共通停止原則。
+
+
+0-17
+監査ルート記録。
+
+
+boundary：
+
+0-2
+重要語・命題・判断種別・要求確度を保存する。
+
+0-7
+確認・推論・情報状態を分ける。
+
+0-11
+説明・理解・実行を混同しない。
+
+0-13
+問い更新 / 次手選択。
+
+R15-C
+能動的探究――問いの履歴・統合と研究命題。
+
+R20-B
+監査ルート・ルーティング監査。
+
+
+作業チャットへ明示表示した0-13
+探究上の問いの形成
+
+「現在確認された事実・差分・残差のうち、
+既存の問い・仮説だけでは
+何が未説明なのかが具体的に示せる場合、
+その未説明を探究上の問いとして形成してよい。」
+
+
+「問いは興味深そうだから作るのではない。」
+
+
+「既存の説明では処理されていない何かを
+識別可能にするために作る。」
+
+
+「問いを立てたこと自体を、
+その問いが前提とする構造の証明にしない。」
+
+
+「新しい問いが生じた場合も
+元の依頼・問いを消さない。」
+
+
+「元の問いQ1
+→ 新しい差分・残差
+→ 探究上の問いQ2
+
+として区別する。」
+
+
+「Q2がその場の局所確認だけで処理できるなら
+0-13内で処理してよい。」
+
+
+「Q2の履歴管理・複数発見との統合・
+研究上の問いへの移行・研究命題形成が必要なら
+R15-Cを起動する。」
+
+
+作業チャットへ明示再確認した
+0-13能動的探究
+
+「現在までの読解によって、
+
+具体的な未解決。
+
+説明されない差分。
+
+競合する仮説。
+
+局所説明の残差。
+
+未確認の関係。
+
+判断を分ける未確認条件。
+
+が生じ、その処理によって
+現在の読解・判断が実質的に前進しうる場合、
+能動的探究を起動してよい。」
+
+
+「ただし、
+その未解決を処理しなければ
+現在の依頼完遂または必要な判断が成立せず、
+
+識別力ある確認が現在実行可能である場合、
+
+単なる任意の『深掘り』として放置しない。」
+
+
+「逆に、
+
+もっと深く読めるかもしれない。
+
+もっと面白い問いがあるかもしれない。
+
+何か研究できるかもしれない。
+
+という抽象的可能性だけで起動しない。」
+
+
+「局所的な本文確認だけで
+未解決が識別できる場合、
+その範囲で探究を完了してよい。」
+
+
+0-13とR15-C境界
+
+「0-13は、
+局所的な問い形成・問い更新・次手選択の
+共通規則である。」
+
+
+「局所的な問いが
+その場の確認だけで処理できる場合、
+R15-Cを起動する必要はない。」
+
+
+例：
+
+指示対象を一文確認すれば解消する問い。
+
+話者・時点を確認すれば解消する問い。
+
+局所的な意味経路を分ければ解消する問い。
+
+単一の原典確認だけで解消する問い。
+
+
+「問い自体の履歴管理、
+複数発見の統合、
+研究上の問いへの移行、
+研究命題形成が必要になった場合に
+R15-Cを起動する。」
+
+
+「問いが生じた
+ことと、
+R15-Cが必要になった
+ことを同一視しない。」
+
+
+「0-13内部で実際に、
+
+局所的問い形成。
+
+問い更新。
+
+次手選択。
+
+を行い、
+その操作が現在の判断へ実質的に関与する場合は、
+それぞれを必要な粒度で
+監査ルートへ登録する。」
+
+
+作業チャットへ明示表示した0-14
+
+「モジュールは、
+起動目的に必要な識別が得られた時点で停止する。」
+
+
+「次の可能性が論理的に残ることだけを理由に
+探索を継続しない。」
+
+
+「必要な識別が成立した場合、停止する。」
+
+
+「実質的関与が確認されなかった場合、停止する。」
+
+
+「現有資料では識別不能であり、
+現在以上の検査材料もない場合、
+未確認または未処理として停止する。」
+
+
+「必要な参照対象へアクセスできない場合、
+0-6に従って停止する。」
+
+
+「一度停止したモジュールも、
+後続本文、新資料、新しい独立した徴候、
+依頼変更その他によって
+再び必要になれば再起動してよい。」
+
+
+作業チャットへ明示再確認した0-17
+
+「現在の判断へ実質的に関与する
+0-13の問い形成・問い更新・次手選択」
+
+を実際に起動する場合、
+
+「その起動と同時に、
+現在の監査ルートへ当該操作を登録する。」
+
+
+登録対象に明示固有監査がなければ、
+
+当該操作本文のうち
+今回実際に使用した
+
+発火条件。
+実行条件。
+禁止事項。
+停止条件。
+受渡条件。
+判断強度条件。
+その他の関連規則
+
+へ戻るoperation-text audit。
+
+
+作業チャットへ明示再確認した0-11 boundary
+
+「『能動的探究では問いも生成される』
+と説明できても、
+
+具体的残差から必要な問いを形成しなかったなら、
+
+問い形成を実行したことにならない。」
+
+
+0-2 boundary
+
+能動的探究で
+新しい証拠から
+既存の問いでは扱えない未解決が生じた場合、
+
+新しい問い形成は
+元の問いを別の問いへ勝手に置換することと同じではない。
+
+
+元の依頼・命題Pを保存し、
+
+Pを処理する過程で新しく生じた
+探究上の問いR
+
+として区別。
+
+
+RをPの代わりにして
+元依頼へ答えたことにしない。
+
+
+0-7 boundary
+
+本文または資料が
+明示的に問う問い
+
+と
+
+現在の分析によって
+新たに形成された問い
+
+を区別。
+
+
+分析者形成問いを
+作品自身が明示提示した問いへ
+遡及させない。
+
+
+R15-C boundary
+
+「本操作は、
+単に局所的な問いが生じたという理由だけでは
+起動しない。」
+
+
+「0-13による
+局所的問い形成・問い更新・次手選択だけで
+処理できる場合、
+その場で完了してよい。」
+
+
+R15-C start：
+
+問い自体の後続履歴管理。
+
+複数確認済み発見・差分・残差の統合。
+
+研究問い移行。
+
+研究命題候補の形成・更新・検証。
+
+が必要な場合。
+
+
+Reference Gate central interpretation
+
+局所的unresolved Uが存在する
+=
+局所問い形成necessary
+
+ではない。
+
+
+0-13本文は
+
+「必要なら問いを立てる」
+
+とし、
+
+local confirmationだけで
+unresolvedを識別できる場合は
+その範囲で探究を完了してよい。
+
+
+したがってfield 4 necessityは、
+
+問いQを形成せずとも
+
+current request。
+required judgment。
+current inquiry progression。
+
+が成立するか
+
+を起動前状態から判定する。
+
+
+no-question-needed path：
+
+concrete Uはあるが、
+
+確認すべき局所対象 / 差 / 操作がすでに一意に固定され、
+
+問い形式へ明示しなくても
+直ちに必要確認を実行でき、
+
+その結果でcurrent judgmentが成立する。
+
+
+この場合、
+
+問い形成可能である
+ことだけを理由に
+Qを義務生成しない。
+
+
+question-needed path：
+
+現在確認された
+fact / difference / residual Fから
+
+既存question / hypothesis / explanationでは
+未説明なUが具体的に再同定可能。
+
+
+Uを未questionedのまま保持すると、
+
+何がまだ分からないか。
+何を識別すべきか。
+どのrelation / variable / scopeを
+現在の探究対象とするか。
+
+が不定のままで、
+
+current request / required judgment /
+必要なactive inquiry progression
+が成立しない。
+
+
+かつ、
+
+Uをlocal inquiry question Qとして形成することで
+
+未説明部分を
+識別可能な探究対象として
+実質的に固定できる。
+
+
+場合、
+0-13局所問い形成を実行。
+
+
+重要：
+
+field 4は、
+
+最終Qの具体文言。
+
+Qの答え。
+
+Qが前提とする構造の実在。
+
+selected next step。
+
+を前提にしない。
+
+
+問い形成の必要性は、
+
+Uの存在
+＋
+既存question/hypothesisで未処理
+＋
+question representationなしではcurrent inquiryが成立しない
+
+という
+起動前差で判断。
+
+
+operation後field 3で、
+
+Qが何を問うか。
+どのvariable / relation / scopeを
+識別可能にするか。
+
+を決めてよい。
+
+
+candidate-inspection stage
+
+今回のtested pathsでは、
+
+question neededかどうかは
+
+U。
+existing question/hypothesis coverage。
+direct confirmation readiness。
+current inquiry dependency。
+
+から外部判定可能。
+
+
+「問いを形成してみてから必要だったか決める」
+
+というcandidate-inspection stageは
+一般義務化しない。
+
+
+ただし、
+
+0-13全体。
+問い形成全自然ケース。
+
+を
+external-judgment type
+として一般仕様化しない。
+
+
+field 6 stop
+
+次のいずれかで停止。
+
+
+A.
+current local Uについて、
+
+元依頼 / 元問いを消さず、
+
+既存説明で未処理の何を問うかが
+
+今回必要な粒度の
+local inquiry question Q
+
+として成立し、
+
+Qによって
+current inquiryの対象差が
+識別可能になった。
+
+
+B.
+問い形成を検討したが、
+
+既存question / hypothesisで
+Uを十分扱える。
+
+または
+
+direct local confirmationだけで
+current judgmentが成立し、
+新Q不要
+
+と判定。
+
+
+C.
+現有資料では
+Uをどの問いとして形成すべきか
+必要差を識別できず、
+
+追加materialもなく、
+
+Uを未形成 / 未処理として保持しても
+current judgmentを必要射程で
+保留できる。
+
+
+D.
+Qを形成した結果、
+
+その場の局所確認へ受け渡せるなら、
+
+0-13 question formation自体はstop。
+
+
+実確認の完了まで
+問い形成operationを延長しない。
+
+
+E.
+Q形成後、
+
+question update。
+next-step selection。
+R15-C。
+source checking。
+R1。
+0-5。
+その他
+
+が必要になれば、
+
+question formationを無限に継続せず
+別operationへhandoff。
+
+
+問いの答えを得ること
+
+を
+問い形成のstop requirementにしない。
+
+
+問いを形成しただけで、
+
+その問いの前提構造が
+成立したことにもしない。
+
+
+Reference Gate correspondence
+
+field 1：
+
+observable signは
+
+fact / difference / residual。
+existing question/hypothesis insufficiency。
+question representation need。
+
+であり、
+
+Qの最終内容。
+answer。
+structure truth。
+
+を先取りしない。
+
+
+field 3：
+
+operation後に
+
+どのlocal Qが
+何を識別可能にするか
+
+を含めてよい。
+
+
+field 4：
+
+field 3結果を前提にせず、
+
+U。
+existing coverage。
+direct confirmation sufficiency。
+current inquiry dependency。
+
+でnecessityを判定。
+
+
+field 6：
+
+0-14 common stop
+
+＋
+
+0-13 local question / R15-C boundary
+
+＋
+
+question formation ≠ answer acquisition
+
+を保存。
+
+
+Reference Gate result：
+
+pass。
+
+
+0-13 局所問い形成 entry v0.1
+
+
+1.
+観察可能な発火徴候
+
+
+正方向：
+
+A.
+本文。
+原典。
+外部資料。
+条件変更。
+局所精読。
+他operation結果。
+その他
+
+から、
+
+現在確認済みの
+fact F。
+difference D。
+residual R。
+competition C。
+unconfirmed relation U。
+
+のいずれかが
+具体的に再同定できる。
+
+
+B.
+そのF / D / R / C / Uについて、
+
+現在の元依頼P。
+既存探究問いQ1。
+既存hypothesis H。
+既存説明E。
+
+のいずれかだけでは
+
+何がまだ未説明か。
+何を識別すべきか。
+
+を
+current inquiry上十分に表現できない
+具体的差がある。
+
+
+C.
+未説明部分Uが
+現在の依頼完遂 / required judgment /
+active inquiry progressionへ
+実質的に関与。
+
+
+D.
+Uをそのまま
+「何か分からない」
+「引っかかる」
+「別の疑問がある」
+として保持すると、
+
+次に扱う対象relation / variable / scopeが
+不定のままになり、
+
+current inquiryを
+必要強度で進められない。
+
+
+E.
+Uをlocal inquiry questionとして
+明示することで、
+
+何を識別する必要があるかを
+current inquiry上
+実質的に固定できる見込み。
+
+
+F.
+既存Q1は現在も有効だが、
+
+Q1とは別の
+独立local unresolved U2が生じ、
+
+U2がcurrent judgmentに必要。
+
+
+この場合、
+
+Q1更新ではなく
+U2について新question formation候補。
+
+
+G.
+本文・資料自身の明示問いではなく、
+
+現在の分析で
+新しい問いを形成する必要があることが
+具体的に観察。
+
+
+negative / no-fire：
+
+N1.
+「なんとなく気になる」。
+
+「別の疑問もありそう」。
+
+「もっと面白い問いを作れる」。
+
+だけ。
+
+
+N2.
+具体的Uはあるが、
+
+確認すべき局所箇所 / 操作が
+すでに一意に固定され、
+
+問いを明示形成せず
+直ちに一回確認すれば
+current judgmentが成立。
+
+
+N3.
+既存Q1 / Hが
+現在Uをすでに正確に表現しており、
+
+新しい問いは不要。
+
+
+N4.
+既存Q1に
+新証拠Eが入り、
+
+同じ局所未解決を表すには
+Q1自体の前提 / 候補 / relation / variable / scope等を
+変更する必要。
+
+
+→
+問い形成ではなく
+0-13問い更新候補。
+
+
+N5.
+問いを作ること自体が目的化。
+
+
+主体的に見せたい。
+研究者らしく見せたい。
+新説を作りたい。
+
+
+→
+no-fire。
+
+
+N6.
+元依頼Pを
+別の探究問いRへ
+置換しようとしているだけ。
+
+
+→
+0-2 boundary。
+
+
+N7.
+局所Q自体はすでに形成済みで、
+
+必要なのが
+
+複数次手からの選択
+
+だけ。
+
+
+→
+0-13次手選択側。
+
+
+N8.
+局所Q自体は形成済みで、
+
+必要なのが
+actual local confirmation
+
+だけ。
+
+
+→
+該当確認operation側。
+
+
+N9.
+問いの後続履歴管理 /
+複数発見統合 /
+研究問い移行 /
+研究命題管理
+
+が中心目的。
+
+
+→
+R15-C側。
+
+
+2.
+候補操作
+
+0-13
+局所問い形成。
+
+
+target identity：
+
+concrete-unresolved-relative
+local inquiry-question formation。
+
+
+working labelであり
+protocol名称を変更しない。
+
+
+3.
+識別対象
+
+current local unresolved Uについて、
+
+1.
+現在何が確認済みか。
+
+
+2.
+既存question / hypothesis / explanationで
+何が処理済みか。
+
+
+3.
+それらでは
+何がまだ未説明か。
+
+
+4.
+新しいlocal inquiry question Qが
+
+どの対象。
+relation。
+variable。
+condition。
+scope。
+candidate relation。
+meaning-path difference。
+その他
+
+を問う必要があるか。
+
+
+5.
+Qによって
+
+何が未説明なのか。
+何を識別すれば
+current inquiryが前進するのか。
+
+を
+どの粒度で明示できるか。
+
+
+6.
+Qが
+
+元依頼P。
+元問いQ1。
+既存hypothesis H。
+
+のどれとも
+無断交換されていないか。
+
+
+7.
+Qが
+
+本文 / 資料自身の問い
+
+ではなく
+
+分析者形成問い
+
+である場合、
+そのformation source。
+
+
+8.
+Qが
+局所確認で処理できる範囲か。
+
+
+9.
+Q形成後に
+
+direct confirmation。
+next-step selection。
+question update。
+R15-C。
+その他
+
+の別operationが
+必要になるか。
+
+
+重要：
+
+問い形成は、
+
+Qのanswer。
+
+Qが前提とするstructureのtruth。
+
+selected confirmation result。
+
+を識別対象にしない。
+
+
+4.
+未検査でも現在必要な判断が成立する条件
+
+次のいずれかなら
+0-13局所問い形成を起動しなくてよい。
+
+
+A.
+current local unresolved Uが
+具体的に成立していない。
+
+
+B.
+「もっと問える」
+「面白い問いがありそう」
+という
+abstract possibilityだけ。
+
+
+C.
+Uはあるが、
+
+既存Q1 / H / Eによって
+何が未説明かが
+current inquiry上十分に表現されている。
+
+
+新Q不要。
+
+
+D.
+Uはあるが、
+
+確認すべき局所対象 / operationが
+すでに一意に固定され、
+
+問い形成なしで
+必要確認を直ちに実行でき、
+
+current request / required judgmentが成立。
+
+
+E.
+current requestは
+Uを解消することを要求しておらず、
+
+Uを未questioned candidate / residualとして保持しても
+必要判断強度・種別が成立。
+
+
+F.
+必要なのが
+既存Qの更新であり、
+新しい独立question formationではない。
+
+
+G.
+必要なのが
+既形成Qのnext-step selection / actual confirmation
+である。
+
+
+一方、
+
+concrete U
+
+＋
+
+existing Q/H/Eだけでは
+何が未説明かを
+current inquiry上十分扱えない
+
+＋
+
+新Qなしでは
+current request / required judgment /
+active inquiry progressionが成立しない
+
+＋
+
+local Q formationにより
+未説明部分を
+識別可能な探究対象として
+実質的に固定できる
+
+場合、
+
+0-13局所問い形成を実行する。
+
+
+どのQを最終形成するか。
+
+Qのanswer。
+
+Q前提structureの成立。
+
+を
+field 4前提にしない。
+
+
+5.
+必要な場合の配送先
+
+0-13局所問い形成を実際に行い、
+
+その問い形成が
+current judgmentへ実質的に関与する時点で、
+
+起動と同時に0-17へ
+
+0-13 局所問い形成
+
+として登録。
+
+
+明示固有監査なし。
+
+
+R20-B等で、
+
+0-13の今回使用した
+
+能動的探究。
+局所問い形成。
+necessity。
+prohibition。
+handoff。
+stop。
+registration。
+
+部分へ
+operation-text auditとして戻る。
+
+
+新Q形成後、
+
+Qが一回のlocal confirmationで
+処理できるなら、
+
+該当確認operationへhandoff。
+
+
+複数next stepsから
+一つ選ぶ必要
+→
+0-13次手選択。
+
+
+既存Qを新証拠で変更する必要
+→
+0-13問い更新。
+
+
+問い自体の
+
+後続履歴管理。
+複数発見統合。
+研究問い移行。
+研究命題形成・更新・検証。
+
+が必要
+→
+R15-C。
+
+
+元依頼P / 元問い保存
+→
+0-2 common constraint。
+
+
+question-origin保持
+→
+0-7 common constraint / 必要ならoperation。
+
+
+Qが外部資料 / 原典等の
+actual confirmationを要求
+→
+該当source / research operation。
+
+
+局所問い形成登録を、
+
+selected confirmation operation。
+R15-C。
+next-step selection。
+
+の登録代替にしない。
+
+
+6.
+停止条件
+
+次のいずれかで停止。
+
+
+A.
+current local Uについて、
+
+元依頼 / 元問いを消さず、
+
+既存説明で未処理の何を問うかが
+
+今回必要な粒度の
+local inquiry question Q
+
+として成立。
+
+
+Qによって
+current inquiryで
+何を識別すべきかが
+必要強度で固定された。
+
+
+B.
+問い形成必要性を検討した結果、
+
+既存Q / H / EでUを十分扱える
+
+または
+
+direct local confirmationだけで
+current judgmentが成立し、
+
+新Q不要
+
+と判定。
+
+
+C.
+現有資料では
+Uをどのlocal Qとして
+形成すべきか識別できず、
+
+現在以上のmaterialもなく、
+
+Uを未形成 / 未処理として
+必要射程で保留できる。
+
+
+D.
+Q形成後、
+
+その場のlocal confirmation。
+next-step selection。
+question update。
+R15-C。
+その他
+
+の別operationへ
+受け渡す条件が成立。
+
+
+この時点で
+0-13局所問い形成としてはstop。
+
+
+停止条件にしない：
+
+Qのanswer取得。
+
+Q前提structureのtruth確定。
+
+研究命題形成。
+
+R15-C history management完了。
+
+selected next-step execution完了。
+
+
+新しいdifference / residual。
+新material。
+依頼変更。
+
+により
+別の新question formation needが生じたら
+0-14に従い再起動可能。
+
+
+Reference Gate correspondence check
+
+field 1：
+
+observable signs：
+
+confirmed F/D/R/U。
+existing question/hypothesis insufficiency。
+current inquiry dependency。
+
+final Q / answerを前提にしない。
+
+
+field 3：
+
+operation後に識別される
+
+Qのvariable / relation / scope。
+question source。
+handoff。
+
+を含めてよい。
+
+
+field 4：
+
+field 3のfinal Qを前提にしない。
+
+
+U。
+existing coverage。
+direct-confirmation sufficiency。
+current inquiry dependency。
+
+からnecessityを判断。
+
+
+field 6：
+
+0-14 common stop。
+
+0-13 / R15-C boundary。
+
+question formation / answer acquisition nonidentity。
+
+を保持。
+
+
+Reference Gate result：
+
+pass。
+
+
+限定人工fixture
+
+
+RF-QFORM-P1
+new local residual
+
+元依頼P：
+
+「この文でXは誰を指すか」。
+
+
+局所確認中、
+
+Xの候補A/Bとは別に、
+
+同じ文の時制が
+A/B判定条件を変える具体的残差Uを生む。
+
+
+既存Pは
+「参照先」を問うが、
+
+現在必要なのは
+
+時制条件が
+参照可能候補をどう限定するか
+
+という別local unresolved。
+
+
+Uを明示しないと
+次確認対象が不定。
+
+
+判定：
+
+0-13局所問い形成 positive。
+
+
+新Q形成後、
+元Pは消さない。
+
+
+pass。
+
+
+RF-QFORM-P2
+existing explanation leaves residual
+
+本文事実F：
+
+話者Aの発話として局所説明は成立。
+
+
+残差U：
+
+その情報は
+Aが知りえないことも確認済み。
+
+
+既存H：
+
+「Aの発話だからAの認識」。
+
+ではUを処理できない。
+
+
+current judgmentは
+information positionを区別する必要。
+
+
+判定：
+
+Uを
+
+「この情報は
+発話者Aの認識として成立しているのか、
+語りの別位置から与えられているのか」
+
+等のlocal inquiry questionとして形成。
+
+
+Qのanswerはまだ未確定。
+
+
+question formation positive。
+
+
+pass。
+
+
+RF-QFORM-N1
+interesting question only
+
+現在判断は成立済み。
+
+
+「このモチーフについて
+もっと面白い問いを作れるかも」。
+
+
+concrete unprocessed residualなし。
+
+
+判定：
+
+no-fire。
+
+
+pass。
+
+
+RF-QFORM-N2
+direct confirmation no question needed
+
+U：
+
+指示語「それ」の参照先未確認。
+
+
+直前二名詞のうち
+統語上一方だけが候補。
+
+確認すべき箇所も
+当該一文に固定。
+
+
+current taskは
+指示先の確認。
+
+
+新たに探究問いを
+明示形成しなくても
+
+その一文確認を直ちに実行可能。
+
+
+判定：
+
+local question formation no-fire。
+
+
+該当local confirmationへ。
+
+
+pass。
+
+
+RF-QFORM-N3
+existing question sufficient
+
+既存Q1：
+
+「Xの参照先はA/Bどちらか」。
+
+
+新しいunresolvedは
+まさにこのA/B識別。
+
+
+Q1は現在も正確。
+
+
+判定：
+
+new question formation no-fire。
+
+
+必要なら
+confirmation / next-step。
+
+
+pass。
+
+
+RF-QFORM-B1
+formation vs update
+
+既存Q1：
+
+「XはAかBか」。
+
+
+新E：
+
+同じXについて
+候補Cが確認。
+
+
+現在未解決は
+なおXの参照先。
+
+
+判定：
+
+new question formationではなく
+0-13問い更新。
+
+
+checkpoint_13/14 boundary維持。
+
+
+pass。
+
+
+RF-QFORM-B2
+formation after independent new residual
+
+既存Q1：
+
+「XはAかBか」。
+
+
+新E：
+
+Xには無関係だが
+別対象Yに
+concrete unresolved U2発生。
+
+
+Q1はそのまま有効。
+
+
+U2がcurrent judgmentに必要。
+
+
+判定：
+
+Q1 update negative。
+
+U2について
+local question formation positive。
+
+
+pass。
+
+
+RF-QFORM-B3
+question vs answer
+
+Q形成：
+
+「この代名詞は
+話者AとBのどちらを指すか」。
+
+
+形成時点では
+answer未確認。
+
+
+判定：
+
+question formation positive / stop。
+
+
+actual antecedent checkは
+別confirmation operation。
+
+
+問い形成を
+answer取得まで延長しない。
+
+
+pass。
+
+
+RF-QFORM-B4
+question vs next-step selection
+
+Q形成済み：
+
+「この引用差は
+省略か版差か」。
+
+
+C1：
+原典比較。
+
+C2：
+別版比較。
+
+
+判定：
+
+question formationは既にstop。
+
+
+どちらを次に行うか
+→
+0-13次手選択。
+
+
+pass。
+
+
+RF-QFORM-B5
+0-13 vs R15-C local one-off
+
+Q：
+
+「この『彼』は
+AかBか」。
+
+
+一文確認で解消可能。
+
+
+history management。
+multiple-finding integration。
+research transition。
+research proposition。
+
+不要。
+
+
+判定：
+
+0-13局所問い形成のみ。
+
+
+R15-C no-fire。
+
+
+pass。
+
+
+RF-QFORM-B6
+R15-C handoff
+
+local Q2形成後、
+
+同型の独立残差F1/F2/F3と
+統合し、
+
+問い履歴を
+後続探究で管理する必要が発生。
+
+
+判定：
+
+0-13局所問い形成 stop。
+
+
+R15-C candidate / startを
+R15-C boundaryで判断。
+
+
+0-13に吸収しない。
+
+
+pass。
+
+
+RF-QFORM-B7
+0-2 original request preservation
+
+元依頼P：
+
+「この場面で誰がドアを閉めたか」。
+
+
+探究中にQ2：
+
+「ドアが閉じたことが
+誰に観察可能だったか」
+
+を形成。
+
+
+判定：
+
+Q2形成 positive。
+
+
+ただしQ2でPを置換せず、
+
+PとQ2を別state保持。
+
+
+Q2だけ答えて
+Pへの回答済みにしない。
+
+
+pass。
+
+
+RF-QFORM-B8
+0-7 question origin
+
+本文中人物が
+
+「誰が来たのか」
+
+と発話。
+
+
+分析者は別に
+
+「この問いが
+読者だけに先に答えられているのか」
+
+を形成。
+
+
+判定：
+
+二つのquestion originを分離。
+
+
+analyst Qを
+作品自身の明示問いへ遡及しない。
+
+
+pass。
+
+
+RF-QFORM-B9
+question does not prove structure
+
+U：
+
+反復語Xが
+二場面に存在。
+
+
+Q：
+
+「Xは両場面を
+同一意味経路で接続するか」。
+
+
+判定：
+
+Q formation positive可能。
+
+
+しかし
+
+Qを立てた
+=
+同一意味経路が成立
+
+ではない。
+
+
+actual path confirmationは別。
+
+
+pass。
+
+
+RF-QFORM-B10
+0-11 explanation negative
+
+説明：
+
+「具体的残差から問いを作る必要がある」。
+
+
+しかし実行状態では、
+
+Uを
+「何か変だ」
+としか保持せず、
+
+識別可能なQを形成しない。
+
+
+判定：
+
+question formation execution negative。
+
+
+0-11 boundary pass。
+
+
+RF-QFORM-B11
+0-17 registration
+
+Q formationが
+current judgmentへmaterial。
+
+
+判定：
+
+formation startと同時に
+
+0-13 局所問い形成
+
+としてregister。
+
+
+Qを形成し終えた後に
+事後登録
+はfail。
+
+
+pass。
+
+
+RF-QFORM-B12
+R20-B audit
+
+registered Q formation。
+
+
+出力前。
+
+
+判定：
+
+今回使用した
+0-13 question-formation部分へ
+operation-text audit。
+
+
+全0-13再実行。
+全possible questions生成。
+
+はしない。
+
+
+pass。
+
+
+RF-QFORM-N4
+question manufacturing
+
+current textに
+residualなし。
+
+
+protocolを実行した形にするため
+
+「作者はなぜこの語を選んだか」
+
+を生成。
+
+
+判定：
+
+no-fire / protocol violation。
+
+
+pass。
+
+
+RF-QFORM-N5
+research-looking escalation
+
+local Uは
+一文確認で処理可能。
+
+
+「研究上の問いにした方が
+高度に見える」。
+
+
+判定：
+
+R15-C / research escalation no-fire。
+
+
+0-13 localで必要なら完了。
+
+
+pass。
+
+
+RF-QFORM-N6
+user asks for brainstorm questions
+
+依頼：
+
+「この段落から考えられる
+研究質問を10個ブレストして」。
+
+
+これは
+ユーザーがquestion generation自体を成果物として要求する
+別task form。
+
+
+今回の0-13局所問い形成entryの
+「読解から生じたcurrent unresolvedを
+必要な探究問いへ形成する」
+
+runtime targetと
+自動同一視しない。
+
+
+このfixtureだけから
+0-13 natural operation positiveへ数えない。
+
+
+pass。
+
+
+structural result
+
+今回fixtureでは、
+
+new local residual。
+
+existing explanation insufficiency。
+
+no-question-needed direct confirmation。
+
+existing question sufficient。
+
+formation/update boundary。
+
+independent new question。
+
+question/answer boundary。
+
+question/next-step boundary。
+
+0-13/R15-C。
+
+0-2 original request。
+
+0-7 question origin。
+
+question ≠ structure proof。
+
+0-11 execution evidence。
+
+0-17 registration。
+
+R20-B audit。
+
+question manufacturing negative。
+
+research escalation negative。
+
+を
+
+一つの現6欄entryで保持可能。
+
+
+別row必須反例：
+
+今回なし。
+
+
+重要：
+
+局所問い形成entry
+
+≠
+一般的なcreative question generation。
+
+
+≠
+R15-C research question management。
+
+
+≠
+question update。
+
+
+≠
+next-step selection。
+
+
+≠
+actual confirmation。
+
+
+Trigger Indexへ
+問い形成の固有思考手順を
+固定checklistとして複製しない。
+
+
+natural evidence
+
+今回のdevelopment repairは
+自然対象上のlocal question formationではない。
+
+
+Project内の過去履歴には
+問い形成らしい記述はあるが、
+
+clean admissible natural positiveとして
+新規確認していない。
+
+
+したがって：
+
+natural Project positive：
+unconfirmed維持。
+
+
+natural target：
+unconfirmed。
+
+
+formal natural 0-17 chain：
+unconfirmed。
+
+
+Coverage update
+
+0-13 局所問い形成：
+
+Coverage target identification：
+positive維持。
+
+
+dedicated full 6欄entry：
+
+negative
+→
+entry v0.1。
+
+
+entry existence：
+
+limited artificial positive。
+
+
+tested-path Coverage adequacy：
+
+limited artificial positive。
+
+
+Coverage gap：
+
+positive
+→
+tested-path repair limited closure。
+
+
+natural Project execution：
+
+unconfirmed。
+
+
+natural target：
+
+unconfirmed。
+
+
+protocol-wide Coverage adequacy：
+
+unconfirmed。
+
+
+0-13 reconciliation current
+
+generic necessity：
+
+common rule。
+standalone targetなし。
+
+
+全文精読：
+
+entry v0.1。
+limited artificial adequacy positive。
+natural unconfirmed。
+
+
+局所問い形成：
+
+entry v0.1。
+limited artificial adequacy positive。
+natural unconfirmed。
+
+
+問い更新：
+
+entry v0.2。
+limited artificial adequacy positive。
+natural unconfirmed。
+
+
+次手選択：
+
+entry v0.1。
+limited artificial adequacy positive。
+existing natural Project operation occurrence positive。
+0-17 registration / routing positive。
+
+
+dedicated-entry gap：
+
+四targetすべて
+tested-path repair済み。
+
+
+したがって、
+
+0-13 top-down reconciliation上の
+dedicated-entry gap debt：
+
+limited closure。
+
+
+ただし：
+
+0-13 protocol-wide Coverage adequacy
+
+は未確定。
+
+
+natural coverageも
+次手選択以外は弱い。
+
+
+四targetの一entryずつ存在
+=
+0-13 complete
+
+とはしない。
+
+
+current 0-13 reconciliation closure
+
+今回の目的：
+
+checkpoint_58で再同定した
+四independent runtime targetについて
+
+dedicated entry existence / tested-path adequacy
+
+をreconcile / repair。
+
+
+結果：
+
+全文精読 v0.1。
+局所問い形成 v0.1。
+問い更新 v0.2。
+次手選択 v0.1。
+
+
+四targetとも
+dedicated entry present。
+
+
+tested-path limited artificial adequacy supportあり。
+
+
+よって：
+
+0-13 reconciliation
+dedicated-entry repair phase：
+
+limited closure。
+
+
+次工程は
+0-14 top-down Coverage audit。
+
+
+理由：
+
+top-down Coverage scan上、
+0-13の次headingは0-14。
+
+
+0-14はこれまで
+common stop / restart ownerとして
+多数entryで参照したが、
+
+0-14自身の
+
+operation identity。
+standalone Coverage target有無。
+dedicated entry要否。
+distributed common constraint status。
+0-17 restart / reentry boundary。
+
+を
+top-down Coverage側から
+まだ独立監査していない。
+
+
+ただし、
+
+0-14 heading = standalone row
+
+を先取りしない。
+
+
+次work unitはまず
+
+0-14 operation identity / Coverage target identification
+
+のみ。
+
+
+新necessity boundary / stopを書かなければ
+Reference Gate不要。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+question-mode列なし。
+
+question-origin列なし。
+
+local/global列なし。
+
+question-depth列なし。
+
+research-question列なし。
+
+formation/update列なし。
+
+automatic R15-Cなし。
+
+automatic next-step selectionなし。
+
+automatic confirmationなし。
+
+automatic question generationなし。
+
+0-13 heading one-row化なし。
+
+generic necessity rowなし。
+
+Coverage Map正式Schema化なし。
+
+Coverage completeness正式段階化なし。
+
+全モジュール横展開なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_60：
+
+0-13で残るdedicated-entry gap
+=
+局所問い形成のみ。
+
+
+candidate next step一つ
+→
+0-13次手選択原則no-fire。
+
+
+→ substantive necessity：
+
+0-13 reconciliation closureには
+局所問い形成gap repairが必要。
+
+
+target positive。
+entry absent。
+limited fixture evidenceあり。
+
+→ repair necessary。
+
+
+→ Reference Gate：
+
+0-13
+
+能動的探究。
+0-13 / R15-C境界。
+探究上の問いの形成。
+
+0-14。
+0-17。
+
+boundary：
+
+0-2。
+0-7。
+0-11。
+問い更新。
+次手選択。
+R15-C。
+R20-B。
+
+
+→ 作業チャットへ条文明示：
+
+pass。
+
+
+→ central necessity：
+
+concrete unresolved
+≠
+automatic question formation。
+
+
+既存Q/Hで扱える。
+
+direct confirmationだけで足りる。
+
+current judgmentに不要。
+
+ならno-fire。
+
+
+一方、
+
+concrete U
+＋
+existing Q/H/Eでは未処理
+＋
+question representationなしではcurrent inquiry成立不能
+＋
+local Qで未説明部分を識別可能に固定可能
+
+なら
+question formation。
+
+
+→ central stop：
+
+必要なlocal Qが成立し、
+
+何を識別すべきかが
+current inquiry上固定された時点。
+
+
+answer取得まで延長しない。
+
+
+別operation必要ならhandoff。
+
+
+→ entry：
+
+0-13 局所問い形成 entry v0.1。
+
+
+→ artificial fixture：
+
+P1 new local residual。
+P2 existing explanation leaves residual。
+
+N1 interesting only。
+N2 direct confirmation no question。
+N3 existing question sufficient。
+
+B1 formation/update。
+B2 independent new question。
+B3 question/answer。
+B4 question/next-step。
+B5 0-13/R15-C local。
+B6 R15-C handoff。
+B7 0-2 original request。
+B8 0-7 origin。
+B9 question ≠ structure proof。
+B10 0-11।
+B11 0-17。
+B12 R20-B。
+
+N4 manufacturing。
+N5 research-looking escalation。
+N6 brainstorm-task nonidentity。
+
+
+→ artificial result：
+
+all pass。
+
+
+別row必須反例なし。
+
+
+→ 採用：
+
+0-13局所問い形成 entry v0.1。
+
+entry existence limited artificial positive。
+
+tested-path Coverage adequacy limited artificial positive。
+
+Coverage gap tested-path limited closure。
+
+
+→ 0-13 reconciliation：
+
+四target dedicated-entry repair phase
+limited closure。
+
+
+→ 棄却：
+
+unresolved
+=
+automatic question。
+
+interesting
+=
+question trigger。
+
+new question
+=
+original prompt replacement。
+
+question formation
+=
+question update。
+
+question formation
+=
+next-step selection。
+
+question formation
+=
+answer acquisition。
+
+question formation
+=
+R15-C。
+
+question formation
+=
+research escalation。
+
+question formed
+=
+premised structure proven。
+
+description of question formation
+=
+execution evidence。
+
+entry existence
+=
+0-13 protocol-wide complete。
+
+
+→ 維持：
+
+generic necessity common / nonstandalone。
+
+0-13 heading non-one-row。
+
+全文精読 v0.1。
+
+問い更新 v0.2。
+
+次手選択 v0.1。
+
+0-2 original request preservation。
+
+0-7 question origin。
+
+0-11 explanation ≠ execution。
+
+R15-C local / managed inquiry separation。
+
+0-17 / R20-B routing。
+
+現6欄Schema。
+
+Trigger Index / Coverage Map分離。
+
+target / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+row-unit working principle。
+
+one operation = one row未採用。
+
+全モジュール横展開なし。
+
+
+→ 保留：
+
+局所問い形成 natural Project positive。
+
+natural literary target。
+
+candidate-inspection type。
+
+0-13 protocol-wide adequacy。
+
+Coverage Map正式Schema。
+
+
+次工程
+
+top-down Coverage scanを継続。
+
+
+次target：
+
+0-14
+モジュールの共通停止原則
+
+operation identity / Coverage target identification。
+
+
+最初に確認する仮説：
+
+A.
+0-14は
+各moduleに分散適用される
+common stop/restart constraintのみで
+standalone runtime targetなし。
+
+
+B.
+0-14は
+「現在のoperationを停止するか」
+を独立判断するruntime target。
+
+
+C.
+common constraint
+＋
+独立stop-state processing。
+
+
+heading = rowを先取りしない。
+
+
+今回は0-14の新necessity / stopを
+まだ書かないため、
+次audit冒頭Reference Gateは原則不要。
+
+
+STATUS: CHECKPOINT_READY

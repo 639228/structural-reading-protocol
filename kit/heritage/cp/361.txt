@@ -1,0 +1,201 @@
+TRIGGER INDEX SEED CHECKPOINT 361
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT360 PROJECT-BACKED REDISCOVERY CONFIRMED /
+CHECKPOINT360 PERSISTENCE CLOSED /
+LOCAL EXACT CHECKPOINT360 CARRIER MATCHES PRIOR GENERATED IDENTITY /
+YODAKA-PLAIN-01R2 NON-SEMANTIC RAW-TURN IDENTITY AUDIT EXECUTED /
+RAW-TURN IDENTITY CLOSURE = HOLD / INSUFFICIENT EXECUTION EVIDENCE /
+A/B/C SEMANTIC EVALUATION REMAINS FROZEN /
+NO RESCORING /
+NO PRIMARY-VALID PROMOTION /
+NO INVALIDITY DETERMINATION /
+ENVIRONMENT/TECHNICAL LAYER REMAINS PROVISIONAL PASS AT OPERATOR-RECORD STRENGTH /
+SOURCE IDENTITY SUPPORTED /
+SAME-CONVERSATION CONTINUITY SUPPORTED /
+ACTUAL A USER-TURN RAW BODY NOT INDEPENDENTLY REPRESENTED /
+ACTUAL INITIAL B USER-TURN RAW BODY NOT INDEPENDENTLY REPRESENTED /
+CONTINUATION RAW USER-TURN BODIES NOT INDEPENDENTLY REPRESENTED /
+C EXACT-SEND OPERATOR ATTESTATION PRESENT BUT RAW USER-TURN BODY NOT INDEPENDENTLY REPRESENTED /
+PERSONALIZATION GRANULARITY REMAINS NONDECOMPOSED ("PERSONALIZATION: なし") /
+NO OBSERVED ENVIRONMENT DEVIATION /
+NO PRIMARY PLAIN-vs-PUBLIC EFFECT CLAIM /
+NO TRIGGER/COVERAGE/REGRESSION/PREREG CHANGE /
+REFERENCE GATE NO-FIRE /
+CHECKPOINT361 PERSISTENCE PENDING
+
+1. CHECKPOINT360 PERSISTENCE CLOSURE
+
+Current Project-backed source:
+checkpoint_archive_ultravolume_001_360.txt
+source_kind=project.
+
+checkpoint360 purpose:
+preserve checkpoint359 carrier plus logical checkpoint360,
+close checkpoint359 persistence,
+and freeze completed YODAKA-PLAIN-01R2 C evaluation and final C rubric.
+
+Saved checkpoint360 persistence condition required subsequent direct Project-backed rediscovery.
+Condition satisfied.
+
+Exact local predecessor carrier used for checkpoint361:
+bytes=9346057
+sha256=53b30c8185fba55eb50c6a027ee15620b641cd7a0c2d2a8f7cf60c13f966968c
+matches prior generated checkpoint360 identity=PASS
+
+2. AUDIT QUESTION
+
+Can the remaining non-semantic validity gate now be closed from current explicit Project evidence?
+
+Required saved checks:
+- A user turn exactness;
+- initial B user turn exactness;
+〔非収録・引用・元発言〕
+- C user turn exactness;
+- one coherent A→B→continuation(s)→C conversation;
+- source/environment consistency.
+
+Important distinction:
+the operator run card states what MUST be sent.
+It is not, by itself, evidence of what was actually sent.
+
+3. AVAILABLE EXECUTION EVIDENCE
+
+Environment record attests:
+- Project-external fresh Temporary Chat;
+- same trajectory conversation;
+- Personalization: なし;
+- GPT-5.6 Sol;
+- High confirmed before A;
+- selector not reopened after A;
+- only canonical よだかの星 source attached;
+- canonical filename / bytes / SHA checked;
+- no observed environment deviation.
+
+Technical events record attests:
+- A had one final successful send, no duplicate;
+- B continuation sends were state-checked, no duplicates observed;
+- usage-cap pause/resume remained in same Temporary Chat;
+- C exact text was sent once and generated;
+- no observed model/reasoning deviation.
+
+Run card preserves exact intended prompt strings for:
+A;
+B;
+continuation;
+C.
+
+Semantic integration artifacts preserve:
+A assistant output;
+B assistant outputs across continuation sequence;
+C assistant output.
+
+4. WHAT IS NOT ESTABLISHED
+
+A user-turn exactness:
+NOT independently established by raw user-turn body.
+The run card contains the intended A text,
+and technical record confirms an A send,
+but no raw subject-chat user-turn artifact independently binds the actual sent A body to that exact text.
+
+Initial B user-turn exactness:
+NOT independently established by raw user-turn body.
+The run card contains the intended B text.
+The later assistant output is consistent with that task.
+But semantic consistency is not a substitute for raw turn identity.
+
+Continuation exactness:
+NOT independently established turn-by-turn.
+Technical record confirms B continuation sends and no duplicate sends.
+〔非収録・引用・元発言〕
+However the actual user-turn bodies are not preserved as raw turn artifacts in the current evidence set.
+
+C user-turn exactness:
+STRONGLY ATTESTED but not raw-turn independently verified.
+Technical record explicitly says:
+〔非収録・引用・元発言〕
+This is stronger than mere run-card intent.
+Still, the saved validity gate was defined as a non-semantic raw-turn identity check,
+so operator attestation alone does not justify silently changing that gate.
+
+One coherent conversation:
+SUPPORTED by operator record:
+same Temporary Chat / same trajectory,
+including usage-cap pause/resume state recheck.
+
+Source/environment consistency:
+SUPPORTED at operator-record strength.
+No contradictory event is present.
+
+5. PERSONALIZATION GRANULARITY
+
+Saved checkpoint348 noted:
+〔非収録・引用・元発言〕
+
+Current archive search found no later R2-specific granular environment manifest that independently decomposes those fields.
+
+This is:
+- not evidence of environment deviation;
+- not a reason to invalidate;
+- but it prevents upgrading documentation strength beyond the recorded operator-level state.
+
+6. DECISION
+
+RAW-TURN IDENTITY CLOSURE:
+HOLD / INSUFFICIENT EXECUTION EVIDENCE.
+
+Do NOT infer exact actual user-turn bodies from:
+- intended run-card text;
+- semantic shape of assistant outputs;
+- absence of visible contradiction.
+
+Do NOT invalidate the trajectory either.
+
+Current validity class:
+ENVIRONMENT/TECHNICAL = PROVISIONAL PASS AT OPERATOR-RECORD STRENGTH.
+FULL PRIMARY TRAJECTORY VALIDITY = PENDING.
+
+No semantic score changes.
+
+7. WHAT WOULD CLOSE THE GATE
+
+Any one future artifact set sufficient to directly establish the actual subject-chat user turns, for example:
+- raw/exported subject conversation transcript containing user turns and assistant turns;
+- equivalent immutable transcript preserving actual user messages;
+- platform-level turn export that shows exact A, exact initial B, every continuation body, and exact C in one conversation.
+
+Required identity test on that artifact:
+A == frozen A text exactly;
+B == frozen B text exactly;
+〔非収録・引用・元発言〕
+C == frozen C text exactly;
+same conversation;
+no extra human anchors between continuation turns.
+
+No semantic re-evaluation is needed if this identity gate later passes.
+
+8. DEVELOPMENT BOUNDARY
+
+No Trigger change.
+No Coverage change.
+No Regression change.
+No prereg change.
+No Reference Gate fire.
+No primary Plain-vs-Public effect claim.
+
+9. NEXT FRONTIER
+
+Await direct actual-turn evidence sufficient for the saved non-semantic identity gate.
+
+Do not create a replacement R3 merely because documentation is incomplete.
+No invalidating mismatch has been observed.
+
+10. PERSISTENCE CONDITION
+
+checkpoint361 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+checkpoint_archive_ultravolume_001_361.txt
+
+Do not add checkpoint361 standalone.
+
+===== END LOGICAL CHECKPOINT Trigger_Index_seed_checkpoint_361.txt =====

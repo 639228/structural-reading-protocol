@@ -1,0 +1,689 @@
+Trigger_Index_seed_checkpoint_26
+
+保存構造基準
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_25.txt
+
+checkpoint_01〜24の履歴参照はarchive_001_024を正本とし、
+checkpoint_25を現在の直接継続地点として扱う。
+過去状態を後知恵で上書きしない。
+
+基準状態
+checkpoint_01〜25の既採否を維持する。
+規範仕様は構造的読解プロトコル v8.3.18。
+現6欄Schemaは変更しない。
+Trigger IndexとCoverage Mapは分離する。
+
+row-unit working principle：
+「規範的境界を保存した最小実行entry」
+を開発上のpost-hoc working principleとして維持する。
+
+Coverage Map：
+target identification と coverage adequacy を開発監査上で分ける。
+entry exists と Coverage adequate は同値ではない。
+
+R15-C：
+entry v0.1。
+Coverage target identification = positive。
+entry existence = limited artificial positive。
+checkpoint_25で、
+問い履歴管理。
+複数確認済み発見統合。
+研究上の問いへの移行。
+研究命題候補の形成・更新・検証。
+0-13 boundary。
+R17 boundary。
+R18 boundary。
+research-specific operation boundary。
+direct / candidate-inspection route。
+主要negative。
+についてlimited artificial adequacy positive。
+
+R15-C protocol-wide Coverage adequacyは未確定。
+R15-C natural Project positiveはcheckpoint_25時点で未確認。
+checkpoint_15 operation identity履歴はnatural boundary supportとしてのみ保持。
+
+今回の対象
+checkpoint_25の次工程として、
+既存Project自然履歴から、
+
+問い履歴管理
+＋
+複数確認済み発見の統合
+＋
+現在の探究前進への実質的必要性
+
+が、
+Project checkpoint/changelog保存workflowそのものとは独立して、
+R15-C necessity / inquiry-management patternとして再同定できる例があるか
+限定Regression監査する。
+
+主候補：
+checkpoint_09 → checkpoint_10
+row-unit / operation identity履歴。
+
+今回の証拠由来
+Project開発上の自然実行。
+
+人工fixture、
+対象本文・評価対象その他の自然実行、
+説明記述・事後再構成
+とは区別する。
+
+Reference Gate status
+今回、
+R15-C entry v0.1の
+
+observable sign。
+identification target。
+necessity boundary。
+routing。
+stop。
+
+を変更しない。
+
+新しい必要性境界・停止条件を作成しない。
+
+したがって新規Reference Gateは起動しない。
+
+採用基準
+R15-C natural Project necessity patternへ数えるには、
+少なくとも次を要求する。
+
+1.
+現在のProject探究に、
+具体的な継続問いQまたは未解決Rが実際に存在する。
+
+2.
+Q/Rがcheckpoint等をまたいで後続管理されていることが、
+単なる保存媒体の存在ではなく、
+後続作業の選択・判断・統合を実際に拘束している。
+
+3.
+複数の確認済み発見・差分・テスト結果F1...Fnが存在し、
+それらをばらばらに保持するだけでは
+現在のQ/Rを必要強度で処理できない。
+
+4.
+F群をQ/Rへ統合することによって、
+現在の探究状態・working principle・次工程等が実際に前進している。
+
+5.
+checkpoint/changelog保存規則は、
+履歴を観察可能にした媒体としては関与してよいが、
+「保存を要求されたからR15-Cが必要だった」
+ことをpositive根拠にはしない。
+
+6.
+R15-C-like patternが後から説明可能であることと、
+当時R15-Cを明示起動・0-17登録・固有監査したことを区別する。
+
+7.
+同じ履歴にR18更新やR17保存がco-occurしても、
+実行目的差が再同定できる限り、
+一方を他方の反証または代替証拠にしない。
+
+RF-NAT-R15C-01
+checkpoint_09 → checkpoint_10
+row-unit / operation identity
+
+checkpoint_09で実際に残っていた未解決：
+
+row-unit working candidateは、
+「候補操作への到達・起動判断・実行に必要な判別情報を失わない最小入口」
+まで進んだ。
+
+同時に、
+
+同一operationに複数rowが本当に必要になるケースは未確認。
+one operation = one rowは未確定。
+operation identityの認定方法も未確定。
+
+checkpoint_09は次工程を、
+
+「同一operationに複数Trigger rowが本当に必要になる反例」
+
+の限定falsificationと明示した。
+
+したがって、
+未解決Qは後続作業を実際に拘束している。
+
+Q1：
+同一operation内で複数rowが必要になる反例はあるか。
+row-unitを何に錨づければ、
+規範差と実行判別差を失わず統合／分割できるか。
+完全なoperation identity定義がrow-unit作業に必要か。
+
+checkpoint_10で得られた確認済みF群：
+
+F1：
+R5-Aでは、
+引用確認済み／引用・由来を具体的に疑う根拠あり
+という複数入口を同一entryに保持可能。
+
+F2：
+R11では、
+弱い理論候補→採用前検査
+／本文が理論を要求→本格使用
+という実行状態差を同一entryに保持可能。
+
+F3：
+R15-Cでは、
+問い履歴管理。
+複数発見統合。
+研究問い移行。
+研究命題候補形成・更新・検証。
+という複数方向を同一entryに保持可能。
+
+限定falsification結果：
+同一operation複数row必須反例は未発見。
+
+追加の規範再照合F群：
+
+F4：
+0-13は同一見出し内部に
+全文精読／問い形成／問い更新／次手選択という
+複数独立実操作を持つ。
+
+F5：
+R5-A〜Eは関連するが発火条件を共有せず、
+必要なら別操作として起動する。
+
+F6：
+R8 / R13は近接しうるが、
+債務と要求を明示的に非同一視する。
+
+追加の外在化候補：
+
+working principle昇格支持。
+operation identity事前確定不要。
+条文見出しを統合候補初期集合にする案。
+cross-heading近接例。
+
+自席再照合により、
+これらをそのまま採用せず、
+F1〜F6と照合して採否を分離した。
+
+統合後の探究状態Q2：
+
+row-unit working principleを
+
+「規範的境界を保存した最小実行entry」
+
+へ更新。
+
+完全なformal operation ontologyは不要だが、
+v8.3.18が明示的に保存する
+操作差・別発火条件・非同一視規定は
+統合候補の外側境界として必要。
+
+一行に収まったこと
+=
+同一operationだった
+とはしない。
+
+条文見出し
+=
+機械的統合集合
+ともない。
+
+one operation = one rowは依然未確定。
+
+さらに、
+残る未解決を
+
+「operation identityをゼロから定義すること」
+
+から、
+
+「明示規範境界だけでは決まらない曖昧ケースで、
+どの粒度まで同一実行対象とみなせるか」
+
+へ狭めた。
+
+R15-C適合判定
+
+A. 問い履歴管理
+
+positive。
+
+checkpoint_09の未解決Q1が
+checkpoint_10の限定falsification・再照合へ明示的に持ち越され、
+新しいF群によりQ2へ狭められている。
+
+この履歴は単に記録されただけではなく、
+checkpoint_10で
+何をworking principleとして採用し、
+何を保留するか
+を実際に拘束している。
+
+B. 複数確認済み発見の統合
+
+positive。
+
+F1 / F2 / F3の統合positiveだけでは、
+row圧縮可能性を支持するに留まる。
+
+一方F4 / F5 / F6は、
+module headingやrow圧縮成功を
+operation identityへ直接変換できない規範境界を与える。
+
+両方向の確認済み差を
+同じrow-unit問いへ統合しなければ、
+
+「何でも統合」
+または
+「何でも分割」
+
+のどちらかへ崩れ、
+現在必要なworking principleを成立させられない。
+
+したがって、
+複数確認済み発見を一つの継続問いへ統合する必要が
+実作業上存在した。
+
+C. 現在の探究前進への実質的必要性
+
+positive。
+
+checkpoint_09は、
+one operation = one rowを未確定のまま保持し、
+その反例検査を次工程として明示した。
+
+checkpoint_10は、
+この統合を行った結果として初めて、
+row-unit criterionを
+開発上のpost-hoc working principleへ昇格し、
+次のCoverage Map限定監査へ進める状態を成立させた。
+
+F群を統合せず、
+単に各fixture結果を並列保存するだけでは、
+このworking principle更新は成立しない。
+
+workflow confound判定
+
+checkpoint/changelog保存規則は、
+Q1 / F群 / Q2を後から高解像度で再同定できる媒体として関与する。
+
+しかし、
+R15-C necessity patternのpositive根拠は
+
+「checkpointに保存された」
+
+ことではない。
+
+positive根拠は、
+
+checkpoint_09で実際に開いていた設計未解決Q1。
+その未解決が次工程を拘束したこと。
+checkpoint_10で複数の確認済みF群を同じQへ統合する必要があったこと。
+統合結果によってworking principleと残る未解決Q2が更新されたこと。
+その更新が次のCoverage作業を可能にしたこと。
+
+である。
+
+仮にcheckpoint保存義務がなくても、
+row-unit設計を前進させるには
+F1〜F6の統合判断自体が必要だった。
+
+したがって、
+保存workflowは観察媒体の交絡ではあるが、
+このR15-C inquiry-management necessityを生成した原因ではない。
+
+判定：
+R15-C necessity / inquiry-management pattern
+natural Project positive。
+
+成立強度
+
+確認できる：
+
+問い履歴管理pathの自然Project再現。
+複数確認済み発見統合pathの自然Project再現。
+両pathのco-occurrence。
+現在の探究前進への実質的必要性。
+R15-C v0.1のA/B observable patternとの整合。
+R15-Cを0-13局所問い更新だけへ圧縮できない自然例。
+R15-CをR17保存だけへ圧縮できない自然例。
+
+確認しない：
+
+当時
+「R15-C」
+というoperation labelで明示起動したこと。
+R15-C候補検査として0-17登録したこと。
+R15-C本格起動として0-17登録したこと。
+R15-C固有監査を実行したこと。
+direct full-start / candidate-inspectionのどちらとして正式起動したか。
+R15-C protocol-wide Coverage adequacy。
+
+したがって、
+natural Project positive
+=
+formal execution instrumentation positive
+ではない。
+
+RF-NAT-R15C-CTRL-01
+checkpoint_10 → checkpoint_11 Coverage Map
+
+checkpoint_10は次工程として
+Coverage Mapの被覆単位を限定監査するとした。
+
+checkpoint_11は
+Coverage target working principleを採用し、
+target identification / coverage adequacyを分離した。
+
+複数の確認済み差を統合しているため
+R15-C-like patternはありうる。
+
+しかしcheckpoint_15で確認済みのとおり、
+
+「被覆単位は何か」
+という同じ問いが更新されたのか。
+
+一度回答された後に
+「adequacyはどう判定するか」
+という別の下流問いが形成されたのか。
+
+を現在保存状態から一意に識別できない。
+
+判定：
+secondary candidate。
+独立natural positiveとして数えない。
+
+RF-NAT-R15C-CTRL-02
+checkpoint_01 R6 update
+
+R6全体I
+→
+経路別I/II
+
+という判断更新は明確。
+
+しかし当時の実際の問いQ1/Q2は保存されておらず、
+問い履歴管理・複数発見統合という
+R15-C固有purposeを十分再同定できない。
+
+判定：
+R15-C natural positiveとして数えない。
+
+judgment update
+≠
+R15-C inquiry-management。
+
+R18 / R17とのco-occurrence処理
+
+checkpoint_09→10は、
+R18 natural Project regressionでも
+状態更新patternのpositive replicationとして既に扱われている。
+
+これは今回のR15-C positiveを否定しない。
+
+同一履歴内で：
+
+R15-C：
+継続問いQに複数確認済みFを統合し、
+現在の探究状態・working principle・残る問いを管理する。
+
+R18：
+S1→E→S2として
+旧設計状態と更新後状態の差を上書きせず保持する。
+
+R17：
+後続作業で必要なら、
+そのQ/F/S差へ再到達可能に保存・索引する。
+
+という別実行目的がco-occurしうる。
+
+同じ履歴を使うこと
+=
+同じoperation
+ではない。
+
+一方のnatural positiveを
+他方の正式起動・登録証拠へ転送しない。
+
+自然Regression結果
+
+1.
+R15-Cについて、
+
+natural Project necessity / inquiry-management pattern = positive
+
+へ更新する。
+
+2.
+主例は
+checkpoint_09 → checkpoint_10
+row-unit / operation identity履歴。
+
+3.
+確認できた自然pathは、
+
+問い履歴管理。
+複数確認済み発見統合。
+両者のco-occurrence。
+現在の探究前進への実質的必要性。
+
+4.
+checkpoint保存workflowとの交絡は、
+履歴の観察可能性には関与するが、
+R15-C必要性のpositive根拠ではない。
+
+5.
+したがってcheckpoint_25までの
+
+R15-C natural Project positive = unconfirmed
+
+を、
+
+R15-C natural Project necessity / inquiry-management pattern：
+positive 1主例。
+
+formal R15-C execution / 0-17 registration / solid audit：
+unconfirmed。
+
+へ証拠強度分解する。
+
+6.
+checkpoint_10→11はsecondary candidate。
+問い更新／別問い形成の非一意性が残るため、
+独立positiveへ数えない。
+
+7.
+checkpoint_01 R6はjudgment updateのみ明確で、
+R15-C問い管理purposeを十分再同定できないためnegative control。
+
+8.
+R15-C entry v0.1変更なし。
+
+今回の自然Project positiveは、
+entry v0.1の
+問い履歴管理path
+＋
+複数確認済み発見統合path
+と整合する。
+
+新しいobservable sign、
+identification target、
+necessity boundary、
+routing、
+stop
+を追加しない。
+
+Coverageへの含意
+
+R15-C target：
+
+Coverage target identification：
+positive。
+
+entry existence：
+limited artificial positive。
+
+limited artificial adequacy：
+checkpoint_25までの既状態を維持。
+
+natural Project necessity / inquiry-management pattern：
+positive 1主例。
+
+確認済み自然path：
+問い履歴管理。
+複数確認済み発見統合。
+両path co-occurrence。
+
+自然未確認：
+研究上の問いへの移行path。
+研究命題候補形成・更新・検証path。
+candidate-inspection routeの自然再現。
+natural target（文学本文・研究対象その他）。
+formal R15-C execution / 0-17 registration / solid audit。
+
+protocol-wide Coverage adequacy：
+未確定。
+
+一つの自然Project positive
+=
+R15-C Coverage adequate
+とはしない。
+
+row-unit / Schemaへの含意
+
+今回の自然Project A+B co-occurrenceも
+R15-C entry v0.1の同一row内で記述できる。
+
+別R15-C row必須反例なし。
+
+ただし
+one operation = one row
+一般則にはしない。
+
+現6欄Schema変更なし。
+新列追加なし。
+natural-evidence列追加なし。
+history/integration mode列追加なし。
+I/II formalizationなし。
+boundary mode列追加なし。
+Coverage Map正式列化なし。
+Coverage completeness正式段階化なし。
+全モジュール横展開なし。
+
+changelog
+
+変更前：
+R15-C entry v0.1。
+Coverage target identification positive。
+entry existence limited artificial positive。
+主要四方向についてlimited artificial adequacy positive。
+R15-C natural Project positive未確認。
+checkpoint_15 operation identity履歴はnatural boundary supportのみ。
+
+→ 自然履歴監査：
+checkpoint_09→10 operation identity。
+checkpoint_10→11 Coverage Map。
+checkpoint_01 R6。
+R18/R17既監査とのinteraction
+を再検査。
+
+→ 再照合：
+checkpoint_09でrow-unit未解決Q1が次工程を拘束。
+checkpoint_10で
+R5-A / R11 / R15-C falsification
+＋
+0-13 / R5 / R8-R13規範差
+を同じrow-unit問いへ統合。
+統合結果により
+「規範的境界を保存した最小実行entry」
+へworking principleを更新し、
+残るoperation identity問題を狭め、
+次のCoverage監査へ進んだ。
+
+→ 採用：
+R15-C necessity / inquiry-management patternの
+natural Project positive 1主例。
+問い履歴管理path natural positive。
+複数確認済み発見統合path natural positive。
+A+B co-occurrence natural positive。
+workflow confoundからnecessity根拠を分離。
+
+→ 修正：
+「checkpoint_15でR15-C confoundが存在した」
+だけのnatural boundary supportから、
+R15-C側でfull entry v0.1へ再照合した結果、
+同じ履歴を
+necessity / inquiry-management natural positive
+へ昇格。
+
+ただし正式起動・登録証拠へは昇格しない。
+
+→ 棄却：
+checkpointに保存されているだけでR15-C positive。
+Q1→E→Q2だけでR15-C positive。
+judgment updateだけでR15-C positive。
+checkpoint_10→11を非一意性が残るまま第二独立positiveへ加算。
+R15-C natural positiveから0-17登録完全性を推定。
+R18/R17 natural positiveをR15-Cの代替証拠にすること。
+
+→ 維持：
+R15-C entry v0.1。
+R15-C necessity boundary。
+R15-C routing。
+R15-C stop。
+0-13 / R15-C / R17 / R18分離。
+現6欄Schema。
+row-unit working principle。
+Coverage target / adequacy分離。
+one operation = one row未採用。
+I/II未formal化。
+全モジュール横展開なし。
+
+→ 保留：
+R15-C protocol-wide Coverage adequacy。
+R15-C natural target positive。
+研究上の問いへの移行pathの自然positive。
+研究命題形成・更新・検証pathの自然positive。
+candidate-inspection routeの自然positive。
+formal R15-C execution / 0-17 registration / solid audit。
+長期研究命題更新・棄却・再形成pattern。
+複数研究問い分岐・併合pattern。
+その他近接operation interaction。
+Coverage Map正式Schema。
+
+次工程
+
+R15-C natural Project regressionは、
+問い履歴管理＋複数発見統合pathについて限定閉包した。
+
+同じProject履歴をさらに掘って
+研究問い移行や研究命題形成の自然positiveを作ろうとすると、
+現在のProject作業対象がTrigger Index設計であることとの交絡が強く、
+研究対象上の自然実行へは一般化できない。
+
+したがって、
+R15-Cを同じProject履歴で掘り続けるより、
+checkpoint_25で未圧力試験として残した
+
+長期研究での研究命題更新・棄却・再形成pattern
+
+を人工限定fixtureで圧力試験するのが次に識別的。
+
+検査一点：
+R15-C entry v0.1の
+research-proposition management pathが、
+
+P1
+→ 新しい確認済み証拠／反証E
+→ P2更新・P1棄却・P1保留・別P3形成
+
+という複数の命題状態変化を、
+R18の状態更新と混同せず、
+一つのR15-C entry内で必要性・停止まで保持できるか。
+
+別rowや新Schema列が必要とは前提化しない。
+
+必要性境界・停止条件を変更する場合はReference Gateを通す。
+
+STATUS: CHECKPOINT_READY

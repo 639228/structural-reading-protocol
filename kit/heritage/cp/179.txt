@@ -1,0 +1,339 @@
+Trigger_Index_seed_checkpoint_179
+
+保存構造基準
+
+current normative source:
+構造的読解プロトコル v8.3.18。
+
+current immutable physical history before this work-unit capacity swap:
+checkpoint_archive_supervolume_001_151.txt
+checkpoint_archive_volume_152_175.txt
+standalone checkpoint_176
+standalone checkpoint_177
+
+current standalone predecessor:
+Trigger_Index_seed_checkpoint_178.txt。
+
+checkpoint logical historyを後知恵で上書きしない。
+source retirementをhistorical invalidationとして扱わない。
+physical source cleanupをruntime / natural evidenceへ数えない。
+search hit / ranking / recencyをcanonicalityへ昇格しない。
+
+work-unit start
+
+Trigger_Index_seed_checkpoint_178.txt:
+direct Project-source rediscovery PASS。
+
+Project_Source_Refreshed_v0.4_Discovery_Audit_v0.1.txt:
+direct Project-source rediscovery PASS。
+
+Project_Source_Historical_Audit_Superarchive_v0.1.txt:
+direct Project-source rediscovery PASS。
+
+therefore:
+PREFERRED_CURRENT_LOOKUP_V0.4_PROMOTED is Project-persisted
+at Project-source retrieval / source-selection strength。
+
+current Project source count at work-unit start:
+25 / 25。
+
+free slots:
+0。
+
+current owner state
+
+Regression semantic owner:
+Regression_Fixtures_candidate_v0.4.txt。
+71 blocks。
+1,401 / 1,401 unique RF IDs。
+
+structural retrieval owner:
+Artifact_Retrieval_Index_candidate_v0.4.txt。
+61 Trigger rows。
+366 fields。
+80 Coverage blocks。
+71 Regression blocks。
+1,401 RF pointers。
+61 Manifest pointers。
+
+current consistency owner:
+Cross_Artifact_Consistency_Audit_v0.5.txt。
+43 / 43 PASS at saved SL4 artifact-refresh strength。
+
+current integration provenance:
+Post_Materialization_Composition_Delta_Integration_Audit_v0.3.txt。
+
+current concrete runtime Coverage gap:
+none discovered。
+
+six-column Schema:
+unchanged。
+
+Reference Gate:
+not used。
+
+saved next work unit from checkpoint_178
+
+V0.3_ERA_PREDECESSOR_RETIREMENT_AUDIT。
+
+first candidate set:
+1. Regression_Fixtures_candidate_v0.3.txt
+2. Artifact_Retrieval_Index_candidate_v0.3.txt
+3. Cross_Artifact_Consistency_Audit_v0.4.txt
+
+Post_Materialization_Composition_Delta_Integration_Audit_v0.2.txt:
+outside first retirement candidate set。
+
+今回の監査
+
+created:
+Project_Source_Predecessor_Retirement_Audit_v0.3.txt。
+
+bytes:
+19540。
+
+SHA-256:
+521fbd1d36183c657641a247ba9671bc9a0dea0f4141c28f6febb3008fcfec30。
+
+result:
+PASS_PREDECESSOR_RETIREMENT_AUDIT_V0.3。
+
+Candidate 1:
+Regression_Fixtures_candidate_v0.3.txt
+SAFE_TO_REMOVE。
+
+basis:
+- 70 / 70 predecessor v0.3 block bodies byte-identical in Regression v0.4。
+- 1,353 / 1,353 predecessor RF IDs preserved。
+- current v0.4 total 1,401 / 1,401 unique。
+- current semantic lookup uses Regression v0.4。
+- v0.3 filename/hash/history references are predecessor lineage, not current payload dependency。
+
+Candidate 2:
+Artifact_Retrieval_Index_candidate_v0.3.txt
+SAFE_TO_REMOVE。
+
+basis:
+- v0.3 → v0.4 pre-Regression structural section byte-identical。
+- bytes 67483。
+- SHA-256 b573458f33dc3a56d9ac10f74e4e9da8146b62c4fe608883776c868fd3547f80。
+- 61 Trigger / 366 fields / 80 Coverage / 61 Manifest current mappings preserved。
+- all 1,353 predecessor RF pointer identities retained in current 1,401 pointer set。
+- obsolete v0.3 Regression coordinates are not current lookup coordinates。
+
+Candidate 3:
+Cross_Artifact_Consistency_Audit_v0.4.txt
+SAFE_TO_REMOVE。
+
+basis:
+- Cross v0.5 current consistency owner。
+- Cross v0.5 preserves historical predecessor role and 38 / 38 result。
+- no current semantic/structural/integration owner requires dereferencing Cross v0.4。
+- retirement audit preserves complete Cross v0.4 body as byte-identical historical capsule。
+- capsule bytes 3603。
+- capsule SHA-256 42ad9a09e03295e95823a038884fb638e0a9061d1507d9bbc498bb60b77cdd6c。
+- capsule byte-identical PASS。
+
+explicit RETAIN
+
+Cross_Artifact_Consistency_Audit_v0.1.txt:
+RETAIN because Retrieval v0.4 directly references it as current source dependency。
+
+Post_Materialization_Composition_Delta_Integration_Audit_v0.1.txt:
+RETAIN。
+
+Post_Materialization_Composition_Delta_Integration_Audit_v0.2.txt:
+RETAIN / outside first candidate set。
+
+Post_Materialization_Composition_Delta_Integration_Audit_v0.3.txt:
+RETAIN current integration provenance。
+
+Project_Source_Refreshed_v0.4_Discovery_Audit_v0.1.txt:
+RETAIN current promotion evidence。
+
+LC1 / LC2 / LC3 / SL4 source stress artifacts:
+RETAIN。
+
+Reference Gate status
+
+new field 4:
+none。
+
+new field 6:
+none。
+
+existing field 4 / field 6 rewrite:
+none。
+
+new Trigger row:
+none。
+
+new Coverage target:
+none。
+
+new runtime operation:
+none。
+
+new Schema:
+none。
+
+Reference Gate:
+not used。
+
+semantic / evidence boundary
+
+retirement audit:
+source-management evidence only。
+
+natural literary execution:
+unconfirmed。
+
+natural whole-protocol execution:
+unconfirmed。
+
+protocol-wide adequacy:
+unconfirmed。
+
+full 1,401 semantic dispatcher replay:
+unconfirmed / held。
+
+current runtime Coverage gap:
+none discovered。
+
+capacity boundary before audit/checkpoint persistence
+
+current Project source count:
+25 / 25。
+
+new staged sources requiring persistence:
+1. Project_Source_Predecessor_Retirement_Audit_v0.3.txt
+2. Trigger_Index_seed_checkpoint_179.txt
+
+required net free slots:
+2。
+
+physical checkpoint-history capacity repair
+
+created final Project replacement container:
+checkpoint_archive_supervolume_152_177.txt。
+
+bytes:
+645347。
+
+SHA-256:
+d8e2f7a112fe2cc39a3c5069d111c46137676992642f0151c992a5bddabfee92。
+
+construction:
+- checkpoint_archive_volume_152_175.txt preserved complete raw bytes。
+- checkpoint_176 / checkpoint_177 preserved complete raw bytes inside
+  checkpoint_archive_176_177.txt。
+- that range archive preserved complete raw bytes inside
+  checkpoint_archive_volume_176_177.txt。
+- both volume payloads preserved complete raw bytes inside final supervolume。
+
+mechanical verification:
+checkpoint_176 raw body equality PASS。
+checkpoint_177 raw body equality PASS。
+range archive raw containment PASS。
+volume_152_175 raw equality PASS。
+volume_176_177 raw equality PASS。
+checkpoint_178 contamination: none by construction; checkpoint_178 remains standalone。
+
+Project swap for capacity:
+remove:
+- checkpoint_archive_volume_152_175.txt
+- Trigger_Index_seed_checkpoint_176.txt
+- Trigger_Index_seed_checkpoint_177.txt
+
+add:
+- checkpoint_archive_supervolume_152_177.txt
+
+capacity effect:
+25 - 3 + 1 = 23 / 25。
+free slots = 2。
+
+Then add:
+- Project_Source_Predecessor_Retirement_Audit_v0.3.txt
+- Trigger_Index_seed_checkpoint_179.txt
+
+expected count before candidate retirement:
+25 / 25。
+
+safe-removal authorization boundary
+
+Do NOT remove the three v0.3-era predecessor candidates
+until both retirement audit v0.3 and checkpoint_179 are retained/indexed in Project sources。
+
+After audit + checkpoint retention:
+authorized SAFE_TO_REMOVE list:
+- Regression_Fixtures_candidate_v0.3.txt
+- Artifact_Retrieval_Index_candidate_v0.3.txt
+- Cross_Artifact_Consistency_Audit_v0.4.txt
+
+after actual removal:
+expected source count = 22 / 25。
+free slots = 3。
+
+changelog
+
+変更前:
+PREFERRED_CURRENT_LOOKUP_V0.4_PROMOTED Project-persisted。
+v0.3 predecessor candidates still standalone current Project sources。
+retirement safety untested。
+
+→ test:
+Regression predecessor body / RF preservation。
+Retrieval structural identity / predecessor pointer identity / obsolete-coordinate discrimination。
+Cross v0.4 current dependency and complete historical recovery。
+current v0.4 owner-role checks。
+
+→ result:
+3 / 3 candidates SAFE_TO_REMOVE。
+Cross v0.4 complete capsule byte-identical PASS。
+current runtime Coverage gap none。
+Reference Gate no-fire。
+Schema unchanged。
+
+→ 採用:
+v0.3-era predecessor physical retirement authorization
+after audit + checkpoint retention。
+
+→ 棄却:
+predecessor filename/hash mention = current physical dependency。
+obsolete predecessor pointer coordinate = current lookup requirement。
+retirement = evidence promotion or historical invalidation。
+
+→ 保留:
+actual predecessor removal until retention precondition satisfied。
+post-retirement v0.4 owner stability audit。
+Post-Materialization Integration Audit v0.2 retirement。
+full 1,401 replay。
+natural literary execution。
+natural whole-protocol execution。
+protocol-wide adequacy。
+additional unseen compositions。
+
+next required work unit
+
+After Project persistence and actual removal of the three SAFE_TO_REMOVE candidates:
+
+run:
+V0.4_POST_RETIREMENT_PROJECT_SOURCE_STABILITY_AUDIT
+
+verify:
+- checkpoint_179 direct rediscovery / latest selection。
+- retirement audit v0.3 direct rediscovery。
+- retired three candidates absent as standalone current members。
+- Regression v0.4 current semantic owner rediscovery。
+- Retrieval v0.4 current structural owner rediscovery。
+- Cross v0.5 current consistency owner rediscovery。
+- Integration Audit v0.3 current provenance rediscovery。
+- SL4 positive / negative representative continuity。
+- standard / WP / LC1 / LC2 / LC3 continuity。
+- Cross v0.4 complete historical capsule recovery。
+- residual predecessor mention ≠ current physical dependency。
+- PREFERRED_CURRENT_LOOKUP_V0.4_PROMOTED stability。
+
+Do not start new semantic stress frontier before this stability state is closed。
+
+STATUS: CHECKPOINT_READY_PENDING_PROJECT_PERSISTENCE_AND_PREDECESSOR_REMOVAL

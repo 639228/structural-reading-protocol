@@ -1,0 +1,1938 @@
+Trigger_Index_seed_checkpoint_57
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+
+checkpoint_44〜56：
+standalone logical checkpoints。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_56.txt
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜56の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_56時点
+
+0-11：
+
+standalone target：
+not adopted。
+
+operation identity：
+
+common execution-evidence non-substitution discipline
+＋
+distributed execution / audit / instrumentation owners。
+
+dedicated 0-11 entry：
+not found。
+
+dedicated Coverage gap：
+negative。
+
+common-discipline Project-use support：
+documented。
+
+distributed protocol-wide adequacy：
+unconfirmed。
+
+次確認対象：
+
+0-12
+読解層と評価層を分離する。
+
+
+今回の対象
+
+0-12について、
+
+1.
+operation identity。
+
+2.
+Coverage target identification。
+
+3.
+第一層 / 第二層のpurpose separation。
+
+4.
+基本順序。
+
+5.
+固定フロー化禁止。
+
+6.
+評価起動。
+
+7.
+第一層から第二層へのhandoff。
+
+8.
+第二層から第一層へのreturn。
+
+9.
+評価出力と第一層根拠。
+
+10.
+評価による読解履歴の上書きとのboundary。
+
+11.
+0-7 / 0-9 / 0-13 / 0-17とのboundary。
+
+12.
+E0 / E1 / E17 ownership。
+
+13.
+I1 / I2 / I3 ownership。
+
+14.
+explicit entry existence。
+
+15.
+Coverage gap。
+
+16.
+distributed Coverage dependency。
+
+17.
+次target選択。
+
+をtop-down Coverage側から監査する。
+
+
+新しいnecessity boundary。
+新しいstop。
+
+は今回書かない。
+
+0-12 full 6欄entryは今回作成しない。
+
+
+今回の証拠由来
+
+v8.3.18本文。
+
+checkpoint_archive_001_024。
+
+checkpoint_archive_025_043。
+
+Trigger_Index_seed_checkpoint_44〜56。
+
+特に：
+
+checkpoint_07：
+E9 seedでE0評価起動条件を上位observable gateとして使用。
+
+checkpoint_43 / 44：
+0-4 / E16 boundary。
+
+checkpoint_45 / 46：
+0-5 / R14 / E6 layer ownership separation。
+
+checkpoint_50：
+I1 handoff artificial fixture。
+
+checkpoint_55：
+0-10でR14 / E4 / 0-5をlayer / purpose別ownerへ分離。
+
+checkpoint_56：
+0-11 common discipline / distributed owner判定。
+
+
+新人工fixtureなし。
+
+新自然対象実行なし。
+
+
+今回のCoverage / operation-identity audit自体を、
+
+0-12 natural execution positive。
+E0 natural positive追加。
+E1 natural positive。
+I1 natural positive。
+I2 natural positive。
+E17 natural positive。
+I3 natural positive。
+0-17新独立positive。
+
+へ数えない。
+
+
+Reference Gate status
+
+今回、
+
+operation identity。
+Coverage target identification。
+ownership。
+entry existence。
+Coverage gap。
+next target。
+
+まで。
+
+新しいnecessity boundary。
+新しいstop。
+
+を作成・変更しない。
+
+したがってReference Gateなし。
+
+
+0-12規範再照合
+
+0-12
+読解層と評価層を分離する。
+
+
+本文：
+
+本プロトコルは二層からなる。
+
+
+第一層：
+
+読解層。
+
+対象が何をしているかを確認する。
+
+
+第一層には、
+
+必要な局所精読。
+
+必要な全文精読。
+
+必要な能動的探究。
+
+必要な場合の研究的統合。
+
+探究上・研究上の問いの形成。
+
+研究命題形成。
+
+も含まれる。
+
+
+短編小説その他、
+
+全文が利用可能で
+全文追跡が過剰でない場合、
+
+原則として対象全体を
+必要な精読範囲としてよい。
+
+
+重要：
+
+「これは価値評価ではない。」
+
+
+第二層：
+
+評価層。
+
+
+第一層で確認されたものについて、
+
+必要な場合のみ
+
+価値。
+達成度。
+複雑性。
+独創性。
+その他
+
+を評価する。
+
+
+基本順序：
+
+参照対象
+
+→ 共通実行核
+
+→ 発見
+
+→ 必要な局所精査または全文精読
+
+→ 解釈
+
+→ 必要なら能動的探究
+
+→ 必要な問い形成・更新
+
+→ 必要な次手選択
+
+→ 必要な照合
+
+→ 必要な場合だけ研究的操作
+
+→ 必要な横断統合
+
+→ 構造・研究命題の確定または保留
+
+→ 必要な場合のみ評価。
+
+
+ただし：
+
+「この順序を固定的な全件処理フローへ変えてはならない。」
+
+
+第二層で
+新しい本文確認が必要になった場合、
+
+第二層内部で補完せず
+第一層へ戻る。
+
+
+評価が不要なら、
+
+第二層が一度も起動しないことは正常。
+
+
+central observation
+
+0-12は、
+
+A.
+第一層
+=
+対象側の構造・意味・関係・問い・研究命題等の
+読解／探究／研究的確認。
+
+B.
+第二層
+=
+第一層で確認されたものを入力とした
+必要時のみの評価。
+
+を
+architecture上分離する。
+
+
+同時に、
+
+read
+→ evaluate
+
+という方向を示すが、
+
+固定全件フローにはしない。
+
+
+したがって、
+
+0-12の「順序」は、
+
+全moduleを順番に通す
+workflow specification
+
+ではない。
+
+
+必要なoperationだけを起動する
+0章 / 0-13の規律と整合する
+layer-ordering architecture。
+
+
+operation identity候補
+
+
+候補A：
+
+0-12は
+independent runtime
+layer-state / layer-transition operation。
+
+
+現在どの層にいるか。
+
+第一層から第二層へ移るか。
+
+第二層から第一層へ戻るか。
+
+を0-12自身が識別・変更する。
+
+
+候補B：
+
+0-12は
+common layer-separation / ordering architectureだけ。
+
+
+actual layer activation / handoff / return / output
+は、
+
+E0。
+I1。
+E1。
+I2。
+E17。
+各第一層operation。
+
+等へ分散。
+
+
+候補C：
+
+0-12は、
+
+独立layer-state correction
+＋
+common architecture constraint。
+
+
+判定：
+
+B採用。
+
+
+0-12 heading-level Coverage target
+
+判定：
+
+not adopted / standalone target negative。
+
+
+理由 1
+第一層の実操作ownerが別にある
+
+第一層は、
+
+一般読解。
+精読。
+0-13全文精読。
+0-13問い形成・更新・次手選択。
+R群。
+研究的operation。
+その他
+
+の具体operationから構成される。
+
+
+0-12自身が、
+
+本文事実を読む。
+意味経路を確認する。
+問いを形成する。
+研究命題を検証する。
+
+ことを
+独立procedureとして実行するわけではない。
+
+
+0-12は、
+
+それらが第一層側のpurposeであり
+価値評価ではない
+
+とarchitecture上区別する。
+
+
+理由 2
+第二層の起動ownerはE0
+
+E0：
+
+第二層は常時起動しない。
+
+
+起動条件：
+
+ユーザーが明示的に評価を求めた。
+
+複数対象の品質比較を求めた。
+
+依頼完遂に評価が不可欠。
+
+
+にのみ起動。
+
+
+さらに：
+
+第一層で
+
+興味深い構造。
+多重意味状態。
+研究命題。
+
+が成立しただけでは
+評価を起動しない。
+
+
+第二層が一度も起動しないことは正常。
+
+
+したがって、
+
+evaluation layer activation
+→ E0。
+
+
+0-12を別に起動して
+「評価層へ行くか」を
+再判定するdedicated layer-selection operationは
+重複する。
+
+
+理由 3
+first → second handoff ownerはI1
+
+I1：
+
+第二層へ渡してよいものを
+具体的に規定。
+
+
+例：
+
+第一層で確認された本文事実。
+
+確認済み外部資料。
+
+成立した構造。
+
+推論確定命題＋推論経路。
+
+仮説。
+
+未確認事項。
+
+意味文脈の経路＋再同定可能な差。
+
+多重意味状態。
+
+保留・競合・多重・矛盾の各軸。
+
+条件変更結果。
+
+問い＋発生根拠。
+
+研究命題。
+
+先行例 / 研究資料の確認状態。
+
+構造差。
+
+独立到達 / 直接影響 / 先取性の各state。
+
+R19候補について自席再照合した結果。
+
+必要な文単位状態遷移。
+
+等。
+
+
+I1はさらに、
+
+未確認を確認済みに昇格しない。
+
+多重を保留へ弱めない。
+
+確定を不必要に仮説へ降格しない。
+
+作品内命題P
+≠
+外部的新規性Q。
+
+外部的新規性Q
+≠
+構造的独創性R。
+
+独立到達S
+≠
+先取性T。
+
+第一層の構造差
+≠
+価値語としての独創性。
+
+を明示。
+
+
+したがって、
+
+first-layer result
+→ evaluation input
+
+のhandoff semanticsは
+I1が具体owner。
+
+
+0-12は
+I1を代替しない。
+
+
+理由 4
+second → first return ownerはE1 / I2
+
+E1：
+
+評価途中で
+
+新しい本文事実。
+原典。
+過去本文。
+意味経路。
+局所文。
+先行研究。
+その他
+
+の確認が必要になった場合、
+
+第二層内部で補完せず
+第一層へ戻る。
+
+
+評価仮説を支持する事実だけでなく、
+
+弱化。
+棄却。
+
+しうる事実も同じ。
+
+
+R19で新しい本文 / 原典 / 先行研究確認候補が露出しても、
+
+他席指摘だけで確認済みにせず
+必要なら第一層へ戻る。
+
+
+I2：
+
+second → first return条件を
+より具体的に列挙。
+
+
+新しい本文事実。
+
+過去本文。
+
+引用元・原典。
+
+圧縮・代替・変数操作で失われたもの。
+
+多重意味状態の成立経路。
+
+意味経路の再同定可能な差。
+
+新規性・知体系間接続に必要な新資料。
+
+先行研究。
+
+先行例の存在 / 不存在を判断する資料。
+
+独立到達 / 直接影響 / 伝達経路を判断する資料。
+
+依頼命題。
+
+重要語。
+
+競合比較に必要な追加照合。
+
+E11反証検査の本文箇所。
+
+R19で露出した未再照合候補。
+
+評価結論を左右する局所実行差分。
+
+短い対象について
+局所抜粋だけでは評価根拠となる
+全体状態遷移を確認できない場合の全文実行差分。
+
+等。
+
+
+第一層へ戻った後に
+実際に起動した監査対象operationは
+0-17へ登録。
+
+
+したがって、
+
+return transition
+→ E1 / I2。
+
+
+0-12は
+「戻る」というarchitecture ruleを共通核として示すが、
+
+return conditionの具体ownerを
+置き換えない。
+
+
+重要な限定：
+
+E1とI2が
+
+一Coverage targetか。
+重複procedureか。
+layer-local ruleとinterface ruleの関係か。
+別entryが必要か。
+
+は今回正式監査しない。
+
+
+top-downで各位置へ到達時に
+別途Coverage audit。
+
+
+理由 5
+evaluation output ownerはE17
+
+E17：
+
+評価する場合、
+
+第一層で確認されたどの構造が
+その評価を成立させているか
+
+へ戻す。
+
+
+したがって、
+
+evaluation statement
+→ first-layer evidence / structure
+
+のoutput groundingは
+E17。
+
+
+0-12の
+
+first layer
+≠
+second-layer value judgment
+
+というarchitectureを、
+E17が評価出力時に具体化。
+
+
+理由 6
+history overwrite ownerはI3 / 0-9
+
+I3：
+
+高評価後に
+
+第一層で曖昧だった箇所を
+すべて高度な伏線へ変えない。
+
+
+低評価後に
+
+未処理の引っかかりを
+すべて欠陥へ変えない。
+
+
+先行研究 / 他席評価等によって
+第一層読解履歴を
+評価に合わせて遡及改変しない。
+
+
+0-9：
+
+general non-retroactive historical-state preservation。
+
+
+したがって、
+
+evaluation layer separation
+と
+reading-history non-overwrite
+
+は近接するが非同一。
+
+
+0-12：
+
+layer purpose / ordering architecture。
+
+
+I3 / 0-9：
+
+evaluation after-stateから
+first-layer historical stateを
+遡及改変しない。
+
+
+0-12を
+history preservation operationへしない。
+
+
+residual standalone target test
+
+問い：
+
+E0 / I1 / E1 / I2 / E17 /
+各第一層operationを除いたあと、
+
+0-12自身に
+
+現在どの層にいるかを
+独立に識別する必要。
+
+層を変更する独立action。
+
+層固有stateを生成するoperation。
+
+が残るか。
+
+
+判定：
+
+現在証拠では
+残らない。
+
+
+観察可能な具体的誤りは
+既ownerへrouting可能。
+
+
+case A
+興味深い構造が見つかったので
+自動で評価へ進みそう
+
+→ E0。
+
+
+case B
+ユーザーが評価を求めたので
+本文確認なしに価値判断へ進みそう
+
+→
+E0で評価需要は成立しうる。
+
+しかし
+actual evaluation inputは
+第一層確認
+＋
+I1 handoffが必要。
+
+不足している本文確認は
+第一層operation。
+
+evaluation layer内部で補完しない。
+
+
+case C
+第一層で確認された構造差を
+そのまま「独創的」という価値語へ変換
+
+→ I1 / relevant E operation / E17。
+
+
+case D
+評価途中に
+新しい本文事実確認が必要
+
+→ E1 / I2。
+
+
+case E
+評価後に
+第一層の曖昧さを
+価値判断に合わせて改変
+
+→ I3 / 0-9。
+
+
+case F
+評価不要なのに
+second layerを形式的に起動
+
+→ E0。
+
+
+case G
+第一層だけで十分なのに
+研究・評価まで固定順序で全件実行
+
+→
+0-12 common architecture
+＋
+0-13 necessity / next-step discipline
+＋
+各owner operation。
+
+
+このcase Gでも、
+
+0-12専用operationを
+別起動する必要は
+現時点で確認されない。
+
+
+common discipline identity
+
+採用working label：
+
+0-12
+layer-separation / non-premature-evaluation architecture。
+
+
+内容：
+
+first-layer reading / inquiry / research result
+を
+evaluationと混同しない。
+
+
+evaluationを
+必要時のみ起動。
+
+
+evaluation前に
+first-layer confirmationを飛ばさない。
+
+
+evaluation内部で
+新しい対象事実を捏造補完しない。
+
+
+新参照確認が必要なら
+first layerへ返す。
+
+
+first-layer findingsを
+そのままvalue claimへ
+無断昇格しない。
+
+
+basic orderを
+fixed all-module flowへしない。
+
+
+このworking labelを
+protocol正式名称へ変更しない。
+
+
+distributed ownership map
+
+
+A.
+第一層の対象確認
+
+→
+general reading。
+0-13。
+R modules。
+research operations。
+その他current purpose owner。
+
+
+0-12：
+それらはevaluationではない
+というarchitecture。
+
+
+B.
+第二層起動
+
+→ E0。
+
+
+0-12：
+evaluation is only after first-layer confirmation
+and only when needed。
+
+
+C.
+first → second handoff
+
+→ I1。
+
+
+0-12：
+layer non-conflation。
+
+
+D.
+second → first return
+
+→ E1 / I2。
+
+
+0-12：
+evaluation内部でnew source factを補完しない。
+
+
+E.
+evaluation output grounding
+
+→ E17。
+
+
+0-12：
+first-layer structure
+≠
+value judgment。
+
+
+F.
+evaluation after-stateによる
+first-layer history overwrite防止
+
+→ I3 / 0-9。
+
+
+G.
+evaluation operation registration
+
+→
+0-17。
+
+
+第二層で評価operationを実際に起動する場合、
+0-17登録。
+
+
+0-12自体の存在から
+automatic registration義務を生成しない。
+
+
+0-13とのboundary
+
+0-13：
+
+候補検知。
+necessity boundary。
+読解粒度。
+全文精読。
+問い形成。
+問い更新。
+次手選択。
+能動的探究。
+
+等。
+
+
+0-12：
+
+first / second layer architecture。
+
+
+0-12の基本順序に
+
+問い形成。
+次手選択。
+照合。
+研究操作。
+
+が含まれていても、
+
+それらのspecific runtime selection / necessityを
+0-12が代行しない。
+
+
+0-12の基本順序
+≠
+0-13 next-step fixed list。
+
+
+むしろ、
+
+「固定的な全件処理フローへ変えてはならない」
+
+ため、
+
+0-13の
+必要なoperationだけ起動する規律と整合。
+
+
+0-7とのboundary
+
+0-7：
+
+state / provenance / derivation / formation-source separation。
+
+
+I1 handoffでは
+0-7結果が実際に運搬される。
+
+
+0-12：
+
+それらstateを
+
+first-layer result
+
+から
+
+evaluation claim
+
+へ
+無断変換しないarchitecture。
+
+
+したがって、
+
+provenance separation
+≠
+layer separation。
+
+
+co-occurrence可能。
+
+
+0-9 / I3とのboundary
+
+0-9：
+
+t1 first-layer state
+→ later evaluation state
+
+が生じても、
+later stateからpast stateを
+遡及改変しない。
+
+
+I3：
+layer-specific non-overwrite。
+
+
+0-12：
+layer role / ordering。
+
+
+したがって、
+
+temporal history semantics
+≠
+layer architecture。
+
+
+0-11とのboundary
+
+0-11：
+
+「第一層を実行した」
+「評価へ移る前に読解した」
+と説明できること
+≠
+actual first-layer execution。
+
+
+0-12：
+
+layer separation architecture。
+
+
+したがって、
+
+correct architecture explanation
+≠
+actual layer execution。
+
+
+0-11 common execution-evidence disciplineを維持。
+
+
+entry existence監査
+
+canonical Project sourcesについて、
+
+0-12 entry。
+0-12 entry v0.x。
+0-12 full 6欄entry。
+候補操作 0-12。
+読解層と評価層を分離する Trigger。
+layer-state Trigger。
+layer-transition Trigger。
+Coverage adequacy。
+Coverage gap。
+
+等で検索。
+
+
+確認できたもの：
+
+v8.3.18 0-12本文。
+
+
+checkpoint_07：
+
+E9 seedで
+E0上の評価起動条件
+＋
+E9所管評価命題
+
+をobservable Triggerとして使用。
+
+
+checkpoint_45：
+
+0-12 layer separationを
+R14 / E6 ownership判定に利用。
+
+
+checkpoint_50：
+
+I1 handoffを
+0-7 artificial fixtureで利用。
+
+
+checkpoint_55：
+
+first-layer R14
+vs
+evaluation E4
+
+のcompression ownership分離で
+layer architectureを利用。
+
+
+確認できなかったもの：
+
+0-12 dedicated full 6欄Trigger entry。
+
+0-12 entry v0.x。
+
+0-12 dedicated validation fixture。
+
+0-12 dedicated Coverage adequacy audit。
+
+
+しかし、
+
+standalone 0-12 Coverage targetを
+今回採用していないため、
+
+dedicated entry absence
+=
+Coverage gap
+
+とはしない。
+
+
+Coverage target identification
+
+0-12 heading-level：
+
+standalone target
+not adopted。
+
+
+operation identity：
+
+common layer-separation / ordering architecture
+＋
+distributed layer-specific execution owners。
+
+
+dedicated Coverage gap：
+
+negative。
+
+
+意味：
+
+0-12規範が不要
+ではない。
+
+
+0-12は
+
+E0。
+I1。
+E1。
+I2。
+E17。
+I3。
+各第一層operation。
+0-17。
+0-13。
+
+等のruntime behaviorを
+layer architecture上拘束する。
+
+
+distributed Coverage dependency
+
+
+1.
+E0 evaluation activation
+
+v8.3.18に
+explicit activation ruleあり。
+
+
+checkpoint_07で、
+
+E9 seedが
+E0評価起動条件を
+上位observable gateとして使用。
+
+
+cross-seed execution-boundary support：
+documented。
+
+
+ただし、
+
+E0 formal Coverage target identification。
+dedicated entry existence。
+protocol-wide adequacy。
+
+は評価層top-down auditまで
+先取りしない。
+
+
+2.
+I1 first → second handoff
+
+v8.3.18に
+explicit interface ruleあり。
+
+
+checkpoint_50で
+I1 handoff artificial fixture supportあり。
+
+
+しかし、
+
+I1 formal Coverage target。
+entry。
+protocol-wide adequacy。
+
+は未監査。
+
+
+3.
+E1 / I2 return
+
+v8.3.18に
+explicit return ruleあり。
+
+
+ただし、
+
+E1 / I2の
+formal target identity。
+entry relation。
+Coverage adequacy。
+
+は未監査。
+
+
+0-12から
+一方を他方へ吸収しない。
+
+
+4.
+E17 evaluation output grounding
+
+v8.3.18に
+explicit output ruleあり。
+
+
+formal Coverage audit：
+未実施。
+
+
+5.
+I3 / 0-9 history
+
+0-9：
+
+Coverage target positive。
+
+entry v0.1。
+
+tested-path limited artificial adequacy positive。
+
+
+I3：
+
+layer-specific rule。
+
+formal Coverage audit：
+未実施。
+
+
+6.
+0-13
+
+generic necessity：
+common rule。
+
+independent runtime targets：
+
+全文精読。
+
+局所問い形成。
+
+問い更新。
+
+次手選択。
+
+は既にCoverage targetとして認定済み。
+
+
+0-12 basic orderを
+0-13 operation listへ
+固定変換しない。
+
+
+7.
+0-17
+
+evaluation operation actual start時の
+registration owner。
+
+
+既seed v0.2 / natural instrumentation supportあり。
+
+
+0-12から
+automatic all-layer-transition registrationを
+義務生成しない。
+
+
+distributed protocol-wide adequacy：
+
+unconfirmed。
+
+
+理由：
+
+0-12専用gapではなく、
+
+E0 / I1 / E1 / I2 / E17 / I3
+その他distributed ownerのCoverageが
+protocol-wideには未監査。
+
+
+natural / Project evidence
+
+今回の0-12 auditを
+natural 0-12 executionとして数えない。
+
+
+checkpoint_45 / 55等で
+layer ownership separationが
+Project開発判断に利用された履歴はある。
+
+
+これは：
+
+common architecture Project-use support
+
+として保持可能。
+
+
+ただし、
+
+0-12 standalone operation natural positive
+
+とはしない。
+
+
+standalone target自体を
+採用していないため。
+
+
+Coverage conclusion
+
+0-12：
+
+operation identity：
+
+common layer-separation / non-premature-evaluation architecture
+＋
+distributed layer-specific execution owners。
+
+
+standalone Coverage target：
+
+not adopted。
+
+
+dedicated entry：
+
+not found。
+
+
+dedicated Coverage gap：
+
+negative。
+
+
+common architecture Project-use support：
+
+documented。
+
+
+distributed protocol-wide adequacy：
+
+unconfirmed。
+
+
+Reference Gate
+
+未起動。
+
+新necessity boundary / stopなし。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+layer列なし。
+
+first/second列なし。
+
+transition列なし。
+
+handoff列なし。
+
+return列なし。
+
+evaluation-gate列なし。
+
+0-12 heading row化なし。
+
+0-12 layer-state classifier rowなし。
+
+0-12 layer-transition rowなし。
+
+E0吸収なし。
+
+I1吸収なし。
+
+E1吸収なし。
+
+I2吸収なし。
+
+E17吸収なし。
+
+I3吸収なし。
+
+0-13吸収なし。
+
+0-17吸収なし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+Coverage completeness正式段階化なし。
+
+全モジュール横展開なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_56：
+
+0-11 standalone target not adopted。
+
+次target：
+
+0-12 operation identity / Coverage target identification。
+
+
+候補：
+
+A.
+independent runtime layer-state / transition target。
+
+B.
+E0 / E1 / I1 / I2等へ分散する
+common architecture constraint。
+
+C.
+一部独立action
+＋
+common constraint。
+
+
+→ 規範再照合：
+
+0-12全文。
+
+E0。
+
+E1。
+
+E17。
+
+I1。
+
+I2。
+
+I3。
+
+0-13。
+
+0-17。
+
+0-7。
+
+0-9。
+
+checkpoint_07。
+
+checkpoint_45 / 46。
+
+checkpoint_50。
+
+checkpoint_55 / 56。
+
+
+→ 発見：
+
+0-12は、
+
+第一層
+=
+対象が何をしているかの
+読解 / 探究 / 研究的確認。
+
+第二層
+=
+第一層で確認されたものについて
+必要な場合のみ評価。
+
+を明示。
+
+
+basic orderは示すが、
+
+fixed all-item flow化は禁止。
+
+
+second layerで
+new text confirmationが必要なら
+first layerへ戻る。
+
+
+evaluation不要なら
+second layer non-startは正常。
+
+
+→ ownership：
+
+evaluation activation
+→ E0。
+
+
+first-layer substantive execution
+→ 各第一層operation。
+
+
+first → second handoff
+→ I1。
+
+
+second → first return
+→ E1 / I2。
+
+
+evaluation output grounding
+→ E17。
+
+
+evaluation後のreading-history non-overwrite
+→ I3 / 0-9。
+
+
+evaluation operation registration
+→ 0-17。
+
+
+→ residual-target test：
+
+上記ownerを除くと、
+
+0-12自身に
+独立layer-state discrimination / transition action
+は現証拠で残らない。
+
+
+→ 採用：
+
+0-12
+common layer-separation / non-premature-evaluation architecture。
+
+
+common architecture Project-use support：
+documented。
+
+
+→ 不採用：
+
+0-12 heading-level standalone Coverage target。
+
+0-12 dedicated layer-state classifier。
+
+0-12 dedicated layer-transition operation。
+
+0-12 dedicated Trigger row。
+
+「評価がある」
+だけで0-12を独立起動。
+
+「第一層にいる／第二層にいる」
+を毎処理で独立分類する固定checklist。
+
+basic orderを
+fixed pipelineへ変換。
+
+興味深い構造
+=
+evaluation start。
+
+evaluation request
+=
+first-layer reading skip permission。
+
+first-layer structural difference
+=
+value judgment。
+
+second-layer internal completion
+=
+new source confirmation。
+
+dedicated entry absence
+=
+Coverage gap。
+
+今回audit
+=
+natural 0-12 execution。
+
+
+→ 維持：
+
+0-12規範は
+distributed owner operationsを拘束。
+
+E0評価起動条件。
+
+I1 state-preserving handoff。
+
+E1 / I2 return。
+
+0-13 necessity / next-step non-fixed discipline。
+
+0-17 evaluation-operation registration。
+
+0-7 provenance separation。
+
+0-9 history non-overwrite。
+
+0-11 explanation ≠ execution。
+
+現6欄Schema。
+
+Trigger Index / Coverage Map分離。
+
+target identification / adequacy分離。
+
+entry exists ≠ Coverage adequate。
+
+row-unit working principle。
+
+one operation = one row未採用。
+
+全モジュール横展開なし。
+
+
+→ 保留：
+
+E0 formal Coverage target / entry / adequacy。
+
+E1 formal Coverage target / entry / adequacy。
+
+I1 formal Coverage target / entry / adequacy。
+
+I2 formal Coverage target / entry / adequacy。
+
+E17 formal Coverage target / entry / adequacy。
+
+I3 formal Coverage target / entry / adequacy。
+
+E1 / I2 target relation。
+
+0-12 distributed protocol-wide adequacy。
+
+
+次工程
+
+Coverage Map top-down scanへ戻る。
+
+
+次確認対象：
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+
+ただし0-13は
+初期seedで既に直接圧力試験済み。
+
+
+したがって次work unitは、
+
+0-13を新規operation-identity auditとして
+ゼロから作り直すのではなく、
+
+top-down Coverage reconciliation
+
+として行う。
+
+
+既確定：
+
+0-13 generic necessity boundary：
+
+standalone Coverage targetにしない。
+
+各対象Trigger行の
+必要性境界を拘束するcommon rule。
+
+
+0-13 independent runtime Coverage targets：
+
+1.
+全文精読。
+
+2.
+局所問い形成。
+
+3.
+問い更新。
+
+4.
+次手選択。
+
+
+checkpoint_04 / 11で認定済み。
+
+
+次回検査点：
+
+A.
+四targetの現在entry existence / validation stateを
+現canonical sourcesで再監査。
+
+
+B.
+全文精読。
+
+局所問い形成。
+
+次手選択。
+
+について
+checkpoint_04 fixture supportを
+現在のCoverage vocabularyへ正規化。
+
+
+C.
+問い更新について、
+
+checkpoint_11時点の
+
+Coverage validation debt /
+entry-validation debt
+
+が
+checkpoint_16以降のinteraction / natural evidenceで
+どこまで解消されたか。
+
+
+D.
+generic necessity boundaryを
+独立rowへ復活させない。
+
+
+E.
+0-13 heading = one row
+へ戻さない。
+
+
+F.
+0-13 full-text / question / next-step operationsの
+registration / operation-text audit routingを
+0-17 / R20-B現仕様と再照合。
+
+
+G.
+自然Project next-step selection restart supportを
+既存positiveのreplicationとして扱い、
+新categoryへ水増ししない。
+
+
+新necessity boundary / stopを書く場合のみ
+Reference Gate。
+
+
+STATUS: CHECKPOINT_READY

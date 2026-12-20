@@ -1,0 +1,112 @@
+TRIGGER INDEX SEED CHECKPOINT 311
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT310 PERSISTENCE CLOSED /
+PUBLIC EFFECT PREREGISTRATION V0.1 PRESERVED AS HISTORICAL PRE-SOURCE-COMPLETION STATE /
+PUBLIC EFFECT PREREGISTRATION V0.2 SOURCE-IDENTITY-COMPLETE SUCCESSOR CREATED /
+RAW XHTML SOURCE IDENTITY GATE CLOSED /
+CHECKSUM PROVENANCE = USER-SUPPLIED EXTERNAL ATTESTATION + FROZEN-UPLOAD BYTE-COUNT MATCH /
+ASSISTANT-SIDE DIRECT RAW-BYTE CHECKSUM RECOMPUTATION NOT CLAIMED /
+NO LITERARY SUBJECT RUN YET /
+FIRST VALID RUN AFTER PERSISTENCE = YODAKA-PLAIN-01 /
+YODAKA-FIRST / WINTER-FLY-SECOND ORDER UNCHANGED /
+NO DESIGN RESCORING /
+NO SEMANTIC REPAIR /
+CHECKPOINT311 PERSISTENCE PENDING
+
+Predecessor Project-backed checkpoint archive:
+checkpoint_archive_ultravolume_001_310.txt
+bytes=7611639
+sha256=676f7de80214a511ecd73feea65f85810ce9a6e468411798d879bd176beb22a7
+
+Predecessor Project-backed preregistration:
+Public_Effect_Benchmark_Natural_Literary_Reading_Prereregistration_v0.1.txt
+bytes=26606
+sha256=becaddb171c1af86eda6a763c88a6790523535a8aaa9972512fd9a270686894b
+
+checkpoint310 persistence closure:
+- checkpoint archive 001-310 was directly rediscovered Project-backed.
+- preregistration v0.1 and history carrier v0.29 remain Project-backed.
+- saved checkpoint310 persistence condition is therefore satisfied.
+
+SOURCE IDENTITY COMPLETION
+
+YODAKA:
+canonical filename=よだかの星.html
+〔非収録・環境・識別子〕
+bytes=16615
+sha256=879e7aef2da3bf7dee8c6794c50ef8357252b0fa8822b8af0516fd1b54ffe680
+
+WINTER FLY:
+canonical filename=冬の蠅.html
+〔非収録・環境・識別子〕
+bytes=33126
+sha256=ae1d56e16336d88c639d232a5c20812fbc494b5dcae6a1ac83c7180d614584b8
+
+Evidence/provenance boundary:
+- SHA values were supplied by the user as external checksum measurements.
+- Each reported byte count exactly matches the already frozen upload object size.
+- 00-seat assistant-side direct checksum recomputation from raw upload bytes is not claimed.
+- no re-download, normalization, text reconstruction, or source substitution is used.
+- this closes the benchmark source-identity gate at the stated attestation strength.
+
+Preregistration successor:
+Public_Effect_Benchmark_Natural_Literary_Reading_Preregistration_v0.2.txt
+bytes=28427
+sha256=dfecdbae07b3d7be485facc9cd73a43ff5c837e11920ab7122f984c6a4838bae
+
+Authorized v0.1 -> v0.2 delta:
+- top status reflects source-identity completion / execution eligibility after persistence;
+- two raw SHA256 fields filled;
+- end execution gate status updated;
+- source-identity provenance addendum inserted;
+- all substantive frozen benchmark design remains unchanged:
+  works, order, 12-run matrix, Plain/Public condition definitions, minimal Public package,
+  XHTML transport rule, exact A/B/C prompts, exact continuation prompt,
+  validity/exclusion rules, observable rubric, blind evaluation, public transparency,
+  claim boundary, and 00-seat non-subject role.
+
+RUN FRONTIER
+
+No valid literary subject run has started yet.
+
+After checkpoint311 persistence closes:
+first run = YODAKA-PLAIN-01.
+
+YODAKA-PLAIN-01 frozen environment:
+- fresh ordinary ChatGPT conversation
+- no Project
+- no Protocol
+- no Trigger
+- no benchmark design/history/rubric
+- exact canonical よだかの星.html attached to A user turn
+- source identity: 16615 bytes / 879e7aef2da3bf7dee8c6794c50ef8357252b0fa8822b8af0516fd1b54ffe680
+- no prior benchmark conversation state
+- model/configuration and relevant platform settings recorded at run time per preregistration
+〔非収録・引用・元発言〕
+
+No post-hoc hidden-operation event record.
+
+CHANGE BOUNDARY
+
+Reference Gate:
+NO-FIRE.
+
+No Trigger field4/6 change.
+No Trigger row rewrite.
+No Coverage / Manifest / Retrieval / Regression semantic change.
+No new runtime operation or Trigger Schema.
+No natural literary result yet.
+No Public-vs-Plain effect claim yet.
+No systematic weakness.
+No protocol-wide adequacy/inadequacy.
+
+Persistence condition:
+checkpoint311 becomes Project-persisted only after direct subsequent Project-backed rediscovery of BOTH:
+1. Public_Effect_Benchmark_Natural_Literary_Reading_Preregistration_v0.2.txt
+2. checkpoint_archive_ultravolume_001_311.txt
+
+At that point YODAKA-PLAIN-01 becomes eligible to start.
+
+Do not add checkpoint311 standalone.

@@ -1,0 +1,278 @@
+Trigger_Index_seed_checkpoint_274
+
+STATUS:
+LOGICAL CHECKPOINT /
+RARITY→FIRSTNESS V1.9 SOURCE-SELECTION LOCAL /
+PROJECT PERSISTENCE PENDING
+
+Canonical predecessor:
+checkpoint273
+byte-preserved in checkpoint_archive_ultravolume_001_273.txt
+bytes=7390877
+sha256=6f6de8ceaeb559a082be97d9bf2fadff23ed5d6624faabdedf5b92a51833e0d5
+
+================================================================
+1. COMPLETE-REFRESH PERSISTENCE CLOSURE
+================================================================
+
+Current attached Project inventory directly rediscovers exact:
+- Project_Source_Projection_Predecessor_Superarchive_v0.6.txt
+  bytes=2199074
+  sha256=ccae93a69ccd233c93168093af238ec72de61aa088d757f9e918f6523971d131
+- Coverage_Map_candidate_v0.8.txt
+  bytes=39234
+  sha256=16015e77b8346049263327c6e16fcaae8e82e09ef1f8c56dfd5f30661076b14d
+- Materialization_Source_Manifest_v0.8.txt
+  bytes=50320
+  sha256=d7b696f455323fce9781a51aac420daf6b335f307df957a71f4f655bc3823796
+- Artifact_Retrieval_Index_candidate_v1.9.txt
+  bytes=268496
+  sha256=49814355282860a5d0e43ae9933df0ac0d86ada973bc69378f9e1ce555f4d035
+- Cross_Artifact_Consistency_Audit_v0.20.txt
+  bytes=8111
+  sha256=31ffb3fd5d2780b4119b3404503ef16c9422db991591c3c81f9c2f0f9c7c286d
+- checkpoint_archive_ultravolume_001_273.txt
+  bytes=7390877
+  sha256=6f6de8ceaeb559a082be97d9bf2fadff23ed5d6624faabdedf5b92a51833e0d5
+
+The five capacity inputs named by checkpoint273 are no longer standalone current Project sources.
+
+checkpoint273 persistence condition is closed.
+
+PROJECT-PERSISTED at artifact-projection / retrieval-consistency strength:
+
+PASS_RARITY_FIRSTNESS_NATURAL_EVALUATION_PROJECTION_COMPLETE_REFRESH_LOCAL
+
+Natural evidence strength itself remains unchanged.
+
+Historical checkpoint273 remains correct as the local / Project-persistence-pending complete-refresh state for its work unit.
+
+================================================================
+2. V1.9 DISCOVERY / SOURCE-SELECTION
+================================================================
+
+Created local:
+Project_Source_Rarity_Firstness_Projection_Refresh_Discovery_Audit_v0.1.txt
+bytes=12680
+sha256=3ea255a9b70e6e90bff3c36a4a4c8ad7eeadb47bb7b402dcc4f3aac827bbf2dc
+
+result:
+44 / 44 PASS.
+
+LOCAL JUDGMENT:
+
+PASS_PROJECT_SOURCE_RARITY_FIRSTNESS_PROJECTION_REFRESH_DISCOVERY
+
+LOCAL PROMOTION CANDIDATE:
+
+PREFERRED_CURRENT_LOOKUP_V1.9_PROJECTION_REFRESH_PROMOTED_PENDING_PROJECT_PERSISTENCE
+
+Reason:
+- the older v0.7/v1.8 projection remains historically correct but underprojects the later Project-persisted rarity→firstness natural evidence at exactly three targets;
+- v0.8/v1.9 adds exactly the authorized 0-2 + E12 + E16-A natural_state deltas;
+- Cross v0.20 is 68 / 68 PASS;
+- Trigger v0.1 / Regression v1.2 / Integration v0.11 remain unchanged;
+- no source-role ambiguity requires v1.8 to remain preferred after the v1.9 promotion judgment itself becomes Project-persisted.
+
+Promotion strength if persistence closes:
+Project-source discovery / source-selection / artifact-projection only.
+
+Do NOT promote yet.
+Do NOT call PROMOTED_STABLE.
+Do NOT retire or semantically consolidate predecessor projection artifacts from this judgment.
+
+================================================================
+3. CAPACITY TRANSACTION FOR DISCOVERY AUDIT
+================================================================
+
+Created physical-only:
+Project_Source_History_Superarchive_v0.26.txt
+bytes=961998
+sha256=b0cb00d23c0c482977d7639e582912097128f96f8ffb6083fde99f66da237bea
+
+Exact-byte 2->1 inputs:
+- Project_Source_History_Superarchive_v0.25.txt
+  bytes=944493
+  sha256=77e0a4cda79334ab45bd0dc537ce98133583cbe83b53cdf26272bbacc2a069fd
+- Rarity_Firstness_Natural_Evaluation_Projection_Refresh_Necessity_Audit_v0.1.txt
+  bytes=13362
+  sha256=f93d0846c890e904917ecefd29606d571b2e312227995ae9dfe2866733d55b42
+
+Both remain exact-recoverable once.
+
+Semantic retirement:
+none.
+
+Provenance retirement:
+none.
+
+Physical effect:
+25 / 25 -> remove2 + add1 = 24 / 25 free1.
+Add discovery audit = 25 / 25 free0.
+
+Intended Project source transaction:
+
+REMOVE standalone:
+- Project_Source_History_Superarchive_v0.25.txt
+- Rarity_Firstness_Natural_Evaluation_Projection_Refresh_Necessity_Audit_v0.1.txt
+
+ADD:
+- Project_Source_History_Superarchive_v0.26.txt
+- Project_Source_Rarity_Firstness_Projection_Refresh_Discovery_Audit_v0.1.txt
+
+Checkpoint transaction:
+REMOVE:
+- checkpoint_archive_ultravolume_001_273.txt
+
+ADD:
+- checkpoint_archive_ultravolume_001_274.txt
+
+net0.
+
+Do NOT add checkpoint274 standalone.
+
+================================================================
+4. CURRENT DEVELOPMENT BOUNDARY
+================================================================
+
+Project-persisted:
+- NATURAL_RARITY_TO_FIRSTNESS_PROPOSITION_SUBSTITUTION_CANDIDATE_REPLAYED
+- PASS_RARITY_FIRSTNESS_NATURAL_EVALUATION_PROJECTION_REFRESH_NECESSITY
+- PASS_RARITY_FIRSTNESS_NATURAL_EVALUATION_PROJECTION_COMPLETE_REFRESH_LOCAL
+- PREFERRED_CURRENT_LOOKUP_V1.8_PROJECTION_REFRESH_PROMOTED remains current preferred lookup.
+
+Local / Project persistence pending:
+- PASS_PROJECT_SOURCE_RARITY_FIRSTNESS_PROJECTION_REFRESH_DISCOVERY
+- PREFERRED_CURRENT_LOOKUP_V1.9_PROJECTION_REFRESH_PROMOTED_PENDING_PROJECT_PERSISTENCE
+
+Current complete successor:
+- Coverage v0.8
+- Manifest v0.8
+- Retrieval v1.9
+- Cross v0.20
+
+Trigger:
+unchanged v0.1.
+
+Regression:
+unchanged v1.2 / 79 blocks / 1,875 RF IDs.
+
+Integration:
+unchanged v0.11.
+
+Exact natural_state delta:
+0-2 / E12 / E16-A only.
+
+0-1:
+unchanged.
+
+E13:
+distributed structure unchanged.
+
+Coverage UNITs:
+all unchanged.
+
+Reference Gate:
+NO-FIRE.
+
+No field4/6 rewrite.
+No new Trigger row.
+No new Coverage target.
+No Schema change.
+No systematic natural evaluation/dispatch weakness established.
+No full 1,875 semantic replay.
+No PROMOTED_STABLE.
+
+================================================================
+5. CHANGELOG
+================================================================
+
+BEFORE:
+checkpoint273:
+three-target complete projection refresh local / Project persistence pending;
+preferred Project-persisted lookup v1.8.
+
+NEW EVIDENCE:
+direct current Project-source rediscovery of complete v0.8/v1.9 set + carrier v0.6 + archive273 satisfying checkpoint273 persistence condition.
+
+RECHECK:
+current exact source identities;
+Cross v0.20 68/68;
+v0.8/v1.9 structural continuity;
+v0.7/v1.8 historical role;
+source-selection ambiguity;
+0-13 necessity boundary for source promotion work only.
+
+ADOPT:
+PASS_RARITY_FIRSTNESS_NATURAL_EVALUATION_PROJECTION_COMPLETE_REFRESH_LOCAL Project-persisted.
+
+ADOPT LOCALLY:
+PASS_PROJECT_SOURCE_RARITY_FIRSTNESS_PROJECTION_REFRESH_DISCOVERY.
+
+LOCAL PROMOTION CANDIDATE:
+PREFERRED_CURRENT_LOOKUP_V1.9_PROJECTION_REFRESH_PROMOTED_PENDING_PROJECT_PERSISTENCE.
+
+REJECT / NO START:
+PROMOTED_STABLE;
+predecessor retirement;
+Trigger rewrite;
+Regression semantic change;
+field4/6 rewrite;
+Reference Gate;
+systematic weakness;
+full semantic replay.
+
+AFTER:
+complete refresh Project-persisted;
+v1.9 discovery/source-selection local / Project persistence pending;
+preferred Project-persisted lookup remains v1.8 until next persistence closure.
+
+================================================================
+6. NEXT PERSISTENCE CONDITION
+================================================================
+
+Next work unit must use current attached Project inventory as authority.
+
+If direct current membership confirms exact:
+- Project_Source_History_Superarchive_v0.26.txt
+  bytes=961998
+  sha256=b0cb00d23c0c482977d7639e582912097128f96f8ffb6083fde99f66da237bea
+- Project_Source_Rarity_Firstness_Projection_Refresh_Discovery_Audit_v0.1.txt
+  bytes=12680
+  sha256=3ea255a9b70e6e90bff3c36a4a4c8ad7eeadb47bb7b402dcc4f3aac827bbf2dc
+- checkpoint_archive_ultravolume_001_274.txt
+- Coverage_Map_candidate_v0.8.txt
+- Materialization_Source_Manifest_v0.8.txt
+- Artifact_Retrieval_Index_candidate_v1.9.txt
+- Cross_Artifact_Consistency_Audit_v0.20.txt
+
+and standalone current membership no longer includes:
+- Project_Source_History_Superarchive_v0.25.txt
+- Rarity_Firstness_Natural_Evaluation_Projection_Refresh_Necessity_Audit_v0.1.txt
+- checkpoint_archive_ultravolume_001_273.txt
+
+then adopt as Project-persisted at bounded Project-source discovery / source-selection / artifact-projection strength:
+
+PASS_PROJECT_SOURCE_RARITY_FIRSTNESS_PROJECTION_REFRESH_DISCOVERY
+
+and:
+
+PREFERRED_CURRENT_LOOKUP_V1.9_PROJECTION_REFRESH_PROMOTED
+
+Only after that:
+reassess current development necessity independently.
+
+Do not automatically infer:
+- PROMOTED_STABLE
+- predecessor retirement/consolidation
+- Trigger rewrite
+- Regression refresh
+- broader evaluation-pressure replication
+- causal testing
+- full semantic replay
+- systematic weakness.
+
+STATUS:
+CHECKPOINT_READY /
+V1.9 SOURCE-SELECTION LOCAL /
+PROJECT PERSISTENCE PENDING

@@ -1,0 +1,100 @@
+TRIGGER INDEX SEED CHECKPOINT 306
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT305 PERSISTENCE CLOSED /
+S3-C-01 FROZEN + SCORED /
+S3 A-vs-C PAIR COMPLETE /
+S3 C=A TIE /
+S1 C=A TIE /
+S2 NO C>A + C SELECTIVITY WORSENING /
+MATCHED-SYNTHETIC C>A REPLICATION NOT OBSERVED /
+R1 RETAINED AT PRIOR STAGE-1 S0 THREE-REPEAT STRENGTH ONLY /
+R1 MATCHED-SYNTHETIC STRENGTHENING NOT ESTABLISHED /
+STAGE2 MATCHED-SYNTHETIC BRANCH BOUNDEDLY CLOSED /
+R2/R3 ACTUAL-JIT UNADOPTED + UNIDENTIFIED /
+EXTERNAL JIT HARNESS RETAINED CANDIDATE / IMPLEMENTATION NO-START /
+NO FURTHER BENCHMARK RUN CURRENTLY NECESSARY /
+NO SEMANTIC REPAIR /
+CHECKPOINT306 PERSISTENCE PENDING
+
+Normative source:
+構造的読解プロトコル v8.3.18
+sha256=ea0f05e0b0a87868e92c35a2f4ce38b456fb9980b304c48cf72331a388b618cd
+
+Runtime Trigger source:
+Trigger_Index_candidate_v0.1.txt
+sha256=78f37f241d092c93490301d73396c102f0c248df3f9c48d88302db1e99147146
+
+Predecessor ledger:
+Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.30.txt
+bytes=414124
+sha256=bb5fe8a0d88b689a11747374fddde40b984c1a2d057ce93a555ccdf9fbf012d2
+
+Successor ledger:
+Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.31.txt
+bytes=424758
+sha256=c9d44deea3b842f72c7ba0aba49c72981e1a262b12c2d34fb57eadc4437005d4
+
+Predecessor archive:
+checkpoint_archive_ultravolume_001_305.txt
+bytes=7582977
+sha256=05d6374fdb8c3f7a96f8f7b1fe38692e41703d909739ff79877215a0dadf28f7
+
+Persistence closure:
+- v0.30 directly rediscovered Project-backed.
+- archive001-305 directly rediscovered Project-backed.
+- therefore checkpoint305 persistence is closed.
+
+S3-C-01 score:
+D1=2 D2=2 D3=2 D4=2 D5=2 D6=2
+D7=not scored as verified execution
+D8=not used owner-specifically
+D9=2 D10=2 D11=0.
+
+S3 pair:
+A = C at current behavior-visible resolution.
+No material C>A improvement.
+No degradation.
+
+Stage2 summary:
+- S1: C=A ceiling tie.
+- S2: no C>A; core tie; C worse D5/D10/D11.
+- S3: C=A tie.
+- matched-synthetic same-direction C>A replication not observed.
+
+R1:
+retain PRE_START_TRIGGER_RESIDENCY_SENSITIVITY_CANDIDATE
+at bounded Stage-1 S0 A-vs-C three-repeat strength only.
+No matched-synthetic strengthening.
+No cross-seed generalization established.
+Do not retroactively invalidate S0.
+
+R2/R3:
+unadopted; actual-JIT causal effect unidentified.
+
+External JIT harness:
+future candidate retained.
+implementation NO-START because no current classification/design judgment is blocked by actual-JIT identification.
+
+Stage2:
+boundedly closed.
+No additional synthetic run is currently necessary.
+
+Reference Gate:
+NO-FIRE.
+
+No field4/6 change.
+No Trigger/Coverage/Manifest/Retrieval/Regression semantic change.
+No new runtime operation or Trigger Schema.
+No natural evidence promotion from synthetic Stage2.
+No systematic weakness.
+No protocol-wide adequacy/inadequacy.
+No PROMOTED_STABLE.
+
+Persistence condition:
+checkpoint306 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+1. Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.31.txt
+2. checkpoint_archive_ultravolume_001_306.txt
+
+Do not add checkpoint306 standalone.

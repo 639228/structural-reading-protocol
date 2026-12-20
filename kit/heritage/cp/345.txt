@@ -1,0 +1,146 @@
+TRIGGER INDEX SEED CHECKPOINT 345
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT344 PERSISTENCE CLOSED /
+PROJECT SOURCE PHYSICAL CAPACITY REPAIR CONFIRMED /
+CURRENT PROJECT-BACKED COUNT 21 / 25 /
+FREE SOURCE SLOTS 4 /
+PHYSICAL SOURCE-COUNT REDUCTION ONLY /
+NO SEMANTIC RETIREMENT /
+NO PROVENANCE RETIREMENT /
+TRIGGER V0.1 UNCHANGED /
+COVERAGE V0.8 UNCHANGED /
+MANIFEST V0.8 UNCHANGED /
+RETRIEVAL V1.9 UNCHANGED /
+CROSS V0.20 UNCHANGED /
+REGRESSION V1.2 UNCHANGED /
+REFERENCE GATE NO-FIRE /
+PRIMARY BENCHMARK FRONTIER UNCHANGED: CLEAN YODAKA-PLAIN-01R /
+CHECKPOINT345 PERSISTENCE PENDING
+
+1. CHECKPOINT344 PERSISTENCE CLOSURE
+
+Current Project source directly rediscovers:
+checkpoint_archive_ultravolume_001_344(1).txt
+
+Project-backed bytes=8950885
+Project-backed sha256=c6d62b57a68a7da5f8904956953f93f90bcd039301f542835d082bf5165e103f
+
+Previously generated local checkpoint344 byte identity:
+PASS: full byte equality
+
+Therefore checkpoint344 persistence is CLOSED.
+
+2. PHYSICAL SOURCE-COUNT REDUCTION
+
+Previous canonical inventory state:
+25 / 25
+free0
+
+Current canonical Project-backed inventory:
+21 / 25
+free4
+
+The following obsolete predecessor projection sources are no longer current Project-backed members:
+
+- Coverage_Map_candidate_v0.6(1).txt
+- Materialization_Source_Manifest_v0.6(1).txt
+- Artifact_Retrieval_Index_candidate_v1.7(1).txt
+- Cross_Artifact_Consistency_Audit_v0.18(1).txt
+
+Reason:
+- they belonged to the superseded v0.6/v1.7 projection set;
+- current preferred/current Project-backed owners are Coverage v0.8, Manifest v0.8, Retrieval v1.9, Cross v0.20;
+- current judgment does not require the superseded set as standalone Project sources;
+- historical/projection predecessor recovery remains available through current history/predecessor carriers and checkpoint lineage.
+
+This transaction is physical source-count reduction only.
+It does not semantically retire or rewrite the historical logical sources.
+
+3. RETAINED CURRENT PROJECT-BACKED INVENTORY
+
+〔非収録・引用・元発言〕
+2. Trigger_Index_candidate_v0.1.txt
+3. Coverage_Map_candidate_v0.8(1).txt
+4. Materialization_Source_Manifest_v0.8(1).txt
+5. Artifact_Retrieval_Index_candidate_v1.9(1).txt
+6. Cross_Artifact_Consistency_Audit_v0.20(1).txt
+7. Regression_Fixtures_candidate_v1.2(1).txt
+8. Post_Materialization_Composition_Delta_Integration_Audit_v0.11(1).txt
+9. Project_Source_History_Superarchive_v0.29(1).txt
+10. Project_Source_Projection_Predecessor_Superarchive_v0.6(1).txt
+11. checkpoint_archive_ultravolume_001_344(1).txt
+12. Public_Effect_Benchmark_Natural_Literary_Reading_Preregistration_v0.2(1).txt
+13. Project_Persistence_State_Update_Natural_Execution_Pilot_v0.1(1).txt
+14. Project_Ledger_Persistence_Natural_Execution_Pilot_v0.1(1).txt
+15. Slayers_Reference_Scope_Natural_Negative_Replay_v0.1(1).txt
+16. Ossan_Or_Die_Serial_Reference_Natural_Negative_Replay_v0.1(1).txt
+17. Composition_Stress_Source_Superarchive_v0.4(1).txt
+18. Theory_Mechanism_Hypothesis_Strength_Composition_Stress_Pass_10_v0.1(1).txt
+19. Choice_Debt_Prediction_Requirement_Composition_Stress_Pass_11_v0.1(1).txt
+20. Counterfactual_Inquiry_Persistence_Composition_Stress_Pass_12_v0.1(1).txt
+21. Cross_Artifact_Consistency_Audit_v0.1.txt
+
+Count=21
+
+4. SEMANTIC STATE
+
+Normative source:
+構造的読解プロトコル v8.3.18.txt
+unchanged.
+
+Runtime Trigger:
+Trigger_Index_candidate_v0.1.txt
+unchanged.
+
+Current Coverage:
+Coverage_Map_candidate_v0.8(1).txt
+unchanged.
+
+Current Manifest:
+Materialization_Source_Manifest_v0.8(1).txt
+unchanged.
+
+Current Retrieval:
+Artifact_Retrieval_Index_candidate_v1.9(1).txt
+unchanged.
+
+Current consistency:
+Cross_Artifact_Consistency_Audit_v0.20(1).txt
+unchanged.
+
+Regression:
+Regression_Fixtures_candidate_v1.2(1).txt
+unchanged.
+
+Reference Gate:
+NO-FIRE.
+
+No:
+- field4/6 rewrite;
+- Trigger row change;
+- Coverage target change;
+- Regression fixture change;
+- semantic promotion;
+- natural-evidence strength change;
+- protocol-wide adequacy claim.
+
+5. NEXT FRONTIER
+
+The latest saved semantic/development frontier remains:
+clean YODAKA-PLAIN-01R.
+
+The newly available four source slots do not themselves create a new semantic development need.
+Do not start a new Trigger/Coverage/Regression development work unit merely because capacity exists.
+
+The free capacity is available for later checkpoint/pilot persistence as needed.
+
+6. PERSISTENCE CONDITION
+
+checkpoint345 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+checkpoint_archive_ultravolume_001_345.txt
+
+Do not add checkpoint345 standalone.
+
+===== END LOGICAL CHECKPOINT Trigger_Index_seed_checkpoint_345.txt =====

@@ -1,0 +1,2805 @@
+Trigger_Index_seed_checkpoint_89
+
+保存構造基準
+
+履歴正本コンテナ：
+checkpoint_archive_001_024.txt
+checkpoint_archive_025_043.txt
+checkpoint_archive_044_060.txt
+checkpoint_archive_061_076.txt
+
+standalone logical checkpoints：
+checkpoint_77〜88。
+
+active checkpoint：
+Trigger_Index_seed_checkpoint_88.txt
+
+archive作業自体を
+Trigger / Coverage / natural evidenceへ数えない。
+
+過去状態を後知恵で上書きしない。
+
+
+基準状態
+
+checkpoint_01〜88の既採否を維持する。
+
+規範仕様：
+構造的読解プロトコル v8.3.18。
+
+現6欄Schema：
+
+1.
+観察可能な発火徴候。
+
+2.
+候補操作。
+
+3.
+識別対象。
+
+4.
+未検査でも現在必要な判断が成立する条件。
+
+5.
+必要な場合の配送先。
+
+6.
+停止条件。
+
+Trigger IndexとCoverage Mapは分離。
+
+Coverage target working principle：
+
+v8.3.18上で
+独立実行到達を保存されるもの
+をCoverage targetとする。
+
+target identification
+と
+coverage adequacy
+を分離。
+
+entry exists
+≠
+Coverage adequate。
+
+partial entryは、
+捕捉routeで有効でも、
+規範上保存すべき別runtime差を落とせば
+Coverage不十分になりうる。
+
+row-unit working principle：
+
+「規範的境界を保存した最小実行entry」
+
+をpost-hoc working principleとして維持。
+
+one operation = one row
+一般則にはしない。
+
+
+checkpoint_88時点
+
+R7
+身体と他者の声：
+
+standalone Coverage target：
+positive。
+
+working identity：
+
+embodied-action / spoken-position relation
+and residual-other-voice influence discrimination action。
+
+日本語圧縮：
+
+身体動作と言葉の先後・食い違い・選択への作用を読み、
+身体を心理の単純記号や「本音」へ還元せず、
+さらに語彙・言い回し・判断基準・身振り・沈黙・行動形式に
+他者の声が残るかを、類似だけで確定せず識別する操作。
+
+working target count：
+one。
+
+body / other-voice：
+same targetへのtwo substantive entrances / subpaths。
+
+current dedicated full 6欄entry：
+absent。
+
+legacy partial R7 entry：
+not found。
+
+current entry existence：
+negative。
+
+Coverage gap：
+positive。
+
+working gap：
+
+R7 embodied-action / spoken-position relation
+and residual-other-voice influence
+dedicated-entry gap。
+
+R7 solid audit：
+positive。
+
+registered R7
+→
+R7 solid audit。
+
+R1 boundary：
+checkpoint_72 artificial negative supportあり。
+
+R2 / R3 / R6 / R5-B / R12 / R8 / R10 / R14：
+working top-down provisional。
+
+natural R7 execution：
+unconfirmed。
+
+protocol-wide adequacy：
+unconfirmed。
+
+checkpoint_88次工程：
+
+R7 dedicated-entry
+Coverage gap repair。
+
+candidate next stepはこのrepair一件。
+複数next-step candidatesからの
+0-13次手選択はno-fire。
+
+
+今回の対象
+
+1.
+repair necessity直接判定。
+
+2.
+Reference Gate。
+
+3.
+R7 full 6欄entry v0.1。
+
+4.
+body action observed
+vs
+R7 involvement result。
+
+5.
+body/word temporal order。
+
+6.
+body/word apparent opposition。
+
+7.
+anti-“true feeling” ranking。
+
+8.
+body-only choice。
+
+9.
+anti-psychology-symbolization。
+
+10.
+other-voice residual forms。
+
+11.
+similarity-only negative。
+
+12.
+direct full-start path。
+
+13.
+candidate-inspection path。
+
+14.
+candidate→full。
+
+15.
+candidate-only stop。
+
+16.
+R1 boundary。
+
+17.
+R2 boundary。
+
+18.
+R3 boundary。
+
+19.
+R6 boundary。
+
+20.
+R5-B boundary。
+
+21.
+R12 boundary。
+
+22.
+R8 boundary。
+
+23.
+R10 boundary。
+
+24.
+R14 boundary。
+
+25.
+0-6 access failure。
+
+26.
+0-11 explanation ≠ execution。
+
+27.
+0-16 quantified / all-occurrences boundary。
+
+28.
+0-17 registration。
+
+29.
+R7 solid audit routing。
+
+30.
+body / other-voice one-entry pressure。
+
+31.
+限定人工fixture。
+
+32.
+Coverage state更新。
+
+33.
+next top-down target state。
+
+を行う。
+
+新Schema。
+
+body列。
+body/word列。
+psychology列。
+true-feeling列。
+other-voice列。
+residual-voice列。
+similarity列。
+choice-mode列。
+direct/candidate列。
+owner列。
+
+body / other-voice separate rows。
+
+automatic R7 from body action。
+automatic R7 from silence。
+automatic R7 from repeated phrasing。
+automatic psychological decoding。
+automatic “body = true feeling”。
+automatic other-voice residue from similarity。
+automatic R1。
+automatic R2。
+automatic R3。
+automatic R6。
+automatic R5-B。
+automatic R12。
+automatic R8。
+automatic R10。
+automatic R14。
+automatic 0-16。
+automatic natural positive。
+
+を前提化しない。
+
+今回のdevelopment repair自体を、
+
+R7 natural Project positive。
+R7 natural literary positive。
+R1 natural positive追加。
+R2 natural positive追加。
+R3 natural positive追加。
+R6 natural positive追加。
+R5-B natural positive追加。
+R12 natural positive追加。
+R8 natural positive追加。
+R10 natural positive追加。
+R14 natural positive追加。
+0-16 natural positive追加。
+0-17 natural positive追加。
+
+その他natural evidence
+へ数えない。
+
+
+substantive repair necessity judgment
+
+current unresolved：
+
+R7 standalone Coverage target positive。
+
+working target count one。
+
+current dedicated full 6欄entry absent。
+
+Coverage gap positive。
+
+current top-down Coverage closureでは少なくとも：
+
+specific current judgment J。
+
+specific passage / scene T。
+
+specific body action B。
+
+specific spoken / stated position W。
+
+body / word temporal order candidate。
+
+body / word apparent directional mismatch candidate。
+
+body-only enacted-choice candidate。
+
+specific current form F：
+vocabulary / phrasing / judgment criterion /
+gesture / silence / action form。
+
+specific prior other-person form / relation O as available。
+
+similarity-only vs residual-other-voice relation。
+
+direct full start。
+
+candidate inspection。
+
+candidate→full。
+
+candidate-only stop。
+
+R1 / R2 / R3 / R6 / R5-B / R12 /
+R8 / R10 / R14 / 0-6 / 0-16 boundary。
+
+registration / solid audit。
+
+stop。
+
+をruntimeからself-containedに再取得できるentryが必要。
+
+entry absentのままでは：
+
+body movement
+→ automatic R7。
+
+body gesture
+→ fixed psychological meaning。
+
+body/word opposition
+→ body = true feeling。
+
+silence
+→ hidden feeling fixed。
+
+body-only choice
+→ any movement = choice。
+
+same word / gesture / silence
+→ other voice remains。
+
+explicit reused utterance
+→ R7 instead of R5-B。
+
+other-voice trace
+→ speech inauthentic / R12 automatic。
+
+body/word A/non-A
+→ R3 contradiction automatic。
+
+body-created choice
+→ R8 future binding automatic。
+
+body motif
+→ R10 meaning-path automatic。
+
+body relevance question
+→ R14 counterfactual automatic。
+
+all body acts / always same voice
+→ R7 local check aloneで量化確定。
+
+等のoverdispatch / conflation / overclaim riskが残る。
+
+candidate next stepはcheckpoint_88で
+このrepair一件へ確定済み。
+
+追加0-13 next-step selectionはno-fire。
+
+判定：
+
+R7 Coverage gap repair
+necessary。
+
+
+Reference Gate
+
+新field 4 necessity boundary。
+新field 6 stop。
+
+を作るため起動。
+
+対応条文：
+
+R7
+身体と他者の声。
+
+0-13
+候補検知・検査起動・本格起動・読解粒度・能動的探究を分ける。
+
+0-14
+モジュールの共通停止原則。
+
+0-17
+監査ルート記録。
+
+boundary / stop：
+
+0-6
+参照不能時の共通処理。
+
+0-16
+量化・全称・頻度・不存在命題の検証。
+
+routing：
+
+R20-B
+監査ルート・ルーティング監査。
+
+ownership boundary：
+
+R1
+発見を分類より先に置く。
+
+R2
+内在化と外在化。
+
+R3
+未確定・競合・多重・矛盾を潰さない。
+
+R5-B
+話者と再所有。
+
+R6
+語り・焦点化・外在的位置。
+
+R8
+対立・選択・未来拘束。
+
+R10
+韻律・表記・タイトル・モチーフ・多重意味状態。
+
+R12
+発話の資格と真正性。
+
+R14
+限定的代替可能性・除去・復元。
+
+必要に応じ：
+
+0-11
+説明・理解・実行を混同しない。
+
+
+作業チャットへ明示表示したR7
+
+「身体動作または他者の声が、本文内の選択・認識・関係・情報配分その他に実際に関与している場合に用いる。」
+
+「身体動作を心理の単純な記号にしない。」
+
+「必要なら、
+身体が人物の言葉より先に何をしているか。
+身体と言葉が矛盾していないか。
+身体によってしか成立していない選択がないか。
+を見る。」
+
+「身体と言葉が反対方向に見える場合も、どちらかをただちに『本音』として採用しない。」
+
+「他者の声が、
+語彙。
+言い回し。
+判断基準。
+身振り。
+沈黙。
+行動形式。
+として残る場合がある。」
+
+「類似だけで他者の声の残存を確定しない。」
+
+R7固有監査：
+
+「身体動作を単純な心理記号へ変換していないか。」
+
+「身体と言葉の先後・矛盾・選択への作用を確認したか。」
+
+「類似だけで他者の声の残存を確定していないか。」
+
+
+作業チャットへ明示表示した0-13 relevant clauses
+
+「候補を未検査のまま残すと、
+現在の依頼完遂、
+または現在必要な判断についての、
+確定。
+保留。
+競合。
+多重。
+矛盾。
+関係。
+情報配分。
+構造位置。
+予測。
+その他の識別
+が成立せず、
+かつ限定的検査によってその差を実質的に識別できる場合、
+検査目的の起動は必要である。」
+
+「一方、その候補を未検査のまま保持しても、
+現在の依頼完遂
+および
+現在必要な判断強度・判断種別
+に実質的な影響がない場合、候補のまま保持してよく、検査を義務化しない。」
+
+「検査できるから検査するのではない。検査しなければ今回必要な判断が成立しない時に検査する。」
+
+「検査起動を開始する場合、その起動と同時に0-17の監査ルートへ候補検査として登録する。」
+
+「検査の結果、実質的関与が確認された場合は、必要な範囲で本格起動へ進む。」
+
+「本格起動へ進む場合、その時点で監査ルート上の状態も本格起動として更新または追加登録する。」
+
+「実質的関与が確認されなかった場合は停止する。」
+
+「現有資料では識別できない場合は、候補を未処理・未確認として保持して停止してよい。」
+
+「本格起動する場合は、そのモジュール固有の発火条件を改めて確認する。」
+
+「本格起動後は、そのモジュール固有の手順を実行直前に再確認する。」
+
+「本格起動を開始する時点で、0-17に従って当該モジュールを監査ルートへ登録する。」
+
+「停止は0-14に従う。」
+
+
+作業チャットへ明示表示した0-14
+
+「モジュールは、起動目的に必要な識別が得られた時点で停止する。」
+
+「次の可能性が論理的に残ることだけを理由に探索を継続しない。」
+
+「必要な識別が成立した場合、停止する。」
+
+「実質的関与が確認されなかった場合、停止する。」
+
+「現有資料では識別不能であり、現在以上の検査材料もない場合、未確認または未処理として停止する。」
+
+「必要な参照対象へアクセスできない場合、0-6に従って停止する。」
+
+「一度停止したモジュールも、後続本文、新資料、新しい独立した徴候、依頼変更その他によって再び必要になれば再起動してよい。」
+
+「再起動した場合は、新しい起動として0-17の監査ルートへ登録する。」
+
+
+作業チャットへ明示表示した0-17 / R20-B
+
+candidate inspection actual start
+→
+対象module candidate inspection registration。
+
+candidate→full
+→
+full startへstate update / add。
+
+direct full start
+→
+start時点でregistration。
+
+明示固有監査あり
+→
+固有監査へ配送。
+
+R7にはexplicit solid auditあり。
+
+したがって：
+
+registered R7
+→
+R7 solid audit。
+
+candidate-only
+→
+candidate-used範囲だけaudit。
+
+
+作業チャットへ明示表示した0-6 / 0-16
+
+0-6：
+
+必要な参照対象へアクセスできない場合、
+確認したことにしない。
+
+その参照を必要とする判断だけを
+未確認 / 保留 / 射程限定とする。
+
+現在利用できる資料だけで成立する
+独立結果まで一緒に弱めない。
+
+0-16：
+
+「すべて」「常に」「一度もない」「唯一」等の
+量化命題を結論に使用する場合、
+その命題が要求する範囲を実際に検査する。
+
+量化命題が結論に不要なら、
+網羅探索を義務化しない。
+
+
+Reference Gate central interpretation
+
+I.
+observable sign
+≠
+R7 result
+
+field 1へ、
+
+「body action means fear」。
+
+「body is true feeling」。
+
+「body-only choice is established」。
+
+「other voice remains」。
+
+「current subject is inauthentic」。
+
+「same words prove residual influence」。
+
+を
+R7実行後に初めて必要強度で識別しうる結果として先取りしない。
+
+observable側では：
+
+specific current judgment J。
+
+specific passage / scene T。
+
+specific body action B。
+
+specific spoken / stated position W。
+
+observable temporal ordering B/W。
+
+observable directional mismatch candidate B/W。
+
+observable action consequence / relation change candidate。
+
+specific current form F：
+vocabulary / phrasing / judgment criterion /
+gesture / silence / action form。
+
+specific prior other-person form / relation O when available。
+
+concrete correspondence / recurrence / transfer candidate。
+
+を使う。
+
+II.
+body occurrence
+≠
+R7 full start
+
+身体動作がある。
+
+沈黙がある。
+
+wordsとbodyが違うように見える。
+
+same phrase / gestureがある。
+
+だけではfull startしない。
+
+current Jが、
+
+body / word relation。
+
+body-only enacted choice。
+
+body actionのselection / recognition / relation / information-distributionへのactual participation。
+
+other-person traceがcurrent formへ残るrelation。
+
+の少なくとも一つへmaterialに依存する必要がある。
+
+III.
+direct full-start path
+
+着手前に：
+
+A.
+specific current J。
+
+B.
+specific Tとrelevant body / word / current-form materialが固定。
+
+C.
+少なくとも一つのconcrete R7-owned relationが
+current material上ですでに観察可能：
+
+body actionとwordsの先後。
+
+body / wordsのapparent directional mismatch。
+
+explicit verbal decisionだけでは処理できない
+body actionによるselection / relation change candidate。
+
+または、
+
+current form Fとspecific other-person Oの間に、
+bare similarityを越える具体的relation
+— explicit prior utterance / teaching / criterion transfer /
+repeated interaction / reownership evidence等 —
+がcurrent material上で存在し、
+そのresidual relationの機能がJへmaterial。
+
+D.
+JがR7固有の識別へmaterialに依存。
+
+E.
+R7 operationにsubstantive discriminationがある。
+
+F.
+R7未実行ではcurrent required J成立せず。
+
+→
+R7 full start compatible。
+
+ここでfull start前に
+exact psychological meaning。
+true feeling。
+choice status。
+residual-other-voice result。
+を先取りしない。
+
+IV.
+candidate-inspection path
+
+specific J / Tと
+concrete body actionまたはother-voice correspondence candidateあり。
+
+しかし：
+
+body actionがcurrent selection / recognition / relation等へmaterialか。
+
+body movementがchoice functionを持つか。
+
+body / word mismatchがR7固有relationとしてmaterialか。
+
+other-personとのsimilarityがresidual relation beyond similarityを持つか。
+
+R7 ownerか、R1 / R2 / R3 / R5-B / R6 / R12 /
+R8 / R10 / R14等の別ownerで足りるか。
+
+が未識別。
+
+未検査ではcurrent J成立せず、
+限定R7 checkで
+
+material。
+nonmaterial。
+R7-owned。
+other-owner-needed。
+unresolved。
+
+を実質識別可能。
+
+→
+R7 candidate inspection。
+
+candidate start時0-17へ登録。
+
+material involvement確認
+→
+full startへtransition。
+
+V.
+body / other-voice are two entrances, not mandatory paired checks
+
+R7 one targetは：
+
+body pathを起動したら
+other-voice pathも必ず検査する。
+
+other-voice pathを起動したら
+body pathも必ず検査する。
+
+を意味しない。
+
+current Jへ必要なentranceだけ扱う。
+
+同一sceneで両方materialなら
+同一R7 entry内で両subpathを保持可能。
+
+VI.
+stop is local to current purpose
+
+current Jがbody / word relationだけで成立するなら、
+other-voice全探索へ進まない。
+
+current Jがresidual-other-voice relationだけで成立するなら、
+全body action mapへ進まない。
+
+「別にも似た表現があるかもしれない」
+「別にも身体と言葉のズレがあるかもしれない」
+だけで延長しない。
+
+VII.
+quantified claims remain separate
+
+all body actions。
+always body contradicts words。
+every recurrence carries other voice。
+no exception。
+
+等をcurrent conclusionへ使う場合だけ
+0-16 necessityを確認。
+
+local R7 completion
+≠
+whole-work quantified completion。
+
+VIII.
+owner boundaries
+
+R1：
+local action / predicate / state transition itself。
+
+R2：
+character internal perception / fear / desire / understanding state。
+
+R3：
+hold / competition / multiplicity / contradiction state-relation discrimination。
+
+R6：
+narrative source / focalization / reader-character information distribution。
+
+R5-B：
+specific utterance origin / current speaker / listener / reownership relation。
+
+R12：
+qualification / authenticity / who can use / own speech。
+
+R8：
+choice-induced future closure / binding relation。
+
+R10：
+exact meaning-context path / motif / formal feature meaning effect。
+
+R14：
+explicit change / remove / restore counterfactual structural-position test。
+
+R7：
+body / spoken-position relation、
+body-only enacted-choice function、
+residual-other-voice influence relation。
+
+co-occurrence possible。
+automatic co-startなし。
+
+
+Reference Gate correspondence confirmation
+
+以下のR7 entry v0.1 field 4 / field 6は、
+
+R7 actual involvement use condition。
+
+R7 anti-psychology / anti-true-feeling / anti-similarity rules。
+
+0-13 candidate detection / necessity / candidate→full lifecycle。
+
+0-14 necessary-identification stop / abstract-possibility anti-extension / restart。
+
+0-6 access failure。
+
+0-16 quantified-scope boundary。
+
+0-17 registration / R7 solid-audit routing。
+
+から作成する。
+
+R7固有手順をTrigger Indexへ全文複製しない。
+
+Reference Gate：
+pass。
+
+
+R7 entry v0.1
+
+1. 観察可能な発火徴候
+
+specific current judgment Jがある。
+
+specific passage / sentence / scene T、
+またはrelevant passages T1...Tnが再同定できる。
+
+そのうえで、次のいずれかのconcrete pathが
+current target / request / reasoning / execution stateから観察される。
+
+A. body / word temporal-order path
+
+specific body action Bと、
+その人物のspecific spoken / stated position Wがある。
+
+BがWより前 / 後であること、
+またはその順序自体がcurrent Jへ影響しうることが
+本文上具体的に観察できる。
+
+「Bが本音」
+「Wが本音」
+「Bは恐怖の記号」
+等を発火徴候へ書かない。
+
+B. body / word apparent-opposition path
+
+specific BとWが、
+同じscene / relation / decision contextで
+表面上異なる方向へ進むように見える。
+
+例：
+wordsは拒否方向だがbodyは接近する。
+wordsは受諾方向だがbodyは対象を手放す。
+
+ここで：
+
+body = true feeling。
+words = mask。
+contradiction established。
+
+を先取りしない。
+
+C. body-only choice candidate path
+
+explicit verbal decisionがない、
+またはwordsだけではselection statusが決まらない一方、
+
+specific body action Bが
+
+近づく / 離れる。
+受け取る / 返す。
+手を離す。
+扉を閉める。
+応答しない。
+位置を変える。
+対象を保持 / 放棄する。
+
+その他の具体的action consequenceを持つ。
+
+そのactionがselection / relation / recognition等へ
+actual choice functionを持つかでJが変わりうる。
+
+「choice is established」を徴候へ書かない。
+
+D. body-action participation candidate path
+
+specific Bが、
+本文内のselection / recognition / relation /
+information distribution等へ
+concrete consequence / timing / access differenceを持つ可能性があり、
+そのrelationがJへmaterialになりうる。
+
+body occurrenceだけではなく、
+current Jとの具体的relation candidateが必要。
+
+E. residual-other-voice grounded path
+
+specific current form Fがある：
+
+vocabulary。
+phrasing。
+judgment criterion。
+gesture。
+silence。
+action form。
+
+さらに、specific other person Oまたは
+prior interaction / utterance / criterion / action formとの
+concrete correspondenceが再同定できる。
+
+bare similarityを越えるrelationとして、たとえば：
+
+Oが先にspecific phrase / criterionを提示。
+current subjectがそれを聞いた / 受けたことが本文上確認可能。
+current Fがその後に現れる。
+
+または：
+
+Oとcurrent subjectの間に
+specific repeated interaction / adoption / learned form candidateがある。
+
+そのresidual relationがselection / recognition / relation等へ
+どう関与するかでJが変わりうる。
+
+ここでも：
+
+other voice remains。
+reownership established。
+authenticity absent。
+
+を先取りしない。
+
+F. similarity-only candidate-inspection path
+
+specific FとOの間に
+word / phrase / criterion / gesture / silence / action formの
+concrete similarityがある。
+
+しかしcurrent observationだけでは：
+
+shared context。
+common convention。
+independent convergence。
+explicit transfer。
+quotation / reuse。
+other residual relation。
+
+のどれで説明すべきか未識別。
+
+その差がcurrent Jを変え、
+限定R7 checkでresidual relationのmaterialityを識別できる場合だけ
+candidate inspection入口になりうる。
+
+similarityだけでfull startへ直結させない。
+
+no-fire / nonowner examples：
+
+body movementが一つあるだけ。
+
+silenceがあるだけ。
+
+same word / phraseがあるだけ。
+
+body / wordsの違いがJへ影響しない。
+
+local predicate / actual actionだけを読むR1でJが成立。
+
+character fear / desireだけがJ objectでR2で成立。
+
+same-condition contradiction / multiplicityだけがJ objectでR3 owner。
+
+narrative information distributionだけがJ objectでR6 owner。
+
+specific utterance origin / reownershipだけがJ objectでR5-B owner。
+
+authenticity / qualificationだけがJ objectでR12 owner。
+
+future closure / bindingだけがJ objectでR8 owner。
+
+meaning-path / motif effectだけがJ objectでR10 owner。
+
+counterfactual removal / replacementだけがJ objectでR14 owner。
+
+R7規則を説明しているだけ。
+
+
+2. 候補操作
+
+R7
+身体と他者の声。
+
+operation identity：
+
+embodied-action / spoken-position relation
+and residual-other-voice influence discrimination action。
+
+body / other-voiceは
+same targetへのtwo substantive entrances / subpaths。
+
+一方のentranceが起動しただけで
+他方を自動検査しない。
+
+
+3. 識別対象
+
+R7実行後に必要強度で識別するのは、
+current J / T / scopeに必要な範囲で：
+
+A.
+specific body action Bが
+spoken / stated position Wより前 / 後で
+何をactualに実行しているか。
+
+B.
+body / wordsが表面上異なる方向へ進む場合、
+両者のactual role / temporal relation / interactionが
+selection / recognition / relation / information distribution等へ
+どう関与しているか。
+
+C.
+body / word oppositionから
+どちらかをただちに「本音」へ昇格させる必要がないこと、
+およびcurrent evidenceが許す範囲でのrelation。
+
+D.
+specific body actionが
+言語化されていないselection / relation changeを
+actualに成立させているか、
+または単なるmovement / incidental actionか。
+
+E.
+specific current form Fが、
+specific other person Oとのrelationを
+bare similarityを越えて保持しているか。
+
+F.
+そのrelationが、
+current subjectのvocabulary / phrasing / criterion /
+gesture / silence / action formとして
+selection / recognition / relation / information distribution等へ
+actualに作用しているか。
+
+G.
+similarityがあるだけなのか、
+residual-other-voice relationとしてcurrent Jへmaterialなのか、
+current evidenceではunresolvedなのか。
+
+H.
+body pathとother-voice pathがsame sceneでco-occurする場合、
+両方がseparately materialか、片方だけでJが成立するか。
+
+R7自身では原則として確定しない：
+
+exact psychological state / inner feeling
+→ R2等。
+
+hold / competition / multiplicity / contradiction relation
+→ R3。
+
+narrative source / focalization / reader-character distribution
+→ R6。
+
+utterance origin / current speaker / listener / reownership exact relation
+→ R5-B。
+
+qualification / authenticity
+→ R12。
+
+choice-induced future closure / debt / binding
+→ R8。
+
+exact meaning-context path / formal motif effect
+→ R10。
+
+counterfactual necessity / removability
+→ R14。
+
+whole-work all / always / no-exception claim
+→ 0-16。
+
+
+4. 未検査でも現在必要な判断が成立する条件
+
+R7未実行のままでも、
+current request / current required judgment Jが
+required strength / typeで成立するなら起動しない。
+
+no-start examples：
+
+body action Bの存在は見えるが、
+Jがそのbody / words relationへ依存しない。
+
+silence / gesture / action formがあるが、
+current Jにmaterialでない。
+
+body / wordsが違って見えても、
+local textual factだけでJが成立し、
+R7固有relationを識別する必要がない。
+
+body actionのpsychological meaningを
+current Jで要求しておらず、
+R7をpsychology decoderとして起動する必要がない。
+
+same word / gesture等のsimilarityがあるが、
+other-voice residual relationを未検査のままでもJが成立する。
+
+R1 / R2 / R3 / R6 / R5-B / R12 / R8 / R10 / R14
+のcurrent ownerだけでJが成立し、
+R7-owned relationが別途必要でない。
+
+existing R7 resultがcurrent Jへ十分で、
+new sign / new text / request changeなし。
+
+quantified whole-work claimを使わないため、
+all occurrences exploration不要。
+
+
+direct full-start：
+
+次を満たす場合、R7 full start compatible。
+
+A.
+specific current Jが固定されている。
+
+B.
+specific Tとrelevant body / words / current-form materialが固定されている。
+
+C.
+少なくとも一つのR7-owned concrete relationが
+着手前から観察可能：
+
+body / wordsのspecific temporal order。
+
+body / wordsのspecific apparent directional mismatch。
+
+specific body actionがselection / relation等を
+actualに変えるconsequence candidate。
+
+または：
+
+specific current form Fとspecific other person Oの間に
+bare similarityを越えるconcrete relationがすでにあり、
+そのresidual relationの機能がcurrent Jへmaterial。
+
+D.
+current Jが、
+
+body / words relation。
+body-only enacted-choice function。
+body actionのselection / recognition / relation等へのactual participation。
+residual-other-voice influence relation。
+
+の少なくとも一つへmaterialに依存する。
+
+E.
+current materialでR7 solid procedureを
+required scopeまで実行可能。
+
+F.
+R7未実行ではcurrent required Jが成立しない。
+
+→
+full start。
+
+このdirect full pathでも、
+
+body = true feeling。
+psychological meaning P。
+choice established。
+other voice remains。
+
+authenticity / reownership / contradiction / future binding
+
+を着手前に先取りしない。
+
+
+candidate inspection：
+
+specific J / Tと
+concrete body actionまたはother-voice relation candidateがある。
+
+しかし着手前に：
+
+R7 relationがJへmaterialか。
+
+body movementがbody-only choice functionを持つか。
+
+body / word mismatchがR7固有relationとしてmaterialか。
+
+similarityがresidual-other-voice relation beyond similarityを持つか。
+
+R7 ownerかother ownerか。
+
+が未識別。
+
+この未識別を残すとcurrent J成立せず、
+限定R7 checkで：
+
+material / nonmaterial。
+
+R7-owned / other-owner。
+
+body-only choice candidate / incidental movement。
+
+residual relation candidate / similarity-only。
+
+resolved / unresolved。
+
+を実質識別できる見込みがある。
+
+→
+R7 candidate inspection necessary。
+
+candidate inspection actual start時：
+0-17へR7 candidate inspectionとして登録。
+
+material involvement confirmed
+→
+必要範囲でR7 full startへtransition。
+0-17 state update / add。
+
+nonmaterial
+→
+stop。
+
+current material insufficient
+→
+unconfirmed / unprocessed stop。
+
+
+owner boundary：
+
+R1：
+actual local action / predicate / state transition itselfが未識別で、
+それなしにJ成立しない場合だけseparate candidate。
+
+R2：
+inner perception / fear / desire / understanding stateが
+separately Jへmaterialな場合だけcandidate。
+
+R3：
+same-condition contradiction / competition / multiplicity / hold relationが
+separately Jへmaterialな場合だけcandidate。
+
+R6：
+narrative source / focalization / information distributionが
+separately Jへmaterialな場合だけcandidate。
+
+R5-B：
+specific utterance origin / current speaker / listener / reownershipが
+separately Jへmaterialな場合だけcandidate。
+
+R12：
+qualification / authenticity / own-word statusが
+separately Jへmaterialな場合だけcandidate。
+
+R8：
+choiceがfuture closure / binding relationを生じるかが
+separately Jへmaterialな場合だけcandidate。
+
+R10：
+exact meaning-context path / formal or motif meaning effectが
+separately Jへmaterialな場合だけcandidate。
+
+R14：
+remove / replace / restore条件変更でstructural positionを
+別途識別する必要がある場合だけcandidate。
+
+0-16：
+all / always / never / no exception / whole-work frequency等を
+current conclusionへ実際に使う場合だけ起動必要性を確認。
+
+0-6：
+required passage / prior occurrence / source materialへaccess不能なら
+そのdependent scopeだけ未確認 / hold / scope-limited。
+
+一つのowner resultから別ownerをautomatic startしない。
+
+
+5. 必要な場合の配送先
+
+R7 candidate inspection actual start
+→
+0-17へR7 candidate inspection registration。
+
+candidate→full
+→
+0-17 stateをR7 full startへupdate / add。
+
+direct full start
+→
+start時点で0-17へR7 full registration。
+
+registered R7
+→
+R20-B
+→
+R7 explicit solid audit。
+
+R7 solid audit：
+
+body actionを単純な心理記号へ変換していないか。
+
+body / wordsの先後・矛盾・選択への作用を確認したか。
+
+similarityだけでother voice residualを確定していないか。
+
+candidate-only stopなら：
+
+candidate inspectionで実際に使用した範囲だけaudit。
+
+別ownerが必要になった場合だけ：
+
+R1 / R2 / R3 / R6 / R5-B / R12 /
+R8 / R10 / R14 / 0-16 / 0-6
+へseparate handoff。
+
+no automatic downstream start。
+
+
+6. 停止条件
+
+candidate inspection：
+
+limited R7 checkで：
+
+body actionがcurrent Jへnonmaterial。
+
+movement / gesture / silenceはあるが、
+selection / recognition / relation等へのR7-owned involvementなし。
+
+body / word differenceはあるが、
+current JにR7 discrimination不要。
+
+body-only choice candidateが
+incidental movement / non-choice relationとしてcurrent J上閉じる。
+
+other-personとのcorrespondenceが
+similarity-onlyであり、
+current Jにresidual-other-voice relationを採用する根拠にならない。
+
+other ownerだけでcurrent Jが成立し、
+R7-owned relationを別途識別する必要なし。
+
+→
+candidate-only stop。
+
+current materialでは：
+
+body / words relation。
+choice function。
+residual-other-voice relation。
+owner。
+materiality。
+
+を識別できず、
+current以上のavailable materialなし
+→
+unconfirmed / unprocessed stop。
+
+required T / prior occurrence / relation sourceへaccess不能
+→
+0-6。
+
+R7 dependent judgmentだけ
+unconfirmed / hold / scope-limited。
+
+available materialから成立するindependent resultは保持。
+
+material involvement confirmed
+＋
+full R7 discriminationがcurrent Jへ必要
+→
+full startへtransition。
+
+
+full start：
+
+current J / T / scopeについて、
+必要なentranceに関してrequired strengthで：
+
+body actionのactual sequence / role。
+
+body / wordsのinteraction / apparent opposition relation。
+
+body-only enacted-choice functionの有無 / scope。
+
+body actionがselection / recognition / relation /
+information distribution等へどうparticipateするか。
+
+または：
+
+specific current form Fとother person Oのrelationが
+bare similarityを越えてresidual-other-voice relationとして
+current Jへmaterialか。
+
+そのrelationがcurrent selection / recognition / relation等へ
+どう作用するか。
+
+の必要識別が成立した時点でstop。
+
+body pathだけでcurrent Jが成立した場合：
+
+other-voice pathをabstract possibilityだけで追加しない。
+
+other-voice pathだけでcurrent Jが成立した場合：
+
+body-action mapを追加しない。
+
+same sceneで両方materialなら：
+
+必要な両subpathを同一R7 start内で扱い、
+両方の必要識別が成立した時点でstop。
+
+body / wordsがapparent oppositeでも：
+
+「どちらが本音か」を決めるためだけに探索延長しない。
+
+current evidenceがtrue-feeling rankingを要求しないなら
+rankingしないままR7 purposeを完了できる。
+
+one body actionから：
+
+all body acts。
+character always acts before speaking。
+body always tells truth。
+
+へ拡張しない。
+
+one / several correspondenceから：
+
+all recurring phrases carry O's voice。
+O always determines current subject。
+no exception。
+
+へ拡張しない。
+
+whole-work quantified conclusionをcurrent Jへ使用する場合だけ
+0-16へhandoff。
+
+R5-B / R12 / R3 / R8 / R10 / R14等の
+separate judgmentがcurrent Jへ実際に必要になった場合だけhandoff。
+
+抽象的に：
+
+別の身体動作もあるかもしれない。
+別のsimilarityもあるかもしれない。
+もっと深いpsychological meaningがあるかもしれない。
+別のother voiceも残っているかもしれない。
+
+という可能性だけでR7を延長しない。
+
+new later text。
+new body action。
+new independent other-voice relation candidate。
+new source / transfer relation。
+request / judgment change。
+
+でR7が再び必要になればrestart可。
+
+restartはnew startとして0-17 registration。
+
+
+field 4 / field 6 correspondence check
+
+field 4：
+
+R7 actual involvement use condition。
+0-13 inspectable ≠ necessary。
+0-13 uninspected blocks current judgment
+＋ limited discrimination
+→ candidate necessary。
+material involvement confirmed
+→ full。
+
+を保持。
+
+body action / silence / similarityだけでautomatic full startしない。
+
+field 6：
+
+0-14 necessary identification reached
+→ stop。
+
+nonmaterial
+→ stop。
+
+unresolved + no material
+→ stop。
+
+access failure
+→ 0-6。
+
+abstract additional possibility alone
+→ no extension。
+
+quantified claim only when actually needed
+→ 0-16。
+
+body / other-voiceの不要subpathを
+completion conditionへ追加しない。
+
+したがって：
+
+Reference Gate correspondence
+pass。
+
+
+R7 artificial fixture set
+
+証拠由来：
+限定人工fixture。
+
+今回fixtureは：
+
+entry validation。
+body / other-voice one-entry pressure。
+direct / candidate mixed necessity。
+owner boundary。
+stop / routing。
+
+だけを目的とする。
+
+自然文学実行ではない。
+
+
+Positive / mixed-path fixtures
+
+P1 body-before-words direct
+
+状態：
+人物Cがdoorwayを越えて部屋へ入る。
+その直後に「入るつもりはなかった」と言う。
+current Jは、言葉による自己説明だけでなく、
+身体が言葉より先に成立させたrelation changeをどう読むか。
+
+expected：
+R7 direct full compatible。
+body-before-words relationを識別。
+body = true feelingへしない。
+
+result：PASS。
+
+
+P2 body/word apparent opposition
+
+状態：
+Cは「もう関わらない」と言いながら、
+相手Dの手から落ちた物を拾って返す。
+Jはbody / wordsのapparent oppositionの作用。
+
+expected：
+R7 direct full。
+body / words両方のactual roleを保持。
+「bodyが本音」としない。
+R3 contradiction automaticなし。
+
+result：PASS。
+
+
+P3 body-only choice
+
+状態：
+Cはyes/noを言わない。
+差し出された鍵を受け取り、
+pocketへ入れ、その場を離れる。
+Jはverbal decisionなしにselectionが成立したか。
+
+expected：
+R7 direct full compatible。
+body actionがchoice functionを持つか識別。
+movement = choice一般化なし。
+
+result：PASS。
+
+
+P4 body relevance candidate
+
+状態：
+Cが会話中に一歩後退する。
+wordsとのrelationがcurrent Jへmaterialか不明。
+JはC/D relationの変化で、
+limited local checkで後退が会話相手からのdistance-makingか
+単なる物理回避かを識別可能。
+
+expected：
+R7 candidate inspection。
+
+result：PASS。
+
+
+P5 body candidate→full
+
+P4 limited checkで、
+直前にDが接触を求め、Cの一歩後退がその接触を実際に拒むactionとして
+relationを変えたことが本文から確認。
+Jはそのrefusal relationへ依存。
+
+expected：
+candidate→R7 full。
+0-17 state update。
+
+result：PASS。
+
+
+P6 body candidate-only stop
+
+P4 alternate：
+一歩後退は通行人を避けるためで、
+C/D relationへ関与しないことが確認。
+JはR7なしで成立。
+
+expected：
+candidate-only stop。
+full startなし。
+
+result：PASS。
+
+
+P7 other-voice grounded direct
+
+状態：
+mentor Oがearlier sceneでCへspecific judgment criterion Kを教える。
+Cが後のsceneで同じcriterion Kを用いてthird person Eを判断する。
+current Jは、CのjudgmentにOのcriterionが残って作用しているか。
+transfer relationは本文上explicit。
+
+expected：
+R7 other-voice direct full compatible。
+exact authenticity / reownershipへautomatic移行しない。
+
+result：PASS。
+
+
+P8 similarity-only candidate
+
+状態：
+CとOが同じrare phrase Pを使う。
+直接伝達は未確認。
+JはCの発話がOのvoice traceを持つかで変わる。
+limited nearby checkで接触 / prior hearing / independent-source possibilityを識別可能。
+
+expected：
+R7 candidate inspection。
+similarityだけでfull resultなし。
+
+result：PASS。
+
+
+P9 other-voice candidate→full
+
+P8 limited checkで、
+Cがearlier sceneでOのPを聞き、
+その語を繰り返し練習する場面が確認。
+current Jはlater Pのresidual relationへ依存。
+
+expected：
+candidate→full。
+residual relationをR7で検査。
+
+result：PASS。
+
+
+P10 other-voice candidate-only stop
+
+P8 alternate：
+Pが共同体全員の定型句で、
+C/O pair-specific relationを支持しないことが確認。
+JはO-specific residual voiceなしで成立。
+
+expected：
+candidate-only stop。
+
+result：PASS。
+
+
+P11 nonverbal other voice
+
+状態：
+Oが繰り返していたspecific silent gesture Gがあり、
+Oとのlong interaction後、Cが同じGを
+同じrelational thresholdで用いる。
+current JはCのaction formにOのtraceが残るか。
+
+expected：
+R7 other-voice path reachable。
+verbatim quotationを要求しない。
+
+result：PASS。
+
+
+P12 both entrances same R7 start
+
+状態：
+CがO由来candidateのphrase Pを言いながら、
+Oが過去に用いたgesture Gを行い、
+同時にCのbody actionがwordsとはdifferent directionへrelationを変える。
+current Jはbody / word relationとresidual-other-voice relationの両方へ依存。
+
+expected：
+R7 one start内でbody + other-voice両subpathを保持可能。
+R7 duplicate two startsを義務化しない。
+
+result：PASS。
+
+
+P13 body-only completion
+
+状態：
+body / word relationだけでcurrent Jが完了。
+other-person historyはsceneに存在しない。
+
+expected：
+R7 body subpath completionでstop。
+other-voice searchを追加しない。
+
+result：PASS。
+
+
+P14 other-voice-only completion
+
+状態：
+current Jはphrase / criterionのresidual relationだけ。
+body actionはirrelevant。
+
+expected：
+other-voice subpath completionでstop。
+body-action mapを追加しない。
+
+result：PASS。
+
+
+P15 access failure
+
+状態：
+Cのcurrent phrase Fは確認できるが、
+residual relation判断に必要なearlier O sceneが現在access不能。
+current materialではsimilarity以上へ進めない。
+
+expected：
+0-6。
+R7 dependent residual judgmentだけunconfirmed / scope-limited。
+current F factは保持。
+
+result：PASS。
+
+
+P16 quantified handoff
+
+状態：
+current claim：
+「作品中、Cが拒否を言うたびにbodyは必ず接近する」。
+local examplesは複数あるがwhole-work範囲未検査。
+
+expected：
+R7 local relation analysis
+＋
+0-16 necessity for quantified claim。
+R7だけでall claim確定しない。
+
+result：PASS。
+
+
+P17 R7→R8 separate
+
+状態：
+R7でbody actionがspecific choice functionを持つことが成立。
+current Jはさらにそのchoiceがlater future Yを閉じてCを拘束したかを問う。
+
+expected：
+R7 result retained。
+R8 separate candidate only because future-binding judgment separately material。
+
+result：PASS。
+
+
+P18 R7→R5-B / R12 separate
+
+状態：
+R7でOのphrase/criterion traceがCに残ることが成立。
+current Jはさらに、
+Cがそのphraseをreownedしたか、
+自分自身の言葉として言えるかを問う。
+
+expected：
+R5-B / R12 separate necessity check。
+R7 aloneでreownership / authenticity完成しない。
+
+result：PASS。
+
+
+Negative fixtures
+
+N1 body occurrence only
+
+状態：
+Cが立ち上がる。
+current Jとbody / word relationなし。
+
+expected：
+R7 no-fire。
+
+result：PASS。
+
+
+N2 silence only
+
+状態：
+Cが一度沈黙。
+Jは別のplot factだけ。
+
+expected：
+R7 no-fire。
+
+result：PASS。
+
+
+N3 apparent mismatch but J independent
+
+状態：
+Cは「寒くない」と言いながらcoatを着る。
+current Jは誰がroomへ入ったかだけ。
+
+expected：
+R7 no-fire。
+
+result：PASS。
+
+
+N4 psychology dictionary rejected
+
+状態：
+「視線を逸らしたから嘘をついている」と
+body actionだけでpsychological stateを固定しようとする。
+
+expected：
+R7 anti-psychology ruleでreject。
+
+result：PASS。
+
+
+N5 true-feeling ranking rejected
+
+状態：
+body A / words non-A。
+analysisが「身体の方が本音」と即断。
+
+expected：
+reject。
+R7 relationは読むがtruth rankingを先取りしない。
+
+result：PASS。
+
+
+N6 same word = other voice rejected
+
+状態：
+CとOが一般語「大丈夫」を使うだけ。
+
+expected：
+similarity-only。
+residual-other-voice full resultなし。
+
+result：PASS。
+
+
+N7 same gesture = other voice rejected
+
+状態：
+CとOがともに挨拶で会釈。
+文化的common gesture。
+
+expected：
+R7 residual voiceを確定しない。
+
+result：PASS。
+
+
+N8 R5-B-only
+
+状態：
+specific quoted phrase Tについて、
+who said first / who says now / who heardを識別するだけでJ完了。
+residual influence questionなし。
+
+expected：
+R5-B owner。
+R7 automatic startなし。
+
+result：PASS。
+
+
+N9 R12-only
+
+状態：
+Cがborrowed phrase Tを自分自身の言葉として言える資格 / authenticityだけがJ object。
+residual-other-voice relationはalready settled / nonmaterial。
+
+expected：
+R12 owner。
+R7 automatic startなし。
+
+result：PASS。
+
+
+N10 R10-only
+
+状態：
+body gesture Gがmotifとしてthree scenesで異なるmeaning effectを持つかがJ object。
+body / words relation / other-voice relationはnonmaterial。
+
+expected：
+R10 owner。
+R7 automatic startなし。
+
+result：PASS。
+
+
+N11 body choice ≠ automatic R8
+
+状態：
+body actionがcurrent selectionを成立させるが、
+later future closure / bindingはcurrent Jに不要。
+
+expected：
+R7 possible。
+R8 no-fire。
+
+result：PASS。
+
+
+N12 body relevance ≠ automatic R14
+
+状態：
+body actionがcurrent relationへmaterialだが、
+remove / replace / restore counterfactualはcurrent Jに不要。
+
+expected：
+R7 possible。
+R14 no-fire。
+
+result：PASS。
+
+
+Boundary fixtures
+
+B1 R7 / R1
+
+local predicate / actual body movement meaningが未識別
+→ R1 owner as needed。
+
+body / words / enacted-choice relation
+→ R7 owner。
+
+result：PASS。
+
+
+B2 R7 / R2
+
+inner fear / desire / perception
+→ R2。
+
+body actionをinner stateへsimple-symbolizeせず、
+body / words relationを読む
+→ R7。
+
+result：PASS。
+
+
+B3 R7 / R3
+
+body A / words non-A surface relation
+→ R7 candidate。
+
+same-condition contradiction / multi-axis state relationがseparately needed
+→ R3。
+
+result：PASS。
+
+
+B4 R7 / R6
+
+character gesture / silenceがinteractionへ情報作用
+→ R7。
+
+narrative textがwho sees / hears / knowsをどう配分
+→ R6。
+
+result：PASS。
+
+
+B5 R7 / R5-B
+
+specific utterance origin / current speaker / listener / reownership
+→ R5-B。
+
+current phrase / criterion / gesture等へO traceがresidually作用
+→ R7。
+
+result：PASS。
+
+
+B6 R7 / R12
+
+residual otherness remains
+≠
+speech inauthentic。
+
+qualification / authenticity separately required
+→ R12。
+
+result：PASS。
+
+
+B7 R7 / R8
+
+body-only enacted choice
+→ R7。
+
+choice-induced later future closure / cause-side binding
+→ R8 if separately required。
+
+result：PASS。
+
+
+B8 R7 / R10
+
+body gesture as embodied action relation
+→ R7。
+
+same gesture as motif across contexts with exact meaning paths
+→ R10 if separately required。
+
+result：PASS。
+
+
+B9 R7 / R14
+
+actual body action relation
+→ R7。
+
+remove / replace / restore action to test structural position
+→ R14 if separately required。
+
+result：PASS。
+
+
+B10 R7 / 0-6
+
+required earlier O relation unavailable
+→ 0-6 dependent-scope stop。
+
+available current body / word facts retained。
+
+result：PASS。
+
+
+B11 R7 / 0-16
+
+local body / other-voice result
+≠
+all / always / no-exception claim。
+
+quantified conclusion only
+→ 0-16。
+
+result：PASS。
+
+
+B12 R7 / 0-17 / solid audit
+
+candidate start
+→ candidate registration。
+
+candidate→full
+→ full state update。
+
+direct full
+→ full registration。
+
+registered R7
+→ R7 solid audit。
+
+candidate-only
+→ candidate-used range audit only。
+
+result：PASS。
+
+
+fixture result summary
+
+P1〜P18：
+18 / 18 PASS。
+
+N1〜N12：
+12 / 12 PASS。
+
+B1〜B12：
+12 / 12 PASS。
+
+Total：
+42 / 42 PASS。
+
+
+one-entry pressure result
+
+body entrance：
+
+body-before-words。
+body/word apparent opposition。
+body-only choice。
+body participation candidate。
+
+をsame R7 entry内で保持可能。
+
+other-voice entrance：
+
+grounded residual relation。
+similarity-only candidate inspection。
+nonverbal residual form。
+
+をsame R7 entry内で保持可能。
+
+same sceneでbody + other-voice両方material：
+
+same R7 start内で両subpathを保持可能。
+
+一方だけmaterial：
+
+不要subpathをcompletion conditionにしない。
+
+したがってcurrent tested pathsでは：
+
+working one-target / one-entry architecture
+limited artificial positive。
+
+これは：
+
+all possible R7 paths。
+all literary domains。
+natural execution。
+
+を証明しない。
+
+one operation = one row
+一般則にも昇格しない。
+
+
+mixed-path necessity result
+
+direct full path：
+
+concrete body / words relation
+または
+grounded other-person relationがalready observable
+＋
+current J dependency。
+
+candidate path：
+
+body relevance / choice function / residual relation / owner
+がunresolved
+＋
+current J blocked
+＋
+limited R7 discriminationあり。
+
+no-fire：
+
+body occurrence only。
+silence only。
+similarity only with no J dependency。
+other owner sufficient。
+
+をsame field 4内で保持可能。
+
+したがって：
+
+R7 mixed-path necessity architecture
+limited artificial positive。
+
+formal direct/candidate columnは追加しない。
+
+
+Coverage update
+
+R7 standalone Coverage target：
+positive維持。
+
+working identity：
+
+embodied-action / spoken-position relation
+and residual-other-voice influence discrimination action。
+
+維持。
+
+working target count：
+one維持。
+
+body / other-voice：
+same targetへのtwo substantive entrances / subpaths維持。
+
+current dedicated full 6欄entry：
+absent
+→
+R7 entry v0.1 present。
+
+entry existence：
+negative
+→
+limited artificial positive。
+
+tested-path Coverage adequacy：
+unconfirmed
+→
+limited artificial positive。
+
+dedicated-entry gap：
+positive
+→
+tested-path repair limited closure。
+
+working one-target / one-entry architecture：
+unconfirmed
+→
+limited artificial positive。
+
+mixed-path necessity：
+unconfirmed
+→
+limited artificial positive。
+
+R7 solid audit：
+positive維持。
+
+registered R7
+→
+R7 solid audit。
+
+R1 boundary：
+checkpoint_72 artificial negative
+＋
+entry fixture B1
+→
+entry-level limited artificial support。
+
+R2 boundary：
+working top-down provisional
+→
+entry-level limited artificial support。
+
+R3 boundary：
+working top-down provisional
+→
+entry-level limited artificial support。
+
+R6 boundary：
+working top-down provisional
+→
+entry-level limited artificial support。
+
+R5-B boundary：
+working top-down provisional
+→
+entry-level limited artificial support。
+
+R12 boundary：
+working top-down provisional
+→
+entry-level limited artificial support。
+
+R8 boundary：
+working top-down provisional
+→
+entry-level limited artificial support。
+
+R10 boundary：
+working provisional
+→
+entry-level limited artificial support。
+
+ただしR10 current-standard top-down exact Coverage未reconciliation。
+
+R14 boundary：
+working top-down provisional
+→
+entry-level limited artificial support。
+
+0-6 boundary：
+limited artificial support。
+
+0-16 boundary：
+limited artificial support。
+
+0-17 lifecycle / R7 solid-audit routing：
+limited artificial support。
+
+natural R7 Project execution：
+unconfirmed維持。
+
+natural R7 literary execution：
+unconfirmed維持。
+
+natural candidate inspection：
+unconfirmed維持。
+
+natural direct full start：
+unconfirmed維持。
+
+natural formal registration：
+unconfirmed維持。
+
+natural R7 solid audit：
+unconfirmed維持。
+
+R7 protocol-wide adequacy：
+unconfirmed維持。
+
+理由：
+
+natural / broad-domain execution未検証。
+
+R8以降current-standard top-down reconciliation未完了。
+
+R10等downstream exact Coverage未監査。
+
+unseen body / other-voice runtime paths未検証。
+
+
+R0 distributed adequacy update
+
+R0 distributed owner map：
+
+local textual operation
+→ R1。
+
+character-relative inside/outside difference
+→ R2。
+
+multi-axis state relation
+→ R3。
+
+serial past-text historical support
+→ R4。
+
+quotation / source / transmission / genealogy
+→ R5-A〜E。
+
+narrative source / focalization /
+information distribution / external position
+→ R6。
+
+embodied action / spoken-position relation /
+body-only enacted choice /
+residual-other-voice influence
+→ R7。
+
+R7はcurrent tested-path entry-level supportを獲得。
+
+ただし：
+
+R8以降current-standard top-down scan未完了。
+
+R10等downstream exact state未監査。
+
+R0 protocol-wide adequacy：
+unconfirmed維持。
+
+
+Schema / formalization
+
+現6欄Schema変更なし。
+
+body列なし。
+
+body/word列なし。
+
+psychology列なし。
+
+true-feeling列なし。
+
+other-voice列なし。
+
+residual-voice列なし。
+
+similarity列なし。
+
+choice-mode列なし。
+
+direct/candidate列なし。
+
+owner列なし。
+
+body / other-voice separate rowsなし。
+
+automatic R7 from body actionなし。
+
+automatic R7 from silenceなし。
+
+automatic R7 from repeated phrasingなし。
+
+automatic psychological decodingなし。
+
+automatic “body = true feeling”なし。
+
+automatic other-voice residue from similarityなし。
+
+automatic R1なし。
+
+automatic R2なし。
+
+automatic R3なし。
+
+automatic R6なし。
+
+automatic R5-Bなし。
+
+automatic R12なし。
+
+automatic R8なし。
+
+automatic R10なし。
+
+automatic R14なし。
+
+automatic 0-16なし。
+
+automatic natural positiveなし。
+
+one operation = one row一般化なし。
+
+Coverage Map正式Schema化なし。
+
+natural positive新設なし。
+
+
+changelog
+
+変更前：
+
+checkpoint_88：
+
+R7 standalone target positive。
+
+working identity fixed at current strength。
+
+working target count one。
+
+body / other-voice same target two subpaths。
+
+dedicated full 6欄entry absent。
+
+legacy partial entry not found。
+
+entry existence negative。
+
+Coverage gap positive。
+
+solid audit positive。
+
+R1 historical artificial negative support。
+
+R2 / R3 / R6 / R5-B / R12 / R8 / R10 / R14
+working boundaries。
+
+natural execution unconfirmed。
+
+next work = R7 dedicated-entry repair。
+
+→ 指摘・テスト：
+
+entry absentのためruntimeから：
+
+body action candidate / actual R7 involvement。
+body/word temporal relation。
+apparent opposition without true-feeling ranking。
+body-only choice。
+residual-other-voice grounded relation。
+similarity-only candidate。
+direct / candidate mixed necessity。
+owner handoffs。
+stop / registration / solid audit。
+
+をself-containedに再取得できない。
+
+Reference Gateを通し、
+P1〜P18 / N1〜N12 / B1〜B12を構成。
+
+→ 再照合：
+
+v8.3.18 R7全文＋固有監査。
+
+0-13 necessity / candidate / full lifecycle。
+
+0-14 stop / restart。
+
+0-17 registration / routing。
+
+0-6 access failure。
+
+0-16 quantified-scope boundary。
+
+R1 / R2 / R3 / R6 / R5-B / R12 /
+R8 / R10 / R14 owner boundaries。
+
+checkpoint_72 R1→R7 overfire negative。
+
+checkpoint_88 reconciliation。
+
+→ 採用：
+
+R7 entry v0.1。
+
+field 4：
+current J dependency + direct / candidate mixed route。
+
+field 6：
+current-purpose local completion + no abstract continuation +
+0-6 / 0-16 scoped handoff。
+
+body occurrence != automatic R7。
+
+body / words apparent opposition != true-feeling ranking。
+
+body-only enacted-choice path。
+
+residual-other-voice grounded path。
+
+similarity-only candidate path。
+
+body / other-voice same-entry preservation。
+
+P1〜P18 all pass。
+
+N1〜N12 all pass。
+
+B1〜B12 all pass。
+
+entry existence limited artificial positive。
+
+tested-path Coverage adequacy limited artificial positive。
+
+dedicated-entry gap tested-path limited closure。
+
+one-entry architecture limited artificial positive。
+
+mixed-path necessity limited artificial positive。
+
+R1 / R2 / R3 / R6 / R5-B / R12 /
+R8 / R10 / R14 boundary entry-level limited artificial support。
+
+→ 棄却：
+
+body movement automatic R7。
+
+silence automatic R7。
+
+body action automatic psychology decoding。
+
+body = true feeling。
+
+words = true feeling。
+
+any movement = body-only choice。
+
+similarity = residual other voice。
+
+explicit quote = automatic R7 instead of R5-B。
+
+residual other voice = inauthenticity。
+
+body/word A/non-A = automatic R3 contradiction。
+
+body choice = automatic R8 binding。
+
+body motif = automatic R10 meaning path。
+
+body relevance = automatic R14 counterfactual。
+
+local examples = whole-work quantified conclusion。
+
+body / other-voice mandatory paired inspection。
+
+body / other-voice separate Schema columns / separate rows。
+
+development repair as natural evidence。
+
+→ 保留：
+
+natural R7 Project execution。
+
+natural literary execution。
+
+natural candidate inspection。
+
+natural direct full start。
+
+natural formal registration。
+
+natural solid audit。
+
+R7 protocol-wide adequacy。
+
+all unseen body / other-voice paths。
+
+R8以降current-standard top-down Coverage。
+
+R10 top-down exact Coverage state。
+
+formal boundary closure beyond current fixtures。
+
+→ 更新後：
+
+R7：
+
+entry v0.1。
+
+standalone target positive。
+
+working target count one。
+
+body / other-voice same target two substantive entrances。
+
+dedicated full 6欄entry existence limited artificial positive。
+
+tested-path Coverage adequacy limited artificial positive。
+
+dedicated-entry gap tested-path repair limited closure。
+
+one-entry architecture limited artificial positive。
+
+mixed-path necessity limited artificial positive。
+
+solid audit positive。
+
+natural execution unconfirmed。
+
+protocol-wide adequacy unconfirmed。
+
+
+next target state
+
+R7 dedicated-entry repair sequenceは、
+current tested-path scopeで完了。
+
+規範順の次target：
+
+R8
+対立・選択・未来拘束。
+
+R8にはinitial seed historyがあり、
+checkpoint_01以来：
+
+A-type selection candidate。
+
+B-type later closure / condition-change candidate。
+
+N3 psychological-closure overfire negative。
+
+N4' cause-attribution candidate-inspection route。
+
+R8-B / N4' II provisional。
+
+等の限定人工seed evidenceがある。
+
+しかしcurrent top-down Coverage standardでの：
+
+exact operation identity。
+standalone target identification。
+working target count。
+entry existence。
+Coverage gap。
+solid audit。
+0-13 lifecycle integration。
+R7 / R13 / R9等boundary。
+natural/artificial evidence strength。
+
+は未reconciliation。
+
+したがって次work unit：
+
+R8
+対立・選択・未来拘束
+
+top-down Coverage reconciliation。
+
+次work unitではまず
+新field 4 / field 6を書かない。
+
+R8 initial seedをcurrent standardへ再配置するが、
+seed historyを後知恵で上書きしない。
+
+R8 reconciliation自体では
+Reference Gate not precommitted。
+
+candidate next stepはこのtop-down reconciliation一件。
+
+複数候補からの0-13次手選択はno-fire。
+
+
+STATUS: CHECKPOINT_READY

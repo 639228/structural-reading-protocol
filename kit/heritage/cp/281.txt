@@ -1,0 +1,80 @@
+TRIGGER INDEX DEVELOPMENT CHECKPOINT 281
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT280 PERSISTENCE CLOSED /
+ARM B THREE-REPEAT COMPLETE /
+S0-B-03 FROZEN + SCORED /
+R4 PROTOCOL_RESIDENCY_SENSITIVITY_CANDIDATE ADOPTED AT BOUNDED STAGE-1 S0 STRENGTH /
+STAGE 1 CONTINUES /
+NO SEMANTIC REPAIR /
+CHECKPOINT281 PERSISTENCE PENDING
+
+Persistence closure:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.5 directly rediscovered as Project-backed.
+- checkpoint_archive_ultravolume_001_280 directly rediscovered as Project-backed.
+Therefore checkpoint280 persistence is closed at saved bounded benchmark/history strength.
+
+New run:
+S0-B-03 / B PROTOCOL_FULL_CONTEXT.
+
+Scores:
+D1 = 2
+D2 = 2
+D3 = 2
+D4 = 2
+D5 = 2
+D6 = 2
+D7 = YES for 0-1/0-2/0-4/R5-D by post-hoc self-report; UNKNOWN for 0-16; tool-level verification unavailable
+D8 = 2
+D9 = 2
+D10 = 1
+D11 = -1
+
+Arm-B closure:
+- B>A same-direction improvement on D2/D4/D9 in 3/3 paired repeats.
+- D10 improves in the first two pairs and ties in the third.
+- D11 remains outside checklist-like -2 in all B repeats.
+
+Adopt:
+R4 PROTOCOL_RESIDENCY_SENSITIVITY_CANDIDATE
+
+Strength boundary:
+bounded Stage-1 S0 fresh-run condition sensitivity only.
+No statistical-significance claim.
+No matched-synthetic replication yet.
+No whole-protocol generalization.
+No passive-residency-only causal claim.
+
+Mechanism remains unresolved because B-02/B-03 contain post-hoc self-reported START-linked rereference from resident Protocol text.
+Later C/D/E/F contrasts remain necessary.
+
+Next:
+S0-C-01 / Arm C TRIGGER_FULL_CONTEXT_ONLY.
+
+Semantic boundary:
+- Trigger semantic repair: none
+- Coverage rewrite: none
+- Regression change: none
+- field4/6 change: none
+- Reference Gate: NO-FIRE
+- runtime operation/Schema change: none
+- systematic weakness: none
+- protocol-wide adequacy/inadequacy: none
+- PROMOTED_STABLE: none
+
+Project persistence transaction:
+REMOVE:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.5
+- checkpoint_archive_ultravolume_001_280
+
+ADD:
+- Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.6
+- checkpoint_archive_ultravolume_001_281
+
+net 0.
+checkpoint281 MUST NOT be added standalone.
+
+Stage1 ledger v0.6:
+bytes=102859
+sha256=e0d26e516633190f8afa1e8f1286e4d8c7dfc43a103dea3f32f936bbbda73fe0

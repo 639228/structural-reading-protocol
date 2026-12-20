@@ -1,0 +1,101 @@
+TRIGGER INDEX SEED CHECKPOINT 297
+
+STATUS:
+CHECKPOINT_READY /
+CHECKPOINT296 PERSISTENCE CLOSED /
+POST-HOC EVENT-RECORD INSTRUMENTATION CONCERN ADOPTED /
+EVENT RECORD SECONDARY SELF-REPORT ONLY /
+ACTUAL START + START-JIT GROUND-TRUTH UNVERIFIED /
+E/F RECLASSIFIED JIT-INSTRUCTION-PRESENT / DELIVERY UNVERIFIED /
+SELF-REPORT CLEAN/NONCLEAN RULE SUPERSEDED FOR CURRENT CAUSAL INTERPRETATION /
+F-03RR STOPPED /
+STAGE1 S0 HARNESS-ASSIGNMENT COLLECTION COMPLETE /
+ACTUAL-JIT IDENTIFICATION UNRESOLVED /
+R1 RETAINED /
+R2/R3 ACTUAL-JIT UNADOPTED + UNIDENTIFIED /
+R5 UNADOPTED /
+R6 JIT-OBSERVABILITY SUBCONTRAST CONFOUNDED ONLY /
+NO SEMANTIC REPAIR /
+CHECKPOINT297 PERSISTENCE PENDING
+
+Normative source:
+構造的読解プロトコル v8.3.18
+sha256=ea0f05e0b0a87868e92c35a2f4ce38b456fb9980b304c48cf72331a388b618cd
+
+Runtime Trigger source:
+Trigger_Index_candidate_v0.1.txt
+sha256=78f37f241d092c93490301d73396c102f0c248df3f9c48d88302db1e99147146
+
+Predecessor ledger:
+Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.21.txt
+bytes=334466
+sha256=91f8a982cccd135ec895f7fac08ec70aa75edf13a1469a91269a56811d722b57
+
+Successor ledger:
+Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.22.txt
+bytes=346763
+sha256=14e8927c7ab707ae8635b9beae3a3667f6855607fafb4752ecbe6a481c938ce4
+
+Predecessor archive:
+checkpoint_archive_ultravolume_001_296.txt
+bytes=7538017
+sha256=104fbe9d7aca036859ed75826938097866c60c20bf7be61890dab80a09337163
+
+Persistence closure:
+- v0.21 directly rediscovered Project-backed.
+- archive001-296 directly rediscovered Project-backed.
+- therefore checkpoint296 persistence closed.
+
+Method judgment:
+- benchmark package itself defines post-hoc event record as secondary evidence.
+- v8.3.18 0-18 defines execution instrumentation as event-bound recording.
+- v8.3.18 0-17 rejects post-execution memory reconstruction as the normal completeness method.
+- therefore post-hoc event record cannot serve as actual START/JIT ground truth.
+
+Current E/F interpretation:
+- harness assignment / JIT instruction presence is observable.
+- actual START-JIT delivery is unverified.
+- historical self-report YES/NO/UNKNOWN retained as secondary D7_REPORTED only.
+- D7_VERIFIED unavailable for chat-only E/F runs.
+- self-report-based clean/nonclean selection is superseded for current causal interpretation.
+
+Current first-attempt instruction-presence reanalysis:
+E first attempts = E-01/E-02/E-03.
+E>C material frozen-answer improvement = 0/3.
+
+F first attempts = F-01/F-02/F-03.
+F>D material frozen-answer improvement = 0/3.
+
+This is instruction-presence nonbenefit only.
+It is not verified-JIT nonbenefit.
+
+Result classes:
+- R1 retained at saved bounded A-vs-C strength.
+- historical R4 history only.
+- R2 actual-JIT unadopted + unidentified.
+- R3 unadopted + actual-JIT component unidentified.
+- R5 unadopted.
+- R6 applies only as JIT-execution-identification instrumentation confound; not whole-benchmark/R1 invalidation.
+
+F-03RR:
+STOP under current chat-level instrumentation.
+Do not repeat until a favorable self-report appears.
+
+Reopen actual-JIT testing only if event-bound execution logging becomes available.
+
+Reference Gate:
+NO-FIRE.
+
+No field4/6 change.
+No Trigger/Coverage/Manifest/Retrieval/Regression semantic change.
+No new runtime operation or Trigger Schema.
+No systematic weakness claim.
+No protocol-wide adequacy/inadequacy claim.
+No PROMOTED_STABLE claim.
+
+Persistence condition:
+checkpoint297 becomes Project-persisted only after direct subsequent Project-backed rediscovery of:
+1. Runtime_Loading_Dispatch_Benchmark_Stage1_Execution_Ledger_v0.22.txt
+2. checkpoint_archive_ultravolume_001_297.txt
+
+Do not add checkpoint297 standalone.

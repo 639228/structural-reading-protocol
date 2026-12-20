@@ -1,0 +1,251 @@
+Trigger_Index_seed_checkpoint_11
+
+基準状態
+checkpoint_01〜10の既採否を維持する。
+規範仕様は構造的読解プロトコル v8.3.18。
+現6欄Schemaは変更しない。
+Trigger IndexとCoverage Mapは分離する。
+row-unit working principle
+「規範的境界を保存した最小実行entry」
+は開発上のpost-hoc working principleとして維持する。
+
+今回の対象
+checkpoint_10後のCoverage Map限定監査01と、そのExternalization Return処理。
+
+Coverage Map限定監査01の出発点
+既存seedから、
+module count、
+Trigger row count、
+audit-registration count、
+necessity-resolution route count、
+observable event count
+のいずれもCoverage単位として固定できない。
+
+working candidateとして、
+「v8.3.18上、独立してruntime到達可能でなければならない実行対象」
+をCoverage targetとする案を検査した。
+
+外在化候補の再照合結果
+
+1. Coverage target working principle
+採用する。
+
+現在のworking principle：
+Coverage Mapはv8.3.18を上から走査し、
+他の規則・操作へ吸収せず、独立にruntime到達可能である必要がある実行対象をCoverage targetとして識別する。
+
+共通拘束規則、内部route、observable event、評価命題種別等は、
+それ自体が独立実行対象でない限りstandalone Coverage targetへ増殖させない。
+
+これは正式Coverage Map Schemaではなく、開発上のworking principle。
+
+2. 0-13四実操作
+0-13
+全文精読
+局所問い形成
+問い更新
+次手選択
+は独立Coverage targetとして扱う。
+
+ただし理由を
+「独立登録が要求されるからCoverage target」
+という一般則にはしない。
+
+checkpoint_04で、
+「監査ルート登録対象として名指された操作 = 一般Trigger行単位」
+は明示的に不採用。
+監査登録義務だけを一般基準にすると、登録対象でないが入口を要する操作をCoverageから落とす危険がある。
+
+0-13四実操作がCoverage targetとなる根拠は、
+v8.3.18およびcheckpoint_04がこれらを0-13自身の独立実操作入口として区別し、
+実行時にそれぞれへ到達可能である必要を保存していること。
+独立登録要求は補強証拠ではあるが、一般判定基準ではない。
+
+3. 0-13汎用必要性境界
+standalone Coverage targetにしない。
+
+理由：
+0-13汎用必要性境界は、
+該当する対象Trigger行の必要性境界を拘束する共通規則であり、
+独立の「0-13 必要性判定」Trigger行／監査登録対象を作らないことが確定済み。
+
+外在化候補の
+「全てのTrigger行で必ず通過する」
+という説明は修正する。
+
+0-16 / 0-17 / E9のように、
+固有Trigger成立後に独立必要性段階を持たない経路が既に存在する。
+したがって、
+「適用される対象entryを拘束する共通境界規則」
+と表現する。
+
+4. R6 / R19のI/II
+I/II route自体はstandalone Coverage targetへ増殖させない。
+
+R6のB既観察経路と第二独立例確認経路は、
+同じR6実行対象へ到達する必要性解決差として保持できる。
+
+R19も同様に、
+複数の必要性解決routeを同じR19実行対象のentry内部で保持できる。
+
+ただし
+「到達先が同じ = entryが一つ存在すればcovered」
+とはしない。
+
+5. Coverage target identificationとCoverage adequacyの分離
+今回、新たに区別する必要が成立した。
+
+A. target identification
+何が独立Coverage targetかをv8.3.18から上位走査で識別する。
+
+B. coverage adequacy
+そのtargetについて、
+Trigger Index上のentry集合が、
+v8.3.18および既成立row-unit principleが保存を要求するruntime入口差を落とさず、
+実際にそのtargetへ到達可能にしているかを確認する。
+
+したがって、
+「Coverage targetに少なくとも一つentryが存在する」
+だけではCoverage completenessを確定しない。
+
+同一targetに複数entryが必要となる可能性は現在も未否定。
+一entryに統合できる場合でも、その一entryが必要な複数徴候・event・routeを実際に保持している必要がある。
+
+例：
+0-17 targetに「初回起動」だけ拾うentryが存在しても、
+再起動・派生起動・監査上の再入の必要な入口が落ちているならCoverage adequateとはしない。
+
+R6 targetにB既観察経路だけを拾うentryが存在し、
+現在成立している第二独立例確認II経路が落ちているなら、
+R6 targetの存在確認だけでcoveredとはしない。
+
+この区別をCoverage Mapの正式二列にすることはまだしない。
+現段階では開発監査上の二つの判断として保持する。
+
+6. checkpoint_10のCoverage文言修正
+変更前：
+Coverage Mapは、
+v8.3.18が保存している必要操作／実行入口が、
+Trigger Index上の少なくとも一つの実行可能entryへ到達できるかを見る。
+
+更新後：
+Coverage Mapは、
+まずv8.3.18上の独立Coverage targetを識別し、
+その後、Trigger Index上の一つまたは複数のentryが、
+当該targetへの必要なruntime到達差を失わず十分に被覆しているかを見る。
+
+「少なくとも一つentry」はtarget存在確認の最低条件になりうるが、
+Coverage adequacyの十分条件ではない。
+
+7. 0-13 問い更新
+現在状態は
+「Coverage gap」
+ではなく、
+「Coverage validation debt / entry-validation debt」
+とする。
+
+成立済み：
+0-13 問い更新は独立実操作入口を必要とするCoverage target。
+
+現在資料で未確認：
+問い更新専用のobservable entryを独立fixtureとして圧力試験した記録。
+
+checkpoint_04 fixtureには、
+全文精読、
+問い形成、
+次手選択、
+R15-C境界等の直接試験はあるが、
+問い更新専用fixtureは確認できない。
+
+したがって、
+「entryが存在しない」
+とは断定しない。
+「targetは確認済みだが、entry実装・検証の独立証拠が未確認」
+として保持する。
+
+8. Coverage target working principleのseed適用
+独立Coverage target：
+0-17 登録操作
+0-16 量化検証
+E9
+R19
+R8
+R6
+0-13 全文精読
+0-13 局所問い形成
+0-13 問い更新
+0-13 次手選択
+
+standalone targetにしない：
+0-13 汎用必要性境界
+R6 I/II route
+R19 I/II route
+0-17の個々の起動／再起動／派生起動／監査上再入event
+E9の個々の評価命題種別
+
+ただしstandalone targetでない差も、
+Coverage adequacyの検査ではentry内部に保存されるべきruntime差として関与しうる。
+
+9. changelog
+変更前：
+Coverage target候補 =
+v8.3.18上で独立にruntime到達可能でなければならない実行対象。
+Coverageは必要操作／実行入口に少なくとも一つ実行可能entryが存在するかを見る。
+0-13問い更新はCoverage debt候補。
+
+→ 外在化指摘：
+0-13四操作、汎用必要性境界、R6/R19 I/IIを同じ「独立到達先」原則で説明可能。
+0-13問い更新はtarget認定済み／entry未検証というgap。
+working principle昇格を支持。
+
+→ 再照合：
+0-13四操作は独立実操作入口として確定している。
+ただし「独立登録 = Coverage target」を一般則にするとcheckpoint_04の棄却済み一般化を復活させる。
+0-13汎用必要性境界は全Trigger行に必須ではなく、0-16 / 0-17 / E9にはnecessity-stageなし経路がある。
+R6/R19のI/IIはstandalone targetではないが、必要routeをentryが落とせばCoverageは不十分になりうる。
+one operation = one rowは依然未確定なので、一targetに一entry存在だけをCoverage十分条件にできない。
+
+→ 採用：
+Coverage target working principleを開発上の原則へ昇格。
+target identificationとentry validationを分ける。
+0-13問い更新をCoverage validation debtとして保持。
+
+→ 修正：
+「独立登録されるもの = Coverage target」ではなく、
+「v8.3.18上で独立実行到達を保存されるもの = Coverage target」。
+「全Triggerが0-13境界を通る」ではなく、
+「0-13が適用されるentryを拘束する」。
+「少なくとも一つentryが存在 = covered」ではなく、
+「必要runtime到達差をentry集合が十分に保存 = Coverage adequate」。
+
+→ 棄却：
+audit-registration基準のCoverage target一般化。
+0-13汎用必要性境界をstandalone target化。
+R6/R19 I/IIをstandalone target化。
+一targetに任意の一entryが存在するだけでCoverage completeとすること。
+0-13問い更新を現時点で「entry欠落確定」とすること。
+
+→ 保留：
+Coverage Map正式Schema。
+Coverage状態の正式列。
+Coverage completenessの段階表現。
+同一targetに複数entry必須となる実例。
+問い更新entryの具体的fixture。
+全モジュールCoverage Map。
+Trigger Index全横展開。
+
+10. 次工程
+最も識別的なのは、
+target identificationとCoverage adequacyの差を人工的に明示する限定fixtureを作ること。
+
+候補：
+0-17 targetについて初回起動だけを拾い、再入等を落としたpartial entry。
+R6 targetについてB既観察だけを拾い、第二独立例確認IIを落としたpartial entry。
+
+これにより、
+「targetにentryが存在する」
+と
+「targetが十分にcoveredしている」
+を区別できるか圧力試験する。
+
+STATUS: CHECKPOINT_READY

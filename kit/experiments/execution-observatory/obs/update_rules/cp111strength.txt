@@ -1,0 +1,33 @@
+R18 / 0-4 / 0-7
+
+0-4：
+
+current evidence stateからPにどの結論強度を与えるか、
+current conclusion-strength assignment owner。
+
+R18 certainty-only：
+
+過去certainty S1
+→ E
+→ current certainty S2
+のupdate relationがcurrent Jへmaterialな時のhistory update owner。
+
+したがって：
+
+current certainty judgment
+≠
+certainty history。
+
+S2 certaintyを現在決めるだけなら0-4。
+S1/E/S2 certainty relationも現在必要ならR18がseparately必要になりうる。
+
+0-7：
+
+confirmed fact / inference / hypothesis / external informationその他のinformation-state / provenance owner。
+
+R18：
+
+それらのstateが時間上どう更新されたか。
+
+R18がprovenanceを作らない。
+0-7がupdate relationを代行しない。

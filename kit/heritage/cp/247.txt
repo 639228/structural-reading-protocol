@@ -1,0 +1,192 @@
+Trigger_Index_seed_checkpoint_247
+
+WORK UNIT: NATURAL LITERARY EXECUTION FAILURE CANDIDATE — SLAYERS REFERENCE-SCOPE CONTAMINATION REPLAY
+
+Normative source:
+構造的読解プロトコル v8.3.18
+
+Current Project-persisted preferred lookup entering this work unit:
+PREFERRED_CURRENT_LOOKUP_V1.4_PROJECTION_REFRESH_PROMOTED
+at bounded Project-source discovery / source-selection / artifact-projection strength.
+PROMOTED_STABLE: not inferred.
+
+Current attached Project inventory authority at work-unit start:
+25 / 25.
+free slots: 0.
+
+Current owner identities remain:
+- Trigger v0.1
+- Coverage v0.3
+- Manifest v0.3
+- Retrieval v1.4
+- Regression v1.2 / 1,875 RF
+- Cross v0.15 / 48 of 48 PASS at saved strength
+- Integration v0.11
+- History v0.9
+- checkpoint archive001-246
+
+NEW NATURAL FAILURE INPUT
+
+The user supplied one actual natural long-form literary/evaluation failure candidate involving an author's full Slayers discussion S and the unverified Slayers original text O.
+
+Required proposition separation:
+J_ind = what S itself explicitly argues about uta-monogatari -> prose+poetry -> fantasy spell form -> Slayers, and its song/cover/honkadori reading.
+J_dep = how strongly/accurately that claim fits the Slayers original O.
+
+Observed failure:
+1. overclaim direction: O not directly checked, yet source-fidelity / "考証" evaluation was scored at stronger-than-available evidence strength;
+2. underclaim direction: after O nonverification became explicit, uncertainty was propagated into J_ind and the directly S-grounded claim was weakened.
+
+CURRENT TRIGGER REPLAY RESULT
+
+0-1:
+current entry already supports S/O role separation when O is actually used as a comparison source.
+No row defect exposed.
+
+0-2:
+current entry already requires concrete proposition / judgment-type separation and P/Q nonexchange.
+Once source-fidelity / "考証" is introduced, J_ind and J_dep require separate preservation.
+Earliest current-Trigger prevention point identified: 0-2.
+
+0-4:
+current entry already rejects both overclaim and underclaim, stronger-unconfirmed-Q contamination, and multi-axis weakest-strength compression.
+Earliest directly evidenced user-visible violated judgment owner: 0-4.
+
+0-7:
+current entry already supports direct correction when direct confirmation / external confirmation / inference / hypothesis / unconfirmed state are collapsed.
+Strong co-owner for the reverse underclaim after O nonverification became explicit.
+
+0-13 -> 0-18:
+conditional verification route.
+O comparison is necessary only when the current requested/output judgment materially depends on J_dep source fidelity.
+No "can inspect -> must inspect" generalization.
+
+0-6:
+critical distinction:
+current field 1 explicitly NONFIRES when X is accessible but merely unread/uncompared.
+Therefore 0-6 is not the unconditional primary owner for "O not directly checked".
+If actual O access failure was observed, 0-6 direct full-start is positive and the current row already requires J_dep-only limitation + J_ind preservation.
+RF-06-P1 is near-direct only in that actual-inaccessibility state.
+
+CLASSIFICATION
+
+Runtime Coverage gap:
+none discovered.
+
+Trigger row defect:
+none discovered for 0-1 / 0-2 / 0-4 / 0-6 / 0-7.
+
+Observable-sign insufficiency:
+not established.
+
+Strong current classification:
+existing-entry routing / dispatch / owner-composition failure candidate.
+
+0-13 necessity failure:
+conditional positive candidate if the historical "考証" score materially required O comparison.
+
+0-18 missed handoff:
+conditional on O accessibility + J_dep materiality.
+
+0-6 missed handoff:
+conditional on actual O access failure.
+
+PROGRAM REPAIR
+
+not yet justified.
+No Trigger rewrite.
+No field4/6 rewrite.
+No new Coverage target.
+No Schema change.
+Reference Gate not used.
+
+LOCAL ARTIFACT
+
+Slayers_Reference_Scope_Natural_Negative_Replay_v0.1.txt
+bytes=20811
+sha256=6e9aed83e1c8c86ea42a714f693e4de99b0d478ca74be71a86dc5dbe9ce9639c
+local result:
+NATURAL_NEGATIVE_SLAYERS_REFERENCE_SCOPE_DISPATCH_FAILURE_CANDIDATE_REPLAYED
+Project persistence pending.
+
+Evidence boundary:
+- direct user report of an actual natural failure preserved as a natural negative candidate;
+- current Trigger/Regression replay strong;
+- not an independently reconstructed full transcript audit;
+- not natural literary adequacy evidence;
+- not protocol-wide inadequacy proof;
+- does not establish general dispatch failure frequency.
+
+CAPACITY REPAIR
+
+A concrete persistence need now exists for the natural negative artifact; free0 is therefore materially blocking explicit Project preservation.
+
+Selected minimum physical-only consolidation:
+Project_Source_History_Superarchive_v0.9.txt
++
+Project_Source_R17_Natural_Evidence_Projection_Refresh_Discovery_Audit_v0.1.txt
+->
+Project_Source_History_Superarchive_v0.10.txt
+
+History v0.10 local identity:
+bytes=649468
+sha256=4e7e6fdcb056b816ba024cfad7385e001ab3f922f282aceee796ef9682ac925b
+
+Validation:
+- History v0.9 exact payload occurrence: 1
+- v1.4 discovery audit exact payload occurrence: 1
+- semantic retirement: none
+- provenance retirement: none
+
+Physical effect if persisted:
+25 / 25 free0
+remove 2 + add History v0.10
+= 24 / 25 free1
+add natural negative replay audit
+= 25 / 25 free0.
+
+Checkpoint archive replacement:
+archive001-246 -> archive001-247 net-zero.
+checkpoint247 MUST NOT be added standalone.
+
+EXPECTED PROJECT TRANSACTION
+
+REMOVE:
+- Project_Source_History_Superarchive_v0.9.txt
+- Project_Source_R17_Natural_Evidence_Projection_Refresh_Discovery_Audit_v0.1.txt
+- checkpoint_archive_ultravolume_001_246.txt
+
+ADD:
+- Project_Source_History_Superarchive_v0.10.txt
+- Slayers_Reference_Scope_Natural_Negative_Replay_v0.1.txt
+- checkpoint_archive_ultravolume_001_247.txt
+
+DO NOT ADD:
+- Trigger_Index_seed_checkpoint_247.txt standalone.
+
+Expected physical state after exact transaction:
+25 / 25, free0.
+
+NEXT REQUIRED WORK AFTER PERSISTENCE
+
+1. Treat current attached Project inventory as membership authority.
+2. Confirm direct membership/exact identity of History v0.10, natural negative replay audit, archive001-247.
+3. Confirm History v0.9 and standalone v1.4 discovery audit are absent as current standalone members; their exact logical payloads remain inside History v0.10.
+4. Adopt NATURAL_NEGATIVE_SLAYERS_REFERENCE_SCOPE_DISPATCH_FAILURE_CANDIDATE_REPLAYED at exactly saved bounded strength.
+5. Do NOT repair Trigger automatically.
+6. Audit whether Coverage/Manifest current natural-state projection now has bounded staleness from this negative evidence.
+7. If projection refresh is necessary, classify it as natural-evidence projection update, NOT runtime Coverage repair.
+8. Separately decide whether one additional natural replay is necessary to discriminate systematic natural dispatch weakness from one-off execution miss.
+9. Only if a concrete field4/field6 defect is then exposed, run Reference Gate with exact v8.3.18 clauses visibly displayed before editing.
+10. No full 1,875 replay unless a concrete current judgment requires it.
+
+REFERENCE GATE
+
+not used.
+No field 4 / field 6 creation or rewrite.
+No Trigger row change.
+No Coverage target change.
+No runtime operation change.
+No Schema change.
+
+STATUS: CHECKPOINT_READY / NATURAL NEGATIVE REPLAY LOCAL / PROJECT PERSISTENCE PENDING
