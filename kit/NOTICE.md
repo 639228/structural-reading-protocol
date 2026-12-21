@@ -1,6 +1,6 @@
 # Notice
 
-For Execution Observatory 1.0.0 see [license scope and attribution](NOTICE-HANDOFF.md). Original programs are covered by MIT. The following general notice applies to the textual materials within the publisher’s authority.
+For Execution Observatory 1.0.1 see [license scope and attribution](NOTICE-HANDOFF.md). Original programs are covered by MIT. The following general notice applies to the textual materials within the publisher’s authority.
 
 Copyright © 2026 639228
 

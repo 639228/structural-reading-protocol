@@ -1,4 +1,4 @@
-"""Build the 1.0.0 release ZIP from this source tree. Python 3.12, standard library."""
+"""Build the 1.0.1 release ZIP from this source tree. Python 3.12, standard library."""
 import hashlib, json, subprocess, sys, zipfile, zlib
 from pathlib import Path
 

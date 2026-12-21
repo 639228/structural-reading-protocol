@@ -4,9 +4,9 @@ title: "構造的読解プロトコル — Execution Observatory"
 authors:
   - name: "639228"
 type: software
-version: "1.0.0"
+version: "1.0.1"
 license:
   - MIT
   - CC-BY-4.0
 repository-code: "https://github.com/639228/structural-reading-protocol"
-url: "https://github.com/639228/structural-reading-protocol/releases/tag/execution-observatory-v1.0.0"
+url: "https://github.com/639228/structural-reading-protocol/releases/tag/execution-observatory-v1.0.1"

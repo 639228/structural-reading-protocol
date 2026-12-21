@@ -1,19 +1,19 @@
 {
-  "name": "Execution Observatory 1.0.0",
-  "tag": "execution-observatory-v1.0.0",
+  "name": "Execution Observatory 1.0.1",
+  "tag": "execution-observatory-v1.0.1",
   "protocol": "8.3.22",
   "trigger": "0.4",
   "implementation": "R23",
   "adopted": true,
   "source_directory": "kit",
-  "archive": "execution-observatory-1.0.0.zip",
-  "bytes": 4578473,
-  "sha256": "8efefed8d5d2b94bb7fcc6a8140144f40ad34a49cd49d0b690ae0c87579225a4",
-  "manifest_sha256": "01e7dbac31cf17dddee345d96e7530464da83a61d021f16d2087d02c9f73faff",
+  "archive": "execution-observatory-1.0.1.zip",
+  "bytes": 4579600,
+  "sha256": "692511ce58ae4d1ed119d138344e5c8e8216d0a809bc2a7e61aaf58a8ad4fb50",
+  "manifest_sha256": "a0aaf5a63498025f4c84932f53a994661118a88f34cdb5075d7e0fccd769e6e9",
   "members": 598,
   "catalog": 584,
   "history_end": "DH-0026",
   "adoption_record": "DH-0031",
   "concept_doi": "10.5281/zenodo.24714667",
-  "release": "https://github.com/639228/structural-reading-protocol/releases/tag/execution-observatory-v1.0.0"
+  "release": "https://github.com/639228/structural-reading-protocol/releases/tag/execution-observatory-v1.0.1"
 }

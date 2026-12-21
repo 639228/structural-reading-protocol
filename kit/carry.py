@@ -168,6 +168,8 @@ def session(folder,stack,args):
                     body=data(stack[j-1]).decode();origin=stack[j-1]['head']
                 else:
                     src=passage(ref);body=src.pop('body');origin=data(src).decode().strip()
+                    # passage joins rows with LF. Terminate a final empty row for the reader.
+                    if body=='' or body.endswith('\n'):body+='\n'
                 docs[key]=document(body,'archive' if past else 'current',origin=origin,channel='local')
             if op=='begin':s=Session.start(path,request,docs)
             else:s.add(docs,request)
@@ -205,7 +207,7 @@ def main():
     if k=='feedback':
         return print('Local draft only / 未送信\\nEdition '+version+'\\n判断・期待した行為 / goal\\n再現可能な最小の架空例 / example\\n観測・限界 / observation\\n差支えのない根拠 / selected evidence\\n後日の公開回答ID / follow-up'.replace('\\n','\n'))
     if k=='show':
-        part=passage(v[0]);lines=part.pop('body').splitlines()
+        part=passage(v[0]);lines=part.pop('body').split('\n')
         emit(dict(part,info=idx[part['id']]))
         for i,l in enumerate(lines,part['start']):print(i,l,sep='\t')
         return

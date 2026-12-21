@@ -1,4 +1,4 @@
-# Execution Observatory 1.0.0 ｜ 公開インターフェース
+# Execution Observatory 1.0.1 ｜ 公開インターフェース
 
 対象はこのZIPの最上位で実行する `python -I -B -X utf8 carry.py` です。CPython 3.12、標準ライブラリ、UTF-8を使用します。導入は [README](README.md)、引数・入力例と移設は [GUIDE](GUIDE.md)、対話での使い方は [AGENTS](AGENTS.md) に従います。
 
@@ -25,3 +25,8 @@
 
 ## Compatibility
 The public 1.x interface is the top-level carry.py CLI above, its listed minimum result fields and meanings, reference checks and guarded appends. Optional additions and fixes are possible. Breaking changes require a new major version. Use UTF-8 and CPython 3.12. Zero signals CLI success only. Preserve the matching kit and entire private home before testing migration on a copy. Internal APIs, reader-specific payloads, session and storage formats, ranking, source positions and model behavior can vary. Cite IDs with their edition.
+
+## 原典の行範囲 / Source lines (1.0.1)
+範囲は両端を含む1始まりです。show は空行でも行番号とタブを出します。終端の改行一つは次の行を増やしません。note の抜粋は空の本文を含めてLFで分割すると指定行に戻ります。begin と add は原典範囲の末尾が空行のとき、その行を終端するLFを付けます。位置は受領本文に対するものです。[移行](README.md)
+
+Ranges are inclusive and one-based. An empty row still has a number and tab in show. A single final newline ends the last row. Split a note excerpt on literal LF, retaining empty fields. For a source range ending in an empty line, begin and add terminate that line with LF. Reader offsets refer to the delivered text. [Upgrade](README.en.md)

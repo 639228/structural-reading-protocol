@@ -1,4 +1,4 @@
-# Execution Observatory 1.0.0 ｜ 版と利用条件 / Attribution
+# Execution Observatory 1.0.1 ｜ 版と利用条件 / Attribution
 
 [正式採択記録](ADOPTION.md) ｜ 規範 v8.3.22、派生仕様 v0.4、実行体系 R23。候補表記は原本名と当時の状態を示します。操作はこのフォルダーで行い、私的記録はリポジトリや展開先全体の外に置きます。
 
@@ -13,7 +13,7 @@ Copyright © 2026 639228 · Structural Reading Protocol · R23 · v8.3.22 · Tri
 
 Original programs including carry.py and the reader are under MIT. Original protocol, derived specifications, essays, development history, documentation and original editorial content are under CC BY 4.0. Grants extend only to rights held by 639228. Third-party works, quotations, trademarks, platform materials and other rights outside that authority are excluded. Preserve attribution and applicable notices, identify changes and link to the license. No endorsement is implied.
 
-[Project](https://github.com/639228/structural-reading-protocol) · [Stable v1.0.5](https://zenodo.org/records/22129037) · [Observatory 0.5.0](https://zenodo.org/records/25073887). These earlier DOIs do not identify this kit. Cite 639228, Structural Reading Protocol — Execution Observatory 1.0.0, the release URL, archive SHA-256 and source IDs with line ranges.
+[Project](https://github.com/639228/structural-reading-protocol) · [Stable v1.0.5](https://zenodo.org/records/22129037) · [Observatory 0.5.0](https://zenodo.org/records/25073887). These earlier DOIs do not identify this kit. Cite 639228, Structural Reading Protocol — Execution Observatory 1.0.1, the release URL, archive SHA-256 and source IDs with line ranges.
 
 [旧範囲表](experiments/execution-observatory/LICENSE_SCOPE.md)と[実装の帰属](experiments/execution-observatory/NOTICE.md)は来歴として保持します。過去の対象一覧は今回の同梱目録と異なります。旧本文・報告の一部を公開用に編集し、履歴の編成、ローカル検索、個別記録とR23の接続、導入案内を加えました。編集範囲は [資料案内](HISTORY.md) と heritage/sources.json を参照してください。旧文書内の番号、リンク、採否、公開状況は当時の記録です。
 

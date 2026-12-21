@@ -1,9 +1,9 @@
-# Structural Reading Protocol · Execution Observatory 1.0.0
+# Structural Reading Protocol · Execution Observatory 1.0.1
 
 [Adoption and scope](ADOPTION.md) · The candidate filenames are historical. Use this folder for commands. Keep private data outside the entire repository or archive tree.
 
 
-First complete release of Execution Observatory. The R23 execution system reached completion, with transfer of prior judgments and their use in conversation demonstrated in the setting described below. This series is separate from stable protocol releases. See [public CLI and 1.x compatibility](INTERFACE.md).
+Maintenance update to the first complete release (1.0.0). The R23 execution system reached completion, with transfer of prior judgments and their use in conversation demonstrated in the setting described below. This series is separate from stable protocol releases. See [public CLI and 1.x compatibility](INTERFACE.md).
 
 639228 takes responsibility for publication. AI assisted with design, writing, implementation and testing. MIT for original programs and CC BY 4.0 for original texts within the publisher’s authority. Third-party works, quotations and trademarks are excluded.
 
@@ -23,3 +23,16 @@ Use `init DIR LABEL` once, `open DIR` to resume, `find QUERY --private DIR` to l
 
 History through DH-0026. Pilot conversations used separate Codex agents with local Python on Windows. Human chat, other hosts and automatic recall are unverified. The essay includes an adult-themed example. Use `who DIR` to confirm the identity and partner before resuming.
 
+
+## Upgrading from 1.0.0
+The last selected line could disappear from display or reader input when empty. 1.0.1 preserves it even for a blank-only selection. Older records stay as received.
+
+Keep the old kit and private home intact. Continue existing sessions with their original version. Copy the entire home to a separate private directory. In 1.0.1 replace DIR with the copy and HEAD with the latest head recorded in 1.0.0. Prefix each command with `python -I -B -X utf8 carry.py `.
+
+```
+open DIR --head HEAD
+update DIR HEAD "1.0.1 preserve blank lines"
+open DIR
+```
+
+Consult prior entries and start a new session under a fresh name. Retrieve any affected evidence again and cite the edition and line numbers.
