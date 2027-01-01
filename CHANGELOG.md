@@ -1,5 +1,11 @@
 # 更新履歴 / Changes
 
+## EO Reading 0.2.0
+
+[個人用Pluginと単体Skill](eo-reading/README.md) を追加。選んだ観察の受渡しと、本人の保管する履歴の検査・復帰を支援します。既存の kit と保存形式を維持。1.0.1の履歴資料 R22 はR1由来であり、R22の根拠に使えません。
+
+[Personal plugin and standalone skill](eo-reading/README.en.md). Both use the unchanged 1.0.1 kit and store format. The bundled historical R22 file contains R1 material.
+
 ## Execution Observatory 1.0.1
 原典の指定範囲の末尾が空行でも、show は行番号とタブを返し、run の begin と add はその行を読解器に渡します。note の保存形式、原典、R23、旧記録を維持します。[更新方法](INSTALLATION.md)
 

@@ -1,0 +1,26 @@
+EO Reading 0.2.0　最初の読書と、次のチャットへの引継ぎ
+https://github.com/639228/structural-reading-protocol/releases/tag/eo-reading-v0.2.0
+
+1　どちらか一つを選びます。
+ChatGPT Webでプラグインを追加できる方は eo-reading-plugin-0.2.0.zip を展開せず「プラグイン」から追加し、EO Reading を選びます。
+Agent Skills なら eo-reading-skill-0.2.0.zip を読み込むか、展開した execution-observatory フォルダー全体を導入します。どちらにも本体が含まれます。配布は無料です。利用中のAIの利用条件や枠は別途適用されます。
+
+2　まず一緒に読みます。
+「この作品を一緒に読もう。どう読んだ？　まだ決められないことはある？」
+送ってよい短い文章を渡してください。記録機能も試すなら「同梱のEO本体を検査し、私的な保存先を利用できるか確かめて」と添えます。
+
+3　区切りで、次に残したいことを選びます。
+「次の読者に渡す短いテキストファイルを作って。今の読みとその根拠、疑問や変化があればそれも残して」
+実際にEOへ記録した場合は再開票を頼めます。内容を読み、見せてよいものだけを選んで手元に保存します。
+
+4　プロジェクトのソースに、選んだファイルと必要な本文を別々に追加します。以前のファイルは残します。新しいチャットで「続きを読もう。前の読みの根拠はどこにあった？」。参照できなければファイルを直接添付します。新しい発見は、次の世代として別名で保存します。
+
+5　完全な記録を維持する場合
+再開票だけではEOの活動全体は戻せません。同版のキット、本人だけが保管する全履歴、別に控えた完全な指紋と所有者が必要です。履歴は暗号化されず、本文や端末情報を含み得ます。共有しないでください。更新後は新しい保管用の写しと別控えを用意し、別の空き先での復帰を確かめてください。自動同期は行いません。
+
+詳しい利用手順
+https://github.com/639228/structural-reading-protocol/blob/eo-reading-v0.2.0/eo-reading/README.md
+検証と再生成
+https://github.com/639228/structural-reading-protocol/blob/eo-reading-v0.2.0/eo-reading/verify.md
+権利と帰属
+https://github.com/639228/structural-reading-protocol/blob/eo-reading-v0.2.0/NOTICE.md

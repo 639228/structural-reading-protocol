@@ -1,4 +1,7 @@
 # 導入と再開
+
+ChatGPTやAgent Skillsで使う方は [EO Reading の導入・継承・履歴更新](eo-reading/README.md) へ。以下は本体単体の手順です。
+
 [配布ZIP](https://github.com/639228/structural-reading-protocol/releases/download/execution-observatory-v1.0.1/execution-observatory-1.0.1.zip) のSHA-256を [RELEASE.json](RELEASE.json) と照合して短い新規の場所に展開してください。ソースからなら次の2行で同版の場所に移ります。main の現行版にも kit があります。
 
 ```

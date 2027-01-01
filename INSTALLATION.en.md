@@ -1,4 +1,7 @@
 # Install and resume
+
+For ChatGPT and Agent Skills, see [EO Reading setup and handoff](eo-reading/README.en.md). The instructions below cover the standalone kit.
+
 Check the [ZIP](https://github.com/639228/structural-reading-protocol/releases/download/execution-observatory-v1.0.1/execution-observatory-1.0.1.zip) against [RELEASE.json](RELEASE.json) and extract into a new short path. For a source download open kit, or clone as follows.
 
 ```

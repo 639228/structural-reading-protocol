@@ -1,0 +1,23 @@
+{
+  "name": "eo-reading",
+  "version": "0.2.0",
+  "description": "Revisit a previous reading, inspect the evidence, and carry forward a change of mind.",
+  "author": {
+    "name": "EO development"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "displayName": "EO Reading",
+    "shortDescription": "Continue a shared reading",
+    "longDescription": "Read a work together, revisit earlier interpretations, and verify an authorized private EO archive locally.",
+    "developerName": "EO development",
+    "category": "Education & Research",
+    "defaultPrompt": [
+      "EOで以前の読みと根拠に戻り、作品の続きを一緒に読もう。"
+    ]
+  }
+}
